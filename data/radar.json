@@ -1,33 +1,40 @@
 {
- "updated": "2026-12-19T15:36:09Z",
+ "updated": "2026-12-19T15:50:32Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T15:36:09Z",
-   "seconds": 0.7
+   "at": "2026-12-19T15:50:32Z",
+   "seconds": 1.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T15:36:09Z",
-   "seconds": 3.6
+   "at": "2026-12-19T15:50:32Z",
+   "seconds": 0.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T15:36:09Z",
+   "at": "2026-12-19T15:50:32Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T15:36:09Z",
-   "seconds": 1.6
+   "at": "2026-12-19T15:50:32Z",
+   "seconds": 2.0
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T15:36:09Z",
-   "seconds": 1.0
+   "at": "2026-12-19T15:50:32Z",
+   "seconds": 2.4
   }
  },
  "brasil": [
+  {
+   "title": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T15:05:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa",
@@ -78,8 +85,8 @@
    "tag": "Justiça"
   },
   {
-   "title": "Especial da TV Brasil celebra Leny Andrade no programa Cena Music",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music",
+   "title": "TV Brasil celebra Leny Andrade no programa Cena Musical",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-leny-andrade-no-programa-cena-musical",
    "source": "Agência Brasil",
    "time": "2026-12-19T12:04:00Z",
    "tag": "Cultura"
@@ -90,18 +97,35 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T11:42:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T11:32:00Z",
-   "tag": "Economia"
   }
  ],
  "mundo": [
   {
-   "title": "Shoplifter jailed for eight years over flamethrower attacks on supermarket staff",
+   "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+   "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+   "source": "The New York Times",
+   "time": "2026-12-19T15:37:06Z"
+  },
+  {
+   "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
+   "url": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-19T15:37:00Z"
+  },
+  {
+   "title": "FDA clears cancer blood test, but does it save lives?",
+   "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-19T15:36:00Z"
+  },
+  {
+   "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
+   "source": "The Guardian",
+   "time": "2026-12-19T15:30:15Z"
+  },
+  {
+   "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
    "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
    "source": "The Guardian",
    "time": "2026-12-19T15:19:00Z"
@@ -131,12 +155,6 @@
    "time": "2026-12-19T15:05:05Z"
   },
   {
-   "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-   "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-   "source": "The Guardian",
-   "time": "2026-12-19T15:00:40Z"
-  },
-  {
    "title": "Mahjong revival: Why young Americans are trading phones for tiles",
    "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
    "source": "Al Jazeera",
@@ -153,24 +171,6 @@
    "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
    "source": "France 24",
    "time": "2026-12-19T14:15:42Z"
-  },
-  {
-   "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "source": "The New York Times",
-   "time": "2026-12-19T14:13:35Z"
-  },
-  {
-   "title": "France deploys police and imposes restrictions ahead of cost of living protests",
-   "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
-   "source": "France 24",
-   "time": "2026-12-19T14:08:11Z"
-  },
-  {
-   "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-   "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T13:33:31Z"
   }
  ],
  "brasil_no_mundo": [
@@ -221,8 +221,8 @@
   {
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
-   "prob": 81,
-   "volume24h": 177257,
+   "prob": 82,
+   "volume24h": 177323,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
