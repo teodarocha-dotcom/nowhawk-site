@@ -15,6 +15,7 @@ jobs:
       contents: write
       pages: write
       id-token: write
+      actions: write
     concurrency:
       group: radar
       cancel-in-progress: false
@@ -40,6 +41,15 @@ jobs:
             done
           fi
           python3 -c "import json; json.load(open('data/radar.json'))"
+      - name: Start the Morning Brief when it is due (working days, 06:15-09:30 Brasília)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          git fetch --quiet origin main || true
+          git show origin/main:data/brief-state.json > /tmp/brief-state.json 2>/dev/null || echo '{}' > /tmp/brief-state.json
+          if BRIEF_STATE=/tmp/brief-state.json python3 engine/brief.py due; then gh workflow run brief.yml --ref main -f mode=send; fi
       - name: Prepare the site
         run: |
           mkdir -p _site/en _site/data _site/assets _site/.well-known

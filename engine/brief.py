@@ -1,0 +1,653 @@
+"""NowHawk Morning Brief.
+
+One short e-mail per sector, every working day at 07:00 (Brasília), for the
+readers who said yes. The robot:
+
+  1. gathers the headlines the radar showed in the last 24 hours (from the
+     history of data/radar.json, so nothing new is stored);
+  2. asks Claude to pick 3 to 5 signals per sector and write one line on why
+     each matters, using only those headlines;
+  3. adds the numbers of the day and the Focus survey straight from the data;
+  4. schedules one Resend Broadcast per sector, to the readers of that sector.
+
+Usage:
+  python3 engine/brief.py build     write the 8 versions to brief_out/ (no e-mail)
+  python3 engine/brief.py preview   build and e-mail every version to BRIEF_TEST_TO
+  python3 engine/brief.py send      build and schedule the broadcasts (only when enabled)
+  python3 engine/brief.py due       exit 0 when today's brief is due now (radar chain)
+  python3 engine/brief.py list      print the candidate headlines
+
+Environment: ANTHROPIC_API_KEY, RESEND_API_KEY, BRIEF_TEST_TO, BRIEF_SECTORS
+(comma list of slugs), BRIEF_MOCK (JSON with ready answers, for tests),
+BRIEF_STATE (state file to read in `due`). Standard library only.
+"""
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+
+try:
+    from zoneinfo import ZoneInfo
+    BRT = ZoneInfo('America/Sao_Paulo')
+except Exception:  # pragma: no cover
+    BRT = timezone(timedelta(hours=-3))
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RADAR = os.path.join(ROOT, 'data', 'radar.json')
+CONFIG = os.path.join(ROOT, 'data', 'brief-config.json')
+STATE = os.path.join(ROOT, 'data', 'brief-state.json')
+OUT = os.path.join(ROOT, 'brief_out')
+SITE = 'https://nowhawk.com'
+MARK = SITE + '/assets/apple-touch-icon.png'
+
+# slug, name, short name for the subject, what the sector watches
+SECTORS = [
+    ('varejo', 'Varejo e consumo', 'Varejo',
+     'consumo e renda das famílias, crédito ao consumidor, inflação de alimentos e serviços, emprego, juros, câmbio e '
+     'importados, tarifas e comércio exterior, comércio eletrônico, impostos sobre consumo'),
+    ('financas', 'Serviços financeiros', 'Finanças',
+     'juros e decisões de bancos centrais, câmbio, inflação, contas públicas e dívida, crédito e inadimplência, '
+     'regulação financeira, mercados de capitais, fusões e aquisições, risco país'),
+    ('tecnologia', 'Tecnologia', 'Tecnologia',
+     'inteligência artificial, chips e cadeias de suprimento, regulação de plataformas e dados, data centers e energia, '
+     'investimentos em tecnologia, cibersegurança, disputas comerciais entre Estados Unidos e China'),
+    ('energia', 'Energia e clima', 'Energia',
+     'petróleo e gás, eletricidade e tarifas, renováveis, mineração, mudança climática e eventos extremos, '
+     'acordos e metas climáticas, regulação ambiental, geopolítica de produtores de energia'),
+    ('saude', 'Saúde e farma', 'Saúde',
+     'sistema de saúde e SUS, planos de saúde, regulação de medicamentos, epidemias e vacinas, indústria farmacêutica, '
+     'pesquisa médica, gastos públicos com saúde'),
+    ('midia', 'Mídia e entretenimento', 'Mídia',
+     'plataformas digitais e redes sociais, publicidade, regulação de conteúdo e de inteligência artificial, '
+     'direitos autorais, imprensa e liberdade de expressão, streaming, eleições e desinformação'),
+    ('industria', 'Indústria e logística', 'Indústria',
+     'produção industrial, tarifas e comércio exterior, cadeias de suprimento, frete, portos e rotas marítimas, '
+     'commodities e insumos, câmbio, infraestrutura, conflitos que afetam rotas'),
+    ('publico', 'Setor público', 'Setor público',
+     'decisões do governo federal, Congresso e Judiciário, contas públicas e impostos, eleições, política externa, '
+     'segurança pública, decisões de outros governos que afetam o Brasil'),
+]
+SECTOR = {s[0]: s for s in SECTORS}
+
+WEEKDAYS = ['segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado', 'domingo']
+MONTHS = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro',
+          'novembro', 'dezembro']
+
+DEFAULT_CONFIG = {
+    'enabled': False,
+    'from': 'NowHawk Morning Brief <brief@nowhawk.com>',
+    'reply_to': 'neuropliancecomercial@gmail.com',
+    'send_at': '07:00',
+    'window': ['06:15', '09:30'],
+    'model': 'claude-sonnet-5-5',
+    'domain': {'name': 'nowhawk.com', 'region': 'sa-east-1', 'id': None, 'verified': False},
+    'segment_id': None,
+    'topics': {s[0]: None for s in SECTORS},
+    'skip_dates': [],
+}
+
+
+# ---------------------------------------------------------------- small helpers
+def now_brt():
+    forced = os.environ.get('BRIEF_NOW')  # tests only, e.g. 2026-12-21T06:30
+    if forced:
+        return datetime.fromisoformat(forced).replace(tzinfo=BRT)
+    return datetime.now(BRT)
+
+
+def load(path, default):
+    try:
+        with open(path, encoding='utf-8') as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
+def save(path, data):
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+
+
+def config():
+    cfg = json.loads(json.dumps(DEFAULT_CONFIG))
+    for k, v in load(CONFIG, {}).items():
+        cfg[k] = v
+    return cfg
+
+
+def num(v, d=2):
+    return f'{v:,.{d}f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
+
+
+def long_date(d):
+    return f'{WEEKDAYS[d.weekday()]}, {d.day} de {MONTHS[d.month - 1]}'
+
+
+def easter(y):
+    a, b, c = y % 19, y // 100, y % 100
+    d, e = b // 4, b % 4
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    m = (32 + 2 * e + 2 * i - h - k) % 7
+    n = (a + 11 * h + 22 * m) // 451
+    month = (h + m - 7 * n + 114) // 31
+    return date(y, month, (h + m - 7 * n + 114) % 31 + 1)
+
+
+def no_send_days(y):
+    """National holidays, Carnival and the two year-end eves: few people read e-mail."""
+    e = easter(y)
+    fixed = ['01-01', '04-21', '05-01', '09-07', '10-12', '11-02', '11-15', '11-20', '12-24', '12-25', '12-31']
+    days = {date.fromisoformat(f'{y}-{md}') for md in fixed}
+    days |= {e - timedelta(days=48), e - timedelta(days=47), e - timedelta(days=2), e + timedelta(days=60)}
+    return days
+
+
+def working_day(d, cfg):
+    return d.weekday() < 5 and d not in no_send_days(d.year) and d.isoformat() not in cfg.get('skip_dates', [])
+
+
+# ---------------------------------------------------------------- the day's material
+def history_pool(hours=26):
+    """Every headline the radar showed in the last hours, from the git history of radar.json."""
+    try:
+        shas = subprocess.run(['git', '-C', ROOT, 'log', f'--since={hours} hours ago', '--format=%H', '--',
+                               'data/radar.json'], capture_output=True, text=True, timeout=60).stdout.split()
+    except Exception:
+        shas = []
+    snapshots = []
+    for sha in shas[:200]:
+        try:
+            raw = subprocess.run(['git', '-C', ROOT, 'show', f'{sha}:data/radar.json'], capture_output=True,
+                                 text=True, timeout=30).stdout
+            snapshots.append(json.loads(raw))
+        except Exception:
+            continue
+    snapshots.append(load(RADAR, {}))
+    by = {}
+    for snap in snapshots:
+        for sec in ('brasil', 'brasil_no_mundo', 'mundo'):
+            for it in snap.get(sec) or []:
+                if it.get('url') and it.get('title') and it['url'] not in by:
+                    by[it['url']] = dict(it, region='brasil' if sec == 'brasil' else 'mundo')
+    return list(by.values())
+
+
+def candidates(now, max_world=110):
+    since = (now - timedelta(hours=24)).astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    pool = [it for it in history_pool() if it.get('time', '') >= since]
+    pool.sort(key=lambda x: x['time'], reverse=True)
+    br = [it for it in pool if it['region'] == 'brasil'][:80]
+    world, per = [], {}
+    for it in pool:
+        if it['region'] != 'mundo':
+            continue
+        if per.get(it['source'], 0) >= 18:
+            continue
+        per[it['source']] = per.get(it['source'], 0) + 1
+        world.append(it)
+        if len(world) >= max_world:
+            break
+    items = []
+    for i, it in enumerate(br, 1):
+        items.append(dict(it, id=f'B{i}'))
+    for i, it in enumerate(world, 1):
+        items.append(dict(it, id=f'M{i}'))
+    return items
+
+
+def numbers(radar):
+    ind = radar.get('indicadores') or {}
+    rows = []
+    s = ind.get('selic')
+    if s:
+        rows.append(('Selic', f'{num(s["value"])}% ao ano', f'{s.get("date", "")[:5]}, Banco Central'))
+    d = ind.get('dolar')
+    if d:
+        rows.append(('Dólar', f'R$ {num(d["value"])}', f'{d.get("date", "")[:5]}, Banco Central'))
+    p = ind.get('ipca12')
+    if p:
+        ref = p.get('date', '')
+        when = f'{MONTHS[int(ref[3:5]) - 1]} de {ref[6:]}' if len(ref) == 10 else ref
+        rows.append(('IPCA em 12 meses', f'{num(p["value"])}%', f'{when}, IBGE'))
+    return rows
+
+
+def focus(radar):
+    e = radar.get('expectativas') or {}
+    years, an = e.get('years') or [], e.get('anuais') or {}
+    if not years or not an:
+        return None
+    y = years[0]
+    spec = [('Selic', f'Selic no fim de {y}', '%'), ('IPCA', f'IPCA de {y}', '%'),
+            ('Câmbio', f'Dólar no fim de {y}', 'R$'), ('PIB Total', f'PIB de {y}', '%')]
+    rows = []
+    for key, label, unit in spec:
+        v = (an.get(key) or {}).get(y)
+        if not v or v.get('m') is None:
+            continue
+        fmt = (lambda x: f'R$ {num(x)}') if unit == 'R$' else (lambda x: f'{num(x)}%')
+        before = fmt(v['prev']) if v.get('prev') is not None else ''
+        rows.append((label, fmt(v['m']), before, (v['m'] > v['prev']) - (v['m'] < v['prev']) if before else 0))
+    when = e.get('date', '')
+    prev = e.get('prev_date', '')
+    fmt_d = (lambda s: f'{s[8:10]}/{s[5:7]}' if len(s) == 10 else s)
+    return {'year': y, 'rows': rows, 'date': fmt_d(when), 'prev_date': fmt_d(prev)}
+
+
+# ---------------------------------------------------------------- the writer
+SYSTEM = """Você é o editor do NowHawk Morning Brief, um e-mail lido às 7h por executivos brasileiros \
+(presidentes, fundadores, diretores de estratégia, marketing e comunicação).
+
+Regras, sem exceção:
+- Escreva em português do Brasil, frases curtas e diretas, sem jargão, sem exclamações e sem adjetivos de propaganda.
+- Use apenas as manchetes da lista. Não invente fatos, números, nomes, datas nem desdobramentos que não estejam na manchete. \
+Quando a manchete não basta para afirmar um efeito, diga o que acompanhar, em vez de afirmar.
+- Escolha de 3 a 5 manchetes que mais importam hoje para empresas do setor que atuam no Brasil. Prefira fatos com \
+consequência concreta (decisões, números, regras, conflitos, mercados). Não escolha duas manchetes sobre o mesmo fato. \
+Ignore crimes isolados, esportes, celebridades e curiosidades.
+- Peso de 1 a 5: 5 muda decisões desta semana; 3 merece atenção; 1 é contexto.
+- Título: se a manchete está em português, copie exatamente. Se está em outra língua, traduza fiel e curta (até 14 palavras), \
+sem acrescentar nada.
+- Por que importa: até 25 palavras, sobre o efeito para empresas do setor no Brasil. Não repita o título.
+- Abertura: uma frase de até 30 palavras com o que mais importa hoje para o setor.
+- Nunca recomende comprar, vender ou investir em ativos, nem dê conselho jurídico, médico ou financeiro pessoal.
+- Não diga que é uma inteligência artificial."""
+
+TOOL = {
+    'name': 'entregar_brief',
+    'description': 'Entrega o Morning Brief de um setor.',
+    'input_schema': {
+        'type': 'object',
+        'properties': {
+            'abertura': {'type': 'string', 'description': 'Uma frase, até 30 palavras.'},
+            'sinais': {
+                'type': 'array', 'minItems': 3, 'maxItems': 5,
+                'items': {
+                    'type': 'object',
+                    'properties': {
+                        'id': {'type': 'string', 'description': 'O código da manchete, por exemplo B3 ou M12.'},
+                        'peso': {'type': 'integer', 'minimum': 1, 'maximum': 5},
+                        'titulo': {'type': 'string'},
+                        'por_que': {'type': 'string', 'description': 'Até 25 palavras.'},
+                    },
+                    'required': ['id', 'peso', 'titulo', 'por_que'],
+                },
+            },
+        },
+        'required': ['abertura', 'sinais'],
+    },
+}
+
+ADVICE = re.compile(r'\b(compre|comprem|venda|vendam|recomendamos|recomendo|invista|invistam|aposte|apostem)\b', re.I)
+
+
+def prompt(sector, items, nums, fx, today):
+    slug, name, _, watch = sector
+    lines = [f'Setor: {name}', f'O setor acompanha: {watch}.', f'Data do brief: {long_date(today)}.', '']
+    if nums:
+        lines.append('Números do dia (só para contexto, não repita): ' +
+                     '; '.join(f'{a} {b}' for a, b, _ in nums) + '.')
+    if fx and fx['rows']:
+        lines.append(f'Boletim Focus de {fx["date"]} (só para contexto): ' +
+                     '; '.join(f'{r[0]} {r[1]}' + (f' (antes {r[2]})' if r[2] else '') for r in fx['rows']) + '.')
+    lines += ['', 'Manchetes das últimas 24 horas (código | fonte | hora UTC | manchete):']
+    for it in items:
+        tag = f' [{it["tag"]}]' if it.get('tag') else ''
+        lines.append(f'{it["id"]} | {it["source"]}{tag} | {it["time"][5:16].replace("T", " ")} | {it["title"]}')
+    lines += ['', 'Escolha os sinais e entregue o brief com a ferramenta entregar_brief.']
+    return '\n'.join(lines)
+
+
+def ask_claude(model, system, user, tries=4):
+    key = os.environ.get('ANTHROPIC_API_KEY', '').strip()
+    if not key:
+        raise RuntimeError('ANTHROPIC_API_KEY ausente')
+    body = json.dumps({
+        'model': model, 'max_tokens': 1500, 'system': system,
+        'messages': [{'role': 'user', 'content': user}],
+        'tools': [TOOL], 'tool_choice': {'type': 'tool', 'name': TOOL['name']},
+    }).encode()
+    last = None
+    for attempt in range(tries):
+        req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=body, method='POST', headers={
+            'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                out = json.load(r)
+            for block in out.get('content', []):
+                if block.get('type') == 'tool_use':
+                    return block['input'], out.get('usage', {})
+            raise RuntimeError('resposta sem o brief')
+        except urllib.error.HTTPError as e:
+            last = f'HTTP {e.code}: {e.read()[:300].decode("utf-8", "replace")}'
+            if e.code not in (408, 409, 429, 500, 502, 503, 504, 529):
+                break
+        except (urllib.error.URLError, TimeoutError, ValueError, RuntimeError) as e:
+            last = str(e)
+        time.sleep(5 * (attempt + 1))
+    raise RuntimeError(f'Claude: {last}')
+
+
+def check(answer, items):
+    by = {it['id']: it for it in items}
+    problems = []
+    sig = answer.get('sinais') or []
+    if not 3 <= len(sig) <= 5:
+        problems.append('escolha de 3 a 5 sinais')
+    ids = [s.get('id') for s in sig]
+    if len(set(ids)) != len(ids):
+        problems.append('não repita códigos')
+    for s in sig:
+        if s.get('id') not in by:
+            problems.append(f'o código {s.get("id")} não está na lista')
+        if not isinstance(s.get('peso'), int) or not 1 <= s['peso'] <= 5:
+            problems.append('peso deve ser de 1 a 5')
+        if len((s.get('por_que') or '').split()) > 32:
+            problems.append(f'"por que importa" de {s.get("id")} passou de 25 palavras')
+        if not (s.get('titulo') or '').strip():
+            problems.append(f'título vazio em {s.get("id")}')
+    ab = answer.get('abertura') or ''
+    if not ab.strip() or len(ab.split()) > 40:
+        problems.append('a abertura deve ter uma frase de até 30 palavras')
+    text = ab + ' ' + ' '.join(s.get('por_que', '') for s in sig)
+    if ADVICE.search(text):
+        problems.append('não recomende comprar, vender ou investir')
+    return problems
+
+
+def write_sector(cfg, sector, items, nums, fx, today, mock=None):
+    if mock is not None:
+        answer = mock.get(sector[0])
+        if not answer:
+            raise RuntimeError('sem resposta simulada')
+        problems = check(answer, items)
+        if problems:
+            raise RuntimeError('; '.join(problems))
+        return answer, {}
+    user = prompt(sector, items, nums, fx, today)
+    answer, usage = ask_claude(cfg['model'], SYSTEM, user)
+    problems = check(answer, items)
+    if problems:  # one more try, telling the writer what to fix
+        fix = user + '\n\nA resposta anterior tinha problemas: ' + '; '.join(problems) + '. Entregue de novo, corrigida.'
+        answer, usage2 = ask_claude(cfg['model'], SYSTEM, fix)
+        usage = {k: usage.get(k, 0) + usage2.get(k, 0) for k in set(usage) | set(usage2) if isinstance(usage.get(k, 0), int)}
+        problems = check(answer, items)
+        if problems:
+            raise RuntimeError('; '.join(problems))
+    return answer, usage
+
+
+# ---------------------------------------------------------------- the e-mail
+def subject(sector, n, today):
+    day = WEEKDAYS[today.weekday()].split('-')[0]
+    return f'{sector[2]}: {n} sinais para {"esta" if today.weekday() < 5 else "este"} {day}'
+
+
+def dots(n):
+    on = '<span style="color:#1534C9">&#9632;</span>' * n
+    off = '<span style="color:#C9D2FF">&#9632;</span>' * (5 - n)
+    return on + off
+
+
+def render(sector, answer, items, nums, fx, today, unsubscribe='{{{RESEND_UNSUBSCRIBE_URL}}}'):
+    by = {it['id']: it for it in items}
+    sig = sorted(answer['sinais'], key=lambda s: -s['peso'])
+    e = html.escape
+    subj = subject(sector, len(sig), today)
+    pre = answer['abertura']
+    sans = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
+    serif = "Georgia,'Times New Roman',serif"
+    rows = []
+    for s in sig:
+        it = by[s['id']]
+        rows.append(f'''<tr><td style="padding:22px 32px 0">
+<div style="border-top:1px solid #D4D0C6;padding-top:20px">
+<div style="font:12px/1.4 {sans};color:#5B6072;letter-spacing:1px">{dots(s["peso"])}<span style="letter-spacing:0;margin-left:8px">Peso {s["peso"]} de 5</span></div>
+<a href="{e(it["url"])}" style="display:block;margin:8px 0 0;font:20px/1.3 {serif};color:#0A0F24;text-decoration:none">{e(s["titulo"].strip())}</a>
+<p style="margin:10px 0 0;font:16px/1.5 {sans};color:#0A0F24"><strong style="color:#1534C9">Por que importa:</strong> {e(s["por_que"].strip())}</p>
+<p style="margin:8px 0 0;font:13px/1.4 {sans};color:#5B6072">Fonte: <a href="{e(it["url"])}" style="color:#5B6072">{e(it["source"])}</a></p>
+</div></td></tr>''')
+    num_rows = ''.join(f'''<tr><td valign="top" style="padding:9px 0;font:15px/1.4 {sans};color:#0A0F24;border-bottom:1px solid #E6E2D9">{e(a)}</td>
+<td valign="top" align="right" style="padding:9px 0;font:600 15px/1.4 {sans};color:#0A0F24;border-bottom:1px solid #E6E2D9">{e(b)}<br><span style="font:400 12px {sans};color:#5B6072">{e(c)}</span></td></tr>'''
+                       for a, b, c in nums)
+    fx_block = ''
+    if fx and fx['rows']:
+        arrow = {1: ' &#9650;', -1: ' &#9660;', 0: ''}
+        fx_rows = ''.join(f'''<tr><td valign="top" style="padding:9px 0;font:15px/1.4 {sans};color:#0A0F24;border-bottom:1px solid #E6E2D9">{e(r[0])}</td>
+<td valign="top" align="right" style="padding:9px 0;font:600 15px/1.4 {sans};color:#0A0F24;border-bottom:1px solid #E6E2D9">{e(r[1])}<span style="color:#5B6072;font-weight:400">{arrow[r[3]]}</span><br><span style="font:400 12px {sans};color:#5B6072">{('há 4 semanas: ' + e(r[2])) if r[2] else ''}</span></td></tr>'''
+                          for r in fx['rows'])
+        fx_block = f'''<tr><td style="padding:30px 32px 0">
+<p style="margin:0 0 6px;font:600 15px/1.4 {sans};color:#1534C9">O que o mercado espera para {e(fx["year"])}</p>
+<p style="margin:0 0 8px;font:13px/1.4 {sans};color:#5B6072">Mediana do Boletim Focus de {e(fx["date"])}, do Banco Central</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{fx_rows}</table>
+<p style="margin:12px 0 0;font:14px/1.4 {sans}"><a href="{SITE}/expectativas/?ref=brief" style="color:#1534C9">Ver todas as projeções</a></p>
+</td></tr>'''
+    body = f'''<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{e(subj)}</title></head>
+<body style="margin:0;padding:0;background:#EFEDE7">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#EFEDE7">{e(pre)}{'&#8199;&#847;' * 40}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#EFEDE7"><tr><td align="center" style="padding:20px 10px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#FFFFFF">
+<tr><td bgcolor="#1534C9" style="padding:20px 32px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+<td style="font:600 19px/1 {sans};color:#FFFFFF"><img src="{MARK}" width="34" height="34" alt="" style="vertical-align:middle;border:0;margin-right:10px">NowHawk</td>
+<td align="right" style="font:15px/1 {serif};color:#C9D2FF">Morning Brief</td></tr></table>
+</td></tr>
+<tr><td style="padding:28px 32px 0">
+<p style="margin:0;font:14px/1.4 {sans};color:#5B6072">{e(sector[1])} &middot; {e(long_date(today))}</p>
+<h1 style="margin:10px 0 0;font:400 27px/1.3 {serif};color:#0A0F24">{e(answer["abertura"].strip())}</h1>
+</td></tr>
+{''.join(rows)}
+<tr><td style="padding:30px 32px 0">
+<p style="margin:0 0 8px;font:600 15px/1.4 {sans};color:#1534C9">Números do dia</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{num_rows}</table>
+</td></tr>
+{fx_block}
+<tr><td style="padding:32px 32px 30px">
+<p style="margin:0;font:14px/1.5 {sans};color:#0A0F24">Algo importante ficou de fora, ou algo está errado? Responda este e-mail. Lemos todas as respostas.</p>
+</td></tr>
+<tr><td bgcolor="#0A0F24" style="padding:24px 32px;font:13px/1.6 {sans};color:#C9D2FF">
+<p style="margin:0">Você recebe este e-mail porque pediu o Morning Brief do NowHawk, com as manchetes escolhidas para o seu setor e as fontes de cada uma.</p>
+<p style="margin:10px 0 0"><a href="{unsubscribe}" style="color:#FFFFFF">Trocar de setor ou parar de receber</a> &nbsp;&middot;&nbsp; <a href="{SITE}/?ref=brief" style="color:#FFFFFF">Radar ao vivo</a> &nbsp;&middot;&nbsp; <a href="{SITE}/privacidade/?ref=brief" style="color:#FFFFFF">Privacidade</a></p>
+<p style="margin:10px 0 0">Informação e análise, não recomendação de investimento. NowHawk, um produto NeuroplianceLAB.</p>
+</td></tr>
+</table></td></tr></table>
+</body></html>'''
+    text = [subj, '', sector[1] + ' · ' + long_date(today), '', answer['abertura'].strip(), '']
+    for s in sig:
+        it = by[s['id']]
+        text += [f'[Peso {s["peso"]} de 5] {s["titulo"].strip()}', f'Por que importa: {s["por_que"].strip()}',
+                 f'Fonte: {it["source"]} {it["url"]}', '']
+    text += ['Números do dia'] + [f'- {a}: {b} ({c})' for a, b, c in nums] + ['']
+    if fx and fx['rows']:
+        text += [f'O que o mercado espera para {fx["year"]} (Focus de {fx["date"]})']
+        text += [f'- {r[0]}: {r[1]}' + (f' (há 4 semanas: {r[2]})' if r[2] else '') for r in fx['rows']]
+        text += [f'Todas as projeções: {SITE}/expectativas/?ref=brief', '']
+    text += ['Responda este e-mail para falar com a gente.', f'Trocar de setor ou parar de receber: {unsubscribe}',
+             'Informação e análise, não recomendação de investimento. NowHawk, um produto NeuroplianceLAB.']
+    return subj, body, '\n'.join(text)
+
+
+# ---------------------------------------------------------------- Resend
+def resend(method, path, payload=None, tries=4):
+    key = os.environ.get('RESEND_API_KEY', '').strip()
+    if not key:
+        raise RuntimeError('RESEND_API_KEY ausente')
+    data = json.dumps(payload).encode() if payload is not None else None
+    last = None
+    for attempt in range(tries):
+        req = urllib.request.Request('https://api.resend.com' + path, data=data, method=method, headers={
+            'Authorization': f'Bearer {key}', 'Content-Type': 'application/json', 'User-Agent': 'NowHawkBrief/1.0'})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                raw = r.read()
+            time.sleep(0.6)  # stay under the API rate limit
+            return json.loads(raw) if raw else {}
+        except urllib.error.HTTPError as e:
+            last = f'HTTP {e.code}: {e.read()[:300].decode("utf-8", "replace")}'
+            if e.code not in (429, 500, 502, 503, 504):
+                break
+        except (urllib.error.URLError, TimeoutError) as e:
+            last = str(e)
+        time.sleep(3 * (attempt + 1))
+    raise RuntimeError(f'Resend {method} {path}: {last}')
+
+
+# ---------------------------------------------------------------- modes
+def chosen_sectors():
+    want = [s.strip() for s in os.environ.get('BRIEF_SECTORS', '').split(',') if s.strip()]
+    return [SECTOR[s] for s in want if s in SECTOR] or SECTORS
+
+
+def build(cfg, today, now, sectors):
+    radar = load(RADAR, {})
+    items = candidates(now)
+    if len(items) < 8:
+        raise RuntimeError(f'poucas manchetes nas últimas 24 horas ({len(items)})')
+    nums, fx = numbers(radar), focus(radar)
+    mock = load(os.environ['BRIEF_MOCK'], {}) if os.environ.get('BRIEF_MOCK') else None
+    os.makedirs(OUT, exist_ok=True)
+    done, failed, usage = {}, {}, {'input_tokens': 0, 'output_tokens': 0}
+    for sector in sectors:
+        try:
+            answer, u = write_sector(cfg, sector, items, nums, fx, today, mock)
+        except Exception as e:
+            failed[sector[0]] = str(e)[:300]
+            print(f'{sector[0]}: falhou: {e}', file=sys.stderr)
+            continue
+        for k in usage:
+            usage[k] += u.get(k, 0) or 0
+        subj, body, text = render(sector, answer, items, nums, fx, today)
+        done[sector[0]] = {'subject': subj, 'html': body, 'text': text, 'answer': answer}
+        for ext, content in (('html', body), ('txt', text)):
+            with open(os.path.join(OUT, f'{sector[0]}.{ext}'), 'w', encoding='utf-8') as f:
+                f.write(content)
+        print(f'{sector[0]}: "{subj}"')
+    print(f'{len(items)} manchetes; {len(done)} versões prontas; tokens {usage}')
+    return done, failed
+
+
+def domain_ready(cfg):
+    return bool((cfg.get('domain') or {}).get('verified'))
+
+
+def mode_due(cfg):
+    now = now_brt()
+    state = load(os.environ.get('BRIEF_STATE') or STATE, {})
+    start, end = cfg['window']
+    hm = now.strftime('%H:%M')
+    reasons = []
+    if not cfg.get('enabled'):
+        reasons.append('envio desligado')
+    if not working_day(now.date(), cfg):
+        reasons.append('não é dia útil')
+    if not start <= hm <= end:
+        reasons.append(f'fora da janela {start}-{end}')
+    if state.get('date') == now.date().isoformat() and state.get('complete'):
+        reasons.append('já enviado hoje')
+    if not cfg.get('segment_id') or not domain_ready(cfg):
+        reasons.append('Resend ainda não configurada')
+    print('brief: ' + ('na hora de enviar' if not reasons else '; '.join(reasons)))
+    return 0 if not reasons else 1
+
+
+def mode_preview(cfg):
+    to = os.environ.get('BRIEF_TEST_TO', '').strip()
+    if not to:
+        raise SystemExit('Falta o segredo BRIEF_TEST_TO com o e-mail que recebe os testes.')
+    now = now_brt()
+    done, failed = build(cfg, now.date(), now, chosen_sectors())
+    sender = cfg['from'] if domain_ready(cfg) else 'NowHawk Morning Brief <onboarding@resend.dev>'
+    for slug, b in done.items():
+        page = SITE + '/?ref=brief-teste'
+        resend('POST', '/emails', {
+            'from': sender, 'to': [to], 'reply_to': cfg['reply_to'], 'subject': '[Teste] ' + b['subject'],
+            'html': b['html'].replace('{{{RESEND_UNSUBSCRIBE_URL}}}', page),
+            'text': b['text'].replace('{{{RESEND_UNSUBSCRIBE_URL}}}', page)})
+        print(f'{slug}: teste enviado')
+    return 0 if done and not failed else 1
+
+
+def mode_send(cfg):
+    now = now_brt()
+    today = now.date()
+    if mode_due(cfg) != 0 and not os.environ.get('BRIEF_FORCE'):
+        return 0
+    state = load(STATE, {})
+    if state.get('date') != today.isoformat():
+        state = {'date': today.isoformat(), 'sent': {}, 'complete': False}
+    topics = cfg.get('topics') or {}
+    todo = [s for s in chosen_sectors() if topics.get(s[0]) and s[0] not in state['sent']]
+    if not todo:
+        state['complete'] = True
+        save(STATE, state)
+        print('nada a enviar')
+        return 0
+    state['tries'] = state.get('tries', 0) + 1
+    save(STATE, state)
+    done, failed = build(cfg, today, now, todo)
+    hh, mm = map(int, cfg['send_at'].split(':'))
+    at = datetime(today.year, today.month, today.day, hh, mm, tzinfo=BRT)
+    for slug, b in done.items():
+        payload = {'segment_id': cfg['segment_id'], 'topic_id': topics[slug], 'from': cfg['from'],
+                   'reply_to': cfg['reply_to'], 'subject': b['subject'], 'html': b['html'], 'text': b['text'],
+                   'name': f'Morning Brief {today.isoformat()} {slug}', 'send': True}
+        if now < at - timedelta(minutes=3):
+            payload['scheduled_at'] = at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+        try:
+            out = resend('POST', '/broadcasts', payload)
+        except Exception as e:
+            failed[slug] = str(e)[:300]
+            print(f'{slug}: envio falhou: {e}', file=sys.stderr)
+            if 'HTTP 4' in str(e) and 'HTTP 429' not in str(e):
+                state['sent'][slug] = 'recusado'  # a request Resend refuses will not work on a retry either
+            continue
+        state['sent'][slug] = out.get('id', 'ok')
+        state['at'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+        save(STATE, state)  # saved after every sector, so a retry never sends one twice
+        print(f'{slug}: agendado ({out.get("id")})')
+    # three attempts a day at most: after that, the rest waits for tomorrow
+    state['complete'] = all(s[0] in state['sent'] for s in SECTORS if topics.get(s[0])) or state['tries'] >= 3
+    state['failed'] = failed
+    save(STATE, state)
+    return 0 if not failed else 1
+
+
+def mode_list(cfg):
+    for it in candidates(now_brt()):
+        print(f'{it["id"]:>4} {it["source"][:14]:<14} {it["time"][5:16]} {it["title"][:110]}')
+    return 0
+
+
+def main(argv):
+    mode = argv[1] if len(argv) > 1 else 'build'
+    cfg = config()
+    if mode == 'due':
+        return mode_due(cfg)
+    if mode == 'list':
+        return mode_list(cfg)
+    if mode == 'build':
+        now = now_brt()
+        done, failed = build(cfg, now.date(), now, chosen_sectors())
+        return 0 if done and not failed else 1
+    if mode == 'preview':
+        return mode_preview(cfg)
+    if mode == 'send':
+        return mode_send(cfg)
+    print(__doc__)
+    return 2
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))

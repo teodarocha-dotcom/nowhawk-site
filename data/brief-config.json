@@ -1,0 +1,29 @@
+{
+ "enabled": false,
+ "from": "NowHawk Morning Brief <brief@nowhawk.com>",
+ "reply_to": "neuropliancecomercial@gmail.com",
+ "send_at": "07:00",
+ "window": [
+  "06:15",
+  "09:30"
+ ],
+ "model": "claude-sonnet-5-5",
+ "domain": {
+  "name": "nowhawk.com",
+  "region": "sa-east-1",
+  "id": null,
+  "verified": false
+ },
+ "segment_id": null,
+ "topics": {
+  "varejo": null,
+  "financas": null,
+  "tecnologia": null,
+  "energia": null,
+  "saude": null,
+  "midia": null,
+  "industria": null,
+  "publico": null
+ },
+ "skip_dates": []
+}

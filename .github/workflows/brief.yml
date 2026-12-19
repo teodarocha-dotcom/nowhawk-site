@@ -1,0 +1,67 @@
+name: Morning Brief
+# Started by the radar chain on working days around 06:15-06:30 (Brasília), or by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'preview = e-mail de teste para você; send = envio aos leitores; setup/verify/contacts/status = Resend'
+        required: true
+        default: preview
+        type: choice
+        options: [preview, build, send, setup, verify, contacts, status]
+      sectors:
+        description: 'Setores (vazio = todos), por exemplo: financas,varejo'
+        required: false
+        default: ''
+        type: string
+      force:
+        description: 'Enviar fora do horário (só no modo send)'
+        required: false
+        default: false
+        type: boolean
+permissions:
+  contents: read
+concurrency:
+  group: brief
+  cancel-in-progress: false
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - name: Morning Brief
+        env:
+          MODE: ${{ inputs.mode }}
+          BRIEF_SECTORS: ${{ inputs.sectors }}
+          BRIEF_FORCE: ${{ inputs.force && '1' || '' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          BRIEF_TEST_TO: ${{ secrets.BRIEF_TEST_TO }}
+          BRIEF_CONTACTS: ${{ secrets.BRIEF_CONTACTS }}
+        run: |
+          case "$MODE" in
+            setup|verify|contacts|status) python3 engine/brief_setup.py "$MODE" ;;
+            preview|build|send) python3 engine/brief.py "$MODE" ;;
+            *) echo "modo desconhecido"; exit 2 ;;
+          esac
+      - name: Keep the brief settings and today's sending record
+        if: always()
+        run: |
+          git config user.name "NowHawk Brief"
+          git config user.email "radar@nowhawk.com"
+          git add data/brief-config.json data/brief-state.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Morning Brief: $MODE $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do
+            if git pull --rebase --quiet origin main && git push --quiet origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 4
+          done
+          exit 1
+        env:
+          MODE: ${{ inputs.mode }}
