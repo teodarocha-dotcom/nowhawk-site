@@ -262,29 +262,28 @@ sem acrescentar nada.
 - Nunca recomende comprar, vender ou investir em ativos, nem dê conselho jurídico, médico ou financeiro pessoal.
 - Não diga que é uma inteligência artificial."""
 
-TOOL = {
-    'name': 'entregar_brief',
-    'description': 'Entrega o Morning Brief de um setor.',
-    'input_schema': {
-        'type': 'object',
-        'properties': {
-            'abertura': {'type': 'string', 'description': 'Uma frase, até 30 palavras.'},
-            'sinais': {
-                'type': 'array', 'minItems': 3, 'maxItems': 5,
-                'items': {
-                    'type': 'object',
-                    'properties': {
-                        'id': {'type': 'string', 'description': 'O código da manchete, por exemplo B3 ou M12.'},
-                        'peso': {'type': 'integer', 'minimum': 1, 'maximum': 5},
-                        'titulo': {'type': 'string'},
-                        'por_que': {'type': 'string', 'description': 'Até 25 palavras.'},
-                    },
-                    'required': ['id', 'peso', 'titulo', 'por_que'],
+SCHEMA = {  # structured output: Claude answers with JSON in this shape
+    'type': 'object',
+    'properties': {
+        'abertura': {'type': 'string', 'description': 'Uma frase, até 30 palavras.'},
+        'sinais': {
+            'type': 'array',
+            'description': 'De 3 a 5 sinais, do mais ao menos importante.',
+            'items': {
+                'type': 'object',
+                'properties': {
+                    'id': {'type': 'string', 'description': 'O código da manchete, por exemplo B3 ou M12.'},
+                    'peso': {'type': 'integer', 'description': 'De 1 a 5.'},
+                    'titulo': {'type': 'string'},
+                    'por_que': {'type': 'string', 'description': 'Até 25 palavras.'},
                 },
+                'required': ['id', 'peso', 'titulo', 'por_que'],
+                'additionalProperties': False,
             },
         },
-        'required': ['abertura', 'sinais'],
     },
+    'required': ['abertura', 'sinais'],
+    'additionalProperties': False,
 }
 
 ADVICE = re.compile(r'\b(compre|comprem|venda|vendam|recomendamos|recomendo|invista|invistam|aposte|apostem)\b', re.I)
@@ -303,7 +302,7 @@ def prompt(sector, items, nums, fx, today):
     for it in items:
         tag = f' [{it["tag"]}]' if it.get('tag') else ''
         lines.append(f'{it["id"]} | {it["source"]}{tag} | {it["time"][5:16].replace("T", " ")} | {it["title"]}')
-    lines += ['', 'Escolha os sinais e entregue o brief com a ferramenta entregar_brief.']
+    lines += ['', 'Escolha de 3 a 5 sinais e entregue o brief.']
     return '\n'.join(lines)
 
 
@@ -314,7 +313,7 @@ def ask_claude(model, system, user, tries=4):
     body = json.dumps({
         'model': model, 'max_tokens': 1500, 'system': system,
         'messages': [{'role': 'user', 'content': user}],
-        'tools': [TOOL], 'tool_choice': {'type': 'tool', 'name': TOOL['name']},
+        'output_config': {'format': {'type': 'json_schema', 'schema': SCHEMA}},
     }).encode()
     last = None
     for attempt in range(tries):
@@ -323,10 +322,10 @@ def ask_claude(model, system, user, tries=4):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 out = json.load(r)
-            for block in out.get('content', []):
-                if block.get('type') == 'tool_use':
-                    return block['input'], out.get('usage', {})
-            raise RuntimeError('resposta sem o brief')
+            text = ''.join(b.get('text', '') for b in out.get('content', []) if b.get('type') == 'text')
+            if not text.strip():
+                raise RuntimeError(f'resposta sem o brief ({out.get("stop_reason")})')
+            return json.loads(text), out.get('usage', {})
         except urllib.error.HTTPError as e:
             last = f'HTTP {e.code}: {e.read()[:300].decode("utf-8", "replace")}'
             if e.code not in (408, 409, 429, 500, 502, 503, 504, 529):
