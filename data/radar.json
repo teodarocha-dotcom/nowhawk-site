@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-19T23:18:09Z",
+ "updated": "2026-12-19T23:27:24Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T23:18:09Z",
-   "seconds": 0.7
+   "at": "2026-12-19T23:27:24Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T23:18:09Z",
-   "seconds": 0.7
+   "at": "2026-12-19T23:27:24Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T23:18:09Z",
+   "at": "2026-12-19T23:27:24Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T23:18:09Z",
-   "seconds": 1.2
+   "at": "2026-12-19T23:27:24Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-19T20:25:02Z",
+   "at": "2026-12-19T23:27:24Z",
    "seconds": 2.4
   }
  },
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "King Charles to give Christmas message from Highgrove home for first time",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+   "source": "The Guardian",
+   "time": "2026-12-19T23:16:17Z"
+  },
+  {
    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
    "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -117,12 +123,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
    "source": "The Guardian",
    "time": "2026-12-19T22:46:48Z"
-  },
-  {
-   "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
-   "source": "The Guardian",
-   "time": "2026-12-19T22:38:37Z"
   },
   {
    "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
