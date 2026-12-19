@@ -35,7 +35,8 @@ jobs:
         run: |
           mkdir -p _site/en _site/data _site/assets
           cp index.html _site/ && cp en/index.html _site/en/ && cp data/radar.json _site/data/
-          cp robots.txt llms.txt _site/ && cp assets/* _site/assets/
+          cp robots.txt llms.txt 404.html _site/ && cp assets/* _site/assets/
+          cp "$(cat engine/indexnow.key).txt" _site/
           [ -f favicon.svg ] && cp favicon.svg _site/ || true
       - name: Write the latest radar into the pages and the sitemap
         run: python3 engine/render.py _site
@@ -45,3 +46,6 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Tell search engines the pages changed (IndexNow)
+        continue-on-error: true
+        run: python3 engine/indexnow.py

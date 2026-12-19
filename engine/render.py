@@ -109,6 +109,10 @@ def render(path, pt):
 render(os.path.join(OUT, 'index.html'), True)
 render(os.path.join(OUT, 'en', 'index.html'), False)
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pages  # noqa: E402
+ind_url = pages.build_indicadores(data, OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
+
 # sitemap with both languages, dated by the latest radar
 day = updated.strftime('%Y-%m-%dT%H:%M:%SZ')
 alts = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{SITE}"/>'
@@ -116,6 +120,8 @@ alts = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{SITE}"/>'
         f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}"/>')
 urls = ''.join(f'<url><loc>{u}</loc><lastmod>{day}</lastmod><changefreq>hourly</changefreq><priority>{p}</priority>{alts}</url>'
                for u, p in ((SITE, '1.0'), (SITE + 'en/', '0.8')))
+urls += (f'<url><loc>{ind_url}</loc><lastmod>{day}</lastmod><changefreq>hourly</changefreq><priority>0.9</priority>'
+         f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{ind_url}"/></url>')
 open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
     'xmlns:xhtml="http://www.w3.org/1999/xhtml">' + urls + '</urlset>\n')

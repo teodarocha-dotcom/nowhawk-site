@@ -8,6 +8,7 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 
 - [NowHawk, in Portuguese (main page)](https://nowhawk.com/): live radar, how it works, product preview, method, pricing, FAQ and waitlist.
 - [NowHawk, in English](https://nowhawk.com/en/): the same page in English.
+- [Selic, dólar e IPCA hoje](https://nowhawk.com/indicadores/): Brazil's Selic target rate, the commercial dollar and 12-month IPCA inflation, each with its official source and time, plus what markets expect for US interest rates. Rebuilt with every radar update.
 
 ## Live data
 
@@ -22,6 +23,8 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 - Pricing (announced): Free plan and live radar at no cost; Pro US$32.50 a month billed annually (US$390 a year) or US$39 monthly; the first 1,000 Pro members pay US$29 a month; Enterprise from US$4,900 a year.
 - Languages: Portuguese and English at launch, then Spanish, Chinese, Arabic and French.
 - Politics: NowHawk describes political positions and does not take them.
+- Not a clipping service: clipping collects every mention; NowHawk keeps only what moves the reader's sectors and regions, scores each signal from 1 to 5 and cites the source behind every line.
+- Site by NeuroplianceLAB.
 
 ## Optional
 
