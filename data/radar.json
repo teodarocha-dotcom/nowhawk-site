@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-19T15:51:03Z",
+ "updated": "2026-12-19T16:05:50Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T15:51:03Z",
-   "seconds": 0.9
+   "at": "2026-12-19T16:05:50Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T15:51:03Z",
-   "seconds": 4.1
+   "at": "2026-12-19T16:05:50Z",
+   "seconds": 4.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T15:51:03Z",
+   "at": "2026-12-19T16:05:50Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T15:51:03Z",
-   "seconds": 1.7
+   "at": "2026-12-19T16:05:50Z",
+   "seconds": 1.5
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T15:51:03Z",
-   "seconds": 2.3
+   "at": "2026-12-19T16:05:50Z",
+   "seconds": 0.8
   }
  },
  "brasil": [
@@ -101,6 +101,18 @@
  ],
  "mundo": [
   {
+   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T15:45:05Z"
+  },
+  {
+   "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+   "source": "The Guardian",
+   "time": "2026-12-19T15:44:06Z"
+  },
+  {
    "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
    "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
    "source": "The New York Times",
@@ -137,12 +149,6 @@
    "time": "2026-12-19T15:14:00Z"
   },
   {
-   "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-   "source": "The Guardian",
-   "time": "2026-12-19T15:12:04Z"
-  },
-  {
    "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
    "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
    "source": "Al Jazeera",
@@ -165,12 +171,6 @@
    "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
    "source": "France 24",
    "time": "2026-12-19T14:20:32Z"
-  },
-  {
-   "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-   "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
-   "source": "France 24",
-   "time": "2026-12-19T14:15:42Z"
   }
  ],
  "brasil_no_mundo": [
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 177323,
+   "volume24h": 177438,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
@@ -242,8 +242,8 @@
   {
    "title": "Number of rate cuts in 2027?",
    "leader": "Exactly 0 cuts",
-   "prob": 54,
-   "volume24h": 82,
+   "prob": 52,
+   "volume24h": 251,
    "url": "https://kalshi.com/markets/kxratecutcount",
    "source": "Kalshi",
    "closes": "2028-01-01T04:59:00Z",
