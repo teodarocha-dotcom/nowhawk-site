@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-19T11:36:15Z",
+ "updated": "2026-12-19T11:39:07Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T11:36:15Z",
-   "seconds": 0.9
+   "at": "2026-12-19T11:39:07Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T11:36:15Z",
-   "seconds": 1.6
+   "at": "2026-12-19T11:39:07Z",
+   "seconds": 1.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T11:36:15Z",
+   "at": "2026-12-19T11:39:07Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T11:36:15Z",
-   "seconds": 2.6
+   "at": "2026-12-19T11:39:07Z",
+   "seconds": 66.9
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T11:36:15Z",
-   "seconds": 3.1
+   "at": "2026-12-19T11:39:07Z",
+   "seconds": 1.7
   }
  },
  "brasil": [
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T11:17:13Z"
+  },
+  {
    "title": "Proposed $7bn US weapons deal for Israel: What we know",
    "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
    "source": "Al Jazeera",
@@ -135,12 +141,6 @@
    "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
    "source": "France 24",
    "time": "2026-12-19T10:18:49Z"
-  },
-  {
-   "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-   "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T10:17:20Z"
   },
   {
    "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
@@ -198,7 +198,7 @@
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
-   "date": "27/01/2027",
+   "date": "19/12/2026",
    "source": "Banco Central do Brasil"
   },
   "dolar": {
