@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T20:54:21Z",
+ "updated": "2026-12-19T21:08:48Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T20:54:21Z",
+   "at": "2026-12-19T21:08:48Z",
    "seconds": 1.1
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T20:54:21Z",
-   "seconds": 2.6
+   "at": "2026-12-19T21:08:48Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T20:54:21Z",
+   "at": "2026-12-19T21:08:48Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T20:54:21Z",
-   "seconds": 1.7
+   "at": "2026-12-19T21:08:48Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -28,6 +28,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Defesa Civil do Rio alerta para possível chuva forte na capital",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T20:05:00Z",
+   "tag": "Meio Ambiente"
+  },
   {
    "title": "Brasil deve registrar menor número de casos de malária em 48 anos",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
@@ -90,13 +97,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T15:34:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T15:05:00Z",
-   "tag": "Economia"
   }
  ],
  "mundo": [
