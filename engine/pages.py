@@ -127,7 +127,9 @@ def build_indicadores(data, out_dir, home_html):
     qa, mk = answers(data), markets(data)
     icon = re.search(r'<link rel="icon" href="[^"]*">', home_html)
     sym = re.search(r'<symbol id="nh-hawk" viewBox="([^"]*)">(.*?)</symbol>', home_html, re.S)
-    mark = f'<svg viewBox="{sym.group(1)}" aria-hidden="true">{sym.group(2)}</svg>' if sym else ''
+    eye = re.search(r'<symbol id="nh-eye" viewBox="[^"]*"><path d="([^"]*)"></path></symbol>', home_html)
+    eye_p = f'<path fill="#FF5B3A" d="{eye.group(1)}"></path>' if eye else ''
+    mark = f'<svg viewBox="{sym.group(1)}" aria-hidden="true">{sym.group(2)}{eye_p}</svg>' if sym else ''
     url = SITE + 'indicadores/'
     title = 'Selic, dólar e IPCA hoje: indicadores do Brasil atualizados | NowHawk'
     desc = ('Selic, dólar comercial e IPCA acumulado em 12 meses, com a fonte oficial e o horário de cada número, '
