@@ -1,0 +1,106 @@
+{
+ "updated": "2026-12-19T11:22:54Z",
+ "status": {
+  "brasil": {
+   "ok": true,
+   "at": "2026-12-19T11:22:54Z",
+   "seconds": 1.0
+  },
+  "mundo": {
+   "ok": false,
+   "at": null,
+   "error": "GDELT answered: Your query was too short or too long."
+  },
+  "brasil_no_mundo": {
+   "ok": false,
+   "at": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "indicadores": {
+   "ok": false,
+   "at": null,
+   "error": "HTTP Error 304: Not Modified"
+  },
+  "mercados": {
+   "ok": false,
+   "at": null,
+   "error": "HTTP Error 406: Not Acceptable"
+  }
+ },
+ "brasil": [
+  {
+   "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T01:59:00Z",
+   "tag": "Política"
+  },
+  {
+   "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+   "source": "Agência Brasil",
+   "time": "2026-12-18T23:42:00Z",
+   "tag": "Saúde"
+  },
+  {
+   "title": "Governo lança projeto para ampliar cidadania digital em favelas",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+   "source": "Agência Brasil",
+   "time": "2026-12-18T23:23:00Z",
+   "tag": "Economia"
+  },
+  {
+   "title": "AGU processa Meta e TikTok por lucros com anúncios de bets",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
+   "source": "Agência Brasil",
+   "time": "2026-12-18T23:14:00Z",
+   "tag": "Justiça"
+  },
+  {
+   "title": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
+   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
+   "source": "Agência Brasil",
+   "time": "2026-12-18T22:57:00Z",
+   "tag": "Educação"
+  },
+  {
+   "title": "BC limita repasses de dinheiro à noite e nos fins de semana",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+   "source": "Agência Brasil",
+   "time": "2026-12-18T22:46:00Z",
+   "tag": "Economia"
+  },
+  {
+   "title": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
+   "source": "Agência Brasil",
+   "time": "2026-12-18T22:20:00Z",
+   "tag": "Economia"
+  },
+  {
+   "title": "Homicídio e feminicídio registram queda em 2026, aponta ministério",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
+   "source": "Agência Brasil",
+   "time": "2026-12-18T22:12:00Z",
+   "tag": "Justiça"
+  },
+  {
+   "title": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+   "source": "Agência Brasil",
+   "time": "2026-12-18T22:04:00Z",
+   "tag": "Saúde"
+  },
+  {
+   "title": "Novas manchas de óleo devem chegar ao litoral da Paraíba",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba",
+   "source": "Agência Brasil",
+   "time": "2026-12-18T21:43:00Z",
+   "tag": "Meio Ambiente"
+  }
+ ],
+ "mundo": [],
+ "brasil_no_mundo": [],
+ "indicadores": {},
+ "mercados": []
+}
