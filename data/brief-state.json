@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-19",
+ "sent": {
+  "varejo": "d59ea2fb-5478-4284-a567-540dfb4f472b",
+  "energia": "177027fb-effe-4fc8-a1e8-4e6cea8f2fd2",
+  "publico": "3e865799-02af-47af-9818-e5389a30788e"
+ },
+ "complete": true,
+ "tries": 1,
+ "at": "2026-12-19T22:06:36Z",
+ "failed": {}
+}
