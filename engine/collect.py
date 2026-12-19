@@ -330,14 +330,20 @@ def mercados():
         vol = sum(num(x, 'volume_fp', 'volume', 'open_interest_fp', 'open_interest', 'liquidity_dollars', 'liquidity') for x in markets)
         label = 'Yes' if len(markets) == 1 else clean(m.get('yes_sub_title') or m.get('subtitle') or m.get('title') or '', 80)
         series = (ev.get('series_ticker') or ev.get('event_ticker') or '').lower()
-        out.append({'title': title, 'leader': label, 'prob': round(p * 100), 'volume24h': round(vol24),
+        out.append({'series': series, 'title': title, 'leader': label, 'prob': round(p * 100), 'volume24h': round(vol24),
                     'url': 'https://kalshi.com/markets/' + series if series else 'https://kalshi.com', 'source': 'Kalshi',
                     'closes': iso(min(ends)) if ends else None,
                     '_rank': (1 if PRIORITY.search(title) else 0, vol24, vol)})
     out.sort(key=lambda x: x['_rank'], reverse=True)
-    for x in out:
+    picked, used = [], set()
+    for x in out:  # one question per series, so a single topic does not fill the card
+        if x['series'] and x['series'] in used:
+            continue
+        used.add(x['series'])
         x.pop('_rank')
-    return out[:6]
+        x.pop('series')
+        picked.append(x)
+    return picked[:6]
 
 
 # ---------------------------------------------------------------- Main
