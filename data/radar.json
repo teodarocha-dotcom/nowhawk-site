@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T18:57:29Z",
+ "updated": "2026-12-19T19:12:05Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T18:57:29Z",
-   "seconds": 1.0
+   "at": "2026-12-19T19:12:05Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T18:57:29Z",
-   "seconds": 7.0
+   "at": "2026-12-19T19:12:05Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T18:57:29Z",
+   "at": "2026-12-19T19:12:05Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T18:57:29Z",
-   "seconds": 2.1
+   "at": "2026-12-19T19:12:05Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,24 @@
  ],
  "mundo": [
   {
+   "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+   "source": "The Guardian",
+   "time": "2026-12-19T19:00:45Z"
+  },
+  {
+   "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+   "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+   "source": "France 24",
+   "time": "2026-12-19T18:57:38Z"
+  },
+  {
+   "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+   "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-19T18:57:00Z"
+  },
+  {
    "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
    "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -123,12 +141,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
    "source": "The Guardian",
    "time": "2026-12-19T18:33:48Z"
-  },
-  {
-   "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-   "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-   "source": "The Guardian",
-   "time": "2026-12-19T18:33:08Z"
   },
   {
    "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
@@ -159,23 +171,11 @@
    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-19T17:22:40Z"
-  },
-  {
-   "title": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
-   "url": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-19T16:54:00Z"
-  },
-  {
-   "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
-   "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-   "source": "The New York Times",
-   "time": "2026-12-19T16:53:49Z"
   }
  ],
  "brasil_no_mundo": [
   {
-   "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+   "title": "Data centers are booming in Brazil. A climate fight is brewing",
    "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
    "source": "NPR",
    "time": "2026-12-18T10:00:00Z"
