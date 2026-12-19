@@ -44,7 +44,6 @@ CONFIG = os.path.join(ROOT, 'data', 'brief-config.json')
 STATE = os.path.join(ROOT, 'data', 'brief-state.json')
 OUT = os.path.join(ROOT, 'brief_out')
 SITE = 'https://nowhawk.com'
-MARK = SITE + '/assets/apple-touch-icon.png'
 
 # slug, name, short name for the subject, what the sector watches
 SECTORS = [
@@ -210,7 +209,7 @@ def numbers(radar):
     rows = []
     s = ind.get('selic')
     if s:
-        rows.append(('Selic', f'{num(s["value"])}% ao ano', f'{s.get("date", "")[:5]}, Banco Central'))
+        rows.append(('Selic', f'{num(s["value"])}%', f'ao ano · {s.get("date", "")[:5]}, Banco Central'))
     d = ind.get('dolar')
     if d:
         rows.append(('Dólar', f'R$ {num(d["value"])}', f'{d.get("date", "")[:5]}, Banco Central'))
@@ -393,88 +392,144 @@ def subject(sector, n, today):
     return f'{sector[2]}: {n} sinais para {"esta" if today.weekday() < 5 else "este"} {day}'
 
 
-def dots(n):
-    on = '<span style="color:#1534C9">&#9632;</span>' * n
-    off = '<span style="color:#C9D2FF">&#9632;</span>' * (5 - n)
-    return on + off
+CO, INK, MUTE, RULE, PALE, SIG = '#1534C9', '#0A0F24', '#5B6072', '#D4D0C6', '#C9D2FF', '#FF5B3A'
+SANS = "'Instrument Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
+SERIF = "'Instrument Serif',Georgia,'Times New Roman',serif"
+FONTS = ''.join(
+    "@font-face{font-family:'%s';font-style:%s;font-weight:%s;src:url(%s/assets/fonts/%s) format('woff2')}" % f
+    for f in (('Instrument Serif', 'normal', '400', SITE, 'instrument-serif-400.woff2'),
+              ('Instrument Serif', 'italic', '400', SITE, 'instrument-serif-400-italic.woff2'),
+              ('Instrument Sans', 'normal', '400 700', SITE, 'instrument-sans-var.woff2')))
+MOBILE = ('@media (max-width:480px){.px{padding-left:20px!important;padding-right:20px!important}'
+          '.hero{font-size:36px!important}}')
+
+
+def weight_dot(n):
+    return SIG if n >= 4 else CO if n == 3 else '#9AA0B4'
 
 
 def render(sector, answer, items, nums, fx, today, unsubscribe='{{{RESEND_UNSUBSCRIBE_URL}}}'):
+    """The e-mail follows the site: cobalt opening, white sections with serif titles, dark footer."""
     by = {it['id']: it for it in items}
     sig = sorted(answer['sinais'], key=lambda s: -s['peso'])
     e = html.escape
     subj = subject(sector, len(sig), today)
-    pre = answer['abertura']
-    sans = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
-    serif = "Georgia,'Times New Roman',serif"
-    rows = []
+    pre = answer['abertura'].strip()
+    pad = 'padding-left:28px;padding-right:28px'
+
+    def section(title, sub):
+        return (f'<tr><td class="px" style="{pad};padding-top:40px">'
+                f'<h2 style="margin:0;font:400 36px/1.05 {SERIF};color:{INK};letter-spacing:-.01em">{e(title)}</h2>'
+                f'<p style="margin:8px 0 0;font:15px/1.45 {SANS};color:{MUTE}">{sub}</p>'
+                f'<div style="height:1px;line-height:1px;font-size:1px;background:{INK};margin-top:18px">&nbsp;</div></td></tr>')
+
+    def figure_rows(rows):
+        out = []
+        for label, value, meta in rows:
+            out.append(
+                f'<tr><td valign="top" style="padding:16px 0;border-bottom:1px solid {RULE}">'
+                f'<div style="font:16px/1.35 {SANS};color:{INK}">{e(label)}</div>'
+                f'<div style="margin-top:4px;font:13px/1.4 {SANS};color:{MUTE}">{meta}</div></td>'
+                f'<td valign="top" align="right" style="padding:12px 0 16px 12px;border-bottom:1px solid {RULE};'
+                f'font:400 32px/1 {SERIF};color:{CO};white-space:nowrap">{e(value)}</td></tr>')
+        return (f'<tr><td class="px" style="{pad}"><table role="presentation" width="100%" cellpadding="0" '
+                f'cellspacing="0">{"".join(out)}</table></td></tr>')
+
+    signals = []
     for s in sig:
         it = by[s['id']]
-        rows.append(f'''<tr><td style="padding:22px 32px 0">
-<div style="border-top:1px solid #D4D0C6;padding-top:20px">
-<div style="font:12px/1.4 {sans};color:#5B6072;letter-spacing:1px">{dots(s["peso"])}<span style="letter-spacing:0;margin-left:8px">Peso {s["peso"]} de 5</span></div>
-<a href="{e(it["url"])}" style="display:block;margin:8px 0 0;font:20px/1.3 {serif};color:#0A0F24;text-decoration:none">{e(s["titulo"].strip())}</a>
-<p style="margin:10px 0 0;font:16px/1.5 {sans};color:#0A0F24"><strong style="color:#1534C9">Por que importa:</strong> {e(s["por_que"].strip())}</p>
-<p style="margin:8px 0 0;font:13px/1.4 {sans};color:#5B6072">Fonte: <a href="{e(it["url"])}" style="color:#5B6072">{e(it["source"])}</a></p>
-</div></td></tr>''')
-    num_rows = ''.join(f'''<tr><td valign="top" style="padding:9px 0;font:15px/1.4 {sans};color:#0A0F24;border-bottom:1px solid #E6E2D9">{e(a)}</td>
-<td valign="top" align="right" style="padding:9px 0;font:600 15px/1.4 {sans};color:#0A0F24;border-bottom:1px solid #E6E2D9">{e(b)}<br><span style="font:400 12px {sans};color:#5B6072">{e(c)}</span></td></tr>'''
-                       for a, b, c in nums)
+        signals.append(
+            f'<tr><td class="px" style="{pad}"><div style="padding:22px 0 24px;border-bottom:1px solid {RULE}">'
+            f'<div style="font:14px/1.4 {SANS};color:{MUTE}"><span style="color:{weight_dot(s["peso"])};'
+            f'font-size:13px">&#9679;</span>&nbsp; Peso {s["peso"]} de 5 &middot; {e(it["source"])}</div>'
+            f'<a href="{e(it["url"])}" style="display:block;margin-top:8px;font:400 25px/1.15 {SERIF};color:{INK};'
+            f'text-decoration:none">{e(s["titulo"].strip())}</a>'
+            f'<p style="margin:12px 0 0;font:16px/1.5 {SANS};color:{INK}"><span style="font-weight:600">'
+            f'Por que importa:</span> {e(s["por_que"].strip())}</p>'
+            f'<p style="margin:10px 0 0;font:14px/1.4 {SANS}"><a href="{e(it["url"])}" style="color:{CO};'
+            f'text-decoration:underline">Ler na fonte</a></p></div></td></tr>')
+
+    nums_block = ''
+    if nums:
+        nums_block = section('Números do dia.', 'Banco Central do Brasil e IBGE') + \
+            figure_rows([(a, b, e(c)) for a, b, c in nums])
     fx_block = ''
     if fx and fx['rows']:
-        arrow = {1: ' &#9650;', -1: ' &#9660;', 0: ''}
-        fx_rows = ''.join(f'''<tr><td valign="top" style="padding:9px 0;font:15px/1.4 {sans};color:#0A0F24;border-bottom:1px solid #E6E2D9">{e(r[0])}</td>
-<td valign="top" align="right" style="padding:9px 0;font:600 15px/1.4 {sans};color:#0A0F24;border-bottom:1px solid #E6E2D9">{e(r[1])}<span style="color:#5B6072;font-weight:400">{arrow[r[3]]}</span><br><span style="font:400 12px {sans};color:#5B6072">{('há 4 semanas: ' + e(r[2])) if r[2] else ''}</span></td></tr>'''
-                          for r in fx['rows'])
-        fx_block = f'''<tr><td style="padding:30px 32px 0">
-<p style="margin:0 0 6px;font:600 15px/1.4 {sans};color:#1534C9">O que o mercado espera para {e(fx["year"])}</p>
-<p style="margin:0 0 8px;font:13px/1.4 {sans};color:#5B6072">Mediana do Boletim Focus de {e(fx["date"])}, do Banco Central</p>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{fx_rows}</table>
-<p style="margin:12px 0 0;font:14px/1.4 {sans}"><a href="{SITE}/expectativas/?ref=brief" style="color:#1534C9">Ver todas as projeções</a></p>
-</td></tr>'''
-    body = f'''<!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{e(subj)}</title></head>
-<body style="margin:0;padding:0;background:#EFEDE7">
-<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#EFEDE7">{e(pre)}{'&#8199;&#847;' * 40}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#EFEDE7"><tr><td align="center" style="padding:20px 10px">
-<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#FFFFFF">
-<tr><td bgcolor="#1534C9" style="padding:20px 32px">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-<td style="font:600 19px/1 {sans};color:#FFFFFF"><img src="{MARK}" width="34" height="34" alt="" style="vertical-align:middle;border:0;margin-right:10px">NowHawk</td>
-<td align="right" style="font:15px/1 {serif};color:#C9D2FF">Morning Brief</td></tr></table>
-</td></tr>
-<tr><td style="padding:28px 32px 0">
-<p style="margin:0;font:14px/1.4 {sans};color:#5B6072">{e(sector[1])} &middot; {e(long_date(today))}</p>
-<h1 style="margin:10px 0 0;font:400 27px/1.3 {serif};color:#0A0F24">{e(answer["abertura"].strip())}</h1>
-</td></tr>
-{''.join(rows)}
-<tr><td style="padding:30px 32px 0">
-<p style="margin:0 0 8px;font:600 15px/1.4 {sans};color:#1534C9">Números do dia</p>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{num_rows}</table>
-</td></tr>
-{fx_block}
-<tr><td style="padding:32px 32px 30px">
-<p style="margin:0;font:14px/1.5 {sans};color:#0A0F24">Algo importante ficou de fora, ou algo está errado? Responda este e-mail. Lemos todas as respostas.</p>
-</td></tr>
-<tr><td bgcolor="#0A0F24" style="padding:24px 32px;font:13px/1.6 {sans};color:#C9D2FF">
-<p style="margin:0">Você recebe este e-mail porque pediu o Morning Brief do NowHawk, com as manchetes escolhidas para o seu setor e as fontes de cada uma.</p>
-<p style="margin:10px 0 0"><a href="{unsubscribe}" style="color:#FFFFFF">Trocar de setor ou parar de receber</a> &nbsp;&middot;&nbsp; <a href="{SITE}/?ref=brief" style="color:#FFFFFF">Radar ao vivo</a> &nbsp;&middot;&nbsp; <a href="{SITE}/privacidade/?ref=brief" style="color:#FFFFFF">Privacidade</a></p>
-<p style="margin:10px 0 0">Informação e análise, não recomendação de investimento. NowHawk, um produto NeuroplianceLAB.</p>
-</td></tr>
-</table></td></tr></table>
-</body></html>'''
-    text = [subj, '', sector[1] + ' · ' + long_date(today), '', answer['abertura'].strip(), '']
+        arrow = {1: '&#9650; ', -1: '&#9660; ', 0: ''}
+        fx_block = (section('O que o mercado espera.', f'Boletim Focus de {e(fx["date"])}, do Banco Central: '
+                            f'a mediana das projeções para {e(fx["year"])}')
+                    + figure_rows([(r[0], r[1], (arrow[r[3]] + 'há 4 semanas: ' + e(r[2])) if r[2] else '')
+                                   for r in fx['rows']])
+                    + f'<tr><td class="px" style="{pad};padding-top:18px"><a href="{SITE}/expectativas/?ref=brief" '
+                      f'style="font:600 16px/1.4 {SANS};color:{CO};text-decoration:underline">'
+                      f'Todas as projeções do mercado</a></td></tr>')
+
+    logo = (f'<img src="{SITE}/assets/email/nowhawk-white.png" width="%d" height="%d" alt="NowHawk" '
+            f'style="display:block;border:0;font:700 19px {SANS};color:#FFFFFF">')
+    intro = (f'Escolhidos para {e(sector[1].lower()) if sector[0] != "publico" else "o setor público"} entre as '
+             f'manchetes das últimas 24 horas. Cada linha leva à sua fonte.')
+    body = (
+        '<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width,initial-scale=1">'
+        '<meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light only">'
+        f'<title>{e(subj)}</title><style>{FONTS}{MOBILE}</style></head>\n'
+        f'<body style="margin:0;padding:0;background:{CO}">\n'
+        f'<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:{CO}">{e(pre)}'
+        f'{"&#8199;&#847;" * 40}</div>\n'
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="{CO}" '
+        f'style="background:{CO}"><tr><td align="center">\n'
+        '<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px">\n'
+        # top bar: the site's logo, and the product name
+        f'<tr><td class="px" style="{pad};padding-top:26px;padding-bottom:6px">'
+        '<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
+        f'<td><a href="{SITE}/?ref=brief" style="text-decoration:none">{logo % (144, 28)}</a></td>'
+        f'<td align="right" style="font:italic 400 20px/1 {SERIF};color:{PALE}">Morning Brief</td>'
+        '</tr></table></td></tr>\n'
+        # opening, like the site's hero
+        f'<tr><td class="px" style="{pad};padding-top:34px;padding-bottom:40px">'
+        f'<p style="margin:0;font:15px/1.45 {SANS};color:{PALE}">{e(sector[1])} &middot; {e(long_date(today))}</p>'
+        f'<h1 class="hero" style="margin:12px 0 0;font:400 42px/1.04 {SERIF};color:#FFFFFF;letter-spacing:-.015em">'
+        f'{e(pre)}</h1></td></tr>\n'
+        # white sections, like the radar
+        '<tr><td bgcolor="#FFFFFF" style="background:#FFFFFF;padding-bottom:44px">'
+        '<table role="presentation" width="100%" cellpadding="0" cellspacing="0">\n'
+        + section('Os sinais de hoje.', intro) + ''.join(signals) + nums_block + fx_block +
+        '</table></td></tr>\n'
+        # reply invitation, like the site's closing call
+        f'<tr><td class="px" bgcolor="{CO}" style="{pad};padding-top:40px;padding-bottom:42px">'
+        f'<p style="margin:0;font:400 36px/1.05 {SERIF};color:#FFFFFF">Algo ficou de fora?</p>'
+        f'<p style="margin:12px 0 0;font:16px/1.5 {SANS};color:#FFFFFF">Responda este e-mail. Lemos todas as '
+        'respostas, e é com elas que o brief melhora.</p>'
+        '<table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:22px"><tr>'
+        '<td bgcolor="#FFFFFF" style="border-radius:999px">'
+        f'<a href="{SITE}/?ref=brief" style="display:inline-block;padding:14px 24px;font:600 16px/1 {SANS};'
+        f'color:{CO};text-decoration:none;border-radius:999px">Ver o radar ao vivo</a></td></tr></table>'
+        '</td></tr>\n'
+        # footer, like the site's
+        f'<tr><td class="px" bgcolor="{INK}" style="background:{INK};{pad};padding-top:32px;padding-bottom:34px">'
+        + logo % (124, 24) +
+        f'<p style="margin:10px 0 0;font:italic 400 20px/1.2 {SERIF};color:#FFFFFF">Veja antes.</p>'
+        f'<p style="margin:20px 0 0;font:14px/1.6 {SANS};color:{PALE}">Você recebe este e-mail porque pediu o '
+        'Morning Brief do NowHawk.</p>'
+        f'<p style="margin:12px 0 0;font:14px/1.9 {SANS}"><a href="{unsubscribe}" style="color:#FFFFFF;'
+        'text-decoration:underline">Trocar de setor ou parar de receber</a><br>'
+        f'<a href="{SITE}/privacidade/?ref=brief" style="color:#FFFFFF;text-decoration:underline">Privacidade</a></p>'
+        f'<p style="margin:16px 0 0;font:13px/1.6 {SANS};color:#8F97B8">Informação e análise, não recomendação de '
+        'investimento.<br>NowHawk, um produto NeuroplianceLAB.</p></td></tr>\n'
+        '</table></td></tr></table>\n</body></html>')
+
+    text = [subj, '', sector[1] + ' · ' + long_date(today), '', pre, '', 'OS SINAIS DE HOJE', '']
     for s in sig:
         it = by[s['id']]
-        text += [f'[Peso {s["peso"]} de 5] {s["titulo"].strip()}', f'Por que importa: {s["por_que"].strip()}',
-                 f'Fonte: {it["source"]} {it["url"]}', '']
-    text += ['Números do dia'] + [f'- {a}: {b} ({c})' for a, b, c in nums] + ['']
+        text += [s['titulo'].strip(), f'Peso {s["peso"]} de 5 · {it["source"]}',
+                 f'Por que importa: {s["por_que"].strip()}', f'Ler na fonte: {it["url"]}', '']
+    text += ['NÚMEROS DO DIA'] + [f'- {a}: {b} ({c})' for a, b, c in nums] + ['']
     if fx and fx['rows']:
-        text += [f'O que o mercado espera para {fx["year"]} (Focus de {fx["date"]})']
+        text += [f'O QUE O MERCADO ESPERA PARA {fx["year"]} (Focus de {fx["date"]})']
         text += [f'- {r[0]}: {r[1]}' + (f' (há 4 semanas: {r[2]})' if r[2] else '') for r in fx['rows']]
         text += [f'Todas as projeções: {SITE}/expectativas/?ref=brief', '']
-    text += ['Responda este e-mail para falar com a gente.', f'Trocar de setor ou parar de receber: {unsubscribe}',
+    text += ['Algo ficou de fora? Responda este e-mail.', '',
+             f'Trocar de setor ou parar de receber: {unsubscribe}',
              'Informação e análise, não recomendação de investimento. NowHawk, um produto NeuroplianceLAB.']
     return subj, body, '\n'.join(text)
 
