@@ -1,33 +1,47 @@
 {
- "updated": "2026-12-19T11:40:41Z",
+ "updated": "2026-12-19T11:53:22Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T11:40:41Z",
-   "seconds": 1.1
+   "at": "2026-12-19T11:53:22Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T11:40:41Z",
-   "seconds": 0.9
+   "at": "2026-12-19T11:53:22Z",
+   "seconds": 1.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T11:40:41Z",
+   "at": "2026-12-19T11:53:22Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T11:40:41Z",
-   "seconds": 1.2
+   "at": "2026-12-19T11:53:22Z",
+   "seconds": 1.9
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T11:40:41Z",
-   "seconds": 0.7
+   "at": "2026-12-19T11:53:22Z",
+   "seconds": 1.5
   }
  },
  "brasil": [
+  {
+   "title": "Tesouro lança portal com dados de diversidade em empresas estaduais",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T11:09:00Z",
+   "tag": "Economia"
+  },
+  {
+   "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T11:09:00Z",
+   "tag": "Meio Ambiente"
+  },
   {
    "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
@@ -83,20 +97,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-18T22:12:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
-   "source": "Agência Brasil",
-   "time": "2026-12-18T22:04:00Z",
-   "tag": "Saúde"
-  },
-  {
-   "title": "Novas manchas de óleo devem chegar ao litoral da Paraíba",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba",
-   "source": "Agência Brasil",
-   "time": "2026-12-18T21:43:00Z",
-   "tag": "Meio Ambiente"
   }
  ],
  "mundo": [
@@ -221,7 +221,7 @@
   {
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
-   "prob": 81,
+   "prob": 82,
    "volume24h": 193693,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
