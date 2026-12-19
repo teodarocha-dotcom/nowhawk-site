@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T22:48:24Z",
+ "updated": "2026-12-19T23:03:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T22:48:24Z",
+   "at": "2026-12-19T23:03:09Z",
    "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T22:48:24Z",
-   "seconds": 2.5
+   "at": "2026-12-19T23:03:09Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T22:48:24Z",
+   "at": "2026-12-19T23:03:09Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T22:48:24Z",
-   "seconds": 2.4
+   "at": "2026-12-19T23:03:09Z",
+   "seconds": 0.8
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,24 @@
  ],
  "mundo": [
   {
+   "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+   "source": "The Guardian",
+   "time": "2026-12-19T22:47:05Z"
+  },
+  {
+   "title": "Six police injured during Tel Aviv protests against new Israeli government",
+   "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+   "source": "The Guardian",
+   "time": "2026-12-19T22:46:48Z"
+  },
+  {
+   "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+   "source": "The Guardian",
+   "time": "2026-12-19T22:38:37Z"
+  },
+  {
    "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
    "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
    "source": "NPR",
@@ -153,24 +171,6 @@
    "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
    "source": "France 24",
    "time": "2026-12-19T20:17:34Z"
-  },
-  {
-   "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
-   "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-   "source": "The Guardian",
-   "time": "2026-12-19T20:11:49Z"
-  },
-  {
-   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-   "source": "The New York Times",
-   "time": "2026-12-19T20:04:12Z"
-  },
-  {
-   "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "source": "The New York Times",
-   "time": "2026-12-19T19:21:33Z"
   }
  ],
  "brasil_no_mundo": [
