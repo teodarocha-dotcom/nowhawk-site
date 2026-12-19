@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T18:05:46Z",
+ "updated": "2026-12-19T18:20:02Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T18:05:46Z",
-   "seconds": 0.8
+   "at": "2026-12-19T18:20:02Z",
+   "seconds": 1.1
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T18:05:46Z",
+   "at": "2026-12-19T18:20:02Z",
    "seconds": 1.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T18:05:46Z",
+   "at": "2026-12-19T18:20:02Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T18:05:46Z",
-   "seconds": 2.1
+   "at": "2026-12-19T18:20:02Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+   "source": "The New York Times",
+   "time": "2026-12-19T18:04:48Z"
+  },
+  {
    "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
    "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
    "source": "The New York Times",
@@ -111,12 +117,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-19T17:22:40Z"
-  },
-  {
-   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-   "source": "The New York Times",
-   "time": "2026-12-19T17:12:56Z"
   },
   {
    "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
