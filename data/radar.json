@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T20:39:50Z",
+ "updated": "2026-12-19T20:54:21Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T20:39:50Z",
-   "seconds": 0.5
+   "at": "2026-12-19T20:54:21Z",
+   "seconds": 1.1
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T20:39:50Z",
-   "seconds": 1.2
+   "at": "2026-12-19T20:54:21Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T20:39:50Z",
+   "at": "2026-12-19T20:54:21Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T20:39:50Z",
-   "seconds": 2.4
+   "at": "2026-12-19T20:54:21Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,18 @@
  ],
  "mundo": [
   {
+   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-19T20:47:00Z"
+  },
+  {
+   "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-19T20:38:17Z"
+  },
+  {
    "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
    "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
    "source": "Al Jazeera",
@@ -159,18 +171,6 @@
    "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
    "source": "The Guardian",
    "time": "2026-12-19T19:06:48Z"
-  },
-  {
-   "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
-   "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-   "source": "France 24",
-   "time": "2026-12-19T18:57:38Z"
-  },
-  {
-   "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-   "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-19T18:57:00Z"
   }
  ],
  "brasil_no_mundo": [
