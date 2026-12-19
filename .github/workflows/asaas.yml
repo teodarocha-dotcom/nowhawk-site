@@ -1,0 +1,44 @@
+name: Assinaturas
+# Asaas: create the payment links once (setup), check who paid (sync, also run by every radar update), or test the key (status).
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'setup = criar os links de pagamento; sync = conferir quem pagou; status = testar a chave'
+        type: choice
+        options: [status, setup, sync]
+        default: status
+permissions:
+  contents: read
+jobs:
+  asaas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: asaas
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Asaas
+        env:
+          MODE: ${{ inputs.mode }}
+          ASAAS_API_KEY: ${{ secrets.ASAAS_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          BRIEF_REPLY_TO: ${{ secrets.BRIEF_REPLY_TO }}
+        run: python3 engine/asaas.py "$MODE"
+      - name: Keep the payment links (public checkout addresses, no personal data)
+        if: inputs.mode == 'setup'
+        run: |
+          git config user.name "NowHawk Assinaturas"
+          git config user.email "radar@nowhawk.com"
+          git add data/assinar.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Assinaturas: links de pagamento do Asaas"
+          for i in 1 2 3 4; do
+            if git pull --rebase --quiet origin main && git push --quiet origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 4
+          done
+          exit 1

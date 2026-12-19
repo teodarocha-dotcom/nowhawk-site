@@ -132,6 +132,8 @@ if exp_url:
     urls += (f'<url><loc>{exp_url}</loc><lastmod>{day}</lastmod><changefreq>daily</changefreq><priority>0.9</priority>'
              f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{exp_url}"/></url>')
 urls += f'<url><loc>{SITE}privacidade/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>'
+if os.path.exists(os.path.join(OUT, 'termos', 'index.html')):
+    urls += f'<url><loc>{SITE}termos/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>'
 open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
     'xmlns:xhtml="http://www.w3.org/1999/xhtml">' + urls + '</urlset>\n')

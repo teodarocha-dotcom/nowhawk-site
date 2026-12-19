@@ -108,6 +108,8 @@ def load(path, default):
 
 
 def save(path, data):
+    if path == CONFIG:  # the reply address comes from a secret and must never reach the public repository
+        data = {k: v for k, v in data.items() if k != 'reply_to'}
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
         f.write('\n')
