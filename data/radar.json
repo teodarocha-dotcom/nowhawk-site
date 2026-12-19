@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T19:55:42Z",
+ "updated": "2026-12-19T20:10:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T19:55:42Z",
-   "seconds": 0.8
+   "at": "2026-12-19T20:10:10Z",
+   "seconds": 1.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T19:55:42Z",
-   "seconds": 1.8
+   "at": "2026-12-19T20:10:10Z",
+   "seconds": 1.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T19:55:42Z",
+   "at": "2026-12-19T20:10:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T19:55:42Z",
-   "seconds": 1.4
+   "at": "2026-12-19T20:10:10Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -101,16 +101,16 @@
  ],
  "mundo": [
   {
+   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+   "source": "The New York Times",
+   "time": "2026-12-19T20:04:12Z"
+  },
+  {
    "title": "Why Nigeria’s battleground state is split ahead of January elections",
    "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-19T19:33:09Z"
-  },
-  {
-   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-   "source": "The New York Times",
-   "time": "2026-12-19T19:27:45Z"
   },
   {
    "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
