@@ -1,33 +1,40 @@
 {
- "updated": "2026-12-19T16:49:40Z",
+ "updated": "2026-12-19T17:04:22Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T16:49:40Z",
-   "seconds": 0.9
+   "at": "2026-12-19T17:04:22Z",
+   "seconds": 1.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T16:49:40Z",
-   "seconds": 1.2
+   "at": "2026-12-19T17:04:22Z",
+   "seconds": 1.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T16:49:40Z",
+   "at": "2026-12-19T17:04:22Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T16:49:40Z",
-   "seconds": 1.3
+   "at": "2026-12-19T17:04:22Z",
+   "seconds": 2.3
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T16:49:40Z",
-   "seconds": 0.9
+   "at": "2026-12-19T17:04:22Z",
+   "seconds": 3.3
   }
  },
  "brasil": [
+  {
+   "title": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T16:16:00Z",
+   "tag": "Justiça"
+  },
   {
    "title": "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas",
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas",
@@ -90,21 +97,32 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T12:48:00Z",
    "tag": "Saúde"
-  },
-  {
-   "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T12:24:00Z",
-   "tag": "Justiça"
   }
  ],
  "mundo": [
   {
-   "title": "US retailers pull sex-talking AI toys before Christmas",
-   "url": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-rdf",
+   "title": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
+   "url": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
-   "time": "2026-12-19T16:43:00Z"
+   "time": "2026-12-19T16:54:00Z"
+  },
+  {
+   "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+   "source": "The New York Times",
+   "time": "2026-12-19T16:53:49Z"
+  },
+  {
+   "title": "Sudan war still world's largest humanitarian crisis",
+   "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-19T16:49:00Z"
+  },
+  {
+   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-19T16:48:00Z"
   },
   {
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -149,28 +167,10 @@
    "time": "2026-12-19T15:37:06Z"
   },
   {
-   "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
-   "url": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-19T15:37:00Z"
-  },
-  {
-   "title": "FDA clears cancer blood test, but does it save lives?",
-   "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-19T15:36:00Z"
-  },
-  {
    "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
    "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-19T15:11:18Z"
-  },
-  {
-   "title": "Mahjong revival: Why young Americans are trading phones for tiles",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T14:28:08Z"
   }
  ],
  "brasil_no_mundo": [
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 81,
-   "volume24h": 162479,
+   "volume24h": 162534,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
