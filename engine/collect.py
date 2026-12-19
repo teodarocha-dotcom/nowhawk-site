@@ -284,6 +284,44 @@ def kalshi(url):
     return json.loads(get(url, accept='application/json'))
 
 
+MESES = {'jan': 'jan', 'feb': 'fev', 'mar': 'mar', 'apr': 'abr', 'may': 'mai', 'jun': 'jun', 'jul': 'jul', 'aug': 'ago',
+         'sep': 'set', 'oct': 'out', 'nov': 'nov', 'dec': 'dez'}
+
+
+def pp(bps):
+    return f'{int(bps) / 100:.2f}'.replace('.', ',') + ' p.p.'
+
+
+def pt_title(t):
+    """Portuguese wording for the market questions we show most often; others keep Kalshi's English."""
+    m = re.match(r'^Fed (?:rate )?decision in (\w{3})\w* (\d{4})\?$', t, re.I)
+    if m and m.group(1).lower() in MESES:
+        return f'Decisão de juros do Fed em {MESES[m.group(1).lower()]}/{m.group(2)}?'
+    m = re.match(r'^Number of rate cuts in (\d{4})\?$', t, re.I)
+    if m:
+        return f'Quantos cortes de juros o Fed fará em {m.group(1)}?'
+    m = re.match(r'^(?:US )?recession (?:this year|in (\d{4}))\?$', t, re.I)
+    if m:
+        return f'Recessão nos EUA em {m.group(1)}?' if m.group(1) else 'Recessão nos EUA neste ano?'
+    return None
+
+
+def pt_leader(t):
+    m = re.match(r'^(Hike|Cut) (\d+) ?bps?$', t, re.I)
+    if m:
+        return ('Alta de ' if m.group(1).lower() == 'hike' else 'Corte de ') + pp(m.group(2))
+    if re.match(r'^Fed maintains (?:the )?rates?$', t, re.I) or t.lower() in ('hold', 'no change'):
+        return 'Fed mantém os juros'
+    m = re.match(r'^Exactly (\d+) cuts?$', t, re.I)
+    if m:
+        n = int(m.group(1))
+        return 'Nenhum corte' if n == 0 else f'Exatamente {n} corte' + ('s' if n > 1 else '')
+    m = re.match(r'^(Above|Below) ([\d.]+)%$', t, re.I)
+    if m:
+        return ('Acima de ' if m.group(1).lower() == 'above' else 'Abaixo de ') + m.group(2).replace('.', ',') + '%'
+    return None
+
+
 def mercados():
     """Kalshi, a US exchange regulated by the CFTC. Public market data, no key."""
     from datetime import timedelta
@@ -348,6 +386,11 @@ def mercados():
         used.add(x['series'])
         x.pop('_rank')
         x.pop('series')
+        tp, lp = pt_title(x['title']), (None if x['leader'] == 'Yes' else pt_leader(x['leader']))
+        if tp:
+            x['title_pt'] = tp
+        if lp:
+            x['leader_pt'] = lp
         picked.append(x)
     return picked[:6]
 

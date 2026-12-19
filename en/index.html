@@ -655,7 +655,10 @@ function renderRadar(d) {
   }
   if (ind.ipca12) rows.push([T.ipca, NF(2).format(ind.ipca12.value) + '%', T.ipcaNote + ' ' + String(ind.ipca12.date).slice(3)]);
   document.getElementById('rd-ind').innerHTML = rows.map(r => '<div><span>' + esc(r[0]) + '</span><b>' + esc(r[1]) + '</b><small>' + esc(r[2]) + '</small></div>').join('');
-  document.getElementById('rd-mk').innerHTML = mk.length ? mk.map(m => '<li>' + link(m) + '<span class="rd-m"><span class="p">' + esc(m.leader === 'Yes' ? T.yes : m.leader) + ' ' + esc(m.prob) + '%</span></span></li>').join('') : empty;
+  const loc = /^pt/.test(T.lang);
+  const mq = m => loc && m.title_pt ? Object.assign({}, m, { title: m.title_pt }) : m;
+  const ml = m => loc && m.leader_pt ? m.leader_pt : (m.leader === 'Yes' ? T.yes : m.leader);
+  document.getElementById('rd-mk').innerHTML = mk.length ? mk.map(m => '<li>' + link(mq(m)) + '<span class="rd-m"><span class="p">' + esc(ml(m)) + ' ' + esc(m.prob) + '%</span></span></li>').join('') : empty;
   const up = new Date(d.updated), upTxt = isNaN(up) ? '--:--' : HM.format(up);
   document.getElementById('rd-time').textContent = upTxt;
   document.getElementById('hr-upd').textContent = T.at + ' ' + upTxt;
