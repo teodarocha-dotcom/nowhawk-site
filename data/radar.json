@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19T11:22:54Z",
+ "updated": "2026-12-19T11:24:45Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T11:22:54Z",
-   "seconds": 1.0
+   "at": "2026-12-19T11:24:45Z",
+   "seconds": 0.7
   },
   "mundo": {
-   "ok": false,
-   "at": null,
-   "error": "GDELT answered: Your query was too short or too long."
+   "ok": true,
+   "at": "2026-12-19T11:24:45Z",
+   "seconds": 65.5
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -99,7 +99,22 @@
    "tag": "Meio Ambiente"
   }
  ],
- "mundo": [],
+ "mundo": [
+  {
+   "title": "Konut piyasası : Fiyatlardaki reel düşüş neye işaret ediyor ?",
+   "url": "https://www.bbc.com/turkce/articles/cqdj147x9ljwo",
+   "source": "BBC",
+   "time": "2026-12-19T08:30:00Z",
+   "lang": "turkish"
+  },
+  {
+   "title": "Schröder obustavlja rad u nadzoru ruskog lanca supermarketa",
+   "url": "https://www.dw.com/hr/biv%C5%A1i-njema%C4%8Dki-kancelar-prijeteljstvo-s-putinom-ili-eu-sankcije/a-80263471",
+   "source": "DW",
+   "time": "2026-12-19T08:30:00Z",
+   "lang": "croatian"
+  }
+ ],
  "brasil_no_mundo": [],
  "indicadores": {},
  "mercados": []
