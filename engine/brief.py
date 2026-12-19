@@ -120,7 +120,9 @@ def config():
     for k, v in load(CONFIG, {}).items():
         cfg[k] = v
     # replies go to the team's inbox, kept in a secret so the address is not published in the repository
-    cfg['reply_to'] = os.environ.get('BRIEF_REPLY_TO', '').strip() or os.environ.get('BRIEF_TEST_TO', '').strip() or None
+    # replies go to the public contact address when there is one, else to the inbox kept in a secret
+    cfg['reply_to'] = (cfg.get('reply_to_public') or os.environ.get('BRIEF_REPLY_TO', '').strip()
+                       or os.environ.get('BRIEF_TEST_TO', '').strip() or None)
     return cfg
 
 
