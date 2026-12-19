@@ -1,0 +1,122 @@
+"""Write the latest radar into the published pages, so search engines and AI
+answer engines read real headlines and numbers without running JavaScript.
+
+Runs in GitHub Actions right after collect.py, on the copy of the site in
+_site/. The page's own script still refreshes everything in the browser.
+Standard library only.
+"""
+import html
+import json
+import os
+import re
+import sys
+from datetime import datetime, timedelta, timezone
+
+SITE = 'https://nowhawk.com/'
+OUT = sys.argv[1] if len(sys.argv) > 1 else '_site'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BRT = timezone(timedelta(hours=-3))  # Brasília, no daylight saving time since 2019
+
+data = json.load(open(os.path.join(ROOT, 'data', 'radar.json'), encoding='utf-8'))
+updated = datetime.fromisoformat(data['updated'].replace('Z', '+00:00'))
+
+
+def esc(s):
+    return html.escape(str('' if s is None else s), quote=True)
+
+
+def safe_url(u):
+    return u if re.match(r'^https?://', u or '') else '#'
+
+
+def num(v, places, pt):
+    s = f'{v:,.{places}f}'
+    return s.replace(',', 'X').replace('.', ',').replace('X', '.') if pt else s
+
+
+def stamp(iso, tz, pt):
+    try:
+        d = datetime.fromisoformat(iso.replace('Z', '+00:00')).astimezone(tz)
+    except (AttributeError, ValueError):
+        return ''
+    same_day = abs((updated - d).total_seconds()) < 20 * 3600
+    txt = d.strftime('%H:%M') if same_day else (d.strftime('%d/%m %H:%M') if pt else d.strftime('%d %b, %H:%M'))
+    return f'<time datetime="{esc(iso)}">{txt}</time>'
+
+
+def link(it, cls='', title=None):
+    c = f' class="{cls}"' if cls else ''
+    return f'<a{c} href="{esc(safe_url(it.get("url")))}" target="_blank" rel="noopener">{esc(title or it.get("title"))}</a>'
+
+
+def fill(h, pattern, inner):
+    new, n = re.subn(pattern, lambda m: m.group(1) + inner + m.group(2), h, count=1, flags=re.S)
+    if not n:
+        print('marker not found: ' + pattern, file=sys.stderr)
+    return new
+
+
+def render(path, pt):
+    h = open(path, encoding='utf-8').read()
+    T = json.loads(re.search(r'const T = (\{.*?\});\n', h).group(1))
+    tz = BRT if pt else timezone.utc
+    br, wd, mk = (data.get('brasil') or [])[:6], (data.get('mundo') or [])[:6], (data.get('mercados') or [])[:4]
+
+    def li(it):
+        return f'<li>{link(it)}<span class="rd-m">{esc(it.get("source"))}, {stamp(it.get("time"), tz, pt)}</span></li>'
+
+    empty = f'<li class="rd-empty">{esc(T["rdEmpty"])}</li>'
+    h = fill(h, r'(<ol class="rd-list" id="rd-br">).*?(</ol>)', ''.join(map(li, br)) or empty)
+    h = fill(h, r'(<ol class="rd-list" id="rd-wd">).*?(</ol>)', ''.join(map(li, wd)) or empty)
+
+    ind, rows = data.get('indicadores') or {}, []
+    if ind.get('selic'):
+        rows.append((T['selic'], num(ind['selic']['value'], 2, pt) + '%', f'{T["asOf"]} {ind["selic"]["date"]}'))
+    if ind.get('dolar'):
+        d, ch = ind['dolar'], ''
+        if d.get('prev'):
+            c = (d['value'] / d['prev'] - 1) * 100
+            ch = ('+' if c >= 0 else '') + num(c, 2, pt) + f'% {T["vsPrev"]}, '
+        rows.append((T['usd'], 'R$ ' + num(d['value'], 4, pt), ch + d['date']))
+    if ind.get('ipca12'):
+        rows.append((T['ipca'], num(ind['ipca12']['value'], 2, pt) + '%', f'{T["ipcaNote"]} {str(ind["ipca12"]["date"])[3:]}'))
+    h = fill(h, r'(<div class="rd-ind" id="rd-ind">)(</div>)',
+             ''.join(f'<div><span>{esc(a)}</span><b>{esc(b)}</b><small>{esc(c)}</small></div>' for a, b, c in rows))
+
+    def mrow(m):
+        title = m.get('title_pt') if pt and m.get('title_pt') else m.get('title')
+        lead = m.get('leader_pt') if pt and m.get('leader_pt') else (T['yes'] if m.get('leader') == 'Yes' else m.get('leader'))
+        return f'<li>{link(m, title=title)}<span class="rd-m"><span class="p">{esc(lead)} {esc(m.get("prob"))}%</span></span></li>'
+    h = fill(h, r'(<ol class="rd-list rd-mk" id="rd-mk">).*?(</ol>)', ''.join(map(mrow, mk)) or empty)
+
+    up = updated.astimezone(tz).strftime('%H:%M')
+    h = fill(h, r'(<b id="rd-time">).*?(</b>)', up)
+    h = fill(h, r'(<span id="hr-upd">).*?(</span>)', f'{esc(T["at"])} {up}')
+    top = sorted(wd[:3] + br[:3], key=lambda x: str(x.get('time')), reverse=True)[:3]
+    dot = '<span class="new"></span>'
+    hero = ''.join(f'<div class="bi"><div class="m">{dot if i < 2 else ""}{esc(it.get("source"))}, '
+                   f'{stamp(it.get("time"), tz, pt)}</div>{link(it, "h")}</div>' for i, it in enumerate(top))
+    if hero:
+        h, n = re.subn(r'<div id="hero-radar"><div class="bi"><div class="h">[^<]*</div></div></div>',
+                       lambda _: '<div id="hero-radar">' + hero + '</div>', h, count=1)
+        if not n:
+            print('marker not found: hero-radar', file=sys.stderr)
+    h = re.sub(r'"dateModified": "[^"]*"', f'"dateModified": "{data["updated"]}"', h, count=1)
+    open(path, 'w', encoding='utf-8').write(h)
+    print('rendered', path)
+
+
+render(os.path.join(OUT, 'index.html'), True)
+render(os.path.join(OUT, 'en', 'index.html'), False)
+
+# sitemap with both languages, dated by the latest radar
+day = updated.strftime('%Y-%m-%dT%H:%M:%SZ')
+alts = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{SITE}"/>'
+        f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}en/"/>'
+        f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}"/>')
+urls = ''.join(f'<url><loc>{u}</loc><lastmod>{day}</lastmod><changefreq>hourly</changefreq><priority>{p}</priority>{alts}</url>'
+               for u, p in ((SITE, '1.0'), (SITE + 'en/', '0.8')))
+open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+    'xmlns:xhtml="http://www.w3.org/1999/xhtml">' + urls + '</urlset>\n')
+print('sitemap', day)

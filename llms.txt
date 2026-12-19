@@ -1,0 +1,28 @@
+# NowHawk
+
+> NowHawk is a global intelligence service for decision makers, starting with leaders in Brazil. Every 15 minutes it reads public sources from around the world and shows what matters for Brazil and the world, with the source behind every line. Tagline: "Veja antes." (See it first.)
+
+Status as of December 2026: the live radar on nowhawk.com is open and free. The Morning Brief (a three-minute email before 7:00, Brasília time) and the Pro plan are coming soon, with a waitlist that locks in a founding price.
+
+## Pages
+
+- [NowHawk, in Portuguese (main page)](https://nowhawk.com/): live radar, how it works, product preview, method, pricing, FAQ and waitlist.
+- [NowHawk, in English](https://nowhawk.com/en/): the same page in English.
+
+## Live data
+
+- [Live radar as JSON](https://nowhawk.com/data/radar.json): refreshed every 15 minutes. Contains the latest Brazil headlines (Agência Brasil), world headlines (public feeds of BBC, Al Jazeera, DW, France 24, The Guardian, NPR, UN News, CNBC and The New York Times), Brazil's Selic target rate and the commercial dollar (Banco Central do Brasil), 12-month IPCA inflation (IBGE), and market probabilities for questions such as US Federal Reserve decisions (Kalshi). Every item carries its source, link and time in UTC.
+
+## Key facts
+
+- Coverage: Brazil and the world. Sources are read in the language they are published in; headlines appear in their original language.
+- Update cycle: every 15 minutes for the live radar.
+- Method: AI reads, groups and drafts; a sentence that cannot cite a source is not published; analysts sign every signal rated 4 or 5 on a 1 to 5 impact scale.
+- Confidence levels: Confirmed (an official source or three independent sources), Developing, Unverified (always labelled).
+- Pricing (announced): Free plan and live radar at no cost; Pro US$32.50 a month billed annually (US$390 a year) or US$39 monthly; the first 1,000 Pro members pay US$29 a month; Enterprise from US$4,900 a year.
+- Languages: Portuguese and English at launch, then Spanish, Chinese, Arabic and French.
+- Politics: NowHawk describes political positions and does not take them.
+
+## Optional
+
+- [Sitemap](https://nowhawk.com/sitemap.xml)
