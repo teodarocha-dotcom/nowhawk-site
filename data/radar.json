@@ -1,33 +1,40 @@
 {
- "updated": "2026-12-19T14:37:24Z",
+ "updated": "2026-12-19T14:51:52Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T14:37:24Z",
-   "seconds": 1.6
+   "at": "2026-12-19T14:51:52Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T14:37:24Z",
-   "seconds": 1.9
+   "at": "2026-12-19T14:51:52Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T14:37:24Z",
+   "at": "2026-12-19T14:51:52Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T14:37:24Z",
-   "seconds": 2.0
+   "at": "2026-12-19T14:51:52Z",
+   "seconds": 1.8
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T14:37:24Z",
-   "seconds": 2.7
+   "at": "2026-12-19T14:51:52Z",
+   "seconds": 2.5
   }
  },
  "brasil": [
+  {
+   "title": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
+   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T14:06:00Z",
+   "tag": "Educação"
+  },
   {
    "title": "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem",
    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem",
@@ -90,13 +97,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T11:09:00Z",
    "tag": "Meio Ambiente"
-  },
-  {
-   "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T01:59:00Z",
-   "tag": "Política"
   }
  ],
  "mundo": [
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 189985,
+   "volume24h": 187259,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
