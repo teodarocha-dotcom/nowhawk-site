@@ -1,33 +1,40 @@
 {
- "updated": "2026-12-19T12:28:47Z",
+ "updated": "2026-12-19T12:43:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T12:28:47Z",
-   "seconds": 0.4
+   "at": "2026-12-19T12:43:08Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T12:28:47Z",
+   "at": "2026-12-19T12:43:08Z",
    "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T12:28:47Z",
+   "at": "2026-12-19T12:43:08Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T12:28:47Z",
-   "seconds": 13.1
+   "at": "2026-12-19T12:43:08Z",
+   "seconds": 1.8
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T12:28:47Z",
-   "seconds": 1.6
+   "at": "2026-12-19T12:43:08Z",
+   "seconds": 2.3
   }
  },
  "brasil": [
+  {
+   "title": "Especial da TV Brasil celebra Leny Andrade no programa Cena Music",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T12:04:00Z",
+   "tag": "Cultura"
+  },
   {
    "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
@@ -43,18 +50,18 @@
    "tag": "Economia"
   },
   {
-   "title": "Tesouro lança portal com dados de diversidade em empresas estaduais",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T11:09:00Z",
-   "tag": "Economia"
-  },
-  {
    "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
    "source": "Agência Brasil",
    "time": "2026-12-19T11:09:00Z",
    "tag": "Meio Ambiente"
+  },
+  {
+   "title": "Tesouro lança portal com dados de diversidade em empresas estaduais",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T11:09:00Z",
+   "tag": "Economia"
   },
   {
    "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
@@ -90,16 +97,21 @@
    "source": "Agência Brasil",
    "time": "2026-12-18T22:57:00Z",
    "tag": "Educação"
-  },
-  {
-   "title": "BC limita repasses de dinheiro à noite e nos fins de semana",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
-   "source": "Agência Brasil",
-   "time": "2026-12-18T22:46:00Z",
-   "tag": "Economia"
   }
  ],
  "mundo": [
+  {
+   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-19T12:37:58Z"
+  },
+  {
+   "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+   "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-19T12:34:00Z"
+  },
   {
    "title": "France braces for fresh cost-of-living protests before Christmas",
    "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
@@ -111,12 +123,6 @@
    "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
    "source": "NPR",
    "time": "2026-12-19T11:58:09Z"
-  },
-  {
-   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-19T11:55:10Z"
   },
   {
    "title": "French protests: 70,000 officers deployed amid fears of violence",
@@ -165,12 +171,6 @@
    "url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-19T10:48:00Z"
-  },
-  {
-   "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-   "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
-   "source": "The Guardian",
-   "time": "2026-12-19T10:12:25Z"
   }
  ],
  "brasil_no_mundo": [
@@ -202,12 +202,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6756,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6807,
+   "prev": 5.7256,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 193722,
+   "volume24h": 193734,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
