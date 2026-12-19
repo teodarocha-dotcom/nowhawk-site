@@ -75,134 +75,194 @@ def brasil():
 
 
 # ---------------------------------------------------------------- World
-WORLD_DOMAINS = ['reuters.com', 'apnews.com', 'bbc.com', 'bbc.co.uk', 'theguardian.com', 'aljazeera.com', 'dw.com',
-                 'france24.com', 'cnbc.com', 'ft.com', 'bloomberg.com', 'wsj.com', 'nytimes.com', 'economist.com',
-                 'scmp.com', 'nikkei.com', 'politico.eu', 'politico.com', 'lemonde.fr', 'elpais.com']
-NAMES = {'reuters.com': 'Reuters', 'apnews.com': 'AP', 'bbc.com': 'BBC', 'bbc.co.uk': 'BBC', 'theguardian.com': 'The Guardian',
-         'aljazeera.com': 'Al Jazeera', 'dw.com': 'DW', 'france24.com': 'France 24', 'cnbc.com': 'CNBC', 'ft.com': 'Financial Times',
-         'bloomberg.com': 'Bloomberg', 'wsj.com': 'The Wall Street Journal', 'nytimes.com': 'The New York Times',
-         'economist.com': 'The Economist', 'scmp.com': 'South China Morning Post', 'nikkei.com': 'Nikkei Asia',
-         'politico.eu': 'Politico Europe', 'politico.com': 'Politico', 'lemonde.fr': 'Le Monde', 'elpais.com': 'El País'}
+# Public RSS feeds of major international outlets: headline, link and time only.
+WORLD_FEEDS = [
+    ('BBC', 'https://feeds.bbci.co.uk/news/world/rss.xml'),
+    ('BBC', 'https://feeds.bbci.co.uk/news/business/rss.xml'),
+    ('Al Jazeera', 'https://www.aljazeera.com/xml/rss/all.xml'),
+    ('DW', 'https://rss.dw.com/rdf/rss-en-all'),
+    ('France 24', 'https://www.france24.com/en/rss'),
+    ('The Guardian', 'https://www.theguardian.com/world/rss'),
+    ('The Guardian', 'https://www.theguardian.com/business/rss'),
+    ('NPR', 'https://feeds.npr.org/1004/rss.xml'),
+    ('UN News', 'https://news.un.org/feed/subscribe/en/news/all/rss.xml'),
+    ('CNBC', 'https://www.cnbc.com/id/100727362/device/rss/rss.html'),
+    ('The New York Times', 'https://rss.nytimes.com/services/xml/rss/nyt/World.xml'),
+]
 SKIP = re.compile(r'/(sport|sports|football|soccer|cricket|tennis|golf|entertainment|culture|lifestyle|style|travel|food|'
-                  r'fashion|music|film|tv|arts|books|horoscope|puzzles|crosswords|games|obituaries|video|live)/', re.I)
-SKIP_TITLE = re.compile(r'\b(quiz|crossword|horoscope|recipe|review:|watch:|live:|in pictures|photos of the)\b', re.I)
+                  r'fashion|music|film|tv|arts|books|horoscope|puzzles|crosswords|games|obituaries|video|videos|live|podcasts?|'
+                  r'newsletters?|wellness)/', re.I)
+SKIP_TITLE = re.compile(r'\b(quiz|crossword|horoscope|recipe|review:|watch:|live:|in pictures|photos of the|podcast)\b', re.I)
+BRAZIL = re.compile(r'\b(brazil|brazilian|brasil|lula|são paulo|sao paulo|rio de janeiro|brasília|brasilia|bolsonaro|amazon rainforest)\b', re.I)
 
 
-def gdelt(query, timespan, maxrecords):
-    params = {'query': query, 'mode': 'ArtList', 'format': 'json', 'maxrecords': str(maxrecords),
-              'timespan': timespan, 'sort': 'DateDesc'}
-    url = 'https://api.gdeltproject.org/api/v2/doc/doc?' + urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
-    raw = get(url, timeout=40, accept='application/json').decode('utf-8', 'replace').strip()
-    if not raw.startswith('{'):
-        raise RuntimeError('GDELT answered: ' + raw[:120])
-    return json.loads(raw).get('articles', [])
+def local(tag):
+    return tag.rsplit('}', 1)[-1]
 
 
-def world_items(arts, limit):
-    seen, out = set(), []
-    for a in arts:
-        url, title = a.get('url', ''), clean(a.get('title', ''))
-        dom = (a.get('domain') or '').lower().removeprefix('www.')
-        if not title or len(title) < 25 or SKIP.search(url) or SKIP_TITLE.search(title):
+def feed_items(source, url):
+    root = ET.fromstring(get(url, accept='application/rss+xml, application/xml, text/xml'))
+    out = []
+    for el in root.iter():
+        if local(el.tag) not in ('item', 'entry'):
             continue
-        key = re.sub(r'[^a-z0-9]', '', title.lower())[:60]
-        if key in seen:
+        f = {local(c.tag): c for c in el}
+        title = clean(f['title'].text if 'title' in f else '')
+        link = ''
+        if 'link' in f:
+            link = (f['link'].text or f['link'].get('href') or '').strip()
+        when = None
+        for k in ('pubDate', 'date', 'published', 'updated'):
+            if k in f and f[k].text:
+                txt = f[k].text.strip()
+                try:
+                    when = parsedate_to_datetime(txt)
+                except Exception:
+                    try:
+                        when = datetime.fromisoformat(txt.replace('Z', '+00:00'))
+                    except ValueError:
+                        when = None
+                if when:
+                    break
+        if not title or not link.startswith('http') or not when or SKIP.search(link) or SKIP_TITLE.search(title):
+            continue
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=timezone.utc)
+        out.append({'title': title, 'url': link, 'source': source, 'time': iso(when)})
+    return out
+
+
+WORLD_POOL = []
+
+
+def mundo():
+    pool, errors = [], []
+    for source, url in WORLD_FEEDS:
+        try:
+            pool += feed_items(source, url)
+        except Exception as e:
+            errors.append(f'{source}: {e}')
+    if not pool:
+        raise RuntimeError('; '.join(errors)[:200])
+    seen, items = set(), []
+    for it in sorted(pool, key=lambda x: x['time'], reverse=True):
+        key = re.sub(r'[^a-z0-9]', '', it['title'].lower())[:60]
+        if key in seen or it['time'] > iso(NOW):
             continue
         seen.add(key)
-        try:
-            t = datetime.strptime(a.get('seendate', ''), '%Y%m%dT%H%M%SZ').replace(tzinfo=timezone.utc)
-        except ValueError:
+        items.append(it)
+    WORLD_POOL[:] = items
+    if errors:
+        print('world feeds with problems: ' + '; '.join(errors), file=sys.stderr)
+    # at most three headlines per outlet, so no single source dominates
+    out, per = [], {}
+    for it in items:
+        if per.get(it['source'], 0) >= 3:
             continue
-        out.append({'title': title, 'url': url, 'source': NAMES.get(dom, dom), 'time': iso(t),
-                    'lang': (a.get('language') or '').lower()})
-        if len(out) >= limit:
+        per[it['source']] = per.get(it['source'], 0) + 1
+        out.append(it)
+        if len(out) >= 12:
             break
     return out
 
 
-GROUP_A = ['reuters.com', 'apnews.com', 'bbc.com', 'aljazeera.com', 'dw.com', 'france24.com', 'theguardian.com']
-GROUP_B = ['ft.com', 'bloomberg.com', 'wsj.com', 'cnbc.com', 'nytimes.com', 'economist.com', 'scmp.com']
-
-
-def group(domains):
-    return '(' + ' OR '.join('domainis:' + d for d in domains) + ')'
-
-
-def mundo():
-    arts = gdelt(group(GROUP_A), '3h', 75)
-    time.sleep(8)  # GDELT asks for about one request every five seconds
-    arts += gdelt(group(GROUP_B), '3h', 75)
-    arts.sort(key=lambda a: a.get('seendate', ''), reverse=True)
-    return world_items(arts, 12)
-
-
 def brasil_no_mundo():
-    arts = gdelt('(brazil OR brazilian) ' + group(GROUP_A[:4] + GROUP_B[:3]), '2d', 60)
-    return world_items(arts, 6)
+    return [it for it in WORLD_POOL if BRAZIL.search(it['title'])][:6]
 
 
-# ---------------------------------------------------------------- Central bank
+# ---------------------------------------------------------------- Brazil in numbers
 def sgs(code, n=1):
-    raw = get(f'https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados/ultimos/{n}?formato=json&_={int(time.time())}', accept='application/json')
+    raw = get(f'https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados/ultimos/{n}?formato=json', accept='application/json', tries=2)
     rows = json.loads(raw)
     return [{'date': r['data'], 'value': float(r['valor'])} for r in rows]
 
 
 def indicadores():
     out = {}
-    selic = sgs(432)[-1]
-    out['selic'] = {'label': 'Selic meta', 'value': selic['value'], 'unit': '% a.a.', 'date': selic['date'], 'source': 'Banco Central do Brasil'}
-    usd = sgs(1, 2)
-    out['dolar'] = {'label': 'Dólar comercial', 'value': usd[-1]['value'], 'prev': usd[0]['value'] if len(usd) > 1 else None,
-                    'unit': 'R$', 'date': usd[-1]['date'], 'source': 'Banco Central do Brasil'}
-    ipca = sgs(13522)[-1]
-    out['ipca12'] = {'label': 'IPCA em 12 meses', 'value': ipca['value'], 'unit': '%', 'date': ipca['date'], 'source': 'IBGE, via Banco Central'}
+    try:
+        selic = sgs(432)[-1]
+        out['selic'] = {'label': 'Selic meta', 'value': selic['value'], 'unit': '% a.a.', 'date': selic['date'], 'source': 'Banco Central do Brasil'}
+    except Exception as e:
+        print(f'selic: {e}', file=sys.stderr)
+    try:
+        usd = sgs(1, 2)
+        out['dolar'] = {'label': 'Dólar comercial', 'value': usd[-1]['value'], 'prev': usd[0]['value'] if len(usd) > 1 else None,
+                        'unit': 'R$', 'date': usd[-1]['date'], 'source': 'Banco Central do Brasil'}
+    except Exception as e:
+        print(f'dolar via BCB: {e}', file=sys.stderr)
+        try:  # euro-system reference rate, published by the European Central Bank
+            fx = json.loads(get('https://api.frankfurter.app/latest?from=USD&to=BRL', accept='application/json'))
+            d = datetime.strptime(fx['date'], '%Y-%m-%d').strftime('%d/%m/%Y')
+            out['dolar'] = {'label': 'Dólar', 'value': float(fx['rates']['BRL']), 'prev': None, 'unit': 'R$', 'date': d,
+                            'source': 'Banco Central Europeu, via Frankfurter'}
+        except Exception as e2:
+            print(f'dolar via Frankfurter: {e2}', file=sys.stderr)
+    try:
+        rows = json.loads(get('https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/last%201', accept='application/json'))
+        row = rows[1]
+        period = row.get('D3C', '')  # e.g. 202611
+        out['ipca12'] = {'label': 'IPCA em 12 meses', 'value': float(row['V']), 'unit': '%',
+                         'date': f'01/{period[4:6]}/{period[:4]}' if len(period) == 6 else '', 'source': 'IBGE'}
+    except Exception as e:
+        print(f'ipca: {e}', file=sys.stderr)
+    if not out:
+        raise RuntimeError('no indicator could be read')
     return out
 
 
 # ---------------------------------------------------------------- Prediction markets
-ECON = re.compile(r'\b(fed|fomc|interest rate|rates?|inflation|cpi|recession|gdp|tariffs?|unemployment|jobs report|'
-                  r'oil|opec|ecb|bank of england|boj|treasury|yield|s&p 500|nasdaq|dollar|debt ceiling|shutdown)\b', re.I)
-NOT_ECON = re.compile(r'\b(bitcoin|ethereum|solana|crypto|memecoin|nba|nfl|mlb|nhl|soccer|football|ufc|oscars?|grammy|'
-                      r'tweets?|elon|mrbeast|taylor swift|album|movie|box office)\b', re.I)
+ECON = re.compile(r'\b(fed|fomc|interest rates?|rates?|inflation|cpi|recession|gdp|tariffs?|unemployment|jobs|payrolls|'
+                  r'oil|opec|ecb|treasury|yield|s&p|nasdaq|dollar|debt|shutdown|gas prices)\b', re.I)
+NOT_ECON = re.compile(r'\b(bitcoin|ethereum|solana|crypto|nba|nfl|mlb|nhl|soccer|football|ufc|oscars?|grammy|tweets?|'
+                      r'elon|album|movie|box office|weather|temperature|snow|rain)\b', re.I)
+
+
+def price(m):
+    for k in ('last_price_dollars', 'yes_bid_dollars'):
+        if m.get(k) not in (None, ''):
+            try:
+                return float(m[k])
+            except (TypeError, ValueError):
+                pass
+    for k in ('last_price', 'yes_bid'):
+        if isinstance(m.get(k), (int, float)) and m[k] > 0:
+            return m[k] / 100.0
+    return None
 
 
 def mercados():
-    url = 'https://gamma-api.polymarket.com/events?active=true&closed=false&order=volume24hr&ascending=false&limit=200'
-    events = json.loads(get(url, accept='application/json'))
+    """Kalshi, a US exchange regulated by the CFTC. Public market data, no key."""
+    events, cursor = [], ''
+    for _ in range(4):
+        url = 'https://api.elections.kalshi.com/trade-api/v2/events?limit=200&status=open&with_nested_markets=true'
+        if cursor:
+            url += '&cursor=' + urllib.parse.quote(cursor)
+        page = json.loads(get(url, accept='application/json'))
+        events += page.get('events') or []
+        cursor = page.get('cursor') or ''
+        if not cursor:
+            break
     out = []
     for ev in events:
         title = clean(ev.get('title', ''), 120)
-        if not title or not ECON.search(title) or NOT_ECON.search(title):
+        cat = (ev.get('category') or '')
+        if cat not in ('Economics', 'Financials') and not ECON.search(title):
             continue
-        best = None
-        live = [m for m in (ev.get('markets') or []) if not m.get('closed')]
-        for m in live:
-            try:
-                outcomes = json.loads(m.get('outcomes') or '[]')
-                prices = [float(p) for p in json.loads(m.get('outcomePrices') or '[]')]
-            except (ValueError, TypeError):
-                continue
-            if len(outcomes) != len(prices) or not prices:
-                continue
-            if outcomes[:2] == ['Yes', 'No']:
-                label = 'Yes' if len(live) == 1 else (m.get('groupItemTitle') or m.get('question') or '').strip()
-                p = prices[0]
-            else:
-                i = max(range(len(prices)), key=lambda k: prices[k])
-                label, p = outcomes[i], prices[i]
-            if best is None or p > best[1]:
-                best = (clean(label, 80), p)
-        if not best or not best[0]:
+        if NOT_ECON.search(title):
             continue
-        slug = ev.get('slug') or ''
-        out.append({'title': title, 'leader': best[0], 'prob': round(best[1] * 100),
-                    'volume24h': round(float(ev.get('volume24hr') or 0)),
-                    'url': 'https://polymarket.com/event/' + slug if slug else 'https://polymarket.com',
-                    'source': 'Polymarket'})
-        if len(out) >= 6:
-            break
-    return out
+        markets = [m for m in (ev.get('markets') or []) if (m.get('status') or 'active') in ('active', 'open')]
+        priced = [(m, price(m)) for m in markets]
+        priced = [(m, p) for m, p in priced if p is not None]
+        if not priced:
+            continue
+        vol = sum(float(m.get('volume_24h') or 0) for m in markets)
+        m, p = max(priced, key=lambda x: x[1])
+        label = 'Yes' if len(markets) == 1 else clean(m.get('yes_sub_title') or m.get('subtitle') or m.get('title') or '', 80)
+        series = (ev.get('series_ticker') or ev.get('event_ticker') or '').lower()
+        out.append({'title': title, 'leader': label, 'prob': round(p * 100), 'volume24h': round(vol),
+                    'url': 'https://kalshi.com/markets/' + series if series else 'https://kalshi.com', 'source': 'Kalshi'})
+    out.sort(key=lambda x: x['volume24h'], reverse=True)
+    return out[:6]
 
 
 # ---------------------------------------------------------------- Main
@@ -230,8 +290,6 @@ def main():
             prev = (last.get('status') or {}).get(name, {})
             data['status'][name] = {'ok': False, 'at': prev.get('at'), 'error': str(e)[:200]}
             print(f'{name}: {e}', file=sys.stderr)
-        if name in ('mundo', 'brasil_no_mundo'):
-            time.sleep(8)  # GDELT asks for about one request every five seconds
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
