@@ -20,7 +20,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Collect open sources
         run: python3 engine/collect.py
       - name: Keep the latest radar in the repository
@@ -33,19 +33,19 @@ jobs:
           fi
       - name: Prepare the site
         run: |
-          mkdir -p _site/en _site/data _site/assets
+          mkdir -p _site/en _site/data _site/assets _site/.well-known
           cp index.html _site/ && cp en/index.html _site/en/ && cp data/radar.json _site/data/
-          cp robots.txt llms.txt 404.html _site/ && cp assets/* _site/assets/
+          cp robots.txt llms.txt 404.html _site/ && cp -r assets/. _site/assets/ && cp .well-known/security.txt _site/.well-known/
           cp "$(cat engine/indexnow.key).txt" _site/
           [ -f favicon.svg ] && cp favicon.svg _site/ || true
       - name: Write the latest radar into the pages and the sitemap
         run: python3 engine/render.py _site
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: _site
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
       - name: Tell search engines the pages changed (IndexNow)
         continue-on-error: true
         run: python3 engine/indexnow.py

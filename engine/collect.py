@@ -20,6 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'data', 'radar.json')
 UA = 'NowHawkRadar/1.0 (+https://nowhawk.com)'
 NOW = datetime.now(timezone.utc)
+MAX_BYTES = 20_000_000
 
 
 def get(url, timeout=25, accept='*/*', tries=3):
@@ -29,7 +30,10 @@ def get(url, timeout=25, accept='*/*', tries=3):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': accept, 'Cache-Control': 'no-cache'})
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read()
+                body = r.read(MAX_BYTES + 1)  # a source that sends too much is refused, not trusted
+                if len(body) > MAX_BYTES:
+                    raise ValueError(f'response larger than {MAX_BYTES} bytes')
+                return body
         except urllib.error.HTTPError as e:
             if e.code in (304, 429, 500, 502, 503, 504) and i < tries - 1:
                 time.sleep(10 * (i + 1))
