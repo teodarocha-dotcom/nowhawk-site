@@ -319,7 +319,7 @@ def ask_claude(model, system, user, tries=4):
     last = None
     for attempt in range(tries):
         req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=body, method='POST', headers={
-            'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'})
+            'Authorization': f'Bearer {key}', 'anthropic-version': '2026-10-21', 'content-type': 'application/json'})
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 out = json.load(r)
