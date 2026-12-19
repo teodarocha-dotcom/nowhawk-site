@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-19T17:04:22Z",
+ "updated": "2026-12-19T17:12:36Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T17:04:22Z",
-   "seconds": 1.7
+   "at": "2026-12-19T17:12:36Z",
+   "seconds": 1.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T17:04:22Z",
-   "seconds": 1.5
+   "at": "2026-12-19T17:12:36Z",
+   "seconds": 1.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T17:04:22Z",
+   "at": "2026-12-19T17:12:36Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T17:04:22Z",
-   "seconds": 2.3
+   "at": "2026-12-19T17:12:36Z",
+   "seconds": 1.2
   },
-  "mercados": {
+  "expectativas": {
    "ok": true,
-   "at": "2026-12-19T17:04:22Z",
-   "seconds": 3.3
+   "at": "2026-12-19T17:12:36Z",
+   "seconds": 1.7
   }
  },
  "brasil": [
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "source": "The Guardian",
+   "time": "2026-12-19T17:00:41Z"
+  },
+  {
    "title": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
    "url": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -113,6 +119,12 @@
    "time": "2026-12-19T16:53:49Z"
   },
   {
+   "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+   "source": "The Guardian",
+   "time": "2026-12-19T16:50:19Z"
+  },
+  {
    "title": "Sudan war still world's largest humanitarian crisis",
    "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -123,6 +135,24 @@
    "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-19T16:48:00Z"
+  },
+  {
+   "title": "Ukrainian journalists risk conscription as tensions with government mount",
+   "url": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount",
+   "source": "France 24",
+   "time": "2026-12-19T16:41:31Z"
+  },
+  {
+   "title": "France deploys 70,000 police and imposes restrictions on cost of living",
+   "url": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
+   "source": "France 24",
+   "time": "2026-12-19T16:37:54Z"
+  },
+  {
+   "title": "US says Somali refugees without permanent residence can be deported",
+   "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+   "source": "France 24",
+   "time": "2026-12-19T16:22:53Z"
   },
   {
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -141,36 +171,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-19T15:59:59Z"
-  },
-  {
-   "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-   "source": "The Guardian",
-   "time": "2026-12-19T15:55:16Z"
-  },
-  {
-   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T15:45:05Z"
-  },
-  {
-   "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-   "source": "The Guardian",
-   "time": "2026-12-19T15:44:06Z"
-  },
-  {
-   "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
-   "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
-   "source": "The New York Times",
-   "time": "2026-12-19T15:37:06Z"
-  },
-  {
-   "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-   "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T15:11:18Z"
   }
  ],
  "brasil_no_mundo": [
@@ -217,38 +217,195 @@
    "source": "IBGE"
   }
  },
- "mercados": [
-  {
-   "title": "Fed decision in Jan 2027?",
-   "leader": "Hike 25bps",
-   "prob": 81,
-   "volume24h": 162534,
-   "url": "https://kalshi.com/markets/kxfeddecision",
-   "source": "Kalshi",
-   "closes": "2027-01-27T18:59:00Z",
-   "title_pt": "Decisão de juros do Fed em jan/2027?",
-   "leader_pt": "Alta de 0,25 p.p."
+ "expectativas": {
+  "date": "2026-12-11",
+  "prev_date": "2026-11-13",
+  "years": [
+   "2027",
+   "2028",
+   "2029"
+  ],
+  "anuais": {
+   "Câmbio": {
+    "2027": {
+     "prev": 5.45,
+     "m": 5.5022,
+     "n": 116
+    },
+    "2028": {
+     "prev": 5.4821,
+     "m": 5.6,
+     "n": 93
+    },
+    "2029": {
+     "prev": 5.5,
+     "m": 5.6,
+     "n": 88
+    }
+   },
+   "Dívida líquida do setor público": {
+    "2027": {
+     "prev": 74.5,
+     "m": 74.455,
+     "n": 54
+    },
+    "2028": {
+     "prev": 78.17,
+     "m": 78.3,
+     "n": 51
+    },
+    "2029": {
+     "prev": 80.9,
+     "m": 81.0251,
+     "n": 44
+    }
+   },
+   "IGP-M": {
+    "2027": {
+     "prev": 4.3547,
+     "m": 4.7,
+     "n": 65
+    },
+    "2028": {
+     "prev": 4.0,
+     "m": 4.0,
+     "n": 61
+    },
+    "2029": {
+     "prev": 3.92,
+     "m": 4.0,
+     "n": 56
+    }
+   },
+   "IPCA": {
+    "2027": {
+     "prev": 5.0,
+     "m": 5.3188,
+     "n": 145
+    },
+    "2028": {
+     "prev": 4.0,
+     "m": 4.02,
+     "n": 129
+    },
+    "2029": {
+     "prev": 4.0,
+     "m": 4.0,
+     "n": 121
+    }
+   },
+   "PIB Total": {
+    "2027": {
+     "prev": 1.0224,
+     "m": 0.7,
+     "n": 115
+    },
+    "2028": {
+     "prev": 1.8,
+     "m": 1.585,
+     "n": 88
+    },
+    "2029": {
+     "prev": 2.0,
+     "m": 2.0,
+     "n": 76
+    }
+   },
+   "Resultado primário": {
+    "2027": {
+     "prev": -0.4,
+     "m": -0.3093,
+     "n": 57
+    },
+    "2028": {
+     "prev": -0.2501,
+     "m": -0.3,
+     "n": 52
+    },
+    "2029": {
+     "prev": -0.115,
+     "m": -0.01,
+     "n": 45
+    }
+   },
+   "Selic": {
+    "2027": {
+     "prev": 12.75,
+     "m": 13.0,
+     "n": 143
+    },
+    "2028": {
+     "prev": 11.0,
+     "m": 11.0,
+     "n": 125
+    },
+    "2029": {
+     "prev": 10.5,
+     "m": 10.5,
+     "n": 111
+    }
+   },
+   "Taxa de desocupação": {
+    "2027": {
+     "prev": 5.7,
+     "m": 5.7,
+     "n": 70
+    },
+    "2028": {
+     "prev": 6.2,
+     "m": 6.2,
+     "n": 56
+    },
+    "2029": {
+     "prev": 6.5,
+     "m": 6.5,
+     "n": 51
+    }
+   }
   },
-  {
-   "title": "Recession this year?",
-   "leader": "Yes",
-   "prob": 1,
-   "volume24h": 2713,
-   "url": "https://kalshi.com/markets/kxrecssnber",
-   "source": "Kalshi",
-   "closes": "2027-01-31T13:25:00Z",
-   "title_pt": "Recessão nos EUA neste ano?"
-  },
-  {
-   "title": "Number of rate cuts in 2027?",
-   "leader": "Exactly 0 cuts",
-   "prob": 52,
-   "volume24h": 251,
-   "url": "https://kalshi.com/markets/kxratecutcount",
-   "source": "Kalshi",
-   "closes": "2028-01-01T04:59:00Z",
-   "title_pt": "Quantos cortes de juros o Fed fará em 2027?",
-   "leader_pt": "Nenhum corte"
-  }
- ]
+  "selic_reunioes": [
+   {
+    "reuniao": "R1/2027",
+    "m": 13.75,
+    "n": 142
+   },
+   {
+    "reuniao": "R2/2027",
+    "m": 13.75,
+    "n": 141
+   },
+   {
+    "reuniao": "R3/2027",
+    "m": 13.75,
+    "n": 140
+   },
+   {
+    "reuniao": "R4/2027",
+    "m": 13.75,
+    "n": 140
+   },
+   {
+    "reuniao": "R5/2027",
+    "m": 13.5,
+    "n": 140
+   },
+   {
+    "reuniao": "R6/2027",
+    "m": 13.25,
+    "n": 139
+   },
+   {
+    "reuniao": "R7/2027",
+    "m": 13.0,
+    "n": 139
+   },
+   {
+    "reuniao": "R8/2027",
+    "m": 13.0,
+    "n": 143
+   }
+  ],
+  "source": "Banco Central do Brasil, Boletim Focus",
+  "url": "https://www.bcb.gov.br/publicacoes/focus"
+ }
 }
