@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T21:24:12Z",
+ "updated": "2026-12-19T21:31:28Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T21:24:12Z",
-   "seconds": 1.0
+   "at": "2026-12-19T21:31:28Z",
+   "seconds": 1.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T21:24:12Z",
-   "seconds": 2.0
+   "at": "2026-12-19T21:31:28Z",
+   "seconds": 1.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T21:24:12Z",
+   "at": "2026-12-19T21:31:28Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T21:24:12Z",
-   "seconds": 1.5
+   "at": "2026-12-19T21:31:28Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -29,7 +29,14 @@
  },
  "brasil": [
   {
-   "title": "Governo aceita aumentar período de testes da Reforma Tributária",
+   "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T20:54:00Z",
+   "tag": "Economia"
+  },
+  {
+   "title": "Governo aceita aumentar período de testes da reforma tributária",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
    "source": "Agência Brasil",
    "time": "2026-12-19T20:26:00Z",
@@ -90,13 +97,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T16:16:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T15:45:00Z",
-   "tag": "Meio Ambiente"
   }
  ],
  "mundo": [
