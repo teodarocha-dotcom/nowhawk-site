@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-19T13:51:07Z",
+ "updated": "2026-12-19T14:05:53Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T13:51:07Z",
-   "seconds": 0.8
+   "at": "2026-12-19T14:05:53Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T13:51:07Z",
-   "seconds": 1.9
+   "at": "2026-12-19T14:05:53Z",
+   "seconds": 1.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T13:51:07Z",
+   "at": "2026-12-19T14:05:53Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T13:51:07Z",
-   "seconds": 1.7
+   "at": "2026-12-19T14:05:53Z",
+   "seconds": 2.3
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T13:51:07Z",
-   "seconds": 1.4
+   "at": "2026-12-19T14:05:53Z",
+   "seconds": 2.2
   }
  },
  "brasil": [
@@ -101,13 +101,25 @@
  ],
  "mundo": [
   {
+   "title": "War in Gaza: Displaced families face flooding and risk of disease",
+   "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
+   "source": "France 24",
+   "time": "2026-12-19T14:03:30Z"
+  },
+  {
+   "title": "Fresh nationwide protests in France, thousands of police officers deployed",
+   "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
+   "source": "France 24",
+   "time": "2026-12-19T13:47:07Z"
+  },
+  {
    "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
    "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
    "source": "France 24",
    "time": "2026-12-19T13:42:54Z"
   },
   {
-   "title": "Married at First Sight UK contestants demand wider investigation into welfare on show",
+   "title": "Married at First Sight UK contestants demand wider investigation into show’s welfare",
    "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
    "source": "The Guardian",
    "time": "2026-12-19T13:34:33Z"
@@ -159,18 +171,6 @@
    "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-19T12:16:00Z"
-  },
-  {
-   "title": "These widows lost nearly everything. They want to ensure that never happens to others",
-   "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-   "source": "NPR",
-   "time": "2026-12-19T11:58:09Z"
-  },
-  {
-   "title": "French protests: 70,000 officers deployed amid fears of violence",
-   "url": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
-   "source": "France 24",
-   "time": "2026-12-19T11:44:13Z"
   }
  ],
  "brasil_no_mundo": [
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 190137,
+   "volume24h": 189874,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
