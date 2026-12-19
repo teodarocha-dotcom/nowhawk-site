@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T17:21:54Z",
+ "updated": "2026-12-19T17:36:36Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T17:21:54Z",
-   "seconds": 1.5
+   "at": "2026-12-19T17:36:36Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T17:21:54Z",
-   "seconds": 1.2
+   "at": "2026-12-19T17:36:36Z",
+   "seconds": 4.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T17:21:54Z",
+   "at": "2026-12-19T17:36:36Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T17:21:54Z",
-   "seconds": 2.1
+   "at": "2026-12-19T17:36:36Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,18 @@
  ],
  "mundo": [
   {
+   "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+   "source": "The New York Times",
+   "time": "2026-12-19T17:26:26Z"
+  },
+  {
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-19T17:22:40Z"
+  },
+  {
    "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
    "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
    "source": "The New York Times",
@@ -159,18 +171,6 @@
    "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
    "source": "France 24",
    "time": "2026-12-19T16:22:53Z"
-  },
-  {
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-19T16:20:25Z"
-  },
-  {
-   "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-   "source": "The Guardian",
-   "time": "2026-12-19T16:16:45Z"
   }
  ],
  "brasil_no_mundo": [
