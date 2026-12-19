@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T22:21:17Z",
+ "updated": "2026-12-19T22:35:51Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T22:21:17Z",
-   "seconds": 1.6
+   "at": "2026-12-19T22:35:51Z",
+   "seconds": 1.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T22:21:17Z",
-   "seconds": 1.6
+   "at": "2026-12-19T22:35:51Z",
+   "seconds": 1.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T22:21:17Z",
+   "at": "2026-12-19T22:35:51Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T22:21:17Z",
-   "seconds": 1.8
+   "at": "2026-12-19T22:35:51Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+   "source": "NPR",
+   "time": "2026-12-19T22:27:10Z"
+  },
+  {
    "title": "Chile suspends Anglo American copper mine after pollution spill",
    "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -165,12 +171,6 @@
    "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
    "source": "The New York Times",
    "time": "2026-12-19T19:21:33Z"
-  },
-  {
-   "title": "Police and courts crack down on France’s pre-Christmas protests",
-   "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
-   "source": "The Guardian",
-   "time": "2026-12-19T19:19:10Z"
   }
  ],
  "brasil_no_mundo": [
