@@ -1,33 +1,40 @@
 {
- "updated": "2026-12-19T12:18:02Z",
+ "updated": "2026-12-19T12:24:00Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T12:18:02Z",
-   "seconds": 1.3
+   "at": "2026-12-19T12:24:00Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T12:18:02Z",
-   "seconds": 1.8
+   "at": "2026-12-19T12:24:00Z",
+   "seconds": 1.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T12:18:02Z",
+   "at": "2026-12-19T12:24:00Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T12:18:02Z",
-   "seconds": 12.3
+   "at": "2026-12-19T12:24:00Z",
+   "seconds": 3.2
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T12:18:02Z",
-   "seconds": 1.3
+   "at": "2026-12-19T12:24:00Z",
+   "seconds": 2.9
   }
  },
  "brasil": [
+  {
+   "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T11:42:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
@@ -36,18 +43,18 @@
    "tag": "Economia"
   },
   {
-   "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T11:09:00Z",
-   "tag": "Meio Ambiente"
-  },
-  {
    "title": "Tesouro lança portal com dados de diversidade em empresas estaduais",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
    "source": "Agência Brasil",
    "time": "2026-12-19T11:09:00Z",
    "tag": "Economia"
+  },
+  {
+   "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T11:09:00Z",
+   "tag": "Meio Ambiente"
   },
   {
    "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
@@ -90,16 +97,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-18T22:46:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
-   "source": "Agência Brasil",
-   "time": "2026-12-18T22:20:00Z",
-   "tag": "Economia"
   }
  ],
  "mundo": [
+  {
+   "title": "France braces for fresh cost-of-living protests before Christmas",
+   "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-19T12:16:00Z"
+  },
   {
    "title": "These widows lost nearly everything. They want to ensure that never happens to others",
    "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -165,12 +171,6 @@
    "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
    "source": "The Guardian",
    "time": "2026-12-19T10:12:25Z"
-  },
-  {
-   "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
-   "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-19T09:22:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -194,13 +194,6 @@
   }
  ],
  "indicadores": {
-  "selic": {
-   "label": "Selic meta",
-   "value": 13.75,
-   "unit": "% a.a.",
-   "date": "19/12/2026",
-   "source": "Banco Central do Brasil"
-  },
   "dolar": {
    "label": "Dólar",
    "value": 5.6756,
@@ -215,6 +208,13 @@
    "unit": "%",
    "date": "01/11/2026",
    "source": "IBGE"
+  },
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "19/12/2026",
+   "source": "Banco Central do Brasil"
   }
  },
  "mercados": [
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 193699,
+   "volume24h": 193722,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
