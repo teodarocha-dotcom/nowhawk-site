@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T23:03:09Z",
+ "updated": "2026-12-19T23:18:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T23:03:09Z",
-   "seconds": 1.0
+   "at": "2026-12-19T23:18:09Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T23:03:09Z",
-   "seconds": 1.9
+   "at": "2026-12-19T23:18:09Z",
+   "seconds": 0.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T23:03:09Z",
+   "at": "2026-12-19T23:18:09Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T23:03:09Z",
-   "seconds": 0.8
+   "at": "2026-12-19T23:18:09Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-19T23:05:29Z"
+  },
+  {
    "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
    "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
    "source": "The Guardian",
@@ -165,12 +171,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-19T20:24:59Z"
-  },
-  {
-   "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-   "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-   "source": "France 24",
-   "time": "2026-12-19T20:17:34Z"
   }
  ],
  "brasil_no_mundo": [
