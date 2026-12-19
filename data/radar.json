@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-19T11:30:45Z",
+ "updated": "2026-12-19T11:33:56Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T11:30:45Z",
-   "seconds": 0.8
+   "at": "2026-12-19T11:33:56Z",
+   "seconds": 1.1
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T11:30:45Z",
-   "seconds": 0.8
+   "at": "2026-12-19T11:33:56Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T11:30:45Z",
+   "at": "2026-12-19T11:33:56Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T11:30:45Z",
-   "seconds": 12.1
+   "at": "2026-12-19T11:33:56Z",
+   "seconds": 13.6
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T11:30:45Z",
-   "seconds": 1.2
+   "at": "2026-12-19T11:33:56Z",
+   "seconds": 1.0
   }
  },
  "brasil": [
@@ -101,22 +101,22 @@
  ],
  "mundo": [
   {
-   "title": "Short Story",
-   "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
-   "source": "The New York Times",
-   "time": "2026-12-19T11:23:10Z"
+   "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T11:17:13Z"
+  },
+  {
+   "title": "Proposed $7bn US weapons deal for Israel: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T11:03:33Z"
   },
   {
    "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
    "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
    "source": "The Guardian",
    "time": "2026-12-19T11:00:36Z"
-  },
-  {
-   "title": "The Canadian Books We Loved in 2026",
-   "url": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
-   "source": "The New York Times",
-   "time": "2026-12-19T11:00:08Z"
   },
   {
    "title": "Germany news: Berlin marks 10 years since Christmas market attack",
@@ -143,12 +143,6 @@
    "time": "2026-12-19T10:18:49Z"
   },
   {
-   "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-   "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T10:17:20Z"
-  },
-  {
    "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
    "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
    "source": "The Guardian",
@@ -161,16 +155,22 @@
    "time": "2026-12-19T09:56:18Z"
   },
   {
-   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "source": "CNBC",
-   "time": "2026-12-19T09:46:52Z"
-  },
-  {
    "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
    "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-19T09:22:00Z"
+  },
+  {
+   "title": "Late Christmas shopping surge 'essential' says retail association",
+   "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-19T09:01:46Z"
+  },
+  {
+   "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
+   "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+   "source": "The Guardian",
+   "time": "2026-12-19T09:00:32Z"
   }
  ],
  "brasil_no_mundo": [
@@ -194,6 +194,13 @@
   }
  ],
  "indicadores": {
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "19/12/2026",
+   "source": "Banco Central do Brasil"
+  },
   "dolar": {
    "label": "Dólar comercial",
    "value": 5.6807,
@@ -212,52 +219,58 @@
  },
  "mercados": [
   {
-   "title": "Will Ramp or Brex IPO first?",
-   "leader": "Ramp",
-   "prob": 88,
+   "title": "Kevin Warsh out as Fed chair?",
+   "leader": "Before Jan 1, 2031",
+   "prob": 75,
    "volume24h": 0,
-   "url": "https://kalshi.com/markets/kxrampbrex",
-   "source": "Kalshi"
+   "url": "https://kalshi.com/markets/kxwarshout",
+   "source": "Kalshi",
+   "closes": "2027-01-01T04:59:00Z"
   },
   {
-   "title": "Will Deel or Rippling IPO first?",
-   "leader": "Deel",
-   "prob": 54,
+   "title": "When will another country leave OPEC?",
+   "leader": "Before Jul 1, 2027",
+   "prob": 0,
    "volume24h": 0,
-   "url": "https://kalshi.com/markets/kxdeelrip",
-   "source": "Kalshi"
+   "url": "https://kalshi.com/markets/kxleaveopec",
+   "source": "Kalshi",
+   "closes": "2027-07-01T03:59:00Z"
   },
   {
-   "title": "US real GDP growth in 2036?",
-   "leader": "1.6% to 2.0%",
-   "prob": 19,
+   "title": "When will Airtable officially announce an IPO?",
+   "leader": "Before Jan 1, 2029",
+   "prob": 5,
    "volume24h": 0,
-   "url": "https://kalshi.com/markets/kxgdpyear",
-   "source": "Kalshi"
+   "url": "https://kalshi.com/markets/kxipoairtable",
+   "source": "Kalshi",
+   "closes": "2027-01-01T04:59:00Z"
   },
   {
-   "title": "US headline CPI inflation in December 2036",
-   "leader": "Above 1.0%",
-   "prob": 98,
+   "title": "When will Bloomberg officially announce an IPO?",
+   "leader": "Before Jan 1, 2030",
+   "prob": 58,
    "volume24h": 0,
-   "url": "https://kalshi.com/markets/kxuscpiyear",
-   "source": "Kalshi"
+   "url": "https://kalshi.com/markets/kxipobloomberg",
+   "source": "Kalshi",
+   "closes": "2027-01-01T04:59:00Z"
   },
   {
-   "title": "US nominal GDP growth in 2036",
-   "leader": "Above 0.0%",
-   "prob": 91,
+   "title": "When will the S&P 500 Index be above $10,000?",
+   "leader": "Before Dec 31, 2029",
+   "prob": 28,
    "volume24h": 0,
-   "url": "https://kalshi.com/markets/kxnomgdpgrowth",
-   "source": "Kalshi"
+   "url": "https://kalshi.com/markets/kxsp500when",
+   "source": "Kalshi",
+   "closes": "2026-12-31T15:00:00Z"
   },
   {
-   "title": "US unemployment rate at year-end 2036",
-   "leader": "Above 3.0%",
-   "prob": 86,
+   "title": "When will Michael Dell leave as Dell CEO?",
+   "leader": "Before Jan 1, 2028",
+   "prob": 13,
    "volume24h": 0,
-   "url": "https://kalshi.com/markets/kxu3eoy",
-   "source": "Kalshi"
+   "url": "https://kalshi.com/markets/kxceodell",
+   "source": "Kalshi",
+   "closes": "2028-01-01T15:00:00Z"
   }
  ]
 }
