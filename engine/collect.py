@@ -86,13 +86,14 @@ WORLD_FEEDS = [
     ('The Guardian', 'https://www.theguardian.com/business/rss'),
     ('NPR', 'https://feeds.npr.org/1004/rss.xml'),
     ('UN News', 'https://news.un.org/feed/subscribe/en/news/all/rss.xml'),
-    ('CNBC', 'https://www.cnbc.com/id/100727362/device/rss/rss.html'),
+    ('CNBC', 'https://www.cnbc.com/id/20910258/device/rss/rss.html'),
     ('The New York Times', 'https://rss.nytimes.com/services/xml/rss/nyt/World.xml'),
 ]
 SKIP = re.compile(r'/(sport|sports|football|soccer|cricket|tennis|golf|entertainment|culture|lifestyle|style|travel|food|'
                   r'fashion|music|film|tv|arts|books|horoscope|puzzles|crosswords|games|obituaries|video|videos|live|podcasts?|'
-                  r'newsletters?|wellness)/', re.I)
-SKIP_TITLE = re.compile(r'\b(quiz|crossword|horoscope|recipe|review:|watch:|live:|in pictures|photos of the|podcast)\b', re.I)
+                  r'newsletters?|wellness|briefing|crosswords?|well|magazine|t-magazine|interactive)/', re.I)
+SKIP_TITLE = re.compile(r'\b(quiz|crossword|horoscope|recipe|review:|watch:|live:|in pictures|photos of the|podcast|short story|'
+                        r'books we loved|best books|gift guide|what to watch|week in pictures)\b', re.I)
 BRAZIL = re.compile(r'\b(brazil|brazilian|brasil|lula|são paulo|sao paulo|rio de janeiro|brasília|brasilia|bolsonaro|amazon rainforest)\b', re.I)
 
 
@@ -124,7 +125,8 @@ def feed_items(source, url):
                         when = None
                 if when:
                     break
-        if not title or not link.startswith('http') or not when or SKIP.search(link) or SKIP_TITLE.search(title):
+        if (not title or len(title.split()) < 5 or not link.startswith('http') or not when
+                or SKIP.search(link) or SKIP_TITLE.search(title)):
             continue
         if when.tzinfo is None:
             when = when.replace(tzinfo=timezone.utc)
@@ -177,10 +179,22 @@ def sgs(code, n=1):
     return [{'date': r['data'], 'value': float(r['valor'])} for r in rows]
 
 
+def sgs_range(code, days=20):
+    from datetime import timedelta
+    a, b = (NOW - timedelta(days=days)).strftime('%d/%m/%Y'), NOW.strftime('%d/%m/%Y')
+    raw = get(f'https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados?formato=json&dataInicial={a}&dataFinal={b}',
+              accept='application/json', tries=2)
+    return [{'date': r['data'], 'value': float(r['valor'])} for r in json.loads(raw)]
+
+
 def indicadores():
     out = {}
     try:
-        selic = sgs(432)[-1]
+        try:
+            selic = sgs(432)[-1]
+        except Exception as e:
+            print(f'selic (latest): {e}', file=sys.stderr)
+            selic = sgs_range(432)[-1]
         out['selic'] = {'label': 'Selic meta', 'value': selic['value'], 'unit': '% a.a.', 'date': selic['date'], 'source': 'Banco Central do Brasil'}
     except Exception as e:
         print(f'selic: {e}', file=sys.stderr)
@@ -230,10 +244,36 @@ def price(m):
     return None
 
 
+PRIORITY = re.compile(r'\b(fed|fomc|interest rates?|rate cuts?|recession|cpi|inflation|oil|opec|tariffs?|china|gdp|'
+                      r'unemployment|payrolls|treasury|ecb|dollar|shutdown|debt ceiling)\b', re.I)
+
+
+def num(m, *keys):
+    for k in keys:
+        try:
+            if m.get(k) not in (None, ''):
+                return float(m[k])
+        except (TypeError, ValueError):
+            pass
+    return 0.0
+
+
+def closes(m):
+    for k in ('close_time', 'expected_expiration_time', 'expiration_time'):
+        v = m.get(k)
+        if v:
+            try:
+                return datetime.fromisoformat(v.replace('Z', '+00:00'))
+            except ValueError:
+                pass
+    return None
+
+
 def mercados():
     """Kalshi, a US exchange regulated by the CFTC. Public market data, no key."""
+    from datetime import timedelta
     events, cursor = [], ''
-    for _ in range(4):
+    for _ in range(5):
         url = 'https://api.elections.kalshi.com/trade-api/v2/events?limit=200&status=open&with_nested_markets=true'
         if cursor:
             url += '&cursor=' + urllib.parse.quote(cursor)
@@ -242,26 +282,37 @@ def mercados():
         cursor = page.get('cursor') or ''
         if not cursor:
             break
+    horizon = NOW + timedelta(days=400)
     out = []
     for ev in events:
         title = clean(ev.get('title', ''), 120)
         cat = (ev.get('category') or '')
         if cat not in ('Economics', 'Financials') and not ECON.search(title):
             continue
-        if NOT_ECON.search(title):
+        if NOT_ECON.search(title) or re.search(r'\b20[3-9]\d\b', title):
             continue
         markets = [m for m in (ev.get('markets') or []) if (m.get('status') or 'active') in ('active', 'open')]
+        ends = [c for c in (closes(m) for m in markets) if c]
+        if ends and min(ends) > horizon:
+            continue  # resolves too far away to matter this week
         priced = [(m, price(m)) for m in markets]
         priced = [(m, p) for m, p in priced if p is not None]
         if not priced:
             continue
-        vol = sum(float(m.get('volume_24h') or 0) for m in markets)
         m, p = max(priced, key=lambda x: x[1])
+        if p >= 0.97 and len(markets) > 1:
+            continue  # a near-certain bucket says little
+        vol24 = sum(num(x, 'volume_24h_fp', 'volume_24h') for x in markets)
+        vol = sum(num(x, 'volume_fp', 'volume', 'open_interest_fp', 'open_interest') for x in markets)
         label = 'Yes' if len(markets) == 1 else clean(m.get('yes_sub_title') or m.get('subtitle') or m.get('title') or '', 80)
         series = (ev.get('series_ticker') or ev.get('event_ticker') or '').lower()
-        out.append({'title': title, 'leader': label, 'prob': round(p * 100), 'volume24h': round(vol),
-                    'url': 'https://kalshi.com/markets/' + series if series else 'https://kalshi.com', 'source': 'Kalshi'})
-    out.sort(key=lambda x: x['volume24h'], reverse=True)
+        out.append({'title': title, 'leader': label, 'prob': round(p * 100), 'volume24h': round(vol24),
+                    'url': 'https://kalshi.com/markets/' + series if series else 'https://kalshi.com', 'source': 'Kalshi',
+                    'closes': iso(min(ends)) if ends else None,
+                    '_rank': (1 if PRIORITY.search(title) else 0, vol24, vol)})
+    out.sort(key=lambda x: x['_rank'], reverse=True)
+    for x in out:
+        x.pop('_rank')
     return out[:6]
 
 
@@ -283,6 +334,9 @@ def main():
             value = fn()
             if not value:
                 raise RuntimeError('empty result')
+            if name == 'indicadores':  # one series failing should not blank its card
+                for k, v in (last.get('indicadores') or {}).items():
+                    value.setdefault(k, v)
             data[name] = value
             data['status'][name] = {'ok': True, 'at': iso(NOW), 'seconds': round(time.time() - started, 1)}
         except Exception as e:  # keep the last good data for this source
