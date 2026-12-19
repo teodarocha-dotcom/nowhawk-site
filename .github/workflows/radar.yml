@@ -6,16 +6,18 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: write
-  pages: write
-  id-token: write
-concurrency:
-  group: radar
-  cancel-in-progress: false
+  contents: read
 jobs:
   radar:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    concurrency:
+      group: radar
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -49,3 +51,24 @@ jobs:
       - name: Tell search engines the pages changed (IndexNow)
         continue-on-error: true
         run: python3 engine/indexnow.py
+
+  # GitHub's own timer is unreliable for new repositories, so each update starts the next one.
+  # Only the newest waiting step survives (cancel-in-progress), so there is never more than one chain.
+  next:
+    needs: radar
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      actions: write
+    concurrency:
+      group: radar-next
+      cancel-in-progress: true
+    steps:
+      - name: Wait for the next 15-minute slot, then start the next update
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          sleep 830
+          gh workflow run radar.yml --ref main
