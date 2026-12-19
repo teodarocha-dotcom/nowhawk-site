@@ -1,5 +1,5 @@
 {
- "enabled": false,
+ "enabled": true,
  "from": "NowHawk Morning Brief <brief@nowhawk.com>",
  "send_at": "07:00",
  "window": [
@@ -25,5 +25,10 @@
   "publico": "5df2af77-91d8-4f5e-840c-4727bac31eb3"
  },
  "skip_dates": [],
- "reply_to": "neuropliancecomercial@gmail.com"
+ "reply_to": "neuropliancecomercial@gmail.com",
+ "active": [
+  "energia",
+  "publico",
+  "varejo"
+ ]
 }

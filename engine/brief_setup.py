@@ -96,6 +96,7 @@ def contacts(cfg):
     if not cfg.get('segment_id'):
         raise SystemExit('Rode o modo setup antes.')
     ok = bad = 0
+    active = set(cfg.get('active') or [])
     for line in raw.splitlines():
         line = line.strip()
         if not line or line.startswith('#'):
@@ -114,6 +115,7 @@ def contacts(cfg):
                                                'segments': [{'id': cfg['segment_id']}], 'topics': topics})
             print(f'{tag}: adicionado ({", ".join(slugs)})')
             ok += 1
+            active |= set(slugs)
             continue
         except RuntimeError as e:
             first = str(e).replace(email, tag)
@@ -125,10 +127,13 @@ def contacts(cfg):
             brief.resend('PATCH', f'/contacts/{email}/topics', topics)
             print(f'{tag}: atualizado ({", ".join(slugs)})')
             ok += 1
+            active |= set(slugs)
         except RuntimeError as e:
             print(f'{tag}: não deu certo: {first[:160]} / {str(e).replace(email, tag)[:160]}')
             bad += 1
-    print(f'{ok} leitores prontos, {bad} com problema')
+    cfg['active'] = sorted(active)  # only these sectors are written and sent each morning
+    brief.save(brief.CONFIG, cfg)
+    print(f'{ok} leitores prontos, {bad} com problema; setores com leitores: {", ".join(cfg["active"])}')
     return 0 if not bad else 1
 
 

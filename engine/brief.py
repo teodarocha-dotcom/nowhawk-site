@@ -654,7 +654,8 @@ def mode_send(cfg):
     if state.get('date') != today.isoformat():
         state = {'date': today.isoformat(), 'sent': {}, 'complete': False}
     topics = cfg.get('topics') or {}
-    todo = [s for s in chosen_sectors() if topics.get(s[0]) and s[0] not in state['sent']]
+    active = set(cfg.get('active') or [s[0] for s in SECTORS])  # sectors that have readers
+    todo = [s for s in chosen_sectors() if topics.get(s[0]) and s[0] in active and s[0] not in state['sent']]
     if not todo:
         state['complete'] = True
         save(STATE, state)
@@ -686,7 +687,8 @@ def mode_send(cfg):
         save(STATE, state)  # saved after every sector, so a retry never sends one twice
         print(f'{slug}: agendado ({out.get("id")})')
     # three attempts a day at most: after that, the rest waits for tomorrow
-    state['complete'] = all(s[0] in state['sent'] for s in SECTORS if topics.get(s[0])) or state['tries'] >= 3
+    state['complete'] = all(s[0] in state['sent'] for s in SECTORS if topics.get(s[0]) and s[0] in active) \
+        or state['tries'] >= 3
     state['failed'] = failed
     save(STATE, state)
     return 0 if not failed else 1
