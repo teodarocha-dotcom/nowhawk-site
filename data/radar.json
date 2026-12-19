@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T23:27:54Z",
+ "updated": "2026-12-19T23:42:37Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T23:27:54Z",
-   "seconds": 0.8
+   "at": "2026-12-19T23:42:37Z",
+   "seconds": 1.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T23:27:54Z",
-   "seconds": 1.5
+   "at": "2026-12-19T23:42:37Z",
+   "seconds": 1.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T23:27:54Z",
+   "at": "2026-12-19T23:42:37Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T23:27:54Z",
-   "seconds": 1.2
+   "at": "2026-12-19T23:42:37Z",
+   "seconds": 2.6
   },
   "expectativas": {
    "ok": true,
@@ -107,6 +107,12 @@
    "time": "2026-12-19T23:16:17Z"
   },
   {
+   "title": "UN set for caretaker leader: Here’s what we know",
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T23:11:19Z"
+  },
+  {
    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
    "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -165,12 +171,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-19T20:38:17Z"
-  },
-  {
-   "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-   "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T20:24:59Z"
   }
  ],
  "brasil_no_mundo": [
