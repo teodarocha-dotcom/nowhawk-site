@@ -311,16 +311,17 @@ def ask_claude(model, system, user, tries=4):
     if not key:
         raise RuntimeError('ANTHROPIC_API_KEY ausente')
     body = json.dumps({
-        'model': model, 'max_tokens': 1500, 'system': system,
+        # Sonnet 5.5 thinks before answering (adaptive thinking); the thinking counts toward max_tokens
+        'model': model, 'max_tokens': 12000, 'system': system,
         'messages': [{'role': 'user', 'content': user}],
-        'output_config': {'format': {'type': 'json_schema', 'schema': SCHEMA}},
+        'output_config': {'effort': 'medium', 'format': {'type': 'json_schema', 'schema': SCHEMA}},
     }).encode()
     last = None
     for attempt in range(tries):
         req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=body, method='POST', headers={
             'Authorization': f'Bearer {key}', 'anthropic-version': '2026-10-21', 'content-type': 'application/json'})
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=300) as r:
                 out = json.load(r)
             text = ''.join(b.get('text', '') for b in out.get('content', []) if b.get('type') == 'text')
             if not text.strip():
@@ -573,13 +574,22 @@ def build(cfg, today, now, sectors):
     mock = load(os.environ['BRIEF_MOCK'], {}) if os.environ.get('BRIEF_MOCK') else None
     os.makedirs(OUT, exist_ok=True)
     done, failed, usage = {}, {}, {'input_tokens': 0, 'output_tokens': 0}
-    for sector in sectors:
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(sector):
         try:
-            answer, u = write_sector(cfg, sector, items, nums, fx, today, mock)
+            return sector, write_sector(cfg, sector, items, nums, fx, today, mock), None
         except Exception as e:
-            failed[sector[0]] = str(e)[:300]
-            print(f'{sector[0]}: falhou: {e}', file=sys.stderr)
+            return sector, None, e
+
+    with ThreadPoolExecutor(max_workers=4) as pool:  # four sectors at a time keeps the run short
+        results = list(pool.map(one, sectors))
+    for sector, got, err in results:
+        if err is not None:
+            failed[sector[0]] = str(err)[:300]
+            print(f'{sector[0]}: falhou: {err}', file=sys.stderr)
             continue
+        answer, u = got
         for k in usage:
             usage[k] += u.get(k, 0) or 0
         subj, body, text = render(sector, answer, items, nums, fx, today)
