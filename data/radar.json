@@ -1,33 +1,40 @@
 {
- "updated": "2026-12-19T14:52:16Z",
+ "updated": "2026-12-19T15:07:00Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T14:52:16Z",
-   "seconds": 0.8
+   "at": "2026-12-19T15:07:00Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T14:52:16Z",
-   "seconds": 1.9
+   "at": "2026-12-19T15:07:00Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T14:52:16Z",
+   "at": "2026-12-19T15:07:00Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T14:52:16Z",
-   "seconds": 0.6
+   "at": "2026-12-19T15:07:00Z",
+   "seconds": 1.8
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T14:52:16Z",
-   "seconds": 1.5
+   "at": "2026-12-19T15:07:00Z",
+   "seconds": 2.2
   }
  },
  "brasil": [
+  {
+   "title": "Inmet emite alerta laranja para tempestades em quatro estados",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T14:15:00Z",
+   "tag": "Geral"
+  },
   {
    "title": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira",
@@ -90,16 +97,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T11:09:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T11:09:00Z",
-   "tag": "Meio Ambiente"
   }
  ],
  "mundo": [
+  {
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-19T15:05:05Z"
+  },
   {
    "title": "Three die in Derry house fire",
    "url": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
@@ -165,12 +171,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-19T13:01:23Z"
-  },
-  {
-   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-19T12:37:58Z"
   }
  ],
  "brasil_no_mundo": [
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 187259,
+   "volume24h": 184299,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
