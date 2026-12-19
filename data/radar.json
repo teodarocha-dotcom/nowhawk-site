@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-19T14:20:35Z",
+ "updated": "2026-12-19T14:34:05Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T14:20:35Z",
-   "seconds": 0.4
+   "at": "2026-12-19T14:34:05Z",
+   "seconds": 1.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T14:20:35Z",
-   "seconds": 0.9
+   "at": "2026-12-19T14:34:05Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T14:20:35Z",
+   "at": "2026-12-19T14:34:05Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T14:20:35Z",
-   "seconds": 1.8
+   "at": "2026-12-19T14:34:05Z",
+   "seconds": 51.9
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T14:20:35Z",
-   "seconds": 3.4
+   "at": "2026-12-19T14:34:05Z",
+   "seconds": 2.9
   }
  },
  "brasil": [
@@ -101,6 +101,18 @@
  ],
  "mundo": [
   {
+   "title": "In Cuba, solar power drive accelerates in face of US oil blockade",
+   "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
+   "source": "France 24",
+   "time": "2026-12-19T14:20:32Z"
+  },
+  {
+   "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+   "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+   "source": "France 24",
+   "time": "2026-12-19T14:15:42Z"
+  },
+  {
    "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
    "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
    "source": "The New York Times",
@@ -111,12 +123,6 @@
    "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
    "source": "France 24",
    "time": "2026-12-19T14:08:11Z"
-  },
-  {
-   "title": "War in Gaza: Displaced families face flooding and risk of disease",
-   "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
-   "source": "France 24",
-   "time": "2026-12-19T14:03:30Z"
   },
   {
    "title": "Refugee in Hull filmed beng kicked in face launches legal bid after police shut case",
@@ -135,12 +141,6 @@
    "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
    "source": "The Guardian",
    "time": "2026-12-19T14:00:38Z"
-  },
-  {
-   "title": "Fresh nationwide protests in France, thousands of police officers deployed",
-   "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
-   "source": "France 24",
-   "time": "2026-12-19T13:47:07Z"
   },
   {
    "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
@@ -167,7 +167,7 @@
    "time": "2026-12-19T13:01:23Z"
   },
   {
-   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-19T12:37:58Z"
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 189856,
+   "volume24h": 189985,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
