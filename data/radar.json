@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T21:57:55Z",
+ "updated": "2026-12-19T22:06:19Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T21:57:55Z",
-   "seconds": 1.0
+   "at": "2026-12-19T22:06:19Z",
+   "seconds": 1.1
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T21:57:55Z",
-   "seconds": 1.5
+   "at": "2026-12-19T22:06:19Z",
+   "seconds": 1.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T21:57:55Z",
+   "at": "2026-12-19T22:06:19Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T21:57:55Z",
-   "seconds": 2.4
+   "at": "2026-12-19T22:06:19Z",
+   "seconds": 2.9
   },
   "expectativas": {
    "ok": true,
@@ -28,6 +28,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T21:20:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
@@ -89,13 +96,6 @@
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
    "source": "Agência Brasil",
    "time": "2026-12-19T17:08:00Z",
-   "tag": "Justiça"
-  },
-  {
-   "title": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T16:35:00Z",
    "tag": "Justiça"
   }
  ],
