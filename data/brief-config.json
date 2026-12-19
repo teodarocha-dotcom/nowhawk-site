@@ -26,9 +26,14 @@
  },
  "skip_dates": [],
  "active": [
+  "varejo",
+  "financas",
+  "tecnologia",
   "energia",
-  "publico",
-  "varejo"
+  "saude",
+  "midia",
+  "industria",
+  "publico"
  ],
  "reply_to_public": "contato@nowhawk.com"
 }
