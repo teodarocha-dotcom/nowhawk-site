@@ -1,33 +1,40 @@
 {
- "updated": "2026-12-19T13:25:32Z",
+ "updated": "2026-12-19T13:36:26Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T13:25:32Z",
+   "at": "2026-12-19T13:36:26Z",
    "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T13:25:32Z",
-   "seconds": 1.5
+   "at": "2026-12-19T13:36:26Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T13:25:32Z",
+   "at": "2026-12-19T13:36:26Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T13:25:32Z",
-   "seconds": 2.1
+   "at": "2026-12-19T13:36:26Z",
+   "seconds": 1.5
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T13:25:32Z",
-   "seconds": 2.0
+   "at": "2026-12-19T13:36:26Z",
+   "seconds": 1.8
   }
  },
  "brasil": [
+  {
+   "title": "Rio alerta para mudança na circulação do vírus da Influenza A",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T12:48:00Z",
+   "tag": "Saúde"
+  },
   {
    "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
@@ -57,18 +64,18 @@
    "tag": "Economia"
   },
   {
-   "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T11:09:00Z",
-   "tag": "Meio Ambiente"
-  },
-  {
    "title": "Tesouro lança portal com dados de diversidade em empresas estaduais",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
    "source": "Agência Brasil",
    "time": "2026-12-19T11:09:00Z",
    "tag": "Economia"
+  },
+  {
+   "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T11:09:00Z",
+   "tag": "Meio Ambiente"
   },
   {
    "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
@@ -90,13 +97,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-18T23:23:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "AGU processa Meta e TikTok por lucros com anúncios de bets",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
-   "source": "Agência Brasil",
-   "time": "2026-12-18T23:14:00Z",
-   "tag": "Justiça"
   }
  ],
  "mundo": [
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 189351,
+   "volume24h": 190602,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
@@ -243,7 +243,7 @@
    "title": "Number of rate cuts in 2027?",
    "leader": "Exactly 0 cuts",
    "prob": 54,
-   "volume24h": 79,
+   "volume24h": 84,
    "url": "https://kalshi.com/markets/kxratecutcount",
    "source": "Kalshi",
    "closes": "2028-01-01T04:59:00Z",
