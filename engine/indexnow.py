@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 HOST = 'nowhawk.com'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = open(os.path.join(ROOT, 'engine', 'indexnow.key')).read().strip()
-URLS = [f'https://{HOST}/', f'https://{HOST}/en/', f'https://{HOST}/indicadores/']
+URLS = [f'https://{HOST}/', f'https://{HOST}/en/', f'https://{HOST}/indicadores/', f'https://{HOST}/expectativas/']
 
 event = os.environ.get('GITHUB_EVENT_NAME', 'manual')
 now = datetime.now(timezone.utc)

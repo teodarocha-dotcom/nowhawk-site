@@ -60,7 +60,7 @@ def render(path, pt):
     h = open(path, encoding='utf-8').read()
     T = json.loads(re.search(r'const T = (\{.*?\});\n', h).group(1))
     tz = BRT if pt else timezone.utc
-    br, wd, mk = (data.get('brasil') or [])[:6], (data.get('mundo') or [])[:6], (data.get('mercados') or [])[:4]
+    br, wd = (data.get('brasil') or [])[:6], (data.get('mundo') or [])[:6]
 
     def li(it):
         return f'<li>{link(it)}<span class="rd-m">{esc(it.get("source"))}, {stamp(it.get("time"), tz, pt)}</span></li>'
@@ -83,11 +83,16 @@ def render(path, pt):
     h = fill(h, r'(<div class="rd-ind" id="rd-ind">)(</div>)',
              ''.join(f'<div><span>{esc(a)}</span><b>{esc(b)}</b><small>{esc(c)}</small></div>' for a, b, c in rows))
 
-    def mrow(m):
-        title = m.get('title_pt') if pt and m.get('title_pt') else m.get('title')
-        lead = m.get('leader_pt') if pt and m.get('leader_pt') else (T['yes'] if m.get('leader') == 'Yes' else m.get('leader'))
-        return f'<li>{link(m, title=title)}<span class="rd-m"><span class="p">{esc(lead)} {esc(m.get("prob"))}%</span></span></li>'
-    h = fill(h, r'(<ol class="rd-list rd-mk" id="rd-mk">).*?(</ol>)', ''.join(map(mrow, mk)) or empty)
+    ex = data.get('expectativas') or {}
+    fy = (ex.get('years') or [None])[0]
+    frows = []
+    for key, lbl, kind in (('Selic', T['fSelic'], 'pct'), ('IPCA', T['fIpca'], 'pct'), ('Câmbio', T['fUsd'], 'brl'), ('PIB Total', T['fGdp'], 'pct')):
+        c = ((ex.get('anuais') or {}).get(key) or {}).get(fy) or {}
+        if c.get('m') is not None:
+            v = ('R$ ' + num(c['m'], 2, pt)) if kind == 'brl' else num(c['m'], 2, pt) + '%'
+            frows.append((f'{lbl} {fy}', v, f'{T["fMed"]} {c.get("n")} {T["fResp"]}'))
+    h = fill(h, r'(<div class="rd-ind" id="rd-fx">)(</div>)',
+             ''.join(f'<div><span>{esc(a)}</span><b>{esc(b)}</b><small>{esc(c)}</small></div>' for a, b, c in frows))
 
     up = updated.astimezone(tz).strftime('%H:%M')
     h = fill(h, r'(<b id="rd-time">).*?(</b>)', up)
@@ -112,6 +117,7 @@ render(os.path.join(OUT, 'en', 'index.html'), False)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pages  # noqa: E402
 ind_url = pages.build_indicadores(data, OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
+exp_url = pages.build_expectativas(data, OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
 
 # sitemap with both languages, dated by the latest radar
 day = updated.strftime('%Y-%m-%dT%H:%M:%SZ')
@@ -122,6 +128,9 @@ urls = ''.join(f'<url><loc>{u}</loc><lastmod>{day}</lastmod><changefreq>hourly</
                for u, p in ((SITE, '1.0'), (SITE + 'en/', '0.8')))
 urls += (f'<url><loc>{ind_url}</loc><lastmod>{day}</lastmod><changefreq>hourly</changefreq><priority>0.9</priority>'
          f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{ind_url}"/></url>')
+if exp_url:
+    urls += (f'<url><loc>{exp_url}</loc><lastmod>{day}</lastmod><changefreq>daily</changefreq><priority>0.9</priority>'
+             f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{exp_url}"/></url>')
 urls += f'<url><loc>{SITE}privacidade/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>'
 open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '

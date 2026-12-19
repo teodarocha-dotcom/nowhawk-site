@@ -399,9 +399,58 @@ def mercados():
     return picked[:6]
 
 
+# Boletim Focus: the Central Bank's weekly survey of market forecasts (about 100+ banks and asset managers).
+FOCUS = ['IPCA', 'Selic', 'Câmbio', 'PIB Total', 'IGP-M', 'Taxa de desocupação', 'Dívida líquida do setor público', 'Resultado primário']
+OLINDA = 'https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/'
+
+
+def olinda(path, params):
+    q = urllib.parse.urlencode(dict(params, **{'$format': 'json'}), quote_via=urllib.parse.quote)
+    return json.loads(get(OLINDA + path + '?' + q, timeout=40, accept='application/json')).get('value') or []
+
+
+def expectativas():
+    """Median forecasts from the Boletim Focus. Public OData API of the Banco Central do Brasil, no key."""
+    from datetime import timedelta
+    since = (NOW - timedelta(days=45)).strftime('%Y-%m-%d')
+    flt = ' or '.join(f"Indicador eq '{n}'" for n in FOCUS)
+    rows = olinda('ExpectativasMercadoAnuais', {
+        '$filter': f"baseCalculo eq 0 and Data ge '{since}' and ({flt})",
+        '$select': 'Indicador,IndicadorDetalhe,Data,DataReferencia,Mediana,numeroRespondentes', '$top': '6000'})
+    rows = [r for r in rows if not r.get('IndicadorDetalhe') and r.get('Mediana') is not None]
+    if not rows:
+        raise RuntimeError('no Focus data')
+    dates = sorted({r['Data'] for r in rows})
+    fridays = [d for d in dates if datetime.strptime(d, '%Y-%m-%d').weekday() == 4]
+    last = (fridays or dates)[-1]  # the published weekly report uses Friday's data
+    target = (datetime.strptime(last, '%Y-%m-%d') - timedelta(days=28)).strftime('%Y-%m-%d')
+    prev = max([d for d in dates if d <= target] or [dates[0]])
+    y0 = NOW.year + (1 if NOW.month >= 11 else 0)
+    years = [str(y) for y in (y0, y0 + 1, y0 + 2)]
+    anuais = {}
+    for r in rows:
+        if r['DataReferencia'] not in years or r['Data'] not in (last, prev):
+            continue
+        cell = anuais.setdefault(r['Indicador'], {}).setdefault(r['DataReferencia'], {})
+        if r['Data'] == last:
+            cell['m'], cell['n'] = round(float(r['Mediana']), 4), int(r.get('numeroRespondentes') or 0)
+        else:
+            cell['prev'] = round(float(r['Mediana']), 4)
+    selic = olinda('ExpectativasMercadoSelic', {'$filter': f"baseCalculo eq 0 and Data eq '{last}'",
+                                                '$select': 'Reuniao,Mediana,numeroRespondentes', '$top': '40'})
+    def key(r):
+        m = re.match(r'R(\d+)/(\d{4})', r.get('Reuniao') or '')
+        return (int(m.group(2)), int(m.group(1))) if m else (9999, 99)
+    reunioes = [{'reuniao': r['Reuniao'], 'm': round(float(r['Mediana']), 4), 'n': int(r.get('numeroRespondentes') or 0)}
+                for r in sorted(selic, key=key) if r.get('Mediana') is not None][:8]
+    return {'date': last, 'prev_date': prev, 'years': years, 'anuais': anuais, 'selic_reunioes': reunioes,
+            'source': 'Banco Central do Brasil, Boletim Focus', 'url': 'https://www.bcb.gov.br/publicacoes/focus'}
+
+
 # ---------------------------------------------------------------- Main
+# Kalshi (mercados) was dropped in Dec 2026: Brazil blocks prediction markets as unlicensed betting.
 SOURCES = [('brasil', brasil), ('mundo', mundo), ('brasil_no_mundo', brasil_no_mundo),
-           ('indicadores', indicadores), ('mercados', mercados)]
+           ('indicadores', indicadores), ('expectativas', expectativas)]
 
 
 def main():
@@ -413,6 +462,11 @@ def main():
     data = {'updated': iso(NOW), 'status': {}}
     for name, fn in SOURCES:
         started = time.time()
+        st_last = (last.get('status') or {}).get(name) or {}
+        if name == 'expectativas' and last.get(name) and st_last.get('ok') and st_last.get('at') and \
+                (NOW - datetime.fromisoformat(st_last['at'].replace('Z', '+00:00'))).total_seconds() < 3 * 3600:
+            data[name], data['status'][name] = last[name], st_last
+            continue
         try:
             value = fn()
             if not value:
@@ -423,7 +477,7 @@ def main():
             data[name] = value
             data['status'][name] = {'ok': True, 'at': iso(NOW), 'seconds': round(time.time() - started, 1)}
         except Exception as e:  # keep the last good data for this source
-            data[name] = last.get(name, [] if name != 'indicadores' else {})
+            data[name] = last.get(name, {} if name in ('indicadores', 'expectativas') else [])
             prev = (last.get('status') or {}).get(name, {})
             data['status'][name] = {'ok': False, 'at': prev.get('at'), 'error': str(e)[:200]}
             print(f'{name}: {e}', file=sys.stderr)

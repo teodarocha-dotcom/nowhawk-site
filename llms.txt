@@ -8,7 +8,8 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 
 - [NowHawk, in Portuguese (main page)](https://nowhawk.com/): live radar, how it works, product preview, method, pricing, FAQ and waitlist.
 - [NowHawk, in English](https://nowhawk.com/en/): the same page in English.
-- [Selic, dólar e IPCA hoje](https://nowhawk.com/indicadores/): Brazil's Selic target rate, the commercial dollar and 12-month IPCA inflation, each with its official source and time, plus what markets expect for US interest rates. Rebuilt with every radar update.
+- [Selic, dólar e IPCA hoje](https://nowhawk.com/indicadores/): Brazil's Selic target rate, the commercial dollar and 12-month IPCA inflation, each with its official source and time. Rebuilt with every radar update.
+- [O que o mercado espera (Boletim Focus)](https://nowhawk.com/expectativas/): the Banco Central do Brasil's Focus survey medians for the Selic, IPCA inflation, the dollar and GDP, year by year, with the change over four weeks and the expected Selic path meeting by meeting.
 
 ## Live data
 
