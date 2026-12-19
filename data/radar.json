@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-19T17:36:36Z",
+ "updated": "2026-12-19T17:51:03Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T17:36:36Z",
-   "seconds": 0.5
+   "at": "2026-12-19T17:51:03Z",
+   "seconds": 1.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T17:36:36Z",
-   "seconds": 4.1
+   "at": "2026-12-19T17:51:03Z",
+   "seconds": 4.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T17:36:36Z",
+   "at": "2026-12-19T17:51:03Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T17:36:36Z",
+   "at": "2026-12-19T17:51:03Z",
    "seconds": 1.4
   },
   "expectativas": {
@@ -28,6 +28,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T17:08:00Z",
+   "tag": "Justiça"
+  },
   {
    "title": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
@@ -89,13 +96,6 @@
    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem",
    "source": "Agência Brasil",
    "time": "2026-12-19T13:43:00Z",
-   "tag": "Geral"
-  },
-  {
-   "title": "Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T13:30:00Z",
    "tag": "Geral"
   }
  ],
