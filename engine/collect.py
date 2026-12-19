@@ -269,19 +269,41 @@ def closes(m):
     return None
 
 
+# Macro series of most interest to Brazilian decision-makers, asked for by name first.
+SERIES = ['KXFED', 'KXFEDDECISION', 'KXRATECUTCOUNT', 'KXCPIYOY', 'KXCPI', 'KXRECSSNBER', 'KXGDP', 'KXPAYROLLS',
+          'KXU3', 'KXWTI', 'KXTARIFF', 'KXECBRATE', 'KXCHINAGDP']
+
+
+def kalshi(url):
+    return json.loads(get(url, accept='application/json'))
+
+
 def mercados():
     """Kalshi, a US exchange regulated by the CFTC. Public market data, no key."""
     from datetime import timedelta
-    events, cursor = [], ''
+    base = 'https://api.elections.kalshi.com/trade-api/v2/events?status=open&with_nested_markets=true'
+    events, seen = [], set()
+    for st in SERIES:
+        try:
+            for ev in kalshi(f'{base}&limit=5&series_ticker={st}').get('events') or []:
+                if ev.get('event_ticker') not in seen:
+                    seen.add(ev.get('event_ticker'))
+                    events.append(ev)
+        except Exception as e:
+            print(f'kalshi {st}: {e}', file=sys.stderr)
+    cursor = ''
     for _ in range(5):
-        url = 'https://api.elections.kalshi.com/trade-api/v2/events?limit=200&status=open&with_nested_markets=true'
-        if cursor:
-            url += '&cursor=' + urllib.parse.quote(cursor)
-        page = json.loads(get(url, accept='application/json'))
-        events += page.get('events') or []
+        page = kalshi(f'{base}&limit=200' + ('&cursor=' + urllib.parse.quote(cursor) if cursor else ''))
+        for ev in page.get('events') or []:
+            if ev.get('event_ticker') not in seen:
+                seen.add(ev.get('event_ticker'))
+                events.append(ev)
         cursor = page.get('cursor') or ''
         if not cursor:
             break
+    sample = next((m for ev in events for m in (ev.get('markets') or [])), None)
+    if sample:
+        print('kalshi market fields: ' + ','.join(sorted(sample.keys())), file=sys.stderr)
     horizon = NOW + timedelta(days=400)
     out = []
     for ev in events:
@@ -289,9 +311,11 @@ def mercados():
         cat = (ev.get('category') or '')
         if cat not in ('Economics', 'Financials') and not ECON.search(title):
             continue
-        if NOT_ECON.search(title) or re.search(r'\b20[3-9]\d\b', title):
+        if NOT_ECON.search(title) or re.search(r'\b20[3-9]\d\b', title) or title.lower().startswith('when will'):
             continue
         markets = [m for m in (ev.get('markets') or []) if (m.get('status') or 'active') in ('active', 'open')]
+        if len(markets) > 1 and ev.get('mutually_exclusive') is False:
+            continue  # ladders such as "above 1%, above 2%" have no single leading answer
         ends = [c for c in (closes(m) for m in markets) if c]
         if ends and min(ends) > horizon:
             continue  # resolves too far away to matter this week
@@ -302,8 +326,8 @@ def mercados():
         m, p = max(priced, key=lambda x: x[1])
         if p >= 0.97 and len(markets) > 1:
             continue  # a near-certain bucket says little
-        vol24 = sum(num(x, 'volume_24h_fp', 'volume_24h') for x in markets)
-        vol = sum(num(x, 'volume_fp', 'volume', 'open_interest_fp', 'open_interest') for x in markets)
+        vol24 = sum(num(x, 'volume_24h_fp', 'volume_24h', 'volume_24h_dollars') for x in markets)
+        vol = sum(num(x, 'volume_fp', 'volume', 'open_interest_fp', 'open_interest', 'liquidity_dollars', 'liquidity') for x in markets)
         label = 'Yes' if len(markets) == 1 else clean(m.get('yes_sub_title') or m.get('subtitle') or m.get('title') or '', 80)
         series = (ev.get('series_ticker') or ev.get('event_ticker') or '').lower()
         out.append({'title': title, 'leader': label, 'prob': round(p * 100), 'volume24h': round(vol24),
