@@ -254,10 +254,11 @@ Quando a manchete não basta para afirmar um efeito, diga o que acompanhar, em v
 - Escolha de 3 a 5 manchetes que mais importam hoje para empresas do setor que atuam no Brasil. Prefira fatos com \
 consequência concreta (decisões, números, regras, conflitos, mercados). Não escolha duas manchetes sobre o mesmo fato. \
 Ignore crimes isolados, esportes, celebridades e curiosidades.
+- Prefira 3 ou 4 sinais fortes a 5 fracos. Nunca inclua uma manchete fora do foco do setor só para completar a lista.
 - Peso de 1 a 5: 5 muda decisões desta semana; 3 merece atenção; 1 é contexto.
 - Título: se a manchete está em português, copie exatamente. Se está em outra língua, traduza fiel e curta (até 14 palavras), \
 sem acrescentar nada.
-- Por que importa: até 25 palavras, sobre o efeito para empresas do setor no Brasil. Não repita o título.
+- Por que importa: até 25 palavras, sobre o efeito para empresas do setor no Brasil. Não repita o título e não comente a própria manchete (nada de "a manchete não diz"): diga o efeito ou o que acompanhar.
 - Abertura: uma frase de até 30 palavras com o que mais importa hoje para o setor.
 - Nunca recomende comprar, vender ou investir em ativos, nem dê conselho jurídico, médico ou financeiro pessoal.
 - Não diga que é uma inteligência artificial."""
@@ -706,6 +707,7 @@ def main(argv):
         done, failed = build(cfg, now.date(), now, chosen_sectors())
         for slug, b in done.items():  # the log shows the full text, to review the writing
             print('\n' + '=' * 60 + '\n' + b['text'].split('Algo ficou de fora?')[0])
+        print('RESPOSTAS ' + json.dumps({k: v['answer'] for k, v in done.items()}, ensure_ascii=False))
         return 0 if done and not failed else 1
     if mode == 'preview':
         return mode_preview(cfg)
