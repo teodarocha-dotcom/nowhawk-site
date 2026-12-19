@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T18:28:03Z",
+ "updated": "2026-12-19T18:43:04Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T18:28:03Z",
-   "seconds": 1.7
+   "at": "2026-12-19T18:43:04Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T18:28:03Z",
+   "at": "2026-12-19T18:43:04Z",
    "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T18:28:03Z",
+   "at": "2026-12-19T18:43:04Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T18:28:03Z",
-   "seconds": 2.2
+   "at": "2026-12-19T18:43:04Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,24 @@
  ],
  "mundo": [
   {
+   "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
+   "source": "The Guardian",
+   "time": "2026-12-19T18:33:53Z"
+  },
+  {
+   "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+   "source": "The Guardian",
+   "time": "2026-12-19T18:33:48Z"
+  },
+  {
+   "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+   "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+   "source": "The Guardian",
+   "time": "2026-12-19T18:33:08Z"
+  },
+  {
    "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
    "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
    "source": "France 24",
@@ -137,12 +155,6 @@
    "time": "2026-12-19T17:22:40Z"
   },
   {
-   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-   "source": "The Guardian",
-   "time": "2026-12-19T17:00:41Z"
-  },
-  {
    "title": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
    "url": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -155,22 +167,10 @@
    "time": "2026-12-19T16:53:49Z"
   },
   {
-   "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
-   "source": "The Guardian",
-   "time": "2026-12-19T16:50:19Z"
-  },
-  {
    "title": "Sudan war still world's largest humanitarian crisis",
    "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-19T16:49:00Z"
-  },
-  {
-   "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-   "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-19T16:48:00Z"
   }
  ],
  "brasil_no_mundo": [
