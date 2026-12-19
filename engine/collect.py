@@ -22,10 +22,24 @@ UA = 'NowHawkRadar/1.0 (+https://nowhawk.com)'
 NOW = datetime.now(timezone.utc)
 
 
-def get(url, timeout=25):
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': '*/*'})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+def get(url, timeout=25, accept='*/*', tries=3):
+    """Fetch a URL, retrying politely when a source is busy."""
+    import urllib.error
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': accept, 'Cache-Control': 'no-cache'})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (304, 429, 500, 502, 503, 504) and i < tries - 1:
+                time.sleep(10 * (i + 1))
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError):
+            if i < tries - 1:
+                time.sleep(5 * (i + 1))
+                continue
+            raise
 
 
 def iso(dt):
@@ -78,7 +92,7 @@ def gdelt(query, timespan, maxrecords):
     params = {'query': query, 'mode': 'ArtList', 'format': 'json', 'maxrecords': str(maxrecords),
               'timespan': timespan, 'sort': 'DateDesc'}
     url = 'https://api.gdeltproject.org/api/v2/doc/doc?' + urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
-    raw = get(url, timeout=40).decode('utf-8', 'replace').strip()
+    raw = get(url, timeout=40, accept='application/json').decode('utf-8', 'replace').strip()
     if not raw.startswith('{'):
         raise RuntimeError('GDELT answered: ' + raw[:120])
     return json.loads(raw).get('articles', [])
@@ -106,19 +120,30 @@ def world_items(arts, limit):
     return out
 
 
+GROUP_A = ['reuters.com', 'apnews.com', 'bbc.com', 'aljazeera.com', 'dw.com', 'france24.com', 'theguardian.com']
+GROUP_B = ['ft.com', 'bloomberg.com', 'wsj.com', 'cnbc.com', 'nytimes.com', 'economist.com', 'scmp.com']
+
+
+def group(domains):
+    return '(' + ' OR '.join('domainis:' + d for d in domains) + ')'
+
+
 def mundo():
-    domains = '(' + ' OR '.join('domainis:' + d for d in WORLD_DOMAINS) + ')'
-    return world_items(gdelt(domains, '3h', 120), 12)
+    arts = gdelt(group(GROUP_A), '3h', 75)
+    time.sleep(8)  # GDELT asks for about one request every five seconds
+    arts += gdelt(group(GROUP_B), '3h', 75)
+    arts.sort(key=lambda a: a.get('seendate', ''), reverse=True)
+    return world_items(arts, 12)
 
 
 def brasil_no_mundo():
-    domains = '(' + ' OR '.join('domainis:' + d for d in WORLD_DOMAINS) + ')'
-    return world_items(gdelt('(brazil OR brazilian OR lula) ' + domains, '2d', 60), 6)
+    arts = gdelt('(brazil OR brazilian) ' + group(GROUP_A[:4] + GROUP_B[:3]), '2d', 60)
+    return world_items(arts, 6)
 
 
 # ---------------------------------------------------------------- Central bank
 def sgs(code, n=1):
-    raw = get(f'https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados/ultimos/{n}?formato=json')
+    raw = get(f'https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados/ultimos/{n}?formato=json&_={int(time.time())}', accept='application/json')
     rows = json.loads(raw)
     return [{'date': r['data'], 'value': float(r['valor'])} for r in rows]
 
@@ -144,7 +169,7 @@ NOT_ECON = re.compile(r'\b(bitcoin|ethereum|solana|crypto|memecoin|nba|nfl|mlb|n
 
 def mercados():
     url = 'https://gamma-api.polymarket.com/events?active=true&closed=false&order=volume24hr&ascending=false&limit=200'
-    events = json.loads(get(url))
+    events = json.loads(get(url, accept='application/json'))
     out = []
     for ev in events:
         title = clean(ev.get('title', ''), 120)
@@ -206,7 +231,7 @@ def main():
             data['status'][name] = {'ok': False, 'at': prev.get('at'), 'error': str(e)[:200]}
             print(f'{name}: {e}', file=sys.stderr)
         if name in ('mundo', 'brasil_no_mundo'):
-            time.sleep(6)  # GDELT asks for about one request every five seconds
+            time.sleep(8)  # GDELT asks for about one request every five seconds
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
