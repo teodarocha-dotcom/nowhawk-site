@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T21:31:28Z",
+ "updated": "2026-12-19T21:45:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T21:31:28Z",
-   "seconds": 1.2
+   "at": "2026-12-19T21:45:09Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T21:31:28Z",
+   "at": "2026-12-19T21:45:09Z",
    "seconds": 1.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T21:31:28Z",
+   "at": "2026-12-19T21:45:09Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T21:31:28Z",
-   "seconds": 1.4
+   "at": "2026-12-19T21:45:09Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -28,6 +28,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T21:06:00Z",
+   "tag": "Geral"
+  },
   {
    "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
@@ -90,16 +97,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T16:35:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T16:16:00Z",
-   "tag": "Justiça"
   }
  ],
  "mundo": [
+  {
+   "title": "Chile suspends Anglo American copper mine after pollution spill",
+   "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-19T21:30:00Z"
+  },
   {
    "title": "Nigeria faces widespread electricity outage",
    "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
@@ -165,12 +171,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
    "source": "The Guardian",
    "time": "2026-12-19T19:19:10Z"
-  },
-  {
-   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-19T19:12:38Z"
   }
  ],
  "brasil_no_mundo": [
