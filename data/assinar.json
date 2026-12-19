@@ -1,0 +1,102 @@
+{
+ "updated": "2026-12-19T23:50Z",
+ "callback": true,
+ "links": {
+  "varejo": {
+   "mensal": {
+    "id": "id9r3i3mre5ru1ys",
+    "url": "https://www.asaas.com/000/c/id9r3i3mre5ru1ys",
+    "valor": 19.9
+   },
+   "anual": {
+    "id": "3fs81v7ayno3kmn3",
+    "url": "https://www.asaas.com/000/c/3fs81v7ayno3kmn3",
+    "valor": 199.0
+   }
+  },
+  "financas": {
+   "mensal": {
+    "id": "e5yjx5cayek7pioj",
+    "url": "https://www.asaas.com/000/c/e5yjx5cayek7pioj",
+    "valor": 19.9
+   },
+   "anual": {
+    "id": "yr0dp9hb06nisfee",
+    "url": "https://www.asaas.com/000/c/yr0dp9hb06nisfee",
+    "valor": 199.0
+   }
+  },
+  "tecnologia": {
+   "mensal": {
+    "id": "6q517da9ndg8nu3u",
+    "url": "https://www.asaas.com/000/c/6q517da9ndg8nu3u",
+    "valor": 19.9
+   },
+   "anual": {
+    "id": "boaee53otn3wnu6m",
+    "url": "https://www.asaas.com/000/c/boaee53otn3wnu6m",
+    "valor": 199.0
+   }
+  },
+  "energia": {
+   "mensal": {
+    "id": "w1k1bj5i9h12f9az",
+    "url": "https://www.asaas.com/000/c/w1k1bj5i9h12f9az",
+    "valor": 19.9
+   },
+   "anual": {
+    "id": "ca0jbveou8f4bcrr",
+    "url": "https://www.asaas.com/000/c/ca0jbveou8f4bcrr",
+    "valor": 199.0
+   }
+  },
+  "saude": {
+   "mensal": {
+    "id": "if6c2spfmnbnvoil",
+    "url": "https://www.asaas.com/000/c/if6c2spfmnbnvoil",
+    "valor": 19.9
+   },
+   "anual": {
+    "id": "iol8ritr3j4j9xcc",
+    "url": "https://www.asaas.com/000/c/iol8ritr3j4j9xcc",
+    "valor": 199.0
+   }
+  },
+  "midia": {
+   "mensal": {
+    "id": "jy0rnegm5q4aj256",
+    "url": "https://www.asaas.com/000/c/jy0rnegm5q4aj256",
+    "valor": 19.9
+   },
+   "anual": {
+    "id": "p7cnobb7f52w6cqr",
+    "url": "https://www.asaas.com/000/c/p7cnobb7f52w6cqr",
+    "valor": 199.0
+   }
+  },
+  "industria": {
+   "mensal": {
+    "id": "bujjaurgdvhg3j02",
+    "url": "https://www.asaas.com/000/c/bujjaurgdvhg3j02",
+    "valor": 19.9
+   },
+   "anual": {
+    "id": "o31jnrs7yrhym375",
+    "url": "https://www.asaas.com/000/c/o31jnrs7yrhym375",
+    "valor": 199.0
+   }
+  },
+  "publico": {
+   "mensal": {
+    "id": "h0c14ahak4xzbw53",
+    "url": "https://www.asaas.com/000/c/h0c14ahak4xzbw53",
+    "valor": 19.9
+   },
+   "anual": {
+    "id": "487zrkx9s6pqabpw",
+    "url": "https://www.asaas.com/000/c/487zrkx9s6pqabpw",
+    "valor": 199.0
+   }
+  }
+ }
+}
