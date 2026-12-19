@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-19T13:36:26Z",
+ "updated": "2026-12-19T13:51:07Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T13:36:26Z",
-   "seconds": 1.0
+   "at": "2026-12-19T13:51:07Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T13:36:26Z",
-   "seconds": 1.8
+   "at": "2026-12-19T13:51:07Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T13:36:26Z",
+   "at": "2026-12-19T13:51:07Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T13:36:26Z",
-   "seconds": 1.5
+   "at": "2026-12-19T13:51:07Z",
+   "seconds": 1.7
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T13:36:26Z",
-   "seconds": 1.8
+   "at": "2026-12-19T13:51:07Z",
+   "seconds": 1.4
   }
  },
  "brasil": [
@@ -101,6 +101,42 @@
  ],
  "mundo": [
   {
+   "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+   "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+   "source": "France 24",
+   "time": "2026-12-19T13:42:54Z"
+  },
+  {
+   "title": "Married at First Sight UK contestants demand wider investigation into welfare on show",
+   "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
+   "source": "The Guardian",
+   "time": "2026-12-19T13:34:33Z"
+  },
+  {
+   "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+   "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T13:33:31Z"
+  },
+  {
+   "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T13:29:43Z"
+  },
+  {
+   "title": "France deploys police nationwide ahead of cost-of-living protests",
+   "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T13:26:57Z"
+  },
+  {
+   "title": "Three die in Derry house fire",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+   "source": "The Guardian",
+   "time": "2026-12-19T13:26:56Z"
+  },
+  {
    "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
    "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
    "source": "The Guardian",
@@ -113,22 +149,10 @@
    "time": "2026-12-19T12:37:58Z"
   },
   {
-   "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-   "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T12:35:33Z"
-  },
-  {
    "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
    "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-19T12:34:00Z"
-  },
-  {
-   "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-   "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T12:27:30Z"
   },
   {
    "title": "France braces for fresh cost-of-living protests before Christmas",
@@ -147,30 +171,6 @@
    "url": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
    "source": "France 24",
    "time": "2026-12-19T11:44:13Z"
-  },
-  {
-   "title": "French parliament passes 2027 budget as no-confidence measures fail",
-   "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
-   "source": "France 24",
-   "time": "2026-12-19T11:42:40Z"
-  },
-  {
-   "title": "Why is the world fighting over AI chips?",
-   "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T11:30:48Z"
-  },
-  {
-   "title": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
-   "url": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine",
-   "source": "France 24",
-   "time": "2026-12-19T11:10:31Z"
-  },
-  {
-   "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
-   "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-   "source": "The Guardian",
-   "time": "2026-12-19T11:00:36Z"
   }
  ],
  "brasil_no_mundo": [
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 190602,
+   "volume24h": 190137,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
@@ -233,7 +233,7 @@
    "title": "Recession this year?",
    "leader": "Yes",
    "prob": 1,
-   "volume24h": 2233,
+   "volume24h": 2237,
    "url": "https://kalshi.com/markets/kxrecssnber",
    "source": "Kalshi",
    "closes": "2027-01-31T13:25:00Z",
