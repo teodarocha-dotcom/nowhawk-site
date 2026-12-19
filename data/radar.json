@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T19:12:05Z",
+ "updated": "2026-12-19T19:26:34Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T19:12:05Z",
-   "seconds": 0.8
+   "at": "2026-12-19T19:26:34Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T19:12:05Z",
-   "seconds": 2.0
+   "at": "2026-12-19T19:26:34Z",
+   "seconds": 4.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T19:12:05Z",
+   "at": "2026-12-19T19:26:34Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T19:12:05Z",
-   "seconds": 1.9
+   "at": "2026-12-19T19:26:34Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,36 @@
  ],
  "mundo": [
   {
+   "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+   "source": "The New York Times",
+   "time": "2026-12-19T19:21:33Z"
+  },
+  {
+   "title": "Police and courts crack down on France’s pre-Christmas protests",
+   "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+   "source": "The Guardian",
+   "time": "2026-12-19T19:19:10Z"
+  },
+  {
+   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-19T19:12:38Z"
+  },
+  {
+   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-19T19:07:20Z"
+  },
+  {
+   "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+   "source": "The Guardian",
+   "time": "2026-12-19T19:06:48Z"
+  },
+  {
    "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
    "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
    "source": "The Guardian",
@@ -131,18 +161,6 @@
    "time": "2026-12-19T18:39:05Z"
   },
   {
-   "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
-   "source": "The Guardian",
-   "time": "2026-12-19T18:33:53Z"
-  },
-  {
-   "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-   "source": "The Guardian",
-   "time": "2026-12-19T18:33:48Z"
-  },
-  {
    "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
    "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
    "source": "France 24",
@@ -153,24 +171,6 @@
    "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
    "source": "The New York Times",
    "time": "2026-12-19T18:17:53Z"
-  },
-  {
-   "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-   "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T18:04:30Z"
-  },
-  {
-   "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-   "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T17:52:54Z"
-  },
-  {
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-19T17:22:40Z"
   }
  ],
  "brasil_no_mundo": [
