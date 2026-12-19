@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T20:25:02Z",
+ "updated": "2026-12-19T20:39:50Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T20:25:02Z",
-   "seconds": 0.9
+   "at": "2026-12-19T20:39:50Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T20:25:02Z",
-   "seconds": 1.8
+   "at": "2026-12-19T20:39:50Z",
+   "seconds": 1.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T20:25:02Z",
+   "at": "2026-12-19T20:39:50Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T20:25:02Z",
-   "seconds": 1.8
+   "at": "2026-12-19T20:39:50Z",
+   "seconds": 2.4
   },
   "expectativas": {
    "ok": true,
@@ -28,6 +28,20 @@
   }
  },
  "brasil": [
+  {
+   "title": "Brasil deve registrar menor número de casos de malária em 48 anos",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T19:51:00Z",
+   "tag": "Saúde"
+  },
+  {
+   "title": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T19:49:00Z",
+   "tag": "Esportes"
+  },
   {
    "title": "STF condena ex-assessor de Moraes a 11 anos de prisão",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
@@ -83,23 +97,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T15:05:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T14:41:00Z",
-   "tag": "Justiça"
-  },
-  {
-   "title": "Inmet emite alerta laranja para tempestades em quatro estados",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T14:15:00Z",
-   "tag": "Geral"
   }
  ],
  "mundo": [
+  {
+   "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+   "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T20:24:59Z"
+  },
   {
    "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
    "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
@@ -165,12 +171,6 @@
    "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-19T18:57:00Z"
-  },
-  {
-   "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
-   "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-19T18:44:00Z"
   }
  ],
  "brasil_no_mundo": [
