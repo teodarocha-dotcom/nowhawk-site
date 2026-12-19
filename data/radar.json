@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T19:26:34Z",
+ "updated": "2026-12-19T19:41:06Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T19:26:34Z",
-   "seconds": 1.0
+   "at": "2026-12-19T19:41:06Z",
+   "seconds": 1.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T19:26:34Z",
-   "seconds": 4.4
+   "at": "2026-12-19T19:41:06Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T19:26:34Z",
+   "at": "2026-12-19T19:41:06Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T19:26:34Z",
-   "seconds": 1.6
+   "at": "2026-12-19T19:41:06Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+   "source": "The New York Times",
+   "time": "2026-12-19T19:27:45Z"
+  },
+  {
    "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
    "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
    "source": "The New York Times",
@@ -153,12 +159,6 @@
    "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-19T18:44:00Z"
-  },
-  {
-   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-   "source": "The New York Times",
-   "time": "2026-12-19T18:39:05Z"
   },
   {
    "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
