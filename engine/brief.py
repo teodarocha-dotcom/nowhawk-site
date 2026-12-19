@@ -81,7 +81,6 @@ MONTHS = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', '
 DEFAULT_CONFIG = {
     'enabled': False,
     'from': 'NowHawk Morning Brief <brief@nowhawk.com>',
-    'reply_to': 'neuropliancecomercial@gmail.com',
     'send_at': '07:00',
     'window': ['06:15', '09:30'],
     'model': 'claude-sonnet-5-5',
@@ -118,6 +117,8 @@ def config():
     cfg = json.loads(json.dumps(DEFAULT_CONFIG))
     for k, v in load(CONFIG, {}).items():
         cfg[k] = v
+    # replies go to the team's inbox, kept in a secret so the address is not published in the repository
+    cfg['reply_to'] = os.environ.get('BRIEF_REPLY_TO', '').strip() or os.environ.get('BRIEF_TEST_TO', '').strip() or None
     return cfg
 
 
@@ -637,7 +638,7 @@ def mode_preview(cfg):
     for slug, b in done.items():
         page = SITE + '/?ref=brief-teste'
         resend('POST', '/emails', {
-            'from': sender, 'to': [to], 'reply_to': cfg['reply_to'], 'subject': '[Teste] ' + b['subject'],
+            'from': sender, 'to': [to], 'reply_to': cfg['reply_to'] or to, 'subject': '[Teste] ' + b['subject'],
             'html': b['html'].replace('{{{RESEND_UNSUBSCRIBE_URL}}}', page),
             'text': b['text'].replace('{{{RESEND_UNSUBSCRIBE_URL}}}', page)})
         print(f'{slug}: teste enviado')
@@ -666,8 +667,10 @@ def mode_send(cfg):
     at = datetime(today.year, today.month, today.day, hh, mm, tzinfo=BRT)
     for slug, b in done.items():
         payload = {'segment_id': cfg['segment_id'], 'topic_id': topics[slug], 'from': cfg['from'],
-                   'reply_to': cfg['reply_to'], 'subject': b['subject'], 'html': b['html'], 'text': b['text'],
+                   'subject': b['subject'], 'html': b['html'], 'text': b['text'],
                    'name': f'Morning Brief {today.isoformat()} {slug}', 'send': True}
+        if cfg.get('reply_to'):
+            payload['reply_to'] = cfg['reply_to']
         if now < at - timedelta(minutes=3):
             payload['scheduled_at'] = at.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
         try:

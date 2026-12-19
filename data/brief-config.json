@@ -1,7 +1,6 @@
 {
  "enabled": false,
  "from": "NowHawk Morning Brief <brief@nowhawk.com>",
- "reply_to": "neuropliancecomercial@gmail.com",
  "send_at": "07:00",
  "window": [
   "06:15",

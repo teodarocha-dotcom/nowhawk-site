@@ -43,6 +43,7 @@ jobs:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           BRIEF_TEST_TO: ${{ secrets.BRIEF_TEST_TO }}
           BRIEF_CONTACTS: ${{ secrets.BRIEF_CONTACTS }}
+          BRIEF_REPLY_TO: ${{ secrets.BRIEF_REPLY_TO }}
         run: |
           case "$MODE" in
             setup|verify|contacts|status) python3 engine/brief_setup.py "$MODE" ;;
