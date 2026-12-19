@@ -184,7 +184,10 @@ def sgs_range(code, days=20):
     a, b = (NOW - timedelta(days=days)).strftime('%d/%m/%Y'), NOW.strftime('%d/%m/%Y')
     raw = get(f'https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados?formato=json&dataInicial={a}&dataFinal={b}',
               accept='application/json', tries=2)
-    return [{'date': r['data'], 'value': float(r['valor'])} for r in json.loads(raw)]
+    rows = [{'date': r['data'], 'value': float(r['valor'])} for r in json.loads(raw)]
+    today = NOW.strftime('%Y%m%d')
+    past = [r for r in rows if r['date'][6:] + r['date'][3:5] + r['date'][:2] <= today]
+    return past or rows
 
 
 def indicadores():
@@ -195,7 +198,10 @@ def indicadores():
         except Exception as e:
             print(f'selic (latest): {e}', file=sys.stderr)
             selic = sgs_range(432)[-1]
-        out['selic'] = {'label': 'Selic meta', 'value': selic['value'], 'unit': '% a.a.', 'date': selic['date'], 'source': 'Banco Central do Brasil'}
+        d = selic['date']
+        if d[6:] + d[3:5] + d[:2] > NOW.strftime('%Y%m%d'):
+            d = NOW.strftime('%d/%m/%Y')  # the series lists the rate in force until the next meeting
+        out['selic'] = {'label': 'Selic meta', 'value': selic['value'], 'unit': '% a.a.', 'date': d, 'source': 'Banco Central do Brasil'}
     except Exception as e:
         print(f'selic: {e}', file=sys.stderr)
     try:
