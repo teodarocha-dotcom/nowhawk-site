@@ -1,33 +1,40 @@
 {
- "updated": "2026-12-19T12:43:08Z",
+ "updated": "2026-12-19T13:09:56Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T12:43:08Z",
-   "seconds": 1.0
+   "at": "2026-12-19T13:09:56Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T12:43:08Z",
-   "seconds": 1.9
+   "at": "2026-12-19T13:09:56Z",
+   "seconds": 0.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T12:43:08Z",
+   "at": "2026-12-19T13:09:56Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T12:43:08Z",
-   "seconds": 1.8
+   "at": "2026-12-19T13:09:56Z",
+   "seconds": 3.0
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T12:43:08Z",
-   "seconds": 2.3
+   "at": "2026-12-19T13:09:56Z",
+   "seconds": 2.0
   }
  },
  "brasil": [
+  {
+   "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T12:24:00Z",
+   "tag": "Justiça"
+  },
   {
    "title": "Especial da TV Brasil celebra Leny Andrade no programa Cena Music",
    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music",
@@ -90,16 +97,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-18T23:14:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
-   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
-   "source": "Agência Brasil",
-   "time": "2026-12-18T22:57:00Z",
-   "tag": "Educação"
   }
  ],
  "mundo": [
+  {
+   "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
+   "source": "The Guardian",
+   "time": "2026-12-19T13:00:36Z"
+  },
   {
    "title": "Dune apologises for costume designer's comments after China premiere cancelled",
    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
@@ -107,10 +113,22 @@
    "time": "2026-12-19T12:37:58Z"
   },
   {
+   "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+   "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T12:35:33Z"
+  },
+  {
    "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
    "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-19T12:34:00Z"
+  },
+  {
+   "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+   "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T12:27:30Z"
   },
   {
    "title": "France braces for fresh cost-of-living protests before Christmas",
@@ -143,34 +161,16 @@
    "time": "2026-12-19T11:30:48Z"
   },
   {
-   "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T11:17:13Z"
-  },
-  {
    "title": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
    "url": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine",
    "source": "France 24",
    "time": "2026-12-19T11:10:31Z"
   },
   {
-   "title": "Proposed $7bn US weapons deal for Israel: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T11:03:33Z"
-  },
-  {
    "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
    "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
    "source": "The Guardian",
    "time": "2026-12-19T11:00:36Z"
-  },
-  {
-   "title": "Germany news: Berlin marks 10 years since Christmas market attack",
-   "url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-19T10:48:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -194,20 +194,13 @@
   }
  ],
  "indicadores": {
-  "selic": {
-   "label": "Selic meta",
-   "value": 13.75,
-   "unit": "% a.a.",
-   "date": "19/12/2026",
-   "source": "Banco Central do Brasil"
-  },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
@@ -215,6 +208,13 @@
    "unit": "%",
    "date": "01/11/2026",
    "source": "IBGE"
+  },
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "19/12/2026",
+   "source": "Banco Central do Brasil"
   }
  },
  "mercados": [
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 193734,
+   "volume24h": 193970,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
@@ -233,7 +233,7 @@
    "title": "Recession this year?",
    "leader": "Yes",
    "prob": 1,
-   "volume24h": 2242,
+   "volume24h": 2233,
    "url": "https://kalshi.com/markets/kxrecssnber",
    "source": "Kalshi",
    "closes": "2027-01-31T13:25:00Z",
