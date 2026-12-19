@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-19T14:34:05Z",
+ "updated": "2026-12-19T14:37:24Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T14:34:05Z",
-   "seconds": 1.2
+   "at": "2026-12-19T14:37:24Z",
+   "seconds": 1.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T14:34:05Z",
-   "seconds": 2.0
+   "at": "2026-12-19T14:37:24Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T14:34:05Z",
+   "at": "2026-12-19T14:37:24Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T14:34:05Z",
-   "seconds": 51.9
+   "at": "2026-12-19T14:37:24Z",
+   "seconds": 2.0
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T14:34:05Z",
-   "seconds": 2.9
+   "at": "2026-12-19T14:37:24Z",
+   "seconds": 2.7
   }
  },
  "brasil": [
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T14:28:08Z"
+  },
+  {
    "title": "In Cuba, solar power drive accelerates in face of US oil blockade",
    "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
    "source": "France 24",
@@ -153,12 +159,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-19T13:29:43Z"
-  },
-  {
-   "title": "France deploys police nationwide ahead of cost-of-living protests",
-   "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T13:26:57Z"
   },
   {
    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
