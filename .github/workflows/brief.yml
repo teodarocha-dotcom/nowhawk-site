@@ -55,7 +55,7 @@ jobs:
         run: |
           git config user.name "NowHawk Brief"
           git config user.email "radar@nowhawk.com"
-          git add data/brief-config.json data/brief-state.json 2>/dev/null || true
+          for f in data/brief-config.json data/brief-state.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git commit -m "Morning Brief: $MODE $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4; do
