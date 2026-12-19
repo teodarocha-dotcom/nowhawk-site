@@ -1,33 +1,40 @@
 {
- "updated": "2026-12-19T15:07:00Z",
+ "updated": "2026-12-19T15:21:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T15:07:00Z",
-   "seconds": 1.0
+   "at": "2026-12-19T15:21:38Z",
+   "seconds": 1.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T15:07:00Z",
-   "seconds": 1.8
+   "at": "2026-12-19T15:21:38Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T15:07:00Z",
+   "at": "2026-12-19T15:21:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T15:07:00Z",
-   "seconds": 1.8
+   "at": "2026-12-19T15:21:38Z",
+   "seconds": 2.2
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-19T15:07:00Z",
-   "seconds": 2.2
+   "at": "2026-12-19T15:21:38Z",
+   "seconds": 3.3
   }
  },
  "brasil": [
+  {
+   "title": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T14:41:00Z",
+   "tag": "Justiça"
+  },
   {
    "title": "Inmet emite alerta laranja para tempestades em quatro estados",
    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
@@ -90,21 +97,32 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T11:32:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Tesouro lança portal com dados de diversidade em empresas estaduais",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T11:09:00Z",
-   "tag": "Economia"
   }
  ],
  "mundo": [
+  {
+   "title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
+   "url": "https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-19T15:14:00Z"
+  },
   {
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-19T15:05:05Z"
+  },
+  {
+   "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+   "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+   "source": "The Guardian",
+   "time": "2026-12-19T15:00:40Z"
+  },
+  {
+   "title": "‘Catastrophe’: why the BBC funding row gripped the UK",
+   "url": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
+   "source": "The Guardian",
+   "time": "2026-12-19T15:00:39Z"
   },
   {
    "title": "Three die in Derry house fire",
@@ -143,18 +161,6 @@
    "time": "2026-12-19T14:08:11Z"
   },
   {
-   "title": "Refugee in Hull filmed being kicked in face launches legal bid after police shut case",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
-   "source": "The Guardian",
-   "time": "2026-12-19T14:00:39Z"
-  },
-  {
-   "title": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-   "source": "The Guardian",
-   "time": "2026-12-19T14:00:39Z"
-  },
-  {
    "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
    "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
    "source": "Al Jazeera",
@@ -165,12 +171,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-19T13:29:43Z"
-  },
-  {
-   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-19T13:01:23Z"
   }
  ],
  "brasil_no_mundo": [
@@ -222,7 +222,7 @@
    "title": "Fed decision in Jan 2027?",
    "leader": "Hike 25bps",
    "prob": 82,
-   "volume24h": 184299,
+   "volume24h": 179381,
    "url": "https://kalshi.com/markets/kxfeddecision",
    "source": "Kalshi",
    "closes": "2027-01-27T18:59:00Z",
