@@ -24,8 +24,11 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 - Languages: Portuguese and English at launch, then Spanish, Chinese, Arabic and French.
 - Politics: NowHawk describes political positions and does not take them.
 - Not a clipping service: clipping collects every mention; NowHawk keeps only what moves the reader's sectors and regions, scores each signal from 1 to 5 and cites the source behind every line.
+- Not a newsletter: a newsletter sends the same summary to everyone once a day; NowHawk keeps only the signals for each reader's sectors, regions and role, every 15 minutes, with the source behind every line.
+- For teams: the Enterprise plan serves strategy, finance, government affairs and trade teams. Teams can request a demo at https://nowhawk.com/#teams.
 - Site by NeuroplianceLAB.
 
 ## Optional
 
+- [Privacy (Portuguese)](https://nowhawk.com/privacidade/)
 - [Sitemap](https://nowhawk.com/sitemap.xml)

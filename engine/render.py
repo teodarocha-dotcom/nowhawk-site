@@ -122,6 +122,7 @@ urls = ''.join(f'<url><loc>{u}</loc><lastmod>{day}</lastmod><changefreq>hourly</
                for u, p in ((SITE, '1.0'), (SITE + 'en/', '0.8')))
 urls += (f'<url><loc>{ind_url}</loc><lastmod>{day}</lastmod><changefreq>hourly</changefreq><priority>0.9</priority>'
          f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{ind_url}"/></url>')
+urls += f'<url><loc>{SITE}privacidade/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>'
 open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
     'xmlns:xhtml="http://www.w3.org/1999/xhtml">' + urls + '</urlset>\n')
