@@ -695,6 +695,8 @@ def main(argv):
     if mode == 'build':
         now = now_brt()
         done, failed = build(cfg, now.date(), now, chosen_sectors())
+        for slug, b in done.items():  # the log shows the full text, to review the writing
+            print('\n' + '=' * 60 + '\n' + b['text'].split('Algo ficou de fora?')[0])
         return 0 if done and not failed else 1
     if mode == 'preview':
         return mode_preview(cfg)
