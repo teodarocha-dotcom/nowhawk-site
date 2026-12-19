@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-19T21:08:48Z",
+ "updated": "2026-12-19T21:21:26Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-19T21:08:48Z",
-   "seconds": 1.1
+   "at": "2026-12-19T21:21:26Z",
+   "seconds": 4.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-19T21:08:48Z",
-   "seconds": 2.0
+   "at": "2026-12-19T21:21:26Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-19T21:08:48Z",
+   "at": "2026-12-19T21:21:26Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-19T21:08:48Z",
-   "seconds": 1.6
+   "at": "2026-12-19T21:21:26Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -28,6 +28,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Governo aceita aumentar período de testes da Reforma Tributária",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T20:26:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Defesa Civil do Rio alerta para possível chuva forte na capital",
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
@@ -90,16 +97,27 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T15:45:00Z",
    "tag": "Meio Ambiente"
-  },
-  {
-   "title": "Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T15:34:00Z",
-   "tag": "Justiça"
   }
  ],
  "mundo": [
+  {
+   "title": "Nigeria faces widespread electricity outage",
+   "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+   "source": "France 24",
+   "time": "2026-12-19T21:17:44Z"
+  },
+  {
+   "title": "Three survivors rescued after US boat strike in Pacific",
+   "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T21:10:29Z"
+  },
+  {
+   "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+   "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T20:56:48Z"
+  },
   {
    "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
    "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
@@ -119,6 +137,12 @@
    "time": "2026-12-19T20:24:59Z"
   },
   {
+   "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+   "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+   "source": "France 24",
+   "time": "2026-12-19T20:17:34Z"
+  },
+  {
    "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
    "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
    "source": "The Guardian",
@@ -129,18 +153,6 @@
    "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
    "source": "The New York Times",
    "time": "2026-12-19T20:04:12Z"
-  },
-  {
-   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T20:02:06Z"
-  },
-  {
-   "title": "Why Nigeria’s battleground state is split ahead of January elections",
-   "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T19:33:09Z"
   },
   {
    "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
@@ -159,18 +171,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-19T19:12:38Z"
-  },
-  {
-   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-19T19:07:20Z"
-  },
-  {
-   "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-   "source": "The Guardian",
-   "time": "2026-12-19T19:06:48Z"
   }
  ],
  "brasil_no_mundo": [
