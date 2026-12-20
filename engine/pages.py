@@ -117,6 +117,9 @@ h1{font:400 clamp(48px,8vw,84px)/.96 var(--serif);letter-spacing:-.01em;margin:6
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;background:#fff;color:var(--co);font-weight:600;text-decoration:none}
 .foot{background:var(--ink);color:#AEB4CC;font-size:14px;padding:36px 0}.foot .w{max-width:1180px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
 .foot nav{display:flex;flex-wrap:wrap;gap:0 22px}.foot a{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}.foot a:hover{color:#fff}.foot .cr{color:#7F88AA;font-size:13px;width:100%}
+@keyframes nh-blink{0%,41%,44%,86%,89%,92.5%,95.5%,100%{transform:scaleY(1)}42.5%,87.5%,94%{transform:scaleY(.08)}}
+.top .brand .eye{transform-box:view-box;transform-origin:773px 108px;animation:nh-blink 8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.top .brand .eye{animation:none}}
 @media(max-width:560px){.box{padding:26px 22px}.btn{width:100%}.mk li{flex-direction:column;gap:4px}.mk li b{text-align:left}.top .brand{font-size:19px}.brand svg{width:34px}}
 """
 
@@ -125,7 +128,8 @@ def brand(home_html):
     icon = re.search(r'<link rel="icon" href="[^"]*">', home_html)
     sym = re.search(r'<symbol id="nh-hawk" viewBox="([^"]*)">(.*?)</symbol>', home_html, re.S)
     eye = re.search(r'<symbol id="nh-eye" viewBox="[^"]*"><path d="([^"]*)"></path></symbol>', home_html)
-    eye_p = f'<path fill="#FF5B3A" d="{eye.group(1)}"></path>' if eye else ''
+    eye_p = (f'<path d="{eye.group(1)}"></path><path class="eye" fill="#FF5B3A" d="{eye.group(1)}"></path>'
+             if eye else '')
     mark = f'<svg viewBox="{sym.group(1)}" aria-hidden="true">{sym.group(2)}{eye_p}</svg>' if sym else ''
     return (icon.group(0) if icon else ''), mark
 
