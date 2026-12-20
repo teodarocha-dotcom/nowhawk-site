@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T15:48:32Z",
+ "updated": "2026-12-20T16:03:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T15:48:32Z",
-   "seconds": 0.8
+   "at": "2026-12-20T16:03:38Z",
+   "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T15:48:32Z",
-   "seconds": 0.3
+   "at": "2026-12-20T16:03:38Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T15:48:32Z",
-   "seconds": 4.7
+   "at": "2026-12-20T16:03:38Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T15:48:32Z",
+   "at": "2026-12-20T16:03:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T15:48:32Z",
-   "seconds": 11.9
+   "at": "2026-12-20T16:03:38Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,20 @@
   }
  },
  "brasil": [
+  {
+   "title": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T15:10:00Z",
+   "tag": "Meio Ambiente"
+  },
+  {
+   "title": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T15:10:00Z",
+   "tag": "Cultura"
+  },
   {
    "title": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
@@ -88,23 +102,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T21:06:00Z",
    "tag": "Geral"
-  },
-  {
-   "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T20:54:00Z",
-   "tag": "Economia"
-  },
-  {
-   "title": "Governo aceita aumentar período de testes da reforma tributária",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T20:26:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
+  {
+   "title": "Lula comemora nova escala 5×2 e admite possíveis dificuldades pontuais",
+   "url": "https://www.canalrural.com.br/politica/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T15:37:21Z"
+  },
   {
    "title": "O Brasil não compete com agricultores de outros países, mas contra a fome global",
    "url": "https://www.canalrural.com.br/opiniao-noticias/o-brasil-nao-compete-com-agricultores-de-outros-paises-mas-contra-a-fome-global/",
@@ -146,12 +152,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/previsao-de-calor-no-parana-indica-maximas-de-33-c-na-sexta-feira-25/",
    "source": "Canal Rural",
    "time": "2026-12-20T11:42:08Z"
-  },
-  {
-   "title": "Calor persistente deve levar máximas a 36 °C no RS até sexta-feira (25)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/calor-persistente-deve-levar-maximas-a-36-c-no-rs-ate-sexta-feira-25/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T11:41:05Z"
   },
   {
    "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
@@ -204,6 +204,24 @@
  ],
  "mundo": [
   {
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T15:59:49Z"
+  },
+  {
+   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T15:55:49Z"
+  },
+  {
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T15:50:30Z"
+  },
+  {
    "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
    "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
    "source": "Al Jazeera",
@@ -228,6 +246,12 @@
    "time": "2026-12-20T15:35:27Z"
   },
   {
+   "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+   "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+   "source": "The Guardian",
+   "time": "2026-12-20T15:33:54Z"
+  },
+  {
    "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
    "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
    "source": "The Guardian",
@@ -250,30 +274,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
    "source": "The Guardian",
    "time": "2026-12-20T15:28:15Z"
-  },
-  {
-   "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
-   "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T15:26:39Z"
-  },
-  {
-   "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
-   "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-20T15:15:00Z"
-  },
-  {
-   "title": "Explosion near Tehran kills two in suspected assassination",
-   "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T14:58:40Z"
-  },
-  {
-   "title": "Tops and flops: Which AI predictions came true in 2026?",
-   "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
-   "source": "France 24",
-   "time": "2026-12-20T14:58:21Z"
   }
  ],
  "brasil_no_mundo": [
@@ -293,12 +293,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6756,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6807,
+   "prev": 5.7256,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
