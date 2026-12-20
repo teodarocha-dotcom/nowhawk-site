@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T04:52:11Z",
+ "updated": "2026-12-20T05:07:03Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T04:52:11Z",
-   "seconds": 1.1
+   "at": "2026-12-20T05:07:03Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T04:52:11Z",
-   "seconds": 0.8
+   "at": "2026-12-20T05:07:03Z",
+   "seconds": 1.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T04:52:11Z",
-   "seconds": 4.2
+   "at": "2026-12-20T05:07:03Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T04:52:11Z",
+   "at": "2026-12-20T05:07:03Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T04:52:11Z",
-   "seconds": 13.9
+   "at": "2026-12-20T05:07:03Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,12 @@
  ],
  "mundo": [
   {
+   "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+   "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T05:01:06Z"
+  },
+  {
    "title": "US Vice President JD Vance jeered at conservative convention",
    "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
    "source": "Al Jazeera",
@@ -268,12 +274,6 @@
    "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
    "source": "The New York Times",
    "time": "2026-12-20T00:59:35Z"
-  },
-  {
-   "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-   "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T00:49:44Z"
   }
  ],
  "brasil_no_mundo": [
