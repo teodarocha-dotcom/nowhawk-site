@@ -8,12 +8,9 @@
 
   var lang = (document.documentElement.lang || 'pt').slice(0, 2);
   var TX = {
-    pt: { q: 'Podemos usar o Pixel da Meta para medir os nossos anúncios? Ele grava um cookie da Meta neste navegador. Sem a sua permissão, nada é enviado.',
-          yes: 'Permitir', no: 'Agora não', more: 'Privacidade', url: '/privacidade/#pixel' },
-    en: { q: 'May we use the Meta Pixel to measure our ads? It sets a Meta cookie in this browser. Without your permission, nothing is sent.',
-          yes: 'Allow', no: 'Not now', more: 'Privacy (in Portuguese)', url: '/privacidade/#pixel' },
-    es: { q: '¿Podemos usar el Píxel de Meta para medir nuestros anuncios? Guarda una cookie de Meta en este navegador. Sin tu permiso, no se envía nada.',
-          yes: 'Permitir', no: 'Ahora no', more: 'Privacidad (en portugués)', url: '/privacidade/#pixel' }
+    pt: { q: 'Cookies da Meta para medir anúncios?', yes: 'Sim', no: 'Não', more: 'Saiba mais', url: '/privacidade/#pixel', lab: 'Aviso de cookies' },
+    en: { q: 'Meta cookies to measure our ads?', yes: 'Yes', no: 'No', more: 'Learn more', url: '/privacidade/#pixel', lab: 'Cookie notice' },
+    es: { q: '¿Cookies de Meta para medir anuncios?', yes: 'Sí', no: 'No', more: 'Saber más', url: '/privacidade/#pixel', lab: 'Aviso de cookies' }
   }[lang] || null;
   if (!TX) return;
 
@@ -53,26 +50,29 @@
 
   function ask() {
     if (document.getElementById('nh-px')) return;
-    var box = document.createElement('div');
-    box.id = 'nh-px'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', TX.more); box.setAttribute('aria-live', 'polite');
-    box.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;max-width:560px;margin:0 auto;' +
-      'background:#0A0F24;color:#EFEDE7;border-radius:16px;padding:18px 20px;box-shadow:0 18px 50px -18px rgba(10,15,36,.6);' +
-      'font:15px/1.45 "Instrument Sans",system-ui,sans-serif';
-    var p = document.createElement('p'); p.style.cssText = 'margin:0 0 14px'; p.textContent = TX.q + ' ';
-    var a = document.createElement('a'); a.href = TX.url; a.textContent = TX.more; a.style.cssText = 'color:#C9D2FF;text-decoration:underline';
+    /* one thin bar at the bottom edge; both answers look the same */
+    var bar = document.createElement('div');
+    bar.id = 'nh-px'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', TX.lab);
+    bar.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#0A0F24;color:#EFEDE7;' +
+      'border-top:1px solid rgba(239,237,231,.16);padding:8px 16px calc(8px + env(safe-area-inset-bottom));' +
+      'font:14px/1.35 "Instrument Sans",system-ui,sans-serif';
+    var row = document.createElement('div');
+    row.style.cssText = 'max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:12px';
+    var p = document.createElement('p'); p.style.cssText = 'margin:0;flex:1;min-width:0'; p.textContent = TX.q + ' ';
+    var a = document.createElement('a'); a.href = TX.url; a.textContent = TX.more; a.style.cssText = 'color:#C9D2FF;text-decoration:underline;white-space:nowrap';
     p.appendChild(a);
-    var row = document.createElement('div'); row.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap';
-    function btn(label, primary, fn) {
+    function btn(label, fn) {
       var b = document.createElement('button'); b.type = 'button'; b.textContent = label;
-      b.style.cssText = 'font:600 15px/1 "Instrument Sans",system-ui,sans-serif;min-height:44px;padding:0 20px;border-radius:999px;cursor:pointer;' +
-        (primary ? 'background:#EFEDE7;color:#0A0F24;border:2px solid #EFEDE7' : 'background:transparent;color:#EFEDE7;border:2px solid rgba(239,237,231,.45)');
-      b.addEventListener('click', function () { fn(); box.remove(); });
+      b.style.cssText = 'font:600 14px/1 "Instrument Sans",system-ui,sans-serif;min-height:36px;min-width:52px;padding:0 14px;border-radius:999px;cursor:pointer;' +
+        'background:transparent;color:#EFEDE7;border:1.5px solid rgba(239,237,231,.5);flex:none';
+      b.addEventListener('click', function () { fn(); bar.remove(); });
       return b;
     }
-    row.appendChild(btn(TX.yes, true, function () { set('yes'); load(); }));
-    row.appendChild(btn(TX.no, false, function () { set('no'); }));
-    box.appendChild(p); box.appendChild(row);
-    document.body.appendChild(box);
+    row.appendChild(p);
+    row.appendChild(btn(TX.yes, function () { set('yes'); load(); }));
+    row.appendChild(btn(TX.no, function () { set('no'); }));
+    bar.appendChild(row);
+    document.body.appendChild(bar);
   }
 
   function start() {
