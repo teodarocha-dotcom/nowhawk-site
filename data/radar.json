@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T22:32:17Z",
+ "updated": "2026-12-20T22:46:56Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T22:32:17Z",
-   "seconds": 2.1
+   "at": "2026-12-20T22:46:56Z",
+   "seconds": 1.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T22:32:17Z",
+   "at": "2026-12-20T22:46:56Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T22:32:17Z",
-   "seconds": 0.9
+   "at": "2026-12-20T22:46:56Z",
+   "seconds": 3.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T22:32:17Z",
+   "at": "2026-12-20T22:46:56Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T22:32:17Z",
-   "seconds": 1.8
+   "at": "2026-12-20T22:46:56Z",
+   "seconds": 1.1
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Arroz, suínos e algodão lideram impactos do fim da escala 6×1 no agro",
+   "url": "https://www.canalrural.com.br/agricultura/arroz-suinos-e-algodao-lideram-impacto-do-fim-da-escala-6x1-no-agro/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T22:24:03Z"
+  },
+  {
    "title": "Boi gordo perde força nos negócios na reta final do ano; veja os preços pelo Brasil",
    "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-20T15:37:21Z"
   },
   {
-   "title": "O Brasil não compete com agricultores de outros países, mas contra a fome global",
-   "url": "https://www.canalrural.com.br/opiniao-noticias/o-brasil-nao-compete-com-agricultores-de-outros-paises-mas-contra-a-fome-global/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T15:16:45Z"
-  },
-  {
    "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
    "url": "https://agfeed.com.br/caminhos-do-agro/a-lucrativa-pecuaria-de-roraima-que-ja-tem-ate-terroir-com-carne-premium",
    "source": "AgFeed",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+   "source": "NPR",
+   "time": "2026-12-20T22:28:46Z"
+  },
   {
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
    "source": "The New York Times",
    "time": "2026-12-20T18:41:30Z"
-  },
-  {
-   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T18:37:44Z"
   }
  ],
  "brasil_no_mundo": [
