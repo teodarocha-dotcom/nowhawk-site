@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T08:04:54Z",
+ "updated": "2026-12-20T08:19:47Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T08:04:54Z",
-   "seconds": 1.2
+   "at": "2026-12-20T08:19:47Z",
+   "seconds": 0.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T08:04:54Z",
-   "seconds": 0.4
+   "at": "2026-12-20T08:19:47Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T08:04:54Z",
-   "seconds": 1.1
+   "at": "2026-12-20T08:19:47Z",
+   "seconds": 0.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T08:04:54Z",
+   "at": "2026-12-20T08:19:47Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T08:04:54Z",
-   "seconds": 1.5
+   "at": "2026-12-20T08:19:47Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,18 @@
  ],
  "mundo": [
   {
+   "title": "Russian drones turn Ukrainian city into kill zone",
+   "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
+   "source": "France 24",
+   "time": "2026-12-20T08:11:49Z"
+  },
+  {
+   "title": "Austrian aid group supports Romania's poorest children",
+   "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-20T08:07:00Z"
+  },
+  {
    "title": "British universities can no longer take international students for granted",
    "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
    "source": "Al Jazeera",
@@ -262,18 +274,6 @@
    "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
    "source": "France 24",
    "time": "2026-12-20T06:45:19Z"
-  },
-  {
-   "title": "India news: Army divers join rescue efforts at coal mine",
-   "url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-20T06:45:00Z"
-  },
-  {
-   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-   "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-   "source": "NPR",
-   "time": "2026-12-20T06:27:11Z"
   }
  ],
  "brasil_no_mundo": [
@@ -291,19 +291,19 @@
   }
  ],
  "indicadores": {
+  "dolar": {
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
+   "unit": "R$",
+   "date": "18/12/2026",
+   "source": "Banco Central Europeu, via Frankfurter"
+  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
    "date": "20/12/2026",
-   "source": "Banco Central do Brasil"
-  },
-  "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
-   "unit": "R$",
-   "date": "18/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
