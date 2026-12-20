@@ -1,0 +1,40 @@
+{
+ "updated": "2026-12-20T00:51:14Z",
+ "abertura": "A reforma tributária ganha mais tempo de testes, o Supremo mexe nos precatórios e uma mina de cobre da Anglo American no Chile foi suspensa após vazamento.",
+ "abertura_en": "The tax reform gets a longer testing period, the Supreme Court acts on court-ordered debt payments, and Anglo American's copper mine in Chile was suspended after a spill.",
+ "itens": [
+  {
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "titulo_en": "Government agrees to extend the tax reform testing period",
+   "por_que": "A reforma tributária afeta preços, sistemas e rotina fiscal de todas as empresas. Mais tempo de testes muda o ritmo da adaptação.",
+   "por_que_en": "The tax reform affects pricing, systems and the tax routine of every company. A longer testing period changes the pace of adaptation.",
+   "acompanhar": "Os detalhes do novo prazo e as regras que o governo vai publicar.",
+   "acompanhar_en": "The details of the new deadline and the rules the government will publish.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "hora": "2026-12-19T20:26:00Z"
+  },
+  {
+   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+   "titulo_en": "Fachin creates a panel with power to suspend precatório payments",
+   "por_que": "Precatórios são dívidas do poder público reconhecidas pela Justiça. Credores e fornecedores do Estado podem sentir efeito no recebimento.",
+   "por_que_en": "Precatórios are public-sector debts recognized by the courts. Creditors and government suppliers may feel the effect on what they receive.",
+   "acompanhar": "Como o colegiado vai funcionar e quais pagamentos ele poderá suspender.",
+   "acompanhar_en": "How the panel will work and which payments it may suspend.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+   "hora": "2026-12-19T20:54:00Z"
+  },
+  {
+   "titulo": "Mina de cobre da Anglo American no Chile é obrigada a suspender operações após vazamento",
+   "titulo_en": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "por_que": "O Chile é grande produtor de cobre. A manchete não informa o impacto no preço ou na oferta, mas o tema interessa a quem compra o metal.",
+   "por_que_en": "Chile is a major copper producer. The headline does not state the impact on price or supply, but it matters to buyers of the metal.",
+   "acompanhar": "Por quanto tempo a mina ficará parada e se outras operações serão afetadas.",
+   "acompanhar_en": "How long the mine stays shut and whether other operations are affected.",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "hora": "2026-12-19T19:07:20Z"
+  }
+ ]
+}
