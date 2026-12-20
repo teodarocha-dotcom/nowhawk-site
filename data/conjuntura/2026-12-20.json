@@ -418,5 +418,55 @@
     "hora": "2026-12-20T16:46:28Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-20T18:11:49Z",
+  "abertura": "Domingo traz mudança na jornada de trabalho e na equipe do governo no Brasil, enquanto a guerra no Mar Negro e a tensão no Líbano seguem no radar externo.",
+  "abertura_en": "Sunday brings a change in working hours and in the government team in Brazil, while the Black Sea war and tension in Lebanon remain on the external radar.",
+  "abertura_es": "El domingo trae un cambio en la jornada laboral y en el equipo de gobierno en Brasil, mientras la guerra en el Mar Negro y la tensión en el Líbano siguen en el radar externo.",
+  "itens": [
+   {
+    "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+    "titulo_en": "Lula celebrates new 5x2 work schedule and admits possible isolated difficulties",
+    "titulo_es": "Lula celebra la nueva escala 5x2 y admite posibles dificultades puntuales",
+    "por_que": "A nova escala 5x2 pode mudar a organização de turnos e os custos de folha em empresas de vários portes.",
+    "por_que_en": "The new 5x2 schedule may change shift planning and payroll costs at companies of various sizes.",
+    "por_que_es": "La nueva escala 5x2 puede cambiar la organización de turnos y los costos de nómina en empresas de distintos tamaños.",
+    "acompanhar": "Acompanhe as regras de aplicação e os setores que apontarem dificuldades.",
+    "acompanhar_en": "Watch the application rules and which sectors report difficulties.",
+    "acompanhar_es": "Siga las reglas de aplicación y los sectores que señalen dificultades.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+    "hora": "2026-12-20T14:48:00Z"
+   },
+   {
+    "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+    "titulo_en": "Lula names Audo Faleiro to the Foreign Ministry and keeps three more ministers",
+    "titulo_es": "Lula anuncia a Audo Faleiro en el Itamaraty y la permanencia de otros tres ministros",
+    "por_que": "A definição da equipe indica a direção da política externa e da condução do governo, o que orienta comércio exterior e investimentos.",
+    "por_que_en": "The team definition signals the direction of foreign policy and government management, which guides foreign trade and investment.",
+    "por_que_es": "La definición del equipo indica el rumbo de la política exterior y de la gestión del gobierno, lo que orienta el comercio exterior y las inversiones.",
+    "acompanhar": "Acompanhe os próximos anúncios de ministérios e as primeiras diretrizes do novo chanceler.",
+    "acompanhar_en": "Watch upcoming ministry announcements and the new foreign minister's first guidelines.",
+    "acompanhar_es": "Siga los próximos anuncios de ministerios y las primeras directrices del nuevo canciller.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+    "hora": "2026-12-20T16:36:00Z"
+   },
+   {
+    "titulo": "Guerra Rússia-Ucrânia: por que ataques a navios no Mar Negro estão crescendo",
+    "titulo_en": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+    "titulo_es": "Guerra Rusia-Ucrania: por qué aumentan los ataques a barcos en el Mar Negro",
+    "por_que": "O Mar Negro é rota de grãos e fertilizantes; mais ataques a navios podem afetar frete, seguro e preços de importação.",
+    "por_que_en": "The Black Sea is a route for grain and fertilizer; more ship attacks can affect freight, insurance and import prices.",
+    "por_que_es": "El Mar Negro es ruta de granos y fertilizantes; más ataques a barcos pueden afectar flete, seguros y precios de importación.",
+    "acompanhar": "Acompanhe novos ataques a navios e o efeito sobre fretes e fertilizantes.",
+    "acompanhar_en": "Watch new ship attacks and the effect on freight and fertilizers.",
+    "acompanhar_es": "Siga nuevos ataques a barcos y el efecto sobre fletes y fertilizantes.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+    "hora": "2026-12-20T16:46:28Z"
+   }
+  ]
  }
 ]
