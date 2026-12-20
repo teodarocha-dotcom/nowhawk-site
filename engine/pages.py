@@ -155,7 +155,7 @@ def build_indicadores(data, out_dir, home_html):
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
          'isPartOf': {'@id': SITE + '#website'}, 'publisher': {'@id': SITE + '#org'}, 'dateModified': data['updated'],
-         'primaryImageOfPage': SITE + 'assets/og-pt-2.png', 'breadcrumb': {'@id': url + '#crumbs'}},
+         'primaryImageOfPage': SITE + 'assets/og-pt-3.png', 'breadcrumb': {'@id': url + '#crumbs'}},
         {'@type': 'BreadcrumbList', '@id': url + '#crumbs', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Início', 'item': SITE},
             {'@type': 'ListItem', 'position': 2, 'name': 'Indicadores', 'item': url}]},
@@ -194,12 +194,12 @@ def build_indicadores(data, out_dir, home_html):
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Selic, dólar e IPCA hoje">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="{SITE}assets/og-pt-2.png">
+<meta property="og:image" content="{SITE}assets/og-pt-3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="article:modified_time" content="{data['updated']}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{SITE}assets/og-pt-2.png">
+<meta name="twitter:image" content="{SITE}assets/og-pt-3.png">
 <meta name="theme-color" content="#1534C9">
 {icon_tag}
 <link rel="apple-touch-icon" href="{SITE}assets/apple-touch-icon.png">
@@ -328,7 +328,7 @@ def build_expectativas(data, out_dir, home_html):
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
          'isPartOf': {'@id': SITE + '#website'}, 'publisher': {'@id': SITE + '#org'}, 'dateModified': data['updated'],
-         'primaryImageOfPage': SITE + 'assets/og-pt-2.png', 'breadcrumb': {'@id': url + '#crumbs'}},
+         'primaryImageOfPage': SITE + 'assets/og-pt-3.png', 'breadcrumb': {'@id': url + '#crumbs'}},
         {'@type': 'BreadcrumbList', '@id': url + '#crumbs', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Início', 'item': SITE},
             {'@type': 'ListItem', 'position': 2, 'name': 'Expectativas do mercado', 'item': url}]},
@@ -407,12 +407,12 @@ def build_expectativas(data, out_dir, home_html):
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="O que o mercado espera para {y}">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="{SITE}assets/og-pt-2.png">
+<meta property="og:image" content="{SITE}assets/og-pt-3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="article:modified_time" content="{data['updated']}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{SITE}assets/og-pt-2.png">
+<meta name="twitter:image" content="{SITE}assets/og-pt-3.png">
 <meta name="theme-color" content="#1534C9">
 {icon_tag}
 <link rel="apple-touch-icon" href="{SITE}assets/apple-touch-icon.png">

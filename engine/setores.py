@@ -210,11 +210,11 @@ def head(title, desc, url, ld, icon_tag, og_title):
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="{esc(og_title)}">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="{SITE}assets/og-pt-2.png">
+<meta property="og:image" content="{SITE}assets/og-pt-3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{SITE}assets/og-pt-2.png">
+<meta name="twitter:image" content="{SITE}assets/og-pt-3.png">
 <meta name="theme-color" content="#1534C9">
 {icon_tag}
 <link rel="apple-touch-icon" href="{SITE}assets/apple-touch-icon.png">

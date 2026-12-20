@@ -277,7 +277,7 @@ def email_html(title, paras, cta=None):
 <h1 style="margin:28px 0 0;font:400 40px/1.05 {serif};color:#ffffff">{title}</h1></td></tr>
 <tr><td style="background:#ffffff;padding:32px">{body}</td></tr>
 <tr><td style="background:#0A0F24;border-radius:0 0 20px 20px;padding:24px 32px;font:400 13px/1.6 {font};color:#AEB4CC">
-Veja antes. NowHawk, um produto NeuroplianceLAB.<br>Informação e análise, não recomendação de investimento.<br>
+Saiba antes da reunião. NowHawk, um produto NeuroplianceLAB.<br>Informação e análise, não recomendação de investimento.<br>
 <a href="{SITE}/termos/" style="color:#AEB4CC">Termos</a> &nbsp; <a href="{SITE}/privacidade/" style="color:#AEB4CC">Privacidade</a></td></tr>
 </table></td></tr></table></body></html>'''
 

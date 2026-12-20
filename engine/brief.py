@@ -517,7 +517,7 @@ def render(sector, answer, items, nums, fx, today, unsubscribe='{{{RESEND_UNSUBS
         # footer, like the site's
         f'<tr><td class="px" bgcolor="{INK}" style="background:{INK};{pad};padding-top:32px;padding-bottom:34px">'
         + logo % (124, 24) +
-        f'<p style="margin:10px 0 0;font:italic 400 20px/1.2 {SERIF};color:#FFFFFF">Veja antes.</p>'
+        f'<p style="margin:10px 0 0;font:italic 400 20px/1.2 {SERIF};color:#FFFFFF">Saiba antes da reunião.</p>'
         f'<p style="margin:20px 0 0;font:14px/1.6 {SANS};color:{PALE}">Você recebe este e-mail porque pediu o '
         'Morning Brief do NowHawk.</p>'
         f'<p style="margin:12px 0 0;font:14px/1.9 {SANS}"><a href="{unsubscribe}" style="color:#FFFFFF;'

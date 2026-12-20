@@ -1,6 +1,6 @@
 # NowHawk
 
-> NowHawk is a global intelligence service for decision makers, starting with leaders in Brazil. Every 15 minutes it reads public sources from around the world and shows what matters for Brazil and the world, with the source behind every line. Tagline: "Veja antes." (See it first.)
+> NowHawk is a global intelligence service for decision makers, starting with leaders in Brazil. Every 15 minutes it reads public sources from around the world and shows what matters for Brazil and the world, with the source behind every line. Tagline: "Saiba antes da reunião." (Know before the meeting.)
 
 Status as of December 2026: the live radar on nowhawk.com is open and free. The Morning Brief, an email in Portuguese every weekday before 7:00 Brasília time with 3 to 5 signals for one chosen sector, is a paid subscription: R$ 19.90 a month or R$ 199 a year, paid through Asaas (Pix, boleto or card), with 7 days to cancel for a full refund.
 
