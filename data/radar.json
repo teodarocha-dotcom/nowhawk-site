@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T17:59:20Z",
+ "updated": "2026-12-20T18:11:14Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T17:59:20Z",
-   "seconds": 6.5
+   "at": "2026-12-20T18:11:14Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T17:59:20Z",
-   "seconds": 0.4
+   "at": "2026-12-20T18:11:14Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T17:59:20Z",
-   "seconds": 4.7
+   "at": "2026-12-20T18:11:14Z",
+   "seconds": 5.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T17:59:20Z",
+   "at": "2026-12-20T18:11:14Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T17:59:20Z",
-   "seconds": 2.2
+   "at": "2026-12-20T18:11:14Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -224,10 +224,22 @@
    "time": "2026-12-20T17:57:08Z"
   },
   {
+   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+   "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T17:55:17Z"
+  },
+  {
    "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
    "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
    "source": "France 24",
    "time": "2026-12-20T17:53:47Z"
+  },
+  {
+   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T17:46:07Z"
   },
   {
    "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
@@ -254,22 +266,10 @@
    "time": "2026-12-20T16:34:34Z"
   },
   {
-   "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-   "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T16:17:54Z"
-  },
-  {
    "title": "Trump says US report on election fraud and foreign interference submitted",
    "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
    "source": "The Guardian",
    "time": "2026-12-20T16:10:12Z"
-  },
-  {
-   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T15:55:49Z"
   },
   {
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
