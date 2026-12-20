@@ -78,5 +78,45 @@
     "hora": "2026-12-20T05:14:36Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-20T11:05:04Z",
+  "abertura": "Calor intenso se espalha por vários estados, a guerra na Ucrânia atinge o Mar Negro e a tensão no Oriente Médio segue alta.",
+  "abertura_en": "Intense heat spreads across several Brazilian states, the war in Ukraine reaches the Black Sea and tension in the Middle East remains high.",
+  "itens": [
+   {
+    "titulo": "Onda de calor deve levar máximas a 41 °C em Mato Grosso do Sul",
+    "titulo_en": "Heat wave expected to push highs to 41 °C in Mato Grosso do Sul",
+    "por_que": "Calor extremo em estados do Centro-Oeste, Sudeste e Nordeste pode afetar a operação de campo, o transporte e o consumo de energia nas empresas.",
+    "por_que_en": "Extreme heat across Center-West, Southeast and Northeast states may affect field operations, transport and energy use in companies.",
+    "acompanhar": "Alertas meteorológicos regionais e a duração da onda de calor até o fim da semana.",
+    "acompanhar_en": "Regional weather alerts and how long the heat wave lasts through the end of the week.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/onda-de-calor-deve-levar-maximas-a-41-c-em-mato-grosso-do-sul/",
+    "hora": "2026-12-20T02:35:59Z"
+   },
+   {
+    "titulo": "Presidente da Romênia culpa a Rússia por ataques de drones a 3 navios no Mar Negro",
+    "titulo_en": "Romanian president blames Russia for drone attacks on 3 ships in the Black Sea",
+    "por_que": "Ataques a navios no Mar Negro podem encarecer fretes e seguros e afetar o fluxo de grãos e fertilizantes, que importam ao Brasil.",
+    "por_que_en": "Attacks on ships in the Black Sea can raise freight and insurance costs and affect grain and fertilizer flows, which matter to Brazil.",
+    "acompanhar": "Novos ataques a navios e reação de seguradoras e armadores nas rotas do Mar Negro.",
+    "acompanhar_en": "New attacks on ships and the reaction of insurers and shipowners on Black Sea routes.",
+    "fonte": "France 24",
+    "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+    "hora": "2026-12-20T10:02:02Z"
+   },
+   {
+    "titulo": "Coalizão liderada pela Arábia Saudita diz que drone houthi atingiu instalação de gás em Jidá",
+    "titulo_en": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+    "por_que": "Ataques a instalações de energia na região do Golfo e do Mar Vermelho podem pressionar preços de energia e custos de transporte marítimo.",
+    "por_que_en": "Attacks on energy facilities in the Gulf and Red Sea region can pressure energy prices and sea transport costs.",
+    "acompanhar": "Novos ataques na região e eventual efeito nos preços do petróleo e do gás.",
+    "acompanhar_en": "Further attacks in the region and any effect on oil and gas prices.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+    "hora": "2026-12-20T09:24:33Z"
+   }
+  ]
  }
 ]
