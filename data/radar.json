@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T15:02:40Z",
+ "updated": "2026-12-20T15:29:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T15:02:40Z",
-   "seconds": 0.7
+   "at": "2026-12-20T15:29:10Z",
+   "seconds": 1.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T15:02:40Z",
-   "seconds": 0.5
+   "at": "2026-12-20T15:29:10Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T15:02:40Z",
-   "seconds": 2.6
+   "at": "2026-12-20T15:29:10Z",
+   "seconds": 5.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T15:02:40Z",
+   "at": "2026-12-20T15:29:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T15:02:40Z",
-   "seconds": 13.0
+   "at": "2026-12-20T15:29:10Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
+   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T14:41:00Z",
+   "tag": "Educação"
+  },
   {
    "title": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
@@ -95,16 +102,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T20:05:00Z",
    "tag": "Meio Ambiente"
-  },
-  {
-   "title": "Brasil deve registrar menor número de casos de malária em 48 anos",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T19:51:00Z",
-   "tag": "Saúde"
   }
  ],
  "agro": [
+  {
+   "title": "No Brasil, o urgente dá audiência e o importante pode esperar",
+   "url": "https://www.canalrural.com.br/opiniao-noticias/no-brasil-o-urgente-da-audiencia-e-o-importante-pode-esperar/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T14:45:51Z"
+  },
   {
    "title": "Embrapa estuda produção de biocombustíveis com macaúba",
    "url": "https://www.canalrural.com.br/diversos/embrapa-estuda-producao-de-biocombustiveis-com-macauba/",
@@ -146,12 +152,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/onda-de-calor-deve-levar-maximas-a-35c-em-santa-catarina-ate-sexta-feira-25/",
    "source": "Canal Rural",
    "time": "2026-12-20T11:39:29Z"
-  },
-  {
-   "title": "Chuva deve superar 100 mm em três municípios do RS até quinta-feira (24)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/chuva-deve-superar-100-mm-em-tres-municipios-do-rs-ate-quinta-feira-24/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T11:38:00Z"
   },
   {
    "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
@@ -203,6 +203,18 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+   "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-20T15:15:00Z"
+  },
+  {
+   "title": "Explosion near Tehran kills two in suspected assassination",
+   "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T14:58:40Z"
+  },
   {
    "title": "Tops and flops: Which AI predictions came true in 2026?",
    "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
@@ -262,18 +274,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
    "source": "The Guardian",
    "time": "2026-12-20T14:09:17Z"
-  },
-  {
-   "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
-   "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
-   "source": "France 24",
-   "time": "2026-12-20T13:44:40Z"
-  },
-  {
-   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-   "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-   "source": "NPR",
-   "time": "2026-12-20T13:41:34Z"
   }
  ],
  "brasil_no_mundo": [
@@ -293,12 +293,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6756,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6807,
+   "prev": 5.7256,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
