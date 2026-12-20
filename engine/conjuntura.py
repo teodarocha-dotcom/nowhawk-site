@@ -39,7 +39,7 @@ Regras, sem exceção:
 - Por que importa: até 25 palavras, sobre o efeito para empresas no Brasil. O que acompanhar: até 15 palavras.
 - Não comente a própria manchete (nada de "a manchete não diz" ou "não informa"): diga o efeito ou o que acompanhar.
 - Abertura: uma frase de até 30 palavras com o quadro geral do momento.
-- Entregue também a versão em inglês de cada texto, com o mesmo sentido.
+- Entregue também a versão em inglês e a versão em espanhol (neutro, da América Latina) de cada texto, com o mesmo sentido.
 - Nunca recomende comprar, vender ou investir em ativos, nem dê conselho jurídico, médico ou financeiro pessoal.
 - Não diga que é uma inteligência artificial."""
 
@@ -47,16 +47,17 @@ TXT = {'type': 'string'}
 SCHEMA = {
     'type': 'object',
     'properties': {
-        'abertura': TXT, 'abertura_en': TXT,
+        'abertura': TXT, 'abertura_en': TXT, 'abertura_es': TXT,
         'itens': {'type': 'array', 'description': 'Exatamente 3 fatos, do mais ao menos importante.', 'items': {
             'type': 'object',
             'properties': {'id': {'type': 'string', 'description': 'O código da manchete, por exemplo B3 ou M12.'},
-                           'titulo': TXT, 'titulo_en': TXT, 'por_que': TXT, 'por_que_en': TXT,
-                           'acompanhar': TXT, 'acompanhar_en': TXT},
-            'required': ['id', 'titulo', 'titulo_en', 'por_que', 'por_que_en', 'acompanhar', 'acompanhar_en'],
+                           'titulo': TXT, 'titulo_en': TXT, 'titulo_es': TXT, 'por_que': TXT, 'por_que_en': TXT,
+                           'por_que_es': TXT, 'acompanhar': TXT, 'acompanhar_en': TXT, 'acompanhar_es': TXT},
+            'required': ['id', 'titulo', 'titulo_en', 'titulo_es', 'por_que', 'por_que_en', 'por_que_es',
+                         'acompanhar', 'acompanhar_en', 'acompanhar_es'],
             'additionalProperties': False}},
     },
-    'required': ['abertura', 'abertura_en', 'itens'],
+    'required': ['abertura', 'abertura_en', 'abertura_es', 'itens'],
     'additionalProperties': False,
 }
 
@@ -97,12 +98,13 @@ def check(answer, items):
     for i in its:
         if i.get('id') not in by:
             problems.append(f'o código {i.get("id")} não está na lista')
-        for k, lim in (('por_que', 32), ('acompanhar', 22), ('por_que_en', 40), ('acompanhar_en', 28)):
+        for k, lim in (('por_que', 32), ('acompanhar', 22), ('por_que_en', 40), ('acompanhar_en', 28),
+                       ('por_que_es', 40), ('acompanhar_es', 28)):
             if not (i.get(k) or '').strip() or len(i[k].split()) > lim:
                 problems.append(f'{k} de {i.get("id")} vazio ou longo demais')
-        if not (i.get('titulo') or '').strip() or not (i.get('titulo_en') or '').strip():
+        if not all((i.get(k) or '').strip() for k in ('titulo', 'titulo_en', 'titulo_es')):
             problems.append(f'título vazio em {i.get("id")}')
-    for k in ('abertura', 'abertura_en'):
+    for k in ('abertura', 'abertura_en', 'abertura_es'):
         if not (answer.get(k) or '').strip() or len(answer[k].split()) > 44:
             problems.append(f'{k} vazia ou longa demais')
     text = ' '.join([answer.get('abertura', '')] + [i.get('por_que', '') + ' ' + i.get('acompanhar', '') for i in its])
@@ -137,7 +139,9 @@ def write(now):
     by = {it['id']: it for it in items}
     rec = {'updated': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
            'abertura': answer['abertura'].strip(), 'abertura_en': answer['abertura_en'].strip(),
-           'itens': [{k: i[k].strip() for k in ('titulo', 'titulo_en', 'por_que', 'por_que_en', 'acompanhar', 'acompanhar_en')}
+           'abertura_es': answer['abertura_es'].strip(),
+           'itens': [{k: i[k].strip() for k in ('titulo', 'titulo_en', 'titulo_es', 'por_que', 'por_que_en', 'por_que_es',
+                                                 'acompanhar', 'acompanhar_en', 'acompanhar_es')}
                      | {'fonte': by[i['id']].get('source', ''), 'url': by[i['id']].get('url', ''), 'hora': by[i['id']].get('time', '')}
                      for i in answer['itens']]}
     with open(OUT, 'w', encoding='utf-8') as f:

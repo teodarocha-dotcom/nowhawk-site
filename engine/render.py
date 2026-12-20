@@ -71,10 +71,11 @@ def fill(h, pattern, inner):
     return new
 
 
-def render(path, pt):
+def render(path, lang):
+    pt = lang != 'en'  # number and date style: Portuguese and Spanish write 1.234,56 and dd/mm
     h = open(path, encoding='utf-8').read()
     T = json.loads(re.search(r'const T = (\{.*?\});\n', h).group(1))
-    tz = BRT if pt else timezone.utc
+    tz = BRT if lang == 'pt' else timezone.utc
     br, wd = (data.get('brasil') or [])[:6], (data.get('mundo') or [])[:6]
 
     def li(it):
@@ -124,12 +125,16 @@ def render(path, pt):
     if CJ:
         loc, now_l = CJ_T.astimezone(tz), datetime.now(tz)
         same = loc.date() == now_l.date()
-        if pt:
+        if lang == 'pt':
             upd = f'Por IA, atualizado às {loc:%H:%M}' if same else f'Por IA, atualizado em {loc:%d/%m} às {loc:%H:%M}'
+        elif lang == 'es':
+            upd = f'Por IA, actualizado a las {loc:%H:%M} UTC' if same else f'Por IA, actualizado el {loc:%d/%m} a las {loc:%H:%M} UTC'
         else:
             upd = f'AI summary, updated at {loc:%H:%M} UTC' if same else f'AI summary, updated {loc:%d %b}, {loc:%H:%M} UTC'
-        sfx = '' if pt else '_en'
-        lab = ('Por que importa:', 'O que acompanhar:') if pt else ('Why it matters:', 'What to watch:')
+        # the Spanish summary exists since 20/12/2026; an older one falls back to English
+        sfx = {'pt': '', 'en': '_en', 'es': '_es' if CJ.get('abertura_es') else '_en'}[lang]
+        lab = {'pt': ('Por que importa:', 'O que acompanhar:'), 'es': ('Por qué importa:', 'Qué seguir:')}.get(
+            lang, ('Why it matters:', 'What to watch:'))
         lis = ''.join(
             f'<li><a class="cj-t" href="{esc(safe_url(i.get("url")))}" target="_blank" rel="noopener">{esc(i.get("titulo" + sfx))}</a>'
             f'<p><b>{lab[0]}</b> {esc(i.get("por_que" + sfx))}</p><p><b>{lab[1]}</b> {esc(i.get("acompanhar" + sfx))}</p>'
@@ -143,8 +148,10 @@ def render(path, pt):
     print('rendered', path)
 
 
-render(os.path.join(OUT, 'index.html'), True)
-render(os.path.join(OUT, 'en', 'index.html'), False)
+render(os.path.join(OUT, 'index.html'), 'pt')
+render(os.path.join(OUT, 'en', 'index.html'), 'en')
+if os.path.exists(os.path.join(OUT, 'es', 'index.html')):
+    render(os.path.join(OUT, 'es', 'index.html'), 'es')
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pages  # noqa: E402
@@ -180,15 +187,20 @@ day = updated.strftime('%Y-%m-%dT%H:%M:%SZ')
 def row(u, lm, freq, prio, alts=None):
     a = ''
     if alts:
-        pt, en = alts
+        pt, en = alts[0], alts[1]
+        es = alts[2] if len(alts) > 2 else None
         a = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{pt}"/><xhtml:link rel="alternate" hreflang="en" href="{en}"/>'
+             + (f'<xhtml:link rel="alternate" hreflang="es" href="{es}"/>' if es else '') +
              f'<xhtml:link rel="alternate" hreflang="x-default" href="{pt}"/>')
     return (f'<url><loc>{u}</loc>' + (f'<lastmod>{lm}</lastmod>' if lm else '') +
             f'<changefreq>{freq}</changefreq><priority>{prio}</priority>{a}</url>')
 
 
 focus_day = ((data.get('expectativas') or {}).get('date') or '')[:10] or None
-urls = row(SITE, day, 'hourly', '1.0', (SITE, SITE + 'en/')) + row(SITE + 'en/', day, 'hourly', '0.8', (SITE, SITE + 'en/'))
+HOMES = (SITE, SITE + 'en/', SITE + 'es/') if os.path.exists(os.path.join(OUT, 'es', 'index.html')) else (SITE, SITE + 'en/')
+urls = row(SITE, day, 'hourly', '1.0', HOMES) + row(SITE + 'en/', day, 'hourly', '0.8', HOMES)
+if len(HOMES) > 2:
+    urls += row(SITE + 'es/', day, 'hourly', '0.8', HOMES)
 urls += row(ind_url, day, 'hourly', '0.9')
 if exp_url:
     urls += row(exp_url, focus_day, 'weekly', '0.9')

@@ -8,6 +8,7 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 
 - [NowHawk, in Portuguese (main page)](https://nowhawk.com/): live radar, how it works, a sample signal, method, pricing, FAQ and subscription.
 - [NowHawk, in English](https://nowhawk.com/en/): the same page in English.
+- [NowHawk, en español](https://nowhawk.com/es/): the same home page in Spanish.
 - [Selic, dólar e IPCA hoje](https://nowhawk.com/indicadores/): Brazil's Selic target rate, the commercial dollar and 12-month IPCA inflation, each with its official source and time. Rebuilt with every radar update.
 - [Veja um Morning Brief de verdade](https://nowhawk.com/exemplo/): a real Morning Brief edition, as it arrives by email: 3 to 5 signals for one sector, each with its weight, why it matters and its source, plus the numbers of the day and the Focus survey. Shows the latest edition from before today.
 - [Um Morning Brief para cada setor](https://nowhawk.com/setores/): the nine sectors (retail, financial services, technology, energy and climate, health and pharma, media, industry and logistics, agribusiness, public sector), each with its own page, what it watches and a real sample edition.
@@ -33,7 +34,7 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 - Method: AI reads public headlines, chooses the signals for each sector and drafts why each one matters, using only what the sources published; every signal links to its source. Not investment advice.
 - Weight: each signal gets a weight from 1 (context) to 5 (changes decisions this week) for the reader's sector.
 - Pricing: live radar free; Morning Brief R$ 19.90 a month or R$ 199 a year (one sector per subscription, change sector any time), with a free first week and no card; teams by proposal.
-- Languages: the Morning Brief is written in Portuguese; the site is in Portuguese and English.
+- Languages: the Morning Brief is written in Portuguese; the home page is in Portuguese, English and Spanish.
 - Politics: NowHawk describes political positions and does not take them.
 - Not a clipping service: clipping collects every mention; NowHawk keeps only what moves the reader's sector, scores each signal from 1 to 5 and cites the source behind every line.
 - Not a newsletter: a newsletter sends the same summary to everyone once a day; NowHawk keeps only the signals for each reader's sector, with why each matters and the source behind every line; the live radar refreshes every 15 minutes.
