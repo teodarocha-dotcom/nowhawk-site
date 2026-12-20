@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T00:07:22Z",
+ "updated": "2026-12-20T00:14:30Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T00:07:22Z",
-   "seconds": 0.6
+   "at": "2026-12-20T00:14:30Z",
+   "seconds": 1.1
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T00:07:22Z",
-   "seconds": 1.6
+   "at": "2026-12-20T00:14:30Z",
+   "seconds": 1.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T00:07:22Z",
+   "at": "2026-12-20T00:14:30Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T00:07:22Z",
-   "seconds": 1.0
+   "at": "2026-12-20T00:14:30Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -131,7 +131,7 @@
    "time": "2026-12-19T23:43:01Z"
   },
   {
-   "title": "Prince William names Sydney as host of 2027 Earthshot prize as region ‘rising to meet’ challenges facing planet",
+   "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
    "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
    "source": "The Guardian",
    "time": "2026-12-19T23:39:51Z"
