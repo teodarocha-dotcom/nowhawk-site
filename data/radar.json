@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T11:20:40Z",
+ "updated": "2026-12-20T11:23:30Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T11:20:40Z",
-   "seconds": 1.1
+   "at": "2026-12-20T11:23:30Z",
+   "seconds": 0.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T11:20:40Z",
-   "seconds": 0.4
+   "at": "2026-12-20T11:23:30Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T11:20:40Z",
-   "seconds": 1.6
+   "at": "2026-12-20T11:23:30Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T11:20:40Z",
+   "at": "2026-12-20T11:23:30Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T11:20:40Z",
-   "seconds": 2.1
+   "at": "2026-12-20T11:23:30Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -210,6 +210,12 @@
    "time": "2026-12-20T11:14:22Z"
   },
   {
+   "title": "No 10 tries to find source of briefing against king in House of Lords row",
+   "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
+   "source": "The Guardian",
+   "time": "2026-12-20T11:07:07Z"
+  },
+  {
    "title": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
    "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
    "source": "France 24",
@@ -268,12 +274,6 @@
    "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
    "source": "The New York Times",
    "time": "2026-12-20T10:05:08Z"
-  },
-  {
-   "title": "War and poverty put pregnant women’s lives at risk in Yemen",
-   "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T10:01:03Z"
   }
  ],
  "brasil_no_mundo": [
