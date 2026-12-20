@@ -141,6 +141,10 @@ def focus_teaser(data):
             '<p class="ex"><a href="/expectativas/">Veja todas as projeções do mercado para juros, inflação, dólar e PIB</a>.</p></section>')
 
 
+MORE = {'selic': ('/copom/', 'A próxima reunião do Copom e cada mudança da Selic'),
+        'ipca': ('/ipca/', 'O IPCA mês a mês, com o último resultado do IBGE')}
+
+
 def build_indicadores(data, out_dir, home_html):
     up = datetime.fromisoformat(data['updated'].replace('Z', '+00:00'))
     up_brt = up.astimezone(BRT)
@@ -172,8 +176,11 @@ def build_indicadores(data, out_dir, home_html):
     blocks = ''.join(
         f'<section class="ind" id="{x["id"]}" aria-labelledby="{x["id"]}-q"><h2 id="{x["id"]}-q">{esc(x["q"])}</h2>'
         f'<div class="big">{esc(x["big"])}<small>{esc(x["unit"])}</small></div>'
-        f'<p class="ans">{esc(x["a"])}</p><p class="src">{esc(x["src"])}</p><p class="ex">{esc(x["ex"])}</p></section>'
+        f'<p class="ans">{esc(x["a"])}</p><p class="src">{esc(x["src"])}</p><p class="ex">{esc(x["ex"])}</p>'
+        + (f'<p class="ex"><a href="{MORE[x["id"]][0]}">{MORE[x["id"]][1]}</a>.</p>' if x['id'] in MORE else '') + '</section>'
         for x in qa)
+    blocks += ('<p class="ex" style="margin:28px 0 0"><a href="/seu-site/">Coloque Selic, dólar e IPCA no seu site, de graça</a>. '
+               'Veja também a <a href="/agenda/">agenda econômica da semana</a>.</p>')
     mk_html = focus_teaser(data)
 
     page = f'''<!DOCTYPE html>
@@ -222,7 +229,7 @@ def build_indicadores(data, out_dir, home_html):
 <p>O NowHawk acompanha esses indicadores ao lado das notícias que os movem, no <a href="/#radar">radar ao vivo</a>.</p></section>
 <aside class="box" aria-labelledby="box-t"><h2 id="box-t">Saiba o que muda, e por quê, antes das 7h.</h2><p>O Morning Brief traz, todo dia útil antes das 7h, os poucos sinais que mexem no seu setor, com a fonte de cada linha. R$&nbsp;19,90 por mês, com 7 dias para desistir.</p><a class="btn" href="/#start">Assinar o Morning Brief</a><p style="margin:14px 0 0"><a href="/exemplo/" style="color:#fff">Ver um brief de verdade</a></p></aside>
 </main>
-<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/conjuntura/">Resumo da conjuntura</a><a href="/exemplo/">Brief de exemplo</a><a href="/setores/">Setores</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
+<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/conjuntura/">Resumo da conjuntura</a><a href="/exemplo/">Brief de exemplo</a><a href="/setores/">Setores</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/copom/">Copom</a><a href="/agenda/">Agenda econômica</a><a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
 </body>
 </html>
 '''
@@ -261,9 +268,9 @@ def trend(cell, kind):
     m, p = cell.get('m'), cell.get('prev')
     if m is None or p is None:
         return ''
-    if abs(m - p) < 0.005:
+    if round(m, 2) == round(p, 2):
         return 'A projeção não mudou nas últimas quatro semanas.'
-    verb = 'subiu' if m > p else 'caiu'
+    verb = 'subiu' if round(m, 2) > round(p, 2) else 'caiu'
     return f'A projeção {verb} de {fv(p, kind)} para {fv(m, kind)} nas últimas quatro semanas.'
 
 
@@ -434,9 +441,10 @@ def build_expectativas(data, out_dir, home_html):
 <section class="qa" aria-labelledby="qa-t"><h2 id="qa-t">Perguntas sobre estes números</h2>{faq_html}
 <p class="note">Fonte: <a href="{esc(e.get('url'))}" rel="noopener">Boletim Focus, Banco Central do Brasil</a>. Os valores de hoje estão em <a href="/indicadores/">Selic, dólar e IPCA hoje</a>.</p>
 <div class="share"><span>Mande para um colega</span><a href="{esc(wa)}" target="_blank" rel="noopener">WhatsApp</a><a href="{esc(li)}" target="_blank" rel="noopener">LinkedIn</a></div></section>
+<p class="ex" style="margin:0 0 40px"><a href="/boletim-focus/">Cada Boletim Focus, semana a semana, com o que mudou</a>. A data da próxima reunião está na página do <a href="/copom/">Copom</a>.</p>
 <aside class="box" aria-labelledby="box-t"><h2 id="box-t">Saiba o que muda nessas projeções, e por quê.</h2><p>O Morning Brief traz, todo dia útil antes das 7h, os poucos sinais que mexem no seu setor, com a fonte de cada linha. R$&nbsp;19,90 por mês, com 7 dias para desistir.</p><a class="btn" href="/#start">Assinar o Morning Brief</a><p style="margin:14px 0 0"><a href="/exemplo/" style="color:#fff">Ver um brief de verdade</a></p></aside>
 </main>
-<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/conjuntura/">Resumo da conjuntura</a><a href="/exemplo/">Brief de exemplo</a><a href="/setores/">Setores</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
+<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/conjuntura/">Resumo da conjuntura</a><a href="/exemplo/">Brief de exemplo</a><a href="/setores/">Setores</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/copom/">Copom</a><a href="/agenda/">Agenda econômica</a><a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
 </body>
 </html>
 '''

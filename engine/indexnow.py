@@ -19,6 +19,7 @@ URLS = [f'https://{HOST}/', f'https://{HOST}/en/', f'https://{HOST}/indicadores/
 URLS += [f'https://{HOST}/setores/{s}/' for s in ('varejo', 'financas', 'tecnologia', 'energia', 'saude', 'midia', 'industria', 'publico')]
 
 URLS += [f'https://{HOST}/conjuntura/', f'https://{HOST}/en/big-picture/', f'https://{HOST}/llms-full.txt']
+URLS += [f'https://{HOST}/{p}/' for p in ('copom', 'agenda', 'boletim-focus', 'ipca', 'seu-site')]
 try:  # dated pages that are new or changed today, listed by render.py
     URLS += [u for u in json.load(open(os.path.join(os.environ.get('RUNNER_TEMP') or '/tmp', 'nowhawk-fresh.json')))
              if u.startswith(f'https://{HOST}/') and u not in URLS]

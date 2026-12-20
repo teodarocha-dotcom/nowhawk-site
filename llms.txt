@@ -14,6 +14,11 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 - [O que o mercado espera (Boletim Focus)](https://nowhawk.com/expectativas/): the Banco Central do Brasil's Focus survey medians for the Selic, IPCA inflation, the dollar and GDP, year by year, with the change over four weeks and the expected Selic path meeting by meeting.
 - [Resumo da conjuntura](https://nowhawk.com/conjuntura/): every hour from 06:00 to 22:00 Brasília time, the three developments of the last hours that matter most to businesses in Brazil, each with why it matters, what to watch and its source. One permanent page per day at https://nowhawk.com/conjuntura/YYYY-MM-DD/.
 - [Brazil's big picture, in English](https://nowhawk.com/en/big-picture/): the same hourly summaries in English, one page per day at https://nowhawk.com/en/big-picture/YYYY-MM-DD/.
+- [Copom: próxima reunião e Selic](https://nowhawk.com/copom/): the Selic target in force and since when, the date of the next Copom meeting, the calendar of meetings with each decision, and what the Focus survey expects for each coming meeting.
+- [Boletim Focus, semana a semana](https://nowhawk.com/boletim-focus/): every weekly Focus report of the Banco Central since August 2026, one page each at https://nowhawk.com/boletim-focus/YYYY-MM-DD/ (publication date), with what changed in one week and in four.
+- [IPCA, mês a mês](https://nowhawk.com/ipca/): every monthly IPCA from IBGE (in the month, in the year, in 12 months), one page each at https://nowhawk.com/ipca/YYYY-MM/.
+- [Agenda econômica da semana](https://nowhawk.com/agenda/): this week's and next week's official releases in Brazil (IBGE calendar, Boletim Focus, Copom decision and minutes).
+- [Selic, dólar e IPCA no seu site](https://nowhawk.com/seu-site/): a free box with Selic, dollar and IPCA that any site can embed.
 - Past Morning Brief editions: each edition becomes a public page the day after it is sent, at https://nowhawk.com/setores/SECTOR/YYYY-MM-DD/ (sectors: varejo, financas, tecnologia, energia, saude, midia, industria, publico).
 
 ## Live data

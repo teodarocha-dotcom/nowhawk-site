@@ -156,6 +156,15 @@ try:  # dated archive (conjuntura days, past editions) and llms-full.txt; a fail
 except Exception as e:  # pragma: no cover
     print('arquivo: ' + str(e)[:300], file=sys.stderr)
     arq_rows, fresh, pub = [], [], {}
+try:  # release pages (Boletim Focus, IPCA, Copom, agenda) and the free box for other sites
+    import divulgacoes  # noqa: E402
+    dv_rows, dv_fresh = divulgacoes.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read(), data)
+    arq_rows += dv_rows
+    fresh += dv_fresh
+    with open(os.path.join(OUT, 'llms-full.txt'), 'a', encoding='utf-8') as f:
+        f.write(divulgacoes.llms_extra(datetime.now(BRT).date(), data))
+except Exception as e:  # pragma: no cover
+    print('divulgacoes: ' + str(e)[:300], file=sys.stderr)
 try:  # sample brief and sector pages, from the editions in data/briefs/
     import setores  # noqa: E402
     past = (lambda slug: arquivo.editions_list(pub.get(slug))) if pub else None

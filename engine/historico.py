@@ -15,6 +15,7 @@ import re
 import sys
 from datetime import date, datetime, timedelta, timezone
 
+import brief
 import collect
 
 ROOT = collect.ROOT
@@ -26,13 +27,13 @@ TODAY = NOW.astimezone(BRT).date()
 FOCUS_IND = ['IPCA', 'Selic', 'Câmbio', 'PIB Total']
 # IBGE releases that move decisions (matched on the product name)
 IBGE_KEEP = [
-    (r'^Índice Nacional de Preços ao Consumidor Amplo 15$', 'IPCA-15, a prévia da inflação'),
-    (r'^Índice Nacional de Preços ao Consumidor Amplo$', 'IPCA, a inflação oficial'),
-    (r'^Pesquisa Nacional por Amostra de Domicílios Contínua Mensal', 'PNAD Contínua: o desemprego'),
-    (r'Contas Nacionais Trimestrais', 'PIB do trimestre'),
-    (r'^Pesquisa Industrial Mensal.*Produção Física.*Brasil', 'Produção da indústria'),
-    (r'^Pesquisa Mensal de Comércio', 'Vendas do varejo'),
-    (r'^Pesquisa Mensal de Serviços', 'Volume de serviços'),
+    (r'Consumidor Amplo 15\b', 'IPCA-15, a prévia da inflação'),
+    (r'Consumidor Amplo(?! 15| Especial)\b', 'IPCA, a inflação oficial'),
+    (r'Amostra de Domicílios Contínua Mensal|#pnadc1\b', 'PNAD Contínua: o desemprego'),
+    (r'Contas Nacionais Trimestrais|#cnt\d*\b', 'PIB do trimestre'),
+    (r'PIM-PF Brasil|Produção Física - Brasil', 'Produção da indústria'),
+    (r'Pesquisa Mensal de Comércio|#pmc\d*\b', 'Vendas do varejo'),
+    (r'Pesquisa Mensal de Serviços|#pms\d*\b', 'Volume de serviços'),
 ]
 
 
@@ -69,9 +70,11 @@ def focus():
     sel = collect.olinda('ExpectativasMercadoSelic', {
         '$filter': f"baseCalculo eq 0 and Data ge '{since}'", '$select': 'Data,Reuniao,Mediana,numeroRespondentes', '$top': '5000'})
     folder = os.path.join(DATA, 'focus')
-    wrote = 0
+    wrote, published = 0, set()
     for monday0, d in weeks.items():
-        pub = monday0 + timedelta(days=7)  # the Monday after that week
+        pub = monday0 + timedelta(days=7)  # the Monday after that week, or the next working day after a holiday
+        while pub.weekday() >= 5 or pub in brief.no_send_days(pub.year) - {date(pub.year, 12, 24), date(pub.year, 12, 31)}:
+            pub += timedelta(days=1)
         if pub > TODAY:
             continue
         dd = date.fromisoformat(d)
@@ -90,12 +93,17 @@ def focus():
                 for r in sorted((x for x in sel if x.get('Data') == d and x.get('Mediana') is not None), key=key)][:8]
         rec = {'publicado': pub.isoformat(), 'coleta': d, 'years': years, 'anuais': anuais, 'selic_reunioes': reun,
                'fonte': 'Banco Central do Brasil, Boletim Focus', 'url': 'https://www.bcb.gov.br/publicacoes/focus'}
+        published.add(pub.isoformat())
         path = os.path.join(folder, pub.isoformat() + '.json')
         old = load(path, {})
         if {k: v for k, v in old.items() if k != 'visto'} != rec:
             rec['visto'] = old.get('visto') or collect.iso(NOW)
             save(path, rec)
             wrote += 1
+    keep = {f'{w}.json' for w in published}
+    for f in os.listdir(folder):
+        if f.endswith('.json') and f[:10] >= since and f not in keep:
+            os.remove(os.path.join(folder, f))
     return f'focus: {len(weeks)} weeks, {wrote} written'
 
 
@@ -151,7 +159,8 @@ def agenda():
     out, skipped = [], set()
     for it in items:
         name = (it.get('nome_produto') or it.get('titulo') or '').strip()
-        label = next((lb for rx, lb in IBGE_KEEP if re.search(rx, name)), None)
+        both = (it.get('titulo') or '') + ' | ' + (it.get('nome_produto') or '')
+        label = next((lb for rx, lb in IBGE_KEEP if re.search(rx, both)), None)
         if not label:
             skipped.add(name)
             continue
@@ -163,7 +172,8 @@ def agenda():
         mi, yi, mf, yf = (it.get(k) for k in ('mes_referencia_inicio', 'ano_referencia_inicio', 'mes_referencia_fim', 'ano_referencia_fim'))
         if mf and yf:
             ref = f'{int(mf):02d}/{yf}' if (mi, yi) == (mf, yf) else f'{int(mi):02d}/{yi} a {int(mf):02d}/{yf}'
-        out.append({'data': when.strftime('%Y-%m-%d'), 'hora': when.strftime('%H:%M'), 'nome': label, 'produto': name,
+        # the calendar lists 12:00 for nearly every release, which is not the real time: keep the day only
+        out.append({'data': when.strftime('%Y-%m-%d'), 'hora': '' if when.strftime('%H:%M') == '12:00' else when.strftime('%H:%M'), 'nome': label, 'produto': (it.get('titulo') or name).strip(),
                     'ref': ref, 'fonte': 'IBGE', 'url': it.get('link') or ''})
     out.sort(key=lambda x: (x['data'], x['hora'], x['nome']))
     save(os.path.join(DATA, 'agenda.json'), {'fonte': 'IBGE, calendário de divulgações', 'de': a.isoformat(), 'ate': b.isoformat(),

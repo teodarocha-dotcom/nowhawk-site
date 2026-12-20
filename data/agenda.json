@@ -5,7 +5,7 @@
  "ibge": [
   {
    "data": "2026-12-08",
-   "hora": "12:00",
+   "hora": "",
    "nome": "Vendas do varejo",
    "produto": "Pesquisa Mensal de Comércio",
    "ref": "",
@@ -14,7 +14,7 @@
   },
   {
    "data": "2026-12-10",
-   "hora": "12:00",
+   "hora": "",
    "nome": "Volume de serviços",
    "produto": "Pesquisa Mensal de Serviços",
    "ref": "",
@@ -23,7 +23,7 @@
   },
   {
    "data": "2026-12-11",
-   "hora": "12:00",
+   "hora": "",
    "nome": "IPCA, a inflação oficial",
    "produto": "Índice Nacional de Preços ao Consumidor Amplo",
    "ref": "",
@@ -32,7 +32,7 @@
   },
   {
    "data": "2026-12-23",
-   "hora": "12:00",
+   "hora": "",
    "nome": "IPCA-15, a prévia da inflação",
    "produto": "Índice Nacional de Preços ao Consumidor Amplo 15",
    "ref": "",

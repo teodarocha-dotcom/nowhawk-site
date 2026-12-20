@@ -79,7 +79,7 @@ TXT = {
 
 FOOT_EN = ('<footer class="foot"><div class="w"><span>© 2026 NowHawk. All rights reserved.</span>'
            '<nav aria-label="Footer"><a href="/en/">Home</a><a href="/en/#radar">Live radar</a><a href="/en/big-picture/">Big picture</a>'
-           '<a href="/exemplo/">Sample brief</a><a href="/setores/">Sectors</a><a href="/indicadores/">Indicators</a>'
+           '<a href="/exemplo/">Sample brief</a><a href="/setores/">Sectors</a><a href="/indicadores/">Indicators</a><a href="/copom/">Copom</a>'
            '<a href="/en/#start">Subscribe</a><a href="/termos/">Terms</a><a href="/privacidade/">Privacy</a><a href="/">Português</a></nav>'
            '<span class="cr">Site by NeuroplianceLAB</span></div></footer>')
 
@@ -143,7 +143,7 @@ def f(rec, key, lang):
 
 
 # ---------------------------------------------------------------- page frame
-def head(lang, title, desc, url, alt_url, ld, icon_tag, kind='website'):
+def head(lang, title, desc, url, alt_url, ld, icon_tag, kind='website', extra_css='', robots='index, follow, max-image-preview:large, max-snippet:-1'):
     T = TXT[lang]
     ld_txt = json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')
     alts = ''
@@ -162,7 +162,7 @@ def head(lang, title, desc, url, alt_url, ld, icon_tag, kind='website'):
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="{robots}">
 <link rel="canonical" href="{url}">
 {alts}
 <meta property="og:type" content="{kind}">
@@ -181,7 +181,7 @@ def head(lang, title, desc, url, alt_url, ld, icon_tag, kind='website'):
 <link rel="apple-touch-icon" href="{SITE}assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
-<style>{CSS}{setores.EXTRA_CSS}</style>
+<style>{CSS}{setores.EXTRA_CSS}{extra_css}</style>
 <script type="application/ld+json">{ld_txt}</script>
 </head>
 <body>
