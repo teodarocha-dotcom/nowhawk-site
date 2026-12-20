@@ -1,0 +1,43 @@
+{
+ "fonte": "IBGE, calendário de divulgações",
+ "de": "2026-12-05",
+ "ate": "2027-01-09",
+ "ibge": [
+  {
+   "data": "2026-12-08",
+   "hora": "12:00",
+   "nome": "Vendas do varejo",
+   "produto": "Pesquisa Mensal de Comércio",
+   "ref": "",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2026-12-10",
+   "hora": "12:00",
+   "nome": "Volume de serviços",
+   "produto": "Pesquisa Mensal de Serviços",
+   "ref": "",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "12:00",
+   "nome": "IPCA, a inflação oficial",
+   "produto": "Índice Nacional de Preços ao Consumidor Amplo",
+   "ref": "",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "12:00",
+   "nome": "IPCA-15, a prévia da inflação",
+   "produto": "Índice Nacional de Preços ao Consumidor Amplo 15",
+   "ref": "",
+   "fonte": "IBGE",
+   "url": ""
+  }
+ ]
+}

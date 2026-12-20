@@ -1,0 +1,46 @@
+{
+ "fonte": "Banco Central do Brasil, série 432 do SGS (meta Selic)",
+ "ultimo_dia": "2027-01-27",
+ "mudancas": [
+  {
+   "desde": "2025-01-01",
+   "valor": 12.25
+  },
+  {
+   "desde": "2025-01-30",
+   "valor": 13.25
+  },
+  {
+   "desde": "2025-03-20",
+   "valor": 14.25
+  },
+  {
+   "desde": "2025-05-08",
+   "valor": 14.75
+  },
+  {
+   "desde": "2025-06-19",
+   "valor": 15.0
+  },
+  {
+   "desde": "2026-03-19",
+   "valor": 14.75
+  },
+  {
+   "desde": "2026-04-30",
+   "valor": 14.5
+  },
+  {
+   "desde": "2026-06-18",
+   "valor": 14.25
+  },
+  {
+   "desde": "2026-08-06",
+   "valor": 14.0
+  },
+  {
+   "desde": "2026-09-17",
+   "valor": 13.75
+  }
+ ]
+}
