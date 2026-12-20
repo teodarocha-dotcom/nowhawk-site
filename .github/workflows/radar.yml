@@ -83,7 +83,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          if [ -n "$DASH_PASSWORD" ]; then pip install --quiet --disable-pip-version-check cryptography==50.0.1; fi
+          if [ -n "$DASH_PASSWORD" ]; then pip install --quiet --disable-pip-version-check "cryptography>=45.0.7,<47"; fi
           python3 engine/painel.py _site
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
