@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T07:06:04Z",
+ "updated": "2026-12-20T07:20:48Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T07:06:04Z",
-   "seconds": 3.9
+   "at": "2026-12-20T07:20:48Z",
+   "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T07:06:04Z",
+   "at": "2026-12-20T07:20:48Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T07:06:04Z",
-   "seconds": 3.7
+   "at": "2026-12-20T07:20:48Z",
+   "seconds": 3.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T07:06:04Z",
+   "at": "2026-12-20T07:20:48Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T07:06:04Z",
-   "seconds": 1.0
+   "at": "2026-12-20T07:20:48Z",
+   "seconds": 2.4
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,30 @@
  ],
  "mundo": [
   {
+   "title": "Australia's Home Affairs department hit in latest cyberattack",
+   "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-20T07:13:00Z"
+  },
+  {
+   "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
+   "source": "The Guardian",
+   "time": "2026-12-20T07:00:03Z"
+  },
+  {
+   "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
+   "source": "The Guardian",
+   "time": "2026-12-20T07:00:02Z"
+  },
+  {
+   "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+   "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+   "source": "The Guardian",
+   "time": "2026-12-20T07:00:02Z"
+  },
+  {
    "title": "Africa is not poor, but much of its wealth goes uncounted",
    "url": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
    "source": "Al Jazeera",
@@ -240,18 +264,6 @@
    "time": "2026-12-20T06:27:11Z"
   },
   {
-   "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-   "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-   "source": "The Guardian",
-   "time": "2026-12-20T06:00:59Z"
-  },
-  {
-   "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
-   "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
-   "source": "The Guardian",
-   "time": "2026-12-20T06:00:59Z"
-  },
-  {
    "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
    "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
    "source": "The New York Times",
@@ -262,18 +274,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-20T05:48:41Z"
-  },
-  {
-   "title": "In Kharkiv, Some People collective keeps culture alive despite war",
-   "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
-   "source": "France 24",
-   "time": "2026-12-20T05:43:51Z"
-  },
-  {
-   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T05:26:43Z"
   }
  ],
  "brasil_no_mundo": [
