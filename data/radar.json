@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T17:23:51Z",
+ "updated": "2026-12-20T17:38:25Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T17:23:51Z",
-   "seconds": 0.5
+   "at": "2026-12-20T17:38:25Z",
+   "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T17:23:51Z",
+   "at": "2026-12-20T17:38:25Z",
    "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T17:23:51Z",
-   "seconds": 0.4
+   "at": "2026-12-20T17:38:25Z",
+   "seconds": 4.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T17:23:51Z",
+   "at": "2026-12-20T17:38:25Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T17:23:51Z",
-   "seconds": 1.0
+   "at": "2026-12-20T17:38:25Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,12 @@
  ],
  "mundo": [
   {
+   "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T17:24:19Z"
+  },
+  {
    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -226,12 +232,6 @@
    "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
    "source": "The New York Times",
    "time": "2026-12-20T16:34:34Z"
-  },
-  {
-   "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T16:23:06Z"
   },
   {
    "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
