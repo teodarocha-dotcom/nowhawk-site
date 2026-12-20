@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-20T13:29:38Z",
+ "updated": "2026-12-20T13:44:22Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T13:29:38Z",
-   "seconds": 0.6
+   "at": "2026-12-20T13:44:22Z",
+   "seconds": 0.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T13:29:38Z",
-   "seconds": 0.7
+   "at": "2026-12-20T13:44:22Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T13:29:38Z",
-   "seconds": 0.9
+   "at": "2026-12-20T13:44:22Z",
+   "seconds": 1.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T13:29:38Z",
+   "at": "2026-12-20T13:44:22Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T13:29:38Z",
+   "at": "2026-12-20T13:44:22Z",
    "seconds": 1.3
   },
   "expectativas": {
@@ -204,10 +204,46 @@
  ],
  "mundo": [
   {
+   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "source": "NPR",
+   "time": "2026-12-20T13:41:34Z"
+  },
+  {
+   "title": "Christmas cheer in Indonesia masks fears for religious freedom",
+   "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
+   "source": "France 24",
+   "time": "2026-12-20T13:33:48Z"
+  },
+  {
+   "title": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+   "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+   "source": "France 24",
+   "time": "2026-12-20T13:32:18Z"
+  },
+  {
+   "title": "US Vice President JD Vance booed and heckled during his speech",
+   "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
+   "source": "France 24",
+   "time": "2026-12-20T13:31:31Z"
+  },
+  {
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "source": "The Guardian",
+   "time": "2026-12-20T13:30:12Z"
+  },
+  {
    "title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
    "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
    "source": "The New York Times",
    "time": "2026-12-20T13:17:00Z"
+  },
+  {
+   "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T13:13:48Z"
   },
   {
    "title": "Maldives says it has documents showing historic claim to Chagos Islands",
@@ -234,46 +270,10 @@
    "time": "2026-12-20T13:00:08Z"
   },
   {
-   "title": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-   "source": "The Guardian",
-   "time": "2026-12-20T13:00:06Z"
-  },
-  {
    "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
    "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-20T12:52:00Z"
-  },
-  {
-   "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-   "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T12:46:41Z"
-  },
-  {
-   "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-   "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T12:33:11Z"
-  },
-  {
-   "title": "JD Vance booed by young conservatives at Turning Point event",
-   "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-20T12:02:00Z"
-  },
-  {
-   "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T11:34:16Z"
-  },
-  {
-   "title": "Jordan executes three men over deadly church shooting",
-   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T11:32:25Z"
   }
  ],
  "brasil_no_mundo": [
