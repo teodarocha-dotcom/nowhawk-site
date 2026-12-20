@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T10:49:01Z",
+ "updated": "2026-12-20T11:03:54Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T10:49:01Z",
-   "seconds": 0.8
+   "at": "2026-12-20T11:03:54Z",
+   "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T10:49:01Z",
-   "seconds": 0.3
+   "at": "2026-12-20T11:03:54Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T10:49:01Z",
-   "seconds": 1.4
+   "at": "2026-12-20T11:03:54Z",
+   "seconds": 1.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T10:49:01Z",
+   "at": "2026-12-20T11:03:54Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T10:49:01Z",
-   "seconds": 2.6
+   "at": "2026-12-20T11:03:54Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,12 @@
  ],
  "mundo": [
   {
+   "title": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+   "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
+   "source": "France 24",
+   "time": "2026-12-20T11:00:27Z"
+  },
+  {
    "title": "Pakistan and India summon diplomats over border incident",
    "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
    "source": "Al Jazeera",
@@ -220,12 +226,6 @@
    "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
    "source": "France 24",
    "time": "2026-12-20T10:28:20Z"
-  },
-  {
-   "title": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
-   "url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
-   "source": "France 24",
-   "time": "2026-12-20T10:17:00Z"
   },
   {
    "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
