@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-20T00:51:14Z",
- "abertura": "A reforma tributária ganha mais tempo de testes, o Supremo mexe nos precatórios e uma mina de cobre da Anglo American no Chile foi suspensa após vazamento.",
- "abertura_en": "The tax reform gets a longer testing period, the Supreme Court acts on court-ordered debt payments, and Anglo American's copper mine in Chile was suspended after a spill.",
+ "updated": "2026-12-20T01:55:01Z",
+ "abertura": "Brasil adia e amplia testes da reforma tributária e muda regras de precatórios; no exterior, guerra no Oriente Médio e tensão EUA-Irã pesam no cenário.",
+ "abertura_en": "Brazil delays and extends tax reform testing and changes precatório rules; abroad, Middle East conflict and US-Iran tension weigh on the outlook.",
  "itens": [
   {
    "titulo": "Governo aceita aumentar período de testes da reforma tributária",
    "titulo_en": "Government agrees to extend the tax reform testing period",
-   "por_que": "A reforma tributária afeta preços, sistemas e rotina fiscal de todas as empresas. Mais tempo de testes muda o ritmo da adaptação.",
-   "por_que_en": "The tax reform affects pricing, systems and the tax routine of every company. A longer testing period changes the pace of adaptation.",
-   "acompanhar": "Os detalhes do novo prazo e as regras que o governo vai publicar.",
-   "acompanhar_en": "The details of the new deadline and the rules the government will publish.",
+   "por_que": "Empresas ganham mais tempo para adaptar sistemas e rotinas às novas regras de tributação sobre o consumo, antes da cobrança valer de fato.",
+   "por_que_en": "Companies gain more time to adapt systems and routines to the new consumption tax rules before charges fully apply.",
+   "acompanhar": "Novo calendário detalhado e as regras do período de testes.",
+   "acompanhar_en": "The detailed new calendar and the rules for the testing period.",
    "fonte": "Agência Brasil",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
    "hora": "2026-12-19T20:26:00Z"
@@ -17,24 +17,24 @@
   {
    "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
    "titulo_en": "Fachin creates a panel with power to suspend precatório payments",
-   "por_que": "Precatórios são dívidas do poder público reconhecidas pela Justiça. Credores e fornecedores do Estado podem sentir efeito no recebimento.",
-   "por_que_en": "Precatórios are public-sector debts recognized by the courts. Creditors and government suppliers may feel the effect on what they receive.",
-   "acompanhar": "Como o colegiado vai funcionar e quais pagamentos ele poderá suspender.",
-   "acompanhar_en": "How the panel will work and which payments it may suspend.",
+   "por_que": "Precatórios são dívidas do poder público reconhecidas pela Justiça. Fornecedores e credores podem sofrer atrasos nos recebimentos, se o colegiado suspender pagamentos.",
+   "por_que_en": "Precatórios are public debts recognized by courts. Suppliers and creditors could face payment delays if the panel suspends payments.",
+   "acompanhar": "Primeiras decisões do colegiado e quais pagamentos ele suspenderá.",
+   "acompanhar_en": "The panel's first decisions and which payments it suspends.",
    "fonte": "Agência Brasil",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
    "hora": "2026-12-19T20:54:00Z"
   },
   {
-   "titulo": "Mina de cobre da Anglo American no Chile é obrigada a suspender operações após vazamento",
-   "titulo_en": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-   "por_que": "O Chile é grande produtor de cobre. A manchete não informa o impacto no preço ou na oferta, mas o tema interessa a quem compra o metal.",
-   "por_que_en": "Chile is a major copper producer. The headline does not state the impact on price or supply, but it matters to buyers of the metal.",
-   "acompanhar": "Por quanto tempo a mina ficará parada e se outras operações serão afetadas.",
-   "acompanhar_en": "How long the mine stays shut and whether other operations are affected.",
-   "fonte": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "hora": "2026-12-19T19:07:20Z"
+   "titulo": "Guerra com o Irã: Teerã alerta os EUA para riscos 'maiores' se os combates voltarem",
+   "titulo_en": "Iran war: Tehran warns US of 'greater' risks if fighting resumes",
+   "por_que": "Conflito no Oriente Médio pode afetar preço do petróleo, fretes e câmbio, com reflexo em custos de empresas brasileiras.",
+   "por_que_en": "Conflict in the Middle East can affect oil prices, freight and exchange rates, raising costs for Brazilian companies.",
+   "acompanhar": "Retomada dos combates e reação do petróleo e do dólar.",
+   "acompanhar_en": "Any resumption of fighting and the reaction of oil and the dollar.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "hora": "2026-12-20T00:00:26Z"
   }
  ]
 }
