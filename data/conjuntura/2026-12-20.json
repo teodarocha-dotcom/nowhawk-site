@@ -268,5 +268,55 @@
     "hora": "2026-12-20T13:30:12Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-20T15:03:19Z",
+  "abertura": "Guerra na Ucrânia e tensões no Oriente Médio seguem no centro do noticiário, enquanto o calor forte e a chuva intensa afetam regiões produtoras no Brasil.",
+  "abertura_en": "The war in Ukraine and Middle East tensions remain at the center of the news, while intense heat and heavy rain affect producing regions in Brazil.",
+  "abertura_es": "La guerra en Ucrania y las tensiones en Medio Oriente siguen en el centro de las noticias, mientras el calor intenso y la lluvia fuerte afectan regiones productoras de Brasil.",
+  "itens": [
+   {
+    "titulo": "Previsão indica máximas de até 40°C em Mato Grosso do Sul até sábado (26)",
+    "titulo_en": "Forecast points to highs of up to 40°C in Mato Grosso do Sul through Saturday (26)",
+    "titulo_es": "Pronóstico indica máximas de hasta 40 °C en Mato Grosso do Sul hasta el sábado (26)",
+    "por_que": "Calor extremo pode afetar lavouras, rebanhos, logística e o ritmo de trabalho de empresas do agronegócio e de quem depende delas na região.",
+    "por_que_en": "Extreme heat can affect crops, herds, logistics and work pace for agribusiness companies and those that depend on them in the region.",
+    "por_que_es": "El calor extremo puede afectar cultivos, rebaños, logística y el ritmo de trabajo de empresas del agronegocio y de quienes dependen de ellas en la región.",
+    "acompanhar": "Alertas meteorológicos e eventuais avisos de perdas ou atrasos nas operações locais.",
+    "acompanhar_en": "Weather alerts and any notices of losses or delays in local operations.",
+    "acompanhar_es": "Alertas meteorológicas y posibles avisos de pérdidas o retrasos en las operaciones locales.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/previsao-indica-maximas-de-ate-40c-em-mato-grosso-do-sul-ate-sabado-26/",
+    "hora": "2026-12-20T11:43:57Z"
+   },
+   {
+    "titulo": "Chuva deve superar 100 mm em três municípios do RS até quinta-feira (24)",
+    "titulo_en": "Rain should exceed 100 mm in three Rio Grande do Sul municipalities through Thursday (24)",
+    "titulo_es": "Lluvia debe superar 100 mm en tres municipios de Rio Grande do Sul hasta el jueves (24)",
+    "por_que": "Chuva forte pode atrapalhar estradas, entregas e a produção no Rio Grande do Sul às vésperas do Natal, período de grande movimento no comércio.",
+    "por_que_en": "Heavy rain can disrupt roads, deliveries and production in Rio Grande do Sul just before Christmas, a busy period for retail.",
+    "por_que_es": "La lluvia fuerte puede afectar carreteras, entregas y producción en Rio Grande do Sul en vísperas de Navidad, época de gran movimiento comercial.",
+    "acompanhar": "Boletins da Defesa Civil e condições das estradas nos municípios afetados.",
+    "acompanhar_en": "Civil Defense bulletins and road conditions in the affected municipalities.",
+    "acompanhar_es": "Boletines de Defensa Civil y condiciones de las carreteras en los municipios afectados.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/chuva-deve-superar-100-mm-em-tres-municipios-do-rs-ate-quinta-feira-24/",
+    "hora": "2026-12-20T11:38:00Z"
+   },
+   {
+    "titulo": "Novos ataques à ponte da Crimeia de Putin interrompem tráfego ferroviário, diz Ucrânia",
+    "titulo_en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "titulo_es": "Nuevos ataques al puente de Crimea de Putin detienen el tráfico ferroviario, dice Ucrania",
+    "por_que": "A guerra segue ativa e pode manter pressão sobre preços de energia, grãos e fertilizantes, com reflexo em custos de empresas brasileiras.",
+    "por_que_en": "The war remains active and may keep pressure on energy, grain and fertilizer prices, affecting costs for Brazilian companies.",
+    "por_que_es": "La guerra sigue activa y puede mantener la presión sobre los precios de energía, granos y fertilizantes, con efecto en los costos de empresas brasileñas.",
+    "acompanhar": "Reação da Rússia e sinais de novas tensões entre Rússia e Europa.",
+    "acompanhar_en": "Russia's response and signs of new tensions between Russia and Europe.",
+    "acompanhar_es": "La respuesta de Rusia y señales de nuevas tensiones entre Rusia y Europa.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-20T14:42:11Z"
+   }
+  ]
  }
 ]
