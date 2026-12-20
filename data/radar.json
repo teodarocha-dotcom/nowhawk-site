@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T01:58:08Z",
+ "updated": "2026-12-20T01:58:39Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T01:58:08Z",
+   "at": "2026-12-20T01:58:39Z",
    "seconds": 1.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T01:58:08Z",
-   "seconds": 2.4
+   "at": "2026-12-20T01:58:39Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T01:58:08Z",
+   "at": "2026-12-20T01:58:39Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T01:58:08Z",
-   "seconds": 2.8
+   "at": "2026-12-20T01:58:39Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -182,19 +182,19 @@
   }
  ],
  "indicadores": {
-  "dolar": {
-   "label": "Dólar",
-   "value": 5.6756,
-   "prev": null,
-   "unit": "R$",
-   "date": "18/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
-  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
    "date": "20/12/2026",
+   "source": "Banco Central do Brasil"
+  },
+  "dolar": {
+   "label": "Dólar comercial",
+   "value": 5.6807,
+   "prev": 5.7256,
+   "unit": "R$",
+   "date": "18/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
