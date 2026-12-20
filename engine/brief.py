@@ -45,7 +45,7 @@ CONFIG = os.path.join(ROOT, 'data', 'brief-config.json')
 STATE = os.path.join(ROOT, 'data', 'brief-state.json')
 OUT = os.path.join(ROOT, 'brief_out')
 ARCHIVE = os.path.join(ROOT, 'data', 'briefs')  # text of each edition, for the site's sample pages
-KEEP_DAYS = 40
+KEEP_DAYS = 800  # each edition becomes a permanent public page the day after it is sent
 SITE = 'https://nowhawk.com'
 
 # slug, name, short name for the subject, what the sector watches

@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "NowHawk Conjuntura"
           git config user.email "radar@nowhawk.com"
-          if [ -f data/conjuntura.json ]; then git add data/conjuntura.json; fi
+          for f in data/conjuntura.json data/conjuntura; do if [ -e "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git commit -m "Conjuntura $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4; do

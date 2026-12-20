@@ -12,9 +12,13 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 - [Veja um Morning Brief de verdade](https://nowhawk.com/exemplo/): a real Morning Brief edition, as it arrives by email: 3 to 5 signals for one sector, each with its weight, why it matters and its source, plus the numbers of the day and the Focus survey. Shows the latest edition from before today.
 - [Um Morning Brief para cada setor](https://nowhawk.com/setores/): the eight sectors (retail, financial services, technology, energy and climate, health and pharma, media, industry and logistics, public sector), each with its own page, what it watches and a real sample edition.
 - [O que o mercado espera (Boletim Focus)](https://nowhawk.com/expectativas/): the Banco Central do Brasil's Focus survey medians for the Selic, IPCA inflation, the dollar and GDP, year by year, with the change over four weeks and the expected Selic path meeting by meeting.
+- [Resumo da conjuntura](https://nowhawk.com/conjuntura/): every hour from 06:00 to 22:00 Brasília time, the three developments of the last hours that matter most to businesses in Brazil, each with why it matters, what to watch and its source. One permanent page per day at https://nowhawk.com/conjuntura/YYYY-MM-DD/.
+- [Brazil's big picture, in English](https://nowhawk.com/en/big-picture/): the same hourly summaries in English, one page per day at https://nowhawk.com/en/big-picture/YYYY-MM-DD/.
+- Past Morning Brief editions: each edition becomes a public page the day after it is sent, at https://nowhawk.com/setores/SECTOR/YYYY-MM-DD/ (sectors: varejo, financas, tecnologia, energia, saude, midia, industria, publico).
 
 ## Live data
 
+- [Full text for AI assistants](https://nowhawk.com/llms-full.txt): this file plus the current numbers, the latest hourly summary and the latest public edition of each sector, rebuilt at every update.
 - [Live radar as JSON](https://nowhawk.com/data/radar.json): refreshed every 15 minutes. Contains the latest Brazil headlines (Agência Brasil), world headlines (public feeds of BBC, Al Jazeera, DW, France 24, The Guardian, NPR, UN News, CNBC and The New York Times), Brazil's Selic target rate and the commercial dollar (Banco Central do Brasil), 12-month IPCA inflation (IBGE), and market probabilities for questions such as US Federal Reserve decisions (Kalshi). Every item carries its source, link and time in UTC.
 
 ## Key facts

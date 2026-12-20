@@ -8,7 +8,7 @@ first real edition exists, it shows the sample the robot wrote. Standard library
 import json
 import os
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 import brief
 from pages import BRT, CSS, SITE, brand, esc
@@ -73,12 +73,28 @@ EXTRA_CSS = """
 .sx a{display:flex;flex-direction:column;height:100%;padding:24px;border-radius:20px;background:#fff;text-decoration:none;border:1.5px solid transparent}
 .sx a:hover{border-color:var(--co)}
 .sx h2{font:400 30px/1.08 var(--serif);margin:0}.sx p{margin:10px 0 16px;color:#3B4056;font-size:16px;flex:1}.sx span{color:var(--co);font-weight:600;font-size:15px}
+/* dated archive: conjuntura days, past editions */
+.day{padding:34px 0 6px;border-top:1px solid var(--rule);margin-top:34px}.day:first-of-type{border-top:0;margin-top:8px}
+.day h2{font:400 clamp(28px,4vw,36px)/1.08 var(--serif);margin:0}
+.day h2 small{display:block;font:500 14px/1.4 var(--sans);color:var(--mute);margin-top:6px}
+.day .ab{margin:14px 0 0;font-size:19px;line-height:1.5;max-width:60ch}
+.day .sigs{padding:0}.day .same{margin:12px 0 0;font-size:15px;color:var(--mute)}
+.days{list-style:none;margin:22px 0 0;padding:0}
+.days li{border-top:1px solid var(--rule)}
+.days a{display:block;padding:16px 0;text-decoration:none}
+.days a b{display:block;font:400 24px/1.15 var(--serif);color:var(--co)}
+.days a span{display:block;margin-top:6px;color:#3B4056;font-size:16px;max-width:66ch}
+.days a:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:36px 0 0}
+.pn a{display:inline-flex;align-items:center;min-height:44px;color:var(--co);font-weight:600;text-decoration:none}
+.pn a:hover{text-decoration:underline}
+.sigs a.t{padding:8px 0;margin-top:2px}
 @media(max-width:560px){.sx{grid-template-columns:1fr}.mail-top{padding:22px 20px 26px}.sigs{padding:0 20px}.mail-sec{padding:26px 20px 4px}
 .mail-f{padding:18px 20px 22px}.mail-h{padding:12px 20px}.buy .btn{width:100%}.rows b{font-size:24px}}
 """
 
 FOOT = ('<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span>'
-        '<nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/exemplo/">Brief de exemplo</a>'
+        '<nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/conjuntura/">Resumo da conjuntura</a><a href="/exemplo/">Brief de exemplo</a>'
         '<a href="/setores/">Setores</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a>'
         '<a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav>'
         '<span class="cr">Site criado por NeuroplianceLAB</span></div></footer>')
@@ -260,7 +276,7 @@ def picker(current=None, anchor=''):
         for s in sector_list()) + '</ul>'
 
 
-def build_sector(slug, rec, out_dir, icon_tag, mark):
+def build_sector(slug, rec, out_dir, icon_tag, mark, past=''):
     name = brief.SECTOR[slug][1]
     url = f'{SITE}setores/{slug}/'
     title = f'Notícias {de(slug)} que importam, antes das 7h | NowHawk'
@@ -299,6 +315,7 @@ def build_sector(slug, rec, out_dir, icon_tag, mark):
 <section class="sec" id="exemplo" aria-labelledby="ex-t"><h2 id="ex-t">Um brief de verdade</h2>
 <p>É assim que ele chega no seu e-mail. Toque em um título para abrir a notícia na fonte.</p>
 {sample}</section>
+{past}
 <section class="sec" aria-labelledby="how-t"><h2 id="how-t">Como funciona</h2><ol class="how">
 <li><span>Você assina e escolhe {esc(name)}. O pagamento é no Asaas, com Pix, boleto ou cartão.</span></li>
 <li><span>Todo dia útil de madrugada, o robô do NowHawk lê as manchetes do Brasil e do mundo e escolhe as que mais importam para o setor, usando só o que as fontes publicaram.</span></li>
@@ -385,15 +402,30 @@ def build_exemplo(picked, out_dir, icon_tag, mark):
     return url
 
 
-def build_all(out_dir, home_html):
-    """Writes /exemplo/, /setores/ and the 8 sector pages; returns (url, changefreq, priority) for the sitemap."""
+def shown_since(rec):
+    """When a page started showing this edition: 00:00 (Brasília) the day after a real edition; a sample from its day."""
+    if not rec:
+        return None
+    d = date.fromisoformat(rec['date'])
+    if rec.get('kind') == 'edicao':
+        d += timedelta(days=1)
+    return datetime(d.year, d.month, d.day, 3, 0).strftime('%Y-%m-%dT%H:%M:%SZ')  # 00:00 Brasília = 03:00 UTC
+
+
+def build_all(out_dir, home_html, past=None):
+    """Writes /exemplo/, /setores/ and the 8 sector pages; returns (url, changefreq, priority, lastmod) for the sitemap.
+    past(slug) gives the 'Edições anteriores' block of a sector page."""
     icon_tag, mark = brand(home_html)
     brand_mark[0] = mark
     today = datetime.now(BRT).date().isoformat()
     eds = editions()
     picked = {s[0]: pick(eds.get(s[0]), today) for s in sector_list()}
-    urls = [(build_exemplo(picked, out_dir, icon_tag, mark), 'daily', '0.8'),
-            (build_index(picked, out_dir, icon_tag), 'daily', '0.7')]
+    lm = {s: shown_since(r) for s, r in picked.items()}
+    newest = max((v for v in lm.values() if v), default=None)
+    ex_slug = DEFAULT if picked.get(DEFAULT) else next((s[0] for s in sector_list() if picked.get(s[0])), DEFAULT)
+    urls = [(build_exemplo(picked, out_dir, icon_tag, mark), 'daily', '0.8', lm.get(ex_slug)),
+            (build_index(picked, out_dir, icon_tag), 'daily', '0.7', newest)]
     for s in sector_list():
-        urls.append((build_sector(s[0], picked.get(s[0]), out_dir, icon_tag, mark), 'daily', '0.8'))
+        urls.append((build_sector(s[0], picked.get(s[0]), out_dir, icon_tag, mark, past(s[0]) if past else ''),
+                     'daily', '0.8', lm.get(s[0])))
     return urls

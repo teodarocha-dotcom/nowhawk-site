@@ -150,31 +150,50 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pages  # noqa: E402
 ind_url = pages.build_indicadores(data, OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
 exp_url = pages.build_expectativas(data, OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
-try:  # sample brief and sector pages, from the editions in data/briefs/; a failure here never stops the deploy
+try:  # dated archive (conjuntura days, past editions) and llms-full.txt; a failure here never stops the deploy
+    import arquivo  # noqa: E402
+    arq_rows, fresh, pub = arquivo.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read(), data)
+except Exception as e:  # pragma: no cover
+    print('arquivo: ' + str(e)[:300], file=sys.stderr)
+    arq_rows, fresh, pub = [], [], {}
+try:  # sample brief and sector pages, from the editions in data/briefs/
     import setores  # noqa: E402
-    sx_urls = setores.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
+    past = (lambda slug: arquivo.editions_list(pub.get(slug))) if pub else None
+    sx_urls = setores.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read(), past)
 except Exception as e:  # pragma: no cover
     print('setores: ' + str(e)[:300], file=sys.stderr)
     sx_urls = []
 
-# sitemap with both languages, dated by the latest radar
+# sitemap: every page with the time its content last changed, so engines can trust lastmod
 day = updated.strftime('%Y-%m-%dT%H:%M:%SZ')
-alts = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{SITE}"/>'
-        f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}en/"/>'
-        f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}"/>')
-urls = ''.join(f'<url><loc>{u}</loc><lastmod>{day}</lastmod><changefreq>hourly</changefreq><priority>{p}</priority>{alts}</url>'
-               for u, p in ((SITE, '1.0'), (SITE + 'en/', '0.8')))
-urls += (f'<url><loc>{ind_url}</loc><lastmod>{day}</lastmod><changefreq>hourly</changefreq><priority>0.9</priority>'
-         f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{ind_url}"/></url>')
+
+
+def row(u, lm, freq, prio, alts=None):
+    a = ''
+    if alts:
+        pt, en = alts
+        a = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{pt}"/><xhtml:link rel="alternate" hreflang="en" href="{en}"/>'
+             f'<xhtml:link rel="alternate" hreflang="x-default" href="{pt}"/>')
+    return (f'<url><loc>{u}</loc>' + (f'<lastmod>{lm}</lastmod>' if lm else '') +
+            f'<changefreq>{freq}</changefreq><priority>{prio}</priority>{a}</url>')
+
+
+focus_day = ((data.get('expectativas') or {}).get('date') or '')[:10] or None
+urls = row(SITE, day, 'hourly', '1.0', (SITE, SITE + 'en/')) + row(SITE + 'en/', day, 'hourly', '0.8', (SITE, SITE + 'en/'))
+urls += row(ind_url, day, 'hourly', '0.9')
 if exp_url:
-    urls += (f'<url><loc>{exp_url}</loc><lastmod>{day}</lastmod><changefreq>daily</changefreq><priority>0.9</priority>'
-             f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{exp_url}"/></url>')
-urls += ''.join(f'<url><loc>{u}</loc><lastmod>{day}</lastmod><changefreq>{f}</changefreq><priority>{p}</priority>'
-                f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{u}"/></url>' for u, f, p in sx_urls)
-urls += f'<url><loc>{SITE}privacidade/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>'
+    urls += row(exp_url, focus_day, 'weekly', '0.9')
+urls += ''.join(row(u, lm, fq, pr) for u, fq, pr, lm in sx_urls)
+urls += ''.join(row(u, lm, fq, pr, alts) for u, fq, pr, lm, alts in arq_rows)
+urls += row(f'{SITE}privacidade/', '2026-12-19', 'yearly', '0.2')
 if os.path.exists(os.path.join(OUT, 'termos', 'index.html')):
-    urls += f'<url><loc>{SITE}termos/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>'
+    urls += row(f'{SITE}termos/', '2026-12-20', 'yearly', '0.2')
 open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
     'xmlns:xhtml="http://www.w3.org/1999/xhtml">' + urls + '</urlset>\n')
+# pages that are new or changed today, for engine/indexnow.py (kept outside the published folder)
+try:
+    json.dump(fresh, open(os.path.join(os.environ.get('RUNNER_TEMP') or '/tmp', 'nowhawk-fresh.json'), 'w'))
+except OSError:
+    pass
 print('sitemap', day)

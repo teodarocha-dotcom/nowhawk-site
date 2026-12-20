@@ -20,6 +20,8 @@ import brief
 
 ROOT = brief.ROOT
 OUT = os.path.join(ROOT, 'data', 'conjuntura.json')
+DAYS = os.path.join(ROOT, 'data', 'conjuntura')  # every summary of each day, for the dated pages /conjuntura/AAAA-MM-DD/
+KEEP_DAYS = 800
 FIRST, LAST = 6, 22          # hours (Brasília) when a new summary is written
 EVERY = timedelta(minutes=55)
 
@@ -140,8 +142,22 @@ def write(now):
                      for i in answer['itens']]}
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(rec, f, ensure_ascii=False, indent=1)
+    keep_day(rec, now)
     print('conjuntura: ' + rec['abertura'])
     return 0
+
+
+def keep_day(rec, now):
+    """Adds the summary to data/conjuntura/AAAA-MM-DD.json (Brasília date) and drops days older than KEEP_DAYS."""
+    os.makedirs(DAYS, exist_ok=True)
+    path = os.path.join(DAYS, now.date().isoformat() + '.json')
+    recs = [r for r in brief.load(path, []) if isinstance(r, dict) and r.get('updated') != rec['updated']]
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(recs + [rec], f, ensure_ascii=False, indent=1)
+    oldest = (now.date() - timedelta(days=KEEP_DAYS)).isoformat()
+    for name in os.listdir(DAYS):
+        if name.endswith('.json') and name[:10] < oldest:
+            os.remove(os.path.join(DAYS, name))
 
 
 def main(argv):
