@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T20:40:47Z",
+ "updated": "2026-12-20T20:55:50Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T20:40:47Z",
-   "seconds": 2.1
+   "at": "2026-12-20T20:55:50Z",
+   "seconds": 3.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T20:40:47Z",
-   "seconds": 0.6
+   "at": "2026-12-20T20:55:50Z",
+   "seconds": 1.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T20:40:47Z",
-   "seconds": 3.9
+   "at": "2026-12-20T20:55:50Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T20:40:47Z",
+   "at": "2026-12-20T20:55:50Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T20:40:47Z",
-   "seconds": 12.5
+   "at": "2026-12-20T20:55:50Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T20:35:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T15:05:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Rio alerta para mudança na circulação do vírus da Influenza A",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T12:48:00Z",
-   "tag": "Saúde"
   }
  ],
  "agro": [
