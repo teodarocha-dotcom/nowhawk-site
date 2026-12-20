@@ -25,6 +25,7 @@ import html
 import json
 import os
 import re
+import unicodedata
 import shutil
 import subprocess
 import sys
@@ -277,12 +278,15 @@ Quando a manchete não basta para afirmar um efeito, diga o que acompanhar, em v
 - Escolha de 3 a 5 manchetes que mais importam hoje para empresas do setor que atuam no Brasil. Prefira fatos com \
 consequência concreta (decisões, números, regras, conflitos, mercados). Não escolha duas manchetes sobre o mesmo fato. \
 Ignore crimes isolados, esportes, celebridades e curiosidades.
-- Prefira 3 ou 4 sinais fortes a 5 fracos. Nunca inclua uma manchete fora do foco do setor só para completar a lista.
+- Antes de incluir uma manchete, pergunte: um diretor de empresa deste setor mudaria algo nesta semana por causa dela? \
+Se a ligação com o setor só se explica com "pode influenciar o debate" ou algo parecido, deixe de fora. \
+Com poucas manchetes do setor, entregue só 3 sinais: um brief curto é melhor que um com assunto fora do setor.
 - Peso de 1 a 5: 5 muda decisões desta semana; 3 merece atenção; 1 é contexto.
 - Título: se a manchete está em português, copie exatamente. Se está em outra língua, traduza fiel e curta (até 14 palavras), \
 sem acrescentar nada.
 - Por que importa: até 25 palavras, sobre o efeito para empresas do setor no Brasil. Não repita o título e não comente a própria manchete (nada de "a manchete não diz"): diga o efeito ou o que acompanhar.
-- Abertura: uma frase de até 30 palavras com o que mais importa hoje para o setor.
+- Abertura: uma frase de até 30 palavras com o que mais importa hoje para o setor. Fale só dos sinais que você \
+escolheu: nunca cite fato, lugar, empresa ou pessoa que não esteja neles.
 - Nunca recomende comprar, vender ou investir em ativos, nem dê conselho jurídico, médico ou financeiro pessoal.
 - Não diga que é uma inteligência artificial."""
 
@@ -326,7 +330,7 @@ def prompt(sector, items, nums, fx, today):
     for it in items:
         tag = f' [{it["tag"]}]' if it.get('tag') else ''
         lines.append(f'{it["id"]} | {it["source"]}{tag} | {it["time"][5:16].replace("T", " ")} | {it["title"]}')
-    lines += ['', 'Escolha de 3 a 5 sinais e entregue o brief.']
+    lines += ['', 'Escolha de 3 a 5 sinais, só do foco do setor, e entregue o brief. A abertura fala só dos sinais escolhidos.']
     return '\n'.join(lines)
 
 
@@ -361,6 +365,33 @@ def ask_claude(model, system, user, tries=4, schema=None):
     raise RuntimeError(f'Claude: {last}')
 
 
+OPENING_OK = {'brasil', 'selic', 'ipca', 'copom', 'focus', 'pib', 'banco', 'central', 'dolar'}
+
+
+def plain(w):
+    return unicodedata.normalize('NFKD', w).encode('ascii', 'ignore').decode().lower()
+
+
+def opening_strays(answer, items):
+    """Names (capitalised words mid-sentence) in the opening that appear in none of the chosen signals."""
+    by = {it['id']: it for it in items}
+    known = set(OPENING_OK)
+    for s in answer.get('sinais') or []:
+        src = by.get(s.get('id'), {})
+        for t in (s.get('titulo', ''), s.get('por_que', ''), src.get('title', ''), src.get('source', '')):
+            known.update(plain(w) for w in re.findall(r'[\wÀ-ÿ]+', t))
+    out, first = [], True
+    for m in re.finditer(r'[\wÀ-ÿ]+|[.!?:;]', answer.get('abertura') or ''):
+        w = m.group()
+        if w in '.!?:;':
+            first = True
+            continue
+        if not first and w[0].isupper() and not w.isdigit() and plain(w) not in known:
+            out.append(w)
+        first = False
+    return out
+
+
 def check(answer, items):
     by = {it['id']: it for it in items}
     problems = []
@@ -382,6 +413,9 @@ def check(answer, items):
     ab = answer.get('abertura') or ''
     if not ab.strip() or len(ab.split()) > 40:
         problems.append('a abertura deve ter uma frase de até 30 palavras')
+    stray = opening_strays(answer, items)
+    if stray:
+        problems.append('a abertura cita ' + ', '.join(dict.fromkeys(stray)) + ', que não está nos sinais escolhidos: fale só deles')
     text = ab + ' ' + ' '.join(s.get('por_que', '') for s in sig)
     if ADVICE.search(text):
         problems.append('não recomende comprar, vender ou investir')
@@ -405,6 +439,11 @@ def write_sector(cfg, sector, items, nums, fx, today, mock=None):
         answer, usage2 = ask_claude(cfg['model'], SYSTEM, fix)
         usage = {k: usage.get(k, 0) + usage2.get(k, 0) for k in set(usage) | set(usage2) if isinstance(usage.get(k, 0), int)}
         problems = check(answer, items)
+        if problems and all(p.startswith('a abertura cita') for p in problems):
+            top = sorted(answer['sinais'], key=lambda s: -s['peso'])[0]
+            answer['abertura'] = 'O sinal mais forte de hoje: ' + top['titulo'].strip().rstrip('.') + '.'
+            print(f'{sector[0]}: abertura trocada pela do sinal mais forte')
+            problems = check(answer, items)
         if problems:
             raise RuntimeError('; '.join(problems))
     return answer, usage
