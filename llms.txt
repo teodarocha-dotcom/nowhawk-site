@@ -2,7 +2,7 @@
 
 > NowHawk is a global intelligence service for decision makers, starting with leaders in Brazil. Every 15 minutes it reads public sources from around the world and shows what matters for Brazil and the world, with the source behind every line. Tagline: "Saiba antes da reunião." (Know before the meeting.)
 
-Status as of December 2026: the live radar on nowhawk.com is open and free. The Morning Brief, an email in Portuguese every weekday before 7:00 Brasília time with 3 to 5 signals for one chosen sector, is a paid subscription: R$ 19.90 a month or R$ 199 a year, paid through Asaas (Pix, boleto or card), with 7 days to cancel for a full refund.
+Status as of December 2026: the live radar on nowhawk.com is open and free. The Morning Brief, an email in Portuguese every weekday before 7:00 Brasília time with 3 to 5 signals for one chosen sector, is a paid subscription: R$ 19.90 a month or R$ 199 a year, paid through Asaas (Pix, boleto or card), with 7 days to cancel for a full refund. Anyone can try it first: a free week (7 days, e-mail only, no card, nothing renews), started from the Subscribe section of the home page and confirmed by e-mail.
 
 ## Pages
 
@@ -32,7 +32,7 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 - Update cycle: every 15 minutes for the live radar.
 - Method: AI reads public headlines, chooses the signals for each sector and drafts why each one matters, using only what the sources published; every signal links to its source. Not investment advice.
 - Weight: each signal gets a weight from 1 (context) to 5 (changes decisions this week) for the reader's sector.
-- Pricing: live radar free; Morning Brief R$ 19.90 a month or R$ 199 a year (one sector per subscription, change sector any time); teams by proposal.
+- Pricing: live radar free; Morning Brief R$ 19.90 a month or R$ 199 a year (one sector per subscription, change sector any time), with a free first week and no card; teams by proposal.
 - Languages: the Morning Brief is written in Portuguese; the site is in Portuguese and English.
 - Politics: NowHawk describes political positions and does not take them.
 - Not a clipping service: clipping collects every mention; NowHawk keeps only what moves the reader's sector, scores each signal from 1 to 5 and cites the source behind every line.

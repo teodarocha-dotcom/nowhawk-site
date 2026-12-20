@@ -67,7 +67,7 @@ jobs:
           mkdir -p _site/en _site/data _site/assets _site/.well-known
           cp index.html _site/ && cp en/index.html _site/en/ && cp data/radar.json _site/data/
           cp robots.txt llms.txt 404.html _site/ && mkdir -p _site/privacidade && cp privacidade/index.html _site/privacidade/ && cp -r assets/. _site/assets/ && cp .well-known/security.txt _site/.well-known/
-          for d in termos bem-vindo; do if [ -f "$d/index.html" ]; then mkdir -p "_site/$d" && cp "$d/index.html" "_site/$d/"; fi; done
+          for d in termos bem-vindo teste/confirmar; do if [ -f "$d/index.html" ]; then mkdir -p "_site/$d" && cp "$d/index.html" "_site/$d/"; fi; done
           cp "$(cat engine/indexnow.key).txt" _site/
           [ -f favicon.svg ] && cp favicon.svg _site/ || true
       - name: Write the latest radar into the pages and the sitemap

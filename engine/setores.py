@@ -33,6 +33,9 @@ DE = {'publico': 'do setor público', 'agro': 'do agronegócio'}
 
 EXTRA_CSS = """
 .btn-co{background:var(--co);color:#fff}
+.try{display:inline-flex;align-items:center;min-height:52px;font-weight:600;color:var(--co);text-underline-offset:5px}
+.box .try{color:#fff;margin-left:18px}
+@media(max-width:560px){.box .try{margin:6px 0 0;width:100%;justify-content:center}.buy .try{width:100%;justify-content:center}}
 .buy{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;margin:28px 0 0}.buy p{margin:0;color:var(--mute);font-size:15px}
 .sec{padding:48px 0 8px}.sec h2{font:400 clamp(30px,4vw,40px)/1.08 var(--serif);margin:0}.sec>p{margin:12px 0 0;max-width:62ch}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
@@ -100,7 +103,7 @@ FOOT = ('<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os dir
         '<a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav>'
         '<span class="cr">Site criado por NeuroplianceLAB</span></div></footer>')
 
-PRICE = 'R$&nbsp;19,90 por mês ou R$&nbsp;199 por ano. 7 dias para desistir.'
+PRICE = 'R$&nbsp;19,90 por mês ou R$&nbsp;199 por ano. Ou teste 7 dias grátis, sem cartão.'
 
 
 def sector_list():
@@ -287,7 +290,8 @@ def build_sector(slug, rec, out_dir, icon_tag, mark, past=''):
         (f'O que vem no Morning Brief de {name}?',
          'Um e-mail todo dia útil, antes das 7h, com 3 a 5 sinais escolhidos para o setor. Cada sinal tem peso de 1 a 5, '
          'o motivo de importar e o link da fonte. O e-mail também traz Selic, dólar, IPCA e o que o mercado espera, pelo Boletim Focus.'),
-        ('Quanto custa?', 'R$ 19,90 por mês ou R$ 199 por ano, pagos no Asaas com Pix, boleto ou cartão. Nos 7 dias depois de pagar, '
+        ('Quanto custa?', 'Você pode testar 7 dias grátis, sem cartão. Depois, R$ 19,90 por mês ou R$ 199 por ano, pagos no Asaas '
+                          'com Pix, boleto ou cartão. Nos 7 dias depois de pagar, '
                           'você pode desistir e receber todo o dinheiro de volta.'),
         ('Posso trocar de setor depois?', 'Sim. Responda qualquer Morning Brief pedindo a troca, e o brief seguinte já chega do novo setor.'),
         ('É recomendação de investimento?', 'Não. É informação e análise de notícias públicas. O Morning Brief nunca recomenda comprar '
@@ -305,7 +309,8 @@ def build_sector(slug, rec, out_dir, icon_tag, mark, past=''):
     sample = (card(rec, mark) + note(rec)) if rec else \
         '<p class="empty">O primeiro exemplo deste setor aparece aqui depois da próxima edição do Morning Brief.</p>'
     others = ''.join(f'<li><a href="/setores/{s[0]}/">{esc(s[1])}</a></li>' for s in sector_list() if s[0] != slug)
-    buy = f'<a class="btn btn-co" href="/?setor={slug}#start">Assinar {esc(name)}</a>'
+    buy = (f'<a class="btn btn-co" href="/?setor={slug}#start">Assinar {esc(name)}</a>'
+           f'<a class="try" href="/?setor={slug}#teste">Testar 7 dias grátis</a>')
     page = head(title, desc, url, ld, icon_tag, f'{name}: o Morning Brief do setor') + f'''<main class="w">
 <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / <a href="/setores/">Setores</a> / {esc(name)}</nav>
 <h1>{esc(name)}, todo dia útil antes das 7h.</h1>
@@ -325,7 +330,7 @@ def build_sector(slug, rec, out_dir, icon_tag, mark, past=''):
 <section class="sec qa" aria-labelledby="qa-t"><h2 id="qa-t">Perguntas</h2>
 {"".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq)}</section>
 <section class="sec" aria-labelledby="o-t"><h2 id="o-t">Outros setores</h2><ul class="pick">{others}</ul></section>
-<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba o próximo antes das 7h.</h2><p>{PRICE} Cancele quando quiser, respondendo qualquer brief.</p><a class="btn" href="/?setor={slug}#start">Assinar {esc(name)}</a></aside>
+<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba o próximo antes das 7h.</h2><p>{PRICE} Cancele quando quiser, respondendo qualquer brief.</p><a class="btn" href="/?setor={slug}#start">Assinar {esc(name)}</a><a class="try" href="/?setor={slug}#teste">Testar 7 dias grátis</a></aside>
 </main>
 {FOOT}
 </body>
@@ -361,7 +366,7 @@ def build_index(picked, out_dir, icon_tag):
 <h1>Um Morning Brief para cada setor.</h1>
 <p class="lead">Escolha o setor que você acompanha. Todo dia útil, antes das 7h, chegam os 3 a 5 sinais que mais importam para ele, cada um com o motivo e a fonte.</p>
 <ul class="sx">{"".join(cards)}</ul>
-<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Não sabe qual escolher?</h2><p>Comece pelo setor da sua empresa. Você pode trocar quando quiser, respondendo qualquer brief. {PRICE}</p><a class="btn" href="/#start">Assinar o Morning Brief</a></aside>
+<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Não sabe qual escolher?</h2><p>Comece pelo setor da sua empresa. Você pode trocar quando quiser, respondendo qualquer brief. {PRICE}</p><a class="btn" href="/#start">Assinar o Morning Brief</a><a class="try" href="/#teste">Testar 7 dias grátis</a></aside>
 </main>
 {FOOT}
 </body>
@@ -393,7 +398,7 @@ def build_exemplo(picked, out_dir, icon_tag, mark):
 <p class="lead">É assim que ele chega no seu e-mail, todo dia útil antes das 7h. Este é o de {esc(name)}. Para ver o de outro setor, escolha abaixo.</p>
 {picker(slug, '#exemplo')}
 {sample}
-<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba o seu antes das 7h.</h2><p>Escolha o setor e o plano. {PRICE}</p><a class="btn" href="/?setor={slug}#start">Assinar o Morning Brief</a></aside>
+<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba o seu antes das 7h.</h2><p>Escolha o setor e o plano. {PRICE}</p><a class="btn" href="/?setor={slug}#start">Assinar o Morning Brief</a><a class="try" href="/?setor={slug}#teste">Testar 7 dias grátis</a></aside>
 </main>
 {FOOT}
 </body>

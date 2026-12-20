@@ -1,0 +1,45 @@
+{
+ "segment_id": "3733ae3d-89e9-44e8-86ee-5835b749a3f3",
+ "trial_segment_id": "e77974bc-07c1-4f51-bdf9-9462a495016b",
+ "from": "NowHawk Morning Brief <brief@nowhawk.com>",
+ "reply_to": "contato@nowhawk.com",
+ "sectors": {
+  "varejo": {
+   "name": "Varejo e consumo",
+   "topic": "c6e5df63-2c98-403d-bb22-808bc1a4a640"
+  },
+  "financas": {
+   "name": "Serviços financeiros",
+   "topic": "8f7ac349-b64e-401b-9ccf-48c5faf0bda9"
+  },
+  "tecnologia": {
+   "name": "Tecnologia",
+   "topic": "6a08216b-629e-42fb-9128-2c2c78bd5aa1"
+  },
+  "energia": {
+   "name": "Energia e clima",
+   "topic": "9b2e74ab-3c40-4cf3-82c1-60986ec22fa6"
+  },
+  "saude": {
+   "name": "Saúde e farma",
+   "topic": "112ec496-57bd-405a-aebb-489feb24c3fe"
+  },
+  "midia": {
+   "name": "Mídia e entretenimento",
+   "topic": "5bec99a5-8dfe-49a1-a07c-120de71980c5"
+  },
+  "industria": {
+   "name": "Indústria e logística",
+   "topic": "c2534410-ed18-4648-af3c-01f45a2581f0"
+  },
+  "agro": {
+   "name": "Agronegócio",
+   "topic": "62eaaf9a-f47f-4d04-869b-f90ef3b60c63"
+  },
+  "publico": {
+   "name": "Setor público",
+   "topic": "5df2af77-91d8-4f5e-840c-4727bac31eb3"
+  }
+ },
+ "trial_days": 7
+}

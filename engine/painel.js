@@ -285,6 +285,7 @@ function render(D) {
   const s2 = section(app, 'Morning Brief');
   const t2 = el('div', 'tiles');
   tile(t2, 'Leitores na lista', B.leitores != null ? int(B.leitores) : '-', B.descadastrados != null ? `${int(B.descadastrados)} pediram para sair` : 'Lista do Resend');
+  if (B.semana_gratis != null) tile(t2, 'Na semana grátis', int(B.semana_gratis), 'Já contados nos leitores. Sem cartão, por 7 dias');
   const u = B.ultima || {};
   tile(t2, 'Última edição', u.data ? u.data.split('-').reverse().join('/') : 'nenhuma ainda',
     u.setores && u.setores.length ? `${u.setores.length} setores${u.falhas ? ', ' + u.falhas + ' com falha' : ''}` : 'A primeira sai segunda, antes das 7h');

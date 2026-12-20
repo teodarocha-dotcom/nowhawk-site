@@ -194,7 +194,7 @@ if exp_url:
     urls += row(exp_url, focus_day, 'weekly', '0.9')
 urls += ''.join(row(u, lm, fq, pr) for u, fq, pr, lm in sx_urls)
 urls += ''.join(row(u, lm, fq, pr, alts) for u, fq, pr, lm, alts in arq_rows)
-urls += row(f'{SITE}privacidade/', '2026-12-19', 'yearly', '0.2')
+urls += row(f'{SITE}privacidade/', '2026-12-20', 'yearly', '0.2')
 if os.path.exists(os.path.join(OUT, 'termos', 'index.html')):
     urls += row(f'{SITE}termos/', '2026-12-20', 'yearly', '0.2')
 open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(

@@ -2,6 +2,7 @@
 User-agent: *
 Allow: /
 Disallow: /painel/
+Disallow: /teste/
 
 # Named so each crawler reads an explicit welcome.
 User-agent: Googlebot
@@ -19,5 +20,6 @@ User-agent: Applebot
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /painel/
+Disallow: /teste/
 
 Sitemap: https://nowhawk.com/sitemap.xml

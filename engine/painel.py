@@ -167,6 +167,8 @@ def lista():
         members = asaas.segment_members(cfg)
         out['leitores'] = sum(1 for u in members.values() if not u)
         out['descadastrados'] = sum(1 for u in members.values() if u)
+        if cfg.get('trial_segment_id'):
+            out['semana_gratis'] = len(asaas.segment_contacts(cfg['trial_segment_id']))
     except (Exception, SystemExit) as e:
         out['erro'] = quiet(e)
     status = {}

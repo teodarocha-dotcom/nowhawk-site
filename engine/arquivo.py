@@ -46,8 +46,9 @@ TXT = {
         'note': 'Informação e análise de notícias públicas, não recomendação de investimento.',
         'box_h': 'Quer isso para o seu setor?',
         'box_p': 'O Morning Brief traz, todo dia útil antes das 7h, os 3 a 5 sinais que mais importam para o seu setor, '
-                 'com o motivo e a fonte de cada um. R$&nbsp;19,90 por mês, com 7 dias para desistir.',
-        'box_a': 'Assinar o Morning Brief', 'box_href': '/#start', 'at': 'às', 'alt': 'English',
+                 'com o motivo e a fonte de cada um. R$&nbsp;19,90 por mês, ou 7 dias grátis para testar, sem cartão.',
+        'box_a': 'Assinar o Morning Brief', 'box_href': '/#start', 'try': 'Testar 7 dias grátis', 'try_href': '/#teste',
+        'at': 'às', 'alt': 'English',
         'headline': 'Resumo da conjuntura de {d}', 'day_link': 'Ver todos os resumos do dia',
     },
     'en': {
@@ -71,8 +72,9 @@ TXT = {
         'note': 'Information and analysis of public news, not investment advice.',
         'box_h': 'Want this for your sector?',
         'box_p': 'The Morning Brief brings the 3 to 5 signals that matter most to your sector, every weekday before 7:00 '
-                 'Brasília time, each with why it matters and its source. In Portuguese, R$&nbsp;19.90 a month.',
-        'box_a': 'Subscribe to the Morning Brief', 'box_href': '/en/#start', 'at': 'at', 'alt': 'Português',
+                 'Brasília time, each with why it matters and its source. In Portuguese, R$&nbsp;19.90 a month, or 7 days free to try, no card.',
+        'box_a': 'Subscribe to the Morning Brief', 'box_href': '/en/#start', 'try': 'Try it free for 7 days', 'try_href': '/en/#teste',
+        'at': 'at', 'alt': 'Português',
         'headline': "Brazil's big picture on {d}", 'day_link': "See all of the day's summaries",
     },
 }
@@ -192,7 +194,7 @@ def head(lang, title, desc, url, alt_url, ld, icon_tag, kind='website', extra_cs
 def tail(lang, extra=''):
     T = TXT[lang]
     return (f'<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">{T["box_h"]}</h2><p>{T["box_p"]}</p>'
-            f'<a class="btn" href="{T["box_href"]}">{T["box_a"]}</a></aside>{extra}\n</main>\n'
+            f'<a class="btn" href="{T["box_href"]}">{T["box_a"]}</a><a class="try" href="{T["try_href"]}">{T["try"]}</a></aside>{extra}\n</main>\n'
             f'{setores.FOOT if lang == "pt" else FOOT_EN}\n</body>\n</html>\n')
 
 
@@ -373,7 +375,7 @@ def build_edition(slug, recs, idx, out_dir, icon_tag, mark):
 {setores.card(rec, mark)}
 <p class="note">Informação e análise de notícias públicas, não recomendação de investimento.</p>
 <nav class="pn" aria-label="Outras edições">{''.join(nav)}</nav>
-<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba a de amanhã antes das 7h.</h2><p>{setores.PRICE}</p><a class="btn" href="/?setor={slug}#start">Assinar {esc(name)}</a></aside>
+<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba a de amanhã antes das 7h.</h2><p>{setores.PRICE}</p><a class="btn" href="/?setor={slug}#start">Assinar {esc(name)}</a><a class="try" href="/?setor={slug}#teste">Testar 7 dias grátis</a></aside>
 </main>
 {setores.FOOT}
 </body>
