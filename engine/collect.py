@@ -62,24 +62,31 @@ def clean(text, limit=180):
 # data/relevancia.json, so each headline is judged once. If the model is unavailable, every headline is kept.
 REL_FILE = os.path.join(ROOT, 'data', 'relevancia.json')
 REL_MODEL = 'claude-haiku-5-5'
+REL_VERSION = 2  # change it when the rule changes: older verdicts are then ignored
 REL_SYSTEM = (
-    'Você filtra manchetes para o NowHawk, um serviço de inteligência para executivos brasileiros que decidem sobre '
-    'empresas e negócios. Para cada manchete numerada, decida se ela interessa a quem decide em empresas.\n'
-    'MANTENHA: economia, juros, inflação, câmbio, mercados, empresas e setores, comércio exterior, tarifas, energia, '
-    'petróleo, commodities, agro, tecnologia como negócio, leis, regulação, decisões de governo, decisões de tribunais com '
-    'efeito geral, eleições e política institucional, bancos centrais, geopolítica, guerras, conflitos, sanções, '
-    'diplomacia, clima e desastres com efeito econômico, saúde pública como política de governo.\n'
-    'DESCARTE: esportes, cultura, entretenimento, programação de TV e rádio, celebridades, realeza, vida pessoal e '
-    'declarações pessoais de figuras públicas, crimes e processos de pessoas comuns, histórias humanas sem efeito econômico '
-    'ou político, previsão do tempo, estilo de vida, dicas.\n'
-    'Na dúvida, mantenha. Responda só com JSON: {"manter": [números das manchetes a manter]}')
+    'Você é o editor do NowHawk, um serviço de inteligência para executivos que decidem sobre empresas no Brasil. '
+    'Leia as manchetes numeradas e aponte as que NÃO interessam a esse leitor.\n'
+    'DESCARTE: esportes; cultura, artes, música, cinema e programação de TV e rádio; celebridades e realeza; vida pessoal, '
+    'família ou declarações sobre a vida pessoal de figuras públicas, inclusive de políticos; crimes, acidentes, julgamentos '
+    'e processos sobre pessoas ou casos isolados; histórias humanas e curiosidades; previsão do tempo e alertas de chuva; '
+    'estilo de vida e dicas.\n'
+    'NÃO DESCARTE: economia, mercados, consumo e varejo, empresas e setores, comércio exterior, energia, commodities, agro, '
+    'tecnologia como negócio, leis e regulação, decisões de governo, decisões de tribunais superiores com efeito geral, '
+    'eleições e política institucional, bancos centrais, geopolítica, guerras, conflitos, sanções, diplomacia, desastres '
+    'com efeito econômico amplo e políticas de saúde pública.\n'
+    'Exemplos de descarte: "Time vence a final do campeonato"; "Cantora lança novo álbum"; "Primeira-dama diz que '
+    'acusações sobre ela são mentira"; "Tribunal suspende procuração da esposa de explorador"; "Quatro presos pela morte de '
+    'adolescente em acampamento"; "Defesa Civil alerta para chuva forte na capital".\n'
+    'Responda só com JSON: {"descartar": [números das manchetes a descartar]}')
 REL = {}
 
 
 def rel_load():
     try:
         with open(REL_FILE, encoding='utf-8') as f:
-            REL.update({k: bool(v) for k, v in json.load(f).items()})
+            saved = json.load(f)
+        if saved.get('versao') == REL_VERSION:
+            REL.update({k: bool(v) for k, v in (saved.get('veredictos') or {}).items()})
     except (OSError, ValueError, AttributeError):
         pass
 
@@ -90,11 +97,11 @@ def rel_save(data):
     out = dict(keep)
     out.update({u: REL[u] for u in shown if u in REL})
     with open(REL_FILE, 'w', encoding='utf-8') as f:
-        json.dump(out, f, ensure_ascii=False, indent=0)
+        json.dump({'versao': REL_VERSION, 'veredictos': out}, f, ensure_ascii=False, indent=0)
 
 
-REL_SCHEMA = {'type': 'object', 'properties': {'manter': {'type': 'array', 'items': {'type': 'integer'}}},
-              'required': ['manter'], 'additionalProperties': False}
+REL_SCHEMA = {'type': 'object', 'properties': {'descartar': {'type': 'array', 'items': {'type': 'integer'}}},
+              'required': ['descartar'], 'additionalProperties': False}
 
 
 def judge(items):
@@ -118,13 +125,15 @@ def judge(items):
                 out = json.load(r)
             text = ''.join(b.get('text', '') for b in out.get('content', []) if b.get('type') == 'text')
             m = re.search(r'\{.*\}', text, re.S)
-            keep = json.loads(m.group(0)).get('manter') if m else None
-            if not isinstance(keep, list):
+            drop = json.loads(m.group(0)).get('descartar') if m else None
+            if not isinstance(drop, list):
                 raise ValueError(f'unexpected answer (stop: {out.get("stop_reason")}, text: {text[:80]!r})')
-            keep = {int(i) for i in keep if str(i).strip().lstrip('-').isdigit() and 0 <= int(i) < len(new)}
+            drop = {int(i) for i in drop if str(i).strip().isdigit() and 0 <= int(i) < len(new)}
             for i, it in enumerate(new):
-                REL[it['url']] = i in keep
-            print(f'relevance: {len(keep)} of {len(new)} new headlines kept', file=sys.stderr)
+                REL[it['url']] = i not in drop
+            ex = '; '.join(new[i]['title'][:60] for i in sorted(drop)[:3])
+            print(f'relevance: {len(new) - len(drop)} of {len(new)} new headlines kept' + (f' (dropped e.g.: {ex})' if ex else ''),
+                  file=sys.stderr)
             return
         except urllib.error.HTTPError as e:
             err = f'HTTP {e.code}: {e.read()[:160].decode("utf-8", "replace")}'
