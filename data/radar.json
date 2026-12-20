@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T17:57:47Z",
+ "updated": "2026-12-20T17:59:20Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T17:57:47Z",
-   "seconds": 3.7
+   "at": "2026-12-20T17:59:20Z",
+   "seconds": 6.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T17:57:47Z",
-   "seconds": 0.7
+   "at": "2026-12-20T17:59:20Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T17:57:47Z",
-   "seconds": 3.6
+   "at": "2026-12-20T17:59:20Z",
+   "seconds": 4.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T17:57:47Z",
+   "at": "2026-12-20T17:59:20Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T17:57:47Z",
-   "seconds": 2.0
+   "at": "2026-12-20T17:59:20Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -46,13 +46,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-20T16:36:00Z",
    "tag": "Política"
-  },
-  {
-   "title": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
-   "source": "Agência Brasil",
-   "time": "2026-12-20T15:10:00Z",
-   "tag": "Meio Ambiente"
   },
   {
    "title": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
@@ -83,13 +76,6 @@
    "tag": "Economia"
   },
   {
-   "title": "Defesa Civil do Rio alerta para possível chuva forte na capital",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T20:05:00Z",
-   "tag": "Meio Ambiente"
-  },
-  {
    "title": "Brasil deve registrar menor número de casos de malária em 48 anos",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
    "source": "Agência Brasil",
@@ -97,25 +83,39 @@
    "tag": "Saúde"
   },
   {
-   "title": "STF condena ex-assessor de Moraes a 11 anos de prisão",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+   "title": "STF fará audiência para discutir reparação a vítimas de Brumadinho",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
    "source": "Agência Brasil",
-   "time": "2026-12-19T17:51:00Z",
+   "time": "2026-12-19T16:16:00Z",
    "tag": "Justiça"
   },
   {
-   "title": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
+   "title": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
    "source": "Agência Brasil",
-   "time": "2026-12-19T17:08:00Z",
+   "time": "2026-12-19T15:05:00Z",
+   "tag": "Economia"
+  },
+  {
+   "title": "Rio alerta para mudança na circulação do vírus da Influenza A",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T12:48:00Z",
+   "tag": "Saúde"
+  },
+  {
+   "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T12:24:00Z",
    "tag": "Justiça"
   },
   {
-   "title": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+   "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
    "source": "Agência Brasil",
-   "time": "2026-12-19T16:35:00Z",
-   "tag": "Justiça"
+   "time": "2026-12-19T11:42:00Z",
+   "tag": "Economia"
   }
  ],
  "agro": [
@@ -236,24 +236,6 @@
    "time": "2026-12-20T17:45:26Z"
   },
   {
-   "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
-   "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T17:24:19Z"
-  },
-  {
-   "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
-   "source": "The Guardian",
-   "time": "2026-12-20T17:23:26Z"
-  },
-  {
-   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T17:12:28Z"
-  },
-  {
    "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
    "source": "The New York Times",
@@ -264,6 +246,12 @@
    "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-20T16:46:28Z"
+  },
+  {
+   "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T16:34:34Z"
   },
   {
    "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
@@ -278,16 +266,28 @@
    "time": "2026-12-20T16:10:12Z"
   },
   {
-   "title": "Fourth baby dies from severe cold in Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "2026-12-20T16:02:09Z"
+   "time": "2026-12-20T15:55:49Z"
   },
   {
-   "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
-   "source": "The Guardian",
-   "time": "2026-12-20T15:57:53Z"
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T15:50:30Z"
+  },
+  {
+   "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+   "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-20T15:40:00Z"
+  },
+  {
+   "title": "France holds teens on terror charges over suspected plot against hard-left",
+   "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
+   "source": "France 24",
+   "time": "2026-12-20T15:35:27Z"
   }
  ],
  "brasil_no_mundo": [
