@@ -118,6 +118,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pages  # noqa: E402
 ind_url = pages.build_indicadores(data, OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
 exp_url = pages.build_expectativas(data, OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
+try:  # sample brief and sector pages, from the editions in data/briefs/; a failure here never stops the deploy
+    import setores  # noqa: E402
+    sx_urls = setores.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
+except Exception as e:  # pragma: no cover
+    print('setores: ' + str(e)[:300], file=sys.stderr)
+    sx_urls = []
 
 # sitemap with both languages, dated by the latest radar
 day = updated.strftime('%Y-%m-%dT%H:%M:%SZ')
@@ -131,6 +137,8 @@ urls += (f'<url><loc>{ind_url}</loc><lastmod>{day}</lastmod><changefreq>hourly</
 if exp_url:
     urls += (f'<url><loc>{exp_url}</loc><lastmod>{day}</lastmod><changefreq>daily</changefreq><priority>0.9</priority>'
              f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{exp_url}"/></url>')
+urls += ''.join(f'<url><loc>{u}</loc><lastmod>{day}</lastmod><changefreq>{f}</changefreq><priority>{p}</priority>'
+                f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{u}"/></url>' for u, f, p in sx_urls)
 urls += f'<url><loc>{SITE}privacidade/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>'
 if os.path.exists(os.path.join(OUT, 'termos', 'index.html')):
     urls += f'<url><loc>{SITE}termos/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>'

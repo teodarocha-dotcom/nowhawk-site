@@ -220,9 +220,9 @@ def build_indicadores(data, out_dir, home_html):
 <section class="why" aria-labelledby="why-q"><h2 id="why-q">Por que esses números importam para quem decide</h2>
 <p>Juros, câmbio e inflação definem o custo do capital, a margem de quem importa ou exporta e o poder de compra dos clientes. Quando um desses números muda de direção, o orçamento, o preço e o plano de investimento mudam junto.</p>
 <p>O NowHawk acompanha esses indicadores ao lado das notícias que os movem, no <a href="/#radar">radar ao vivo</a>.</p></section>
-<aside class="box" aria-labelledby="box-t"><h2 id="box-t">Saiba o que muda, e por quê, antes das 7h.</h2><p>O Morning Brief traz, todo dia útil antes das 7h, os poucos sinais que mexem no seu setor, com a fonte de cada linha. R$&nbsp;19,90 por mês, com 7 dias para desistir.</p><a class="btn" href="/#start">Assinar o Morning Brief</a></aside>
+<aside class="box" aria-labelledby="box-t"><h2 id="box-t">Saiba o que muda, e por quê, antes das 7h.</h2><p>O Morning Brief traz, todo dia útil antes das 7h, os poucos sinais que mexem no seu setor, com a fonte de cada linha. R$&nbsp;19,90 por mês, com 7 dias para desistir.</p><a class="btn" href="/#start">Assinar o Morning Brief</a><p style="margin:14px 0 0"><a href="/exemplo/" style="color:#fff">Ver um brief de verdade</a></p></aside>
 </main>
-<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
+<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/exemplo/">Brief de exemplo</a><a href="/setores/">Setores</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
 </body>
 </html>
 '''
@@ -434,9 +434,9 @@ def build_expectativas(data, out_dir, home_html):
 <section class="qa" aria-labelledby="qa-t"><h2 id="qa-t">Perguntas sobre estes números</h2>{faq_html}
 <p class="note">Fonte: <a href="{esc(e.get('url'))}" rel="noopener">Boletim Focus, Banco Central do Brasil</a>. Os valores de hoje estão em <a href="/indicadores/">Selic, dólar e IPCA hoje</a>.</p>
 <div class="share"><span>Mande para um colega</span><a href="{esc(wa)}" target="_blank" rel="noopener">WhatsApp</a><a href="{esc(li)}" target="_blank" rel="noopener">LinkedIn</a></div></section>
-<aside class="box" aria-labelledby="box-t"><h2 id="box-t">Saiba o que muda nessas projeções, e por quê.</h2><p>O Morning Brief traz, todo dia útil antes das 7h, os poucos sinais que mexem no seu setor, com a fonte de cada linha. R$&nbsp;19,90 por mês, com 7 dias para desistir.</p><a class="btn" href="/#start">Assinar o Morning Brief</a></aside>
+<aside class="box" aria-labelledby="box-t"><h2 id="box-t">Saiba o que muda nessas projeções, e por quê.</h2><p>O Morning Brief traz, todo dia útil antes das 7h, os poucos sinais que mexem no seu setor, com a fonte de cada linha. R$&nbsp;19,90 por mês, com 7 dias para desistir.</p><a class="btn" href="/#start">Assinar o Morning Brief</a><p style="margin:14px 0 0"><a href="/exemplo/" style="color:#fff">Ver um brief de verdade</a></p></aside>
 </main>
-<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
+<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/exemplo/">Brief de exemplo</a><a href="/setores/">Setores</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
 </body>
 </html>
 '''
