@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T00:31:04Z",
+ "updated": "2026-12-20T00:34:28Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T00:31:04Z",
+   "at": "2026-12-20T00:34:28Z",
    "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T00:31:04Z",
-   "seconds": 4.2
+   "at": "2026-12-20T00:34:28Z",
+   "seconds": 3.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T00:31:04Z",
+   "at": "2026-12-20T00:34:28Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T00:31:04Z",
-   "seconds": 12.1
+   "at": "2026-12-20T00:34:28Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -190,12 +190,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6756,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6807,
+   "prev": 5.7256,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
