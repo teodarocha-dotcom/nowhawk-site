@@ -668,5 +668,55 @@
     "hora": "2026-12-20T20:01:23Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-20T23:17:00Z",
+  "abertura": "Brasil entra na semana de Natal com nova escala 5x2, medida provisória para o BRB e troca no Itamaraty, enquanto a guerra Rússia-Ucrânia segue atingindo rotas.",
+  "abertura_en": "Brazil enters Christmas week with the new 5x2 work schedule, a provisional measure for BRB and a change at the foreign ministry, while the Russia-Ukraine war keeps hitting transport routes.",
+  "abertura_es": "Brasil entra en la semana de Navidad con la nueva jornada 5x2, una medida provisional para el BRB y un cambio en la cancillería, mientras la guerra Rusia-Ucrania sigue afectando rutas de transporte.",
+  "itens": [
+   {
+    "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+    "titulo_en": "Lula celebrates new 5x2 schedule and admits possible isolated difficulties",
+    "titulo_es": "Lula celebra la nueva jornada 5x2 y admite posibles dificultades puntuales",
+    "por_que": "A mudança na escala de trabalho afeta a organização de turnos, a folha de pagamento e os custos de empresas de vários portes.",
+    "por_que_en": "The change in the work schedule affects shift planning, payroll and costs for companies of all sizes.",
+    "por_que_es": "El cambio en la jornada laboral afecta la organización de turnos, la nómina y los costos de empresas de todos los tamaños.",
+    "acompanhar": "Regras de transição, prazos e como cada setor vai se adaptar.",
+    "acompanhar_en": "Transition rules, deadlines and how each sector will adapt.",
+    "acompanhar_es": "Reglas de transición, plazos y cómo se adaptará cada sector.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+    "hora": "2026-12-20T14:48:00Z"
+   },
+   {
+    "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+    "titulo_en": "Federal government issues provisional measure to protect deposits at BRB",
+    "titulo_es": "El gobierno federal emite una medida provisoria para proteger los depósitos en el BRB",
+    "por_que": "Medida provisória sobre depósitos de um banco indica atenção do governo à confiança no sistema financeiro. Empresas com contas ou operações no BRB são afetadas.",
+    "por_que_en": "A provisional measure on a bank's deposits shows government concern for confidence in the financial system. Companies with accounts or operations at BRB are affected.",
+    "por_que_es": "Una medida provisoria sobre los depósitos de un banco muestra la atención del gobierno a la confianza en el sistema financiero. Las empresas con cuentas u operaciones en el BRB se ven afectadas.",
+    "acompanhar": "Texto da medida, comunicados do BRB e análise do Congresso.",
+    "acompanhar_en": "Text of the measure, BRB statements and Congress review.",
+    "acompanhar_es": "Texto de la medida, comunicados del BRB y análisis del Congreso.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+    "hora": "2026-12-20T20:19:00Z"
+   },
+   {
+    "titulo": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+    "titulo_en": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+    "titulo_es": "Ucrania dice que nuevos ataques al puente de Crimea cortaron por completo el transporte",
+    "por_que": "Ataques a infraestruturas e navios na região do Mar Negro elevam riscos para o comércio e a logística global, incluindo cargas de grãos e fertilizantes.",
+    "por_que_en": "Attacks on infrastructure and ships in the Black Sea region raise risks for global trade and logistics, including grain and fertilizer cargoes.",
+    "por_que_es": "Los ataques a infraestructura y buques en la región del Mar Negro elevan los riesgos para el comercio y la logística global, incluidas las cargas de granos y fertilizantes.",
+    "acompanhar": "Fretes, seguros marítimos e preços de fertilizantes e grãos.",
+    "acompanhar_en": "Freight, marine insurance and fertilizer and grain prices.",
+    "acompanhar_es": "Fletes, seguros marítimos y precios de fertilizantes y granos.",
+    "fonte": "DW",
+    "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+    "hora": "2026-12-20T19:04:00Z"
+   }
+  ]
  }
 ]
