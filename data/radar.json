@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T13:44:22Z",
+ "updated": "2026-12-20T13:59:11Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T13:44:22Z",
-   "seconds": 0.8
+   "at": "2026-12-20T13:59:11Z",
+   "seconds": 0.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T13:44:22Z",
-   "seconds": 0.6
+   "at": "2026-12-20T13:59:11Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T13:44:22Z",
-   "seconds": 1.2
+   "at": "2026-12-20T13:59:11Z",
+   "seconds": 1.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T13:44:22Z",
+   "at": "2026-12-20T13:59:11Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T13:44:22Z",
-   "seconds": 1.3
+   "at": "2026-12-20T13:59:11Z",
+   "seconds": 2.8
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T13:21:00Z",
+   "tag": "Cultura"
+  },
   {
    "title": "Presente de Natal: vencedores do Jabuti compartilham dicas de livros",
    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
@@ -95,13 +102,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T19:49:00Z",
    "tag": "Esportes"
-  },
-  {
-   "title": "STF condena ex-assessor de Moraes a 11 anos de prisão",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T17:51:00Z",
-   "tag": "Justiça"
   }
  ],
  "agro": [
@@ -204,6 +204,12 @@
  ],
  "mundo": [
   {
+   "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+   "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+   "source": "France 24",
+   "time": "2026-12-20T13:44:40Z"
+  },
+  {
    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
    "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
    "source": "NPR",
@@ -220,12 +226,6 @@
    "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
    "source": "France 24",
    "time": "2026-12-20T13:32:18Z"
-  },
-  {
-   "title": "US Vice President JD Vance booed and heckled during his speech",
-   "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
-   "source": "France 24",
-   "time": "2026-12-20T13:31:31Z"
   },
   {
    "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
@@ -285,19 +285,19 @@
   }
  ],
  "indicadores": {
+  "dolar": {
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
+   "unit": "R$",
+   "date": "18/12/2026",
+   "source": "Banco Central Europeu, via Frankfurter"
+  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
    "date": "20/12/2026",
-   "source": "Banco Central do Brasil"
-  },
-  "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
-   "unit": "R$",
-   "date": "18/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
