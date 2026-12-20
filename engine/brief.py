@@ -25,6 +25,7 @@ import html
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -43,6 +44,8 @@ RADAR = os.path.join(ROOT, 'data', 'radar.json')
 CONFIG = os.path.join(ROOT, 'data', 'brief-config.json')
 STATE = os.path.join(ROOT, 'data', 'brief-state.json')
 OUT = os.path.join(ROOT, 'brief_out')
+ARCHIVE = os.path.join(ROOT, 'data', 'briefs')  # text of each edition, for the site's sample pages
+KEEP_DAYS = 40
 SITE = 'https://nowhawk.com'
 
 # slug, name, short name for the subject, what the sector watches
@@ -566,12 +569,40 @@ def resend(method, path, payload=None, tries=4):
 
 
 # ---------------------------------------------------------------- modes
+def archive(today, sector, answer, items, nums, fx, kind):
+    """Keep the text of one edition (headlines, why they matter, sources; no reader data) for /exemplo/ and /setores/.
+
+    kind: 'edicao' for a real edition, 'exemplo' for a hand-made sample, which never replaces a real edition.
+    Only when BRIEF_ARCHIVE=1 (set in the workflow), so local tests never write here.
+    """
+    if os.environ.get('BRIEF_ARCHIVE') != '1' or os.environ.get('BRIEF_MOCK'):
+        return
+    by = {it['id']: it for it in items}
+    sig = sorted(answer['sinais'], key=lambda s: -s['peso'])
+    rec = {'date': today.isoformat(), 'kind': kind, 'sector': sector[0], 'name': sector[1],
+           'subject': subject(sector, len(sig), today), 'abertura': answer['abertura'].strip(),
+           'sinais': [{'peso': s['peso'], 'titulo': s['titulo'].strip(), 'por_que': s['por_que'].strip(),
+                       'fonte': by[s['id']].get('source', ''), 'url': by[s['id']].get('url', ''),
+                       'hora': by[s['id']].get('time', '')} for s in sig],
+           'numeros': [list(r) for r in nums or []], 'focus': fx or None}
+    folder = os.path.join(ARCHIVE, today.isoformat())
+    path = os.path.join(folder, sector[0] + '.json')
+    if kind == 'exemplo' and load(path, {}).get('kind') == 'edicao':
+        return
+    os.makedirs(folder, exist_ok=True)
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(rec, f, ensure_ascii=False, indent=1)
+    days = sorted(d for d in os.listdir(ARCHIVE) if re.match(r'^\d{4}-\d{2}-\d{2}$', d))
+    for d in days[:-KEEP_DAYS]:
+        shutil.rmtree(os.path.join(ARCHIVE, d), ignore_errors=True)
+
+
 def chosen_sectors():
     want = [s.strip() for s in os.environ.get('BRIEF_SECTORS', '').split(',') if s.strip()]
     return [SECTOR[s] for s in want if s in SECTOR] or SECTORS
 
 
-def build(cfg, today, now, sectors):
+def build(cfg, today, now, sectors, kind=None):
     radar = load(RADAR, {})
     items = candidates(now)
     if len(items) < 8:
@@ -600,6 +631,8 @@ def build(cfg, today, now, sectors):
             usage[k] += u.get(k, 0) or 0
         subj, body, text = render(sector, answer, items, nums, fx, today)
         done[sector[0]] = {'subject': subj, 'html': body, 'text': text, 'answer': answer}
+        if kind:
+            archive(today, sector, answer, items, nums, fx, kind)
         for ext, content in (('html', body), ('txt', text)):
             with open(os.path.join(OUT, f'{sector[0]}.{ext}'), 'w', encoding='utf-8') as f:
                 f.write(content)
@@ -667,7 +700,7 @@ def mode_send(cfg):
         return 0
     state['tries'] = state.get('tries', 0) + 1
     save(STATE, state)
-    done, failed = build(cfg, today, now, todo)
+    done, failed = build(cfg, today, now, todo, kind='edicao')
     hh, mm = map(int, cfg['send_at'].split(':'))
     at = datetime(today.year, today.month, today.day, hh, mm, tzinfo=BRT)
     for slug, b in done.items():
@@ -713,7 +746,7 @@ def main(argv):
         return mode_list(cfg)
     if mode == 'build':
         now = now_brt()
-        done, failed = build(cfg, now.date(), now, chosen_sectors())
+        done, failed = build(cfg, now.date(), now, chosen_sectors(), kind='exemplo')
         for slug, b in done.items():  # the log shows the full text, to review the writing
             print('\n' + '=' * 60 + '\n' + b['text'].split('Algo ficou de fora?')[0])
         print('RESPOSTAS ' + json.dumps({k: v['answer'] for k, v in done.items()}, ensure_ascii=False))

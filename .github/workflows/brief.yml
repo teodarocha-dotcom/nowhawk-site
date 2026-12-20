@@ -44,18 +44,19 @@ jobs:
           BRIEF_TEST_TO: ${{ secrets.BRIEF_TEST_TO }}
           BRIEF_CONTACTS: ${{ secrets.BRIEF_CONTACTS }}
           BRIEF_REPLY_TO: ${{ secrets.BRIEF_REPLY_TO }}
+          BRIEF_ARCHIVE: '1'
         run: |
           case "$MODE" in
             setup|verify|contacts|status) python3 engine/brief_setup.py "$MODE" ;;
             preview|build|send) python3 engine/brief.py "$MODE" ;;
             *) echo "modo desconhecido"; exit 2 ;;
           esac
-      - name: Keep the brief settings and today's sending record
+      - name: Keep the brief settings, today's sending record and the text of the edition
         if: always()
         run: |
           git config user.name "NowHawk Brief"
           git config user.email "radar@nowhawk.com"
-          for f in data/brief-config.json data/brief-state.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/brief-config.json data/brief-state.json data/briefs; do if [ -e "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git commit -m "Morning Brief: $MODE $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4; do
