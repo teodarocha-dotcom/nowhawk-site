@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T18:41:06Z",
+ "updated": "2026-12-20T18:55:41Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T18:41:06Z",
-   "seconds": 1.6
+   "at": "2026-12-20T18:55:41Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T18:41:06Z",
-   "seconds": 0.4
+   "at": "2026-12-20T18:55:41Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T18:41:06Z",
-   "seconds": 2.5
+   "at": "2026-12-20T18:55:41Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T18:41:06Z",
+   "at": "2026-12-20T18:55:41Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T18:41:06Z",
-   "seconds": 2.1
+   "at": "2026-12-20T18:55:41Z",
+   "seconds": 11.2
   },
   "expectativas": {
    "ok": true,
@@ -218,7 +218,19 @@
  ],
  "mundo": [
   {
-   "title": "Some Labour peers push back on Burnham plan to scrap House of Lords",
+   "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+   "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T18:41:30Z"
+  },
+  {
+   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T18:37:44Z"
+  },
+  {
+   "title": "Labour peers push back on Burnham plan to scrap House of Lords",
    "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
    "source": "The Guardian",
    "time": "2026-12-20T18:13:58Z"
@@ -260,19 +272,7 @@
    "time": "2026-12-20T16:54:43Z"
   },
   {
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T16:46:28Z"
-  },
-  {
-   "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T16:34:34Z"
-  },
-  {
-   "title": "Trump says US report on election fraud and foreign interference submitted",
+   "title": "Trump claims US report on election fraud and foreign interference submitted",
    "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
    "source": "The Guardian",
    "time": "2026-12-20T16:10:12Z"
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
