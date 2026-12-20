@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T22:17:00Z",
+ "updated": "2026-12-20T22:32:17Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T22:17:00Z",
-   "seconds": 2.5
+   "at": "2026-12-20T22:32:17Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T22:17:00Z",
+   "at": "2026-12-20T22:32:17Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T22:17:00Z",
-   "seconds": 1.2
+   "at": "2026-12-20T22:32:17Z",
+   "seconds": 0.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T22:17:00Z",
+   "at": "2026-12-20T22:32:17Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T22:17:00Z",
-   "seconds": 2.0
+   "at": "2026-12-20T22:32:17Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T22:19:15Z"
+  },
+  {
    "title": "Serbia to seek international help over arms factory blast",
    "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -282,12 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-20T18:37:44Z"
-  },
-  {
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T17:57:08Z"
   }
  ],
  "brasil_no_mundo": [
