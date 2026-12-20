@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-20T17:47:10Z",
+ "updated": "2026-12-20T17:57:47Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T17:47:10Z",
-   "seconds": 19.2
+   "at": "2026-12-20T17:57:47Z",
+   "seconds": 3.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T17:47:10Z",
-   "seconds": 0.6
+   "at": "2026-12-20T17:57:47Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T17:47:10Z",
-   "seconds": 16.9
+   "at": "2026-12-20T17:57:47Z",
+   "seconds": 3.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T17:47:10Z",
+   "at": "2026-12-20T17:57:47Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T17:47:10Z",
+   "at": "2026-12-20T17:57:47Z",
    "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-20T14:47:40Z",
-   "seconds": 2.4
+   "at": "2026-12-20T17:57:47Z",
+   "seconds": 1.8
   }
  },
  "brasil": [
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T17:57:08Z"
+  },
+  {
+   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+   "source": "France 24",
+   "time": "2026-12-20T17:53:47Z"
+  },
+  {
    "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
    "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
    "source": "The New York Times",
-   "time": "2026-12-20T17:38:55Z"
+   "time": "2026-12-20T17:45:26Z"
   },
   {
    "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
@@ -272,22 +284,10 @@
    "time": "2026-12-20T16:02:09Z"
   },
   {
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T15:59:49Z"
-  },
-  {
    "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
    "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
    "source": "The Guardian",
    "time": "2026-12-20T15:57:53Z"
-  },
-  {
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T15:50:30Z"
   }
  ],
  "brasil_no_mundo": [
