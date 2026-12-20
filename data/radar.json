@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T16:18:31Z",
+ "updated": "2026-12-20T16:33:15Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T16:18:31Z",
-   "seconds": 1.3
+   "at": "2026-12-20T16:33:15Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T16:18:31Z",
-   "seconds": 0.9
+   "at": "2026-12-20T16:33:15Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T16:18:31Z",
-   "seconds": 3.0
+   "at": "2026-12-20T16:33:15Z",
+   "seconds": 0.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T16:18:31Z",
+   "at": "2026-12-20T16:33:15Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T16:18:31Z",
-   "seconds": 1.9
+   "at": "2026-12-20T16:33:15Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -204,10 +204,16 @@
  ],
  "mundo": [
   {
-   "title": "Fourth baby dies from severe cold in Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T16:02:09Z"
+   "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T16:23:06Z"
+  },
+  {
+   "title": "Trump says US report on election fraud and foreign interference submitted",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+   "source": "The Guardian",
+   "time": "2026-12-20T16:10:12Z"
   },
   {
    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -264,16 +270,10 @@
    "time": "2026-12-20T15:33:54Z"
   },
   {
-   "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
-   "source": "The Guardian",
-   "time": "2026-12-20T15:33:41Z"
-  },
-  {
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T15:29:13Z"
+   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T15:29:28Z"
   }
  ],
  "brasil_no_mundo": [
