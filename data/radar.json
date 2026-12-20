@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T21:25:45Z",
+ "updated": "2026-12-20T21:40:29Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T21:25:45Z",
-   "seconds": 2.5
+   "at": "2026-12-20T21:40:29Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T21:25:45Z",
-   "seconds": 1.1
+   "at": "2026-12-20T21:40:29Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T21:25:45Z",
-   "seconds": 4.8
+   "at": "2026-12-20T21:40:29Z",
+   "seconds": 5.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T21:25:45Z",
+   "at": "2026-12-20T21:40:29Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T21:25:45Z",
-   "seconds": 1.5
+   "at": "2026-12-20T21:40:29Z",
+   "seconds": 3.8
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "‘Nada me deu mais prazer na vida do que a criação da Embrapa’, disse Eliseu Alves quando se aposentou",
+   "url": "https://www.canalrural.com.br/nacional/nada-me-deu-mais-prazer-na-vida-do-que-a-criacao-da-embrapa-disse-eliseu-alves-quando-se-aposentou/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T21:19:54Z"
+  },
+  {
    "title": "Você viu? Pesquisa da Embrapa eleva produtividade da mandioca em 5 vezes",
    "url": "https://www.canalrural.com.br/agricultura/voce-viu-pesquisa-da-embrapa-eleva-produtividade-da-mandioca-em-5-vezes/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-20T14:45:51Z"
   },
   {
-   "title": "Embrapa estuda produção de biocombustíveis com macaúba",
-   "url": "https://www.canalrural.com.br/diversos/embrapa-estuda-producao-de-biocombustiveis-com-macauba/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T14:01:51Z"
-  },
-  {
    "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
    "url": "https://agfeed.com.br/caminhos-do-agro/a-lucrativa-pecuaria-de-roraima-que-ja-tem-ate-terroir-com-carne-premium",
    "source": "AgFeed",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Serbia to seek international help over arms factory blast",
+   "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-20T21:28:00Z"
+  },
   {
    "title": "A Deadly Virus Nears a Megacity",
    "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-20T17:57:08Z"
-  },
-  {
-   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-   "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-   "source": "France 24",
-   "time": "2026-12-20T17:53:47Z"
   }
  ],
  "brasil_no_mundo": [
