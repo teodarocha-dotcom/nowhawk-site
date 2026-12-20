@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T11:05:44Z",
+ "updated": "2026-12-20T11:20:40Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T11:05:44Z",
-   "seconds": 0.6
+   "at": "2026-12-20T11:20:40Z",
+   "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T11:05:44Z",
-   "seconds": 1.5
+   "at": "2026-12-20T11:20:40Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T11:05:44Z",
-   "seconds": 1.9
+   "at": "2026-12-20T11:20:40Z",
+   "seconds": 1.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T11:05:44Z",
+   "at": "2026-12-20T11:20:40Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T11:05:44Z",
-   "seconds": 1.0
+   "at": "2026-12-20T11:20:40Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -204,10 +204,28 @@
  ],
  "mundo": [
   {
+   "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T11:14:22Z"
+  },
+  {
    "title": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
    "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
    "source": "France 24",
    "time": "2026-12-20T11:00:27Z"
+  },
+  {
+   "title": "Animal health regulator refused to visit salmon farms where 2.6m fish died",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/animal-health-regulator-refused-to-visit-salmon-farms-where-26m-fish-died",
+   "source": "The Guardian",
+   "time": "2026-12-20T11:00:04Z"
+  },
+  {
+   "title": "Health experts issue Christmas warning after early start to UK flu season",
+   "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu",
+   "source": "The Guardian",
+   "time": "2026-12-20T11:00:03Z"
   },
   {
    "title": "Jordan executes three men over deadly church shooting",
@@ -256,24 +274,6 @@
    "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-20T10:01:03Z"
-  },
-  {
-   "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-   "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T10:00:16Z"
-  },
-  {
-   "title": "Senior police withdraw claim Charity Commission referred more than 100 people to Prevent",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/20/senior-police-withdraw-claim-charity-commission-prevent-referrals",
-   "source": "The Guardian",
-   "time": "2026-12-20T10:00:02Z"
-  },
-  {
-   "title": "Iran bans sale of GTA 6 over violence and nudity",
-   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T09:37:08Z"
   }
  ],
  "brasil_no_mundo": [
