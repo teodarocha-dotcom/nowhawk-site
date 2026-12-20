@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T02:57:05Z",
+ "updated": "2026-12-20T03:07:47Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T02:57:05Z",
-   "seconds": 1.2
+   "at": "2026-12-20T03:07:47Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T02:57:05Z",
-   "seconds": 4.5
+   "at": "2026-12-20T03:07:47Z",
+   "seconds": 3.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T02:57:05Z",
+   "at": "2026-12-20T03:07:47Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T02:57:05Z",
-   "seconds": 2.4
+   "at": "2026-12-20T03:07:47Z",
+   "seconds": 11.7
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T02:47:23Z"
+  },
+  {
    "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
    "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
    "source": "The Guardian",
@@ -155,12 +161,6 @@
    "time": "2026-12-20T00:26:00Z"
   },
   {
-   "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T00:00:26Z"
-  },
-  {
    "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
    "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
    "source": "The New York Times",
@@ -190,12 +190,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
