@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-20T10:08:46Z",
+ "updated": "2026-12-20T10:16:31Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T10:08:46Z",
-   "seconds": 2.9
+   "at": "2026-12-20T10:16:31Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T10:08:46Z",
-   "seconds": 0.4
+   "at": "2026-12-20T10:16:31Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T10:08:46Z",
-   "seconds": 2.4
+   "at": "2026-12-20T10:16:31Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T10:08:46Z",
+   "at": "2026-12-20T10:16:31Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T10:08:46Z",
+   "at": "2026-12-20T10:16:31Z",
    "seconds": 1.8
   },
   "expectativas": {
@@ -204,10 +204,40 @@
  ],
  "mundo": [
   {
+   "title": "French foreign minister Barrot visits Israel in bid to reset strained ties",
+   "url": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
+   "source": "France 24",
+   "time": "2026-12-20T10:11:37Z"
+  },
+  {
+   "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+   "source": "France 24",
+   "time": "2026-12-20T10:10:31Z"
+  },
+  {
+   "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T10:05:08Z"
+  },
+  {
+   "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+   "source": "France 24",
+   "time": "2026-12-20T10:02:02Z"
+  },
+  {
    "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
    "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
    "source": "The New York Times",
    "time": "2026-12-20T10:00:16Z"
+  },
+  {
+   "title": "Senior police withdraw claim Charity Commission referred more than 100 people to Prevent",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/20/senior-police-withdraw-claim-charity-commission-prevent-referrals",
+   "source": "The Guardian",
+   "time": "2026-12-20T10:00:02Z"
   },
   {
    "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
@@ -220,12 +250,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-20T09:37:08Z"
-  },
-  {
-   "title": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
-   "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
-   "source": "France 24",
-   "time": "2026-12-20T09:35:40Z"
   },
   {
    "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
@@ -250,30 +274,6 @@
    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/they-should-be-muzzled-the-celebrity-craze-for-40000-trained-attack-dogs",
    "source": "The Guardian",
    "time": "2026-12-20T09:00:01Z"
-  },
-  {
-   "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-   "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-   "source": "The Guardian",
-   "time": "2026-12-20T08:58:49Z"
-  },
-  {
-   "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-   "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T08:53:31Z"
-  },
-  {
-   "title": "Hezbollah steps up Beirut protests with rally near Lebanese PM's office",
-   "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-   "source": "France 24",
-   "time": "2026-12-20T08:30:52Z"
-  },
-  {
-   "title": "Russian drones turn Ukrainian city into kill zone",
-   "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
-   "source": "France 24",
-   "time": "2026-12-20T08:11:49Z"
   }
  ],
  "brasil_no_mundo": [
