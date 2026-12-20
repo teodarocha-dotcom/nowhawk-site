@@ -93,10 +93,10 @@ body{margin:0;background:var(--bone);color:var(--ink);font:400 17px/1.6 var(--sa
 a{color:inherit}:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
 .w{max-width:860px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
 .top{background:var(--co);color:#fff}.top .w{max-width:1180px;display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 21px var(--sans);letter-spacing:-.02em}.brand svg{width:40px;height:auto;fill:#fff}
+.brand{display:flex;align-items:center;gap:10px;padding:10px 0;text-decoration:none;font:700 21px var(--sans);letter-spacing:-.02em}.brand svg{width:40px;height:auto;fill:#fff}
 .cta{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;background:#fff;color:var(--co);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
-.crumbs{font-size:14px;color:var(--mute);margin:40px 0 0}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
-h1{font:400 clamp(48px,8vw,84px)/.96 var(--serif);letter-spacing:-.01em;margin:16px 0 0}
+.crumbs{font-size:14px;color:var(--mute);margin:26px 0 0}.crumbs a{text-decoration:none;display:inline-block;padding:12px 0}.crumbs a:hover{text-decoration:underline}
+h1{font:400 clamp(48px,8vw,84px)/.96 var(--serif);letter-spacing:-.01em;margin:6px 0 0}
 .lead{font-size:clamp(18px,2vw,21px);margin:20px 0 0;max-width:46ch}
 .upd{display:flex;gap:10px;align-items:baseline;margin:28px 0 0;padding:14px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);font-size:15px;color:var(--mute)}
 .upd i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--sig);display:inline-block;transform:translateY(-1px)}
@@ -116,7 +116,7 @@ h1{font:400 clamp(48px,8vw,84px)/.96 var(--serif);letter-spacing:-.01em;margin:1
 .box h2{font:400 clamp(30px,4vw,40px)/1.08 var(--serif);margin:0}.box p{color:var(--pale);margin:12px 0 22px;max-width:52ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;background:#fff;color:var(--co);font-weight:600;text-decoration:none}
 .foot{background:var(--ink);color:#AEB4CC;font-size:14px;padding:36px 0}.foot .w{max-width:1180px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}.foot a{text-decoration:none}.foot a:hover{color:#fff}.foot .cr{color:#7F88AA;font-size:12px;width:100%}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 22px}.foot a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.foot a:hover{color:#fff}.foot .cr{color:#7F88AA;font-size:13px;width:100%}
 @media(max-width:560px){.box{padding:26px 22px}.btn{width:100%}.mk li{flex-direction:column;gap:4px}.mk li b{text-align:left}.top .brand{font-size:19px}.brand svg{width:34px}}
 """
 
@@ -209,7 +209,7 @@ def build_indicadores(data, out_dir, home_html):
 <script type="application/ld+json">{ld_txt}</script>
 </head>
 <body>
-<header class="top"><div class="w"><a class="brand" href="/">{mark}NowHawk</a><a class="cta" href="/#start">Lista de espera</a></div></header>
+<header class="top"><div class="w"><a class="brand" href="/">{mark}NowHawk</a><a class="cta" href="/#start">Assinar</a></div></header>
 <main class="w">
 <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / Indicadores</nav>
 <h1>Selic, dólar e IPCA hoje</h1>
@@ -220,9 +220,9 @@ def build_indicadores(data, out_dir, home_html):
 <section class="why" aria-labelledby="why-q"><h2 id="why-q">Por que esses números importam para quem decide</h2>
 <p>Juros, câmbio e inflação definem o custo do capital, a margem de quem importa ou exporta e o poder de compra dos clientes. Quando um desses números muda de direção, o orçamento, o preço e o plano de investimento mudam junto.</p>
 <p>O NowHawk acompanha esses indicadores ao lado das notícias que os movem, no <a href="/#radar">radar ao vivo</a>.</p></section>
-<aside class="box" aria-labelledby="box-t"><h2 id="box-t">Saiba o que muda, e por quê, antes das 7h.</h2><p>O Morning Brief vai trazer, todo dia, os poucos sinais que mexem nos seus setores e regiões, com a fonte de cada linha. Quem entra na lista de espera garante o preço de fundador.</p><a class="btn" href="/#start">Entrar na lista de espera</a></aside>
+<aside class="box" aria-labelledby="box-t"><h2 id="box-t">Saiba o que muda, e por quê, antes das 7h.</h2><p>O Morning Brief traz, todo dia útil antes das 7h, os poucos sinais que mexem no seu setor, com a fonte de cada linha. R$&nbsp;19,90 por mês, com 7 dias para desistir.</p><a class="btn" href="/#start">Assinar o Morning Brief</a></aside>
 </main>
-<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/#faq-t">Perguntas</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
+<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
 </body>
 </html>
 '''
@@ -384,8 +384,8 @@ def build_expectativas(data, out_dir, home_html):
 .tb{padding:40px 0;border-bottom:1px solid var(--rule)}.scroll{overflow-x:auto;margin-top:20px}
 .tb table{width:100%;border-collapse:collapse;min-width:330px}.tb th,.tb td{padding:12px 10px;text-align:right;border-bottom:1px solid var(--rule);font-size:16px;white-space:nowrap}
 .tb thead th{border-bottom:2px solid var(--ink);font-weight:600}.tb th[scope=row],.tb thead th:first-child{text-align:left;font-weight:500;white-space:normal;padding-left:0}
-.qa{padding:40px 0}.qa details{border-top:1px solid var(--rule);padding:16px 0}.qa summary{cursor:pointer;font:400 22px/1.25 var(--serif)}.qa p{margin:10px 0 0;max-width:62ch}
-.share{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:28px 0 0;font-weight:600}.share a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--co);color:var(--co);text-decoration:none}
+.qa{padding:40px 0}.qa h2{font:400 clamp(30px,4vw,40px)/1.08 var(--serif);margin:0 0 20px}.qa details{border-top:1px solid var(--rule)}.qa summary{cursor:pointer;font:400 22px/1.25 var(--serif);padding:14px 0;min-height:52px}.qa details[open]{padding-bottom:16px}.qa p{margin:10px 0 0;max-width:62ch}
+.share{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:28px 0 0;font-weight:600}.share a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--co);color:var(--co);text-decoration:none}@media(max-width:560px){.share span{flex-basis:100%}}
 .note{font-size:14px;color:var(--mute);margin:24px 0 0;max-width:62ch}
 @media(max-width:560px){.path li{grid-template-columns:150px 1fr 62px;gap:10px}.tb th,.tb td{font-size:15px;padding:12px 6px}.tb th[scope=row]{padding-left:0}}
 """
@@ -422,7 +422,7 @@ def build_expectativas(data, out_dir, home_html):
 <script type="application/ld+json">{ld_txt}</script>
 </head>
 <body>
-<header class="top"><div class="w"><a class="brand" href="/">{mark}NowHawk</a><a class="cta" href="/#start">Lista de espera</a></div></header>
+<header class="top"><div class="w"><a class="brand" href="/">{mark}NowHawk</a><a class="cta" href="/#start">Assinar</a></div></header>
 <main class="w">
 <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / Expectativas do mercado</nav>
 <h1>O que o mercado espera para {esc(y)}</h1>
@@ -434,9 +434,9 @@ def build_expectativas(data, out_dir, home_html):
 <section class="qa" aria-labelledby="qa-t"><h2 id="qa-t">Perguntas sobre estes números</h2>{faq_html}
 <p class="note">Fonte: <a href="{esc(e.get('url'))}" rel="noopener">Boletim Focus, Banco Central do Brasil</a>. Os valores de hoje estão em <a href="/indicadores/">Selic, dólar e IPCA hoje</a>.</p>
 <div class="share"><span>Mande para um colega</span><a href="{esc(wa)}" target="_blank" rel="noopener">WhatsApp</a><a href="{esc(li)}" target="_blank" rel="noopener">LinkedIn</a></div></section>
-<aside class="box" aria-labelledby="box-t"><h2 id="box-t">Saiba o que muda nessas projeções, e por quê.</h2><p>O Morning Brief vai trazer, todo dia, os poucos sinais que mexem nos seus setores e regiões, com a fonte de cada linha. Quem entra na lista de espera garante o preço de fundador.</p><a class="btn" href="/#start">Entrar na lista de espera</a></aside>
+<aside class="box" aria-labelledby="box-t"><h2 id="box-t">Saiba o que muda nessas projeções, e por quê.</h2><p>O Morning Brief traz, todo dia útil antes das 7h, os poucos sinais que mexem no seu setor, com a fonte de cada linha. R$&nbsp;19,90 por mês, com 7 dias para desistir.</p><a class="btn" href="/#start">Assinar o Morning Brief</a></aside>
 </main>
-<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/indicadores/">Indicadores</a><a href="/#teams">Para equipes</a><a href="/privacidade/">Privacidade</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
+<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span><nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav><span class="cr">Site criado por NeuroplianceLAB</span></div></footer>
 </body>
 </html>
 '''
