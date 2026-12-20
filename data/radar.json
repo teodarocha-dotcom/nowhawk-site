@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T14:13:54Z",
+ "updated": "2026-12-20T14:28:37Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T14:13:54Z",
-   "seconds": 0.9
+   "at": "2026-12-20T14:28:37Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T14:13:54Z",
-   "seconds": 0.8
+   "at": "2026-12-20T14:28:37Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T14:13:54Z",
-   "seconds": 4.2
+   "at": "2026-12-20T14:28:37Z",
+   "seconds": 1.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T14:13:54Z",
+   "at": "2026-12-20T14:28:37Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T14:13:54Z",
-   "seconds": 1.7
+   "at": "2026-12-20T14:28:37Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,24 @@
  ],
  "mundo": [
   {
+   "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+   "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T14:15:27Z"
+  },
+  {
+   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+   "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+   "source": "NPR",
+   "time": "2026-12-20T14:12:40Z"
+  },
+  {
+   "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+   "source": "The Guardian",
+   "time": "2026-12-20T14:09:17Z"
+  },
+  {
    "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
    "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
    "source": "The Guardian",
@@ -216,34 +234,10 @@
    "time": "2026-12-20T14:00:10Z"
   },
   {
-   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "source": "The Guardian",
-   "time": "2026-12-20T14:00:07Z"
-  },
-  {
-   "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
-   "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
-   "source": "France 24",
-   "time": "2026-12-20T13:44:40Z"
-  },
-  {
    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
    "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
    "source": "NPR",
    "time": "2026-12-20T13:41:34Z"
-  },
-  {
-   "title": "Christmas cheer in Indonesia masks fears for religious freedom",
-   "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
-   "source": "France 24",
-   "time": "2026-12-20T13:33:48Z"
-  },
-  {
-   "title": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
-   "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
-   "source": "France 24",
-   "time": "2026-12-20T13:32:18Z"
   },
   {
    "title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
@@ -274,6 +268,12 @@
    "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-20T12:52:00Z"
+  },
+  {
+   "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+   "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T12:46:41Z"
   }
  ],
  "brasil_no_mundo": [
