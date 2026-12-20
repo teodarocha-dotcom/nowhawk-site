@@ -649,6 +649,199 @@ def build_seu_site(out_dir, icon_tag, data):
     return url
 
 
+# ---------------------------------------------------------------- method
+def build_metodo(out_dir, icon_tag):
+    url = SITE + 'metodo/'
+    title = 'Método: como o NowHawk lê, escolhe, pesa e cita | NowHawk'
+    desc = ('Como o NowHawk trabalha: as fontes que lê a cada 15 minutos, como a inteligência artificial escolhe e pesa de 1 a 5 '
+            'os sinais de cada setor, o que é checado antes do envio e como corrigimos erros.')
+    trail = [('Início', SITE), ('Método', url)]
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'AboutPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
+         'isPartOf': {'@id': SITE + '#website'}, 'about': {'@id': SITE + '#org'}, 'publisher': arquivo.ORG,
+         'breadcrumb': {'@id': url + '#crumbs'}, 'dateModified': '2026-12-20'},
+        setores.crumbs_ld(url, trail)]}
+    html = f"""{crumbs(trail)}
+<h1>Como o NowHawk trabalha.</h1>
+<p class="lead">Máquinas leem tudo, e cada linha mostra a fonte. Aqui está, sem segredo, de onde vem cada informação, como a inteligência artificial escolhe e pesa os sinais, o que é checado antes do envio e como corrigimos erros.</p>
+<section class="sec" aria-labelledby="m1"><h2 id="m1">As fontes</h2>
+<ul class="chg">
+<li><b>Brasil:</b> Agência Brasil, a agência pública de notícias.</li>
+<li><b>Agronegócio:</b> Canal Rural e AgFeed.</li>
+<li><b>Mundo:</b> BBC, Al Jazeera, DW, France 24, The Guardian, NPR, ONU News, CNBC e The New York Times.</li>
+<li><b>Números:</b> Selic e dólar comercial do Banco Central do Brasil, IPCA do IBGE e as projeções do mercado do Boletim Focus, também do Banco Central.</li>
+<li><b>Mercados de previsão:</b> as probabilidades da Kalshi para perguntas como as próximas decisões do Federal Reserve, no radar ao vivo.</li>
+</ul>
+<p class="src2">Usamos o título e o link que cada fonte publica nos seus canais abertos, na língua original. Não copiamos as matérias: cada linha leva à fonte, onde está o texto completo.</p></section>
+<section class="sec" aria-labelledby="m2"><h2 id="m2">A cada 15 minutos</h2>
+<p>O radar ao vivo, na <a href="/">página inicial</a>, lê as fontes a cada 15 minutos e mostra as manchetes com a hora e a fonte de cada uma. Os números são atualizados assim que o Banco Central e o IBGE publicam.</p></section>
+<section class="sec" aria-labelledby="m3"><h2 id="m3">Como cada Morning Brief é escrito</h2>
+<p>Todo dia útil de manhã, para cada um dos <a href="/setores/">9 setores</a>, as manchetes mais recentes vão para um modelo de inteligência artificial da Anthropic, com regras fixas:</p>
+<ul class="chg">
+<li>Escolher de 3 a 5 manchetes que mais importam hoje para empresas do setor no Brasil, de preferência fatos com consequência concreta: decisões, números, regras, conflitos e mercados.</li>
+<li>Nunca duas manchetes sobre o mesmo fato. Crimes isolados, esportes, celebridades e curiosidades ficam de fora.</li>
+<li>O teste de cada sinal: um diretor de empresa deste setor mudaria algo nesta semana por causa dele? Com poucas manchetes do setor, o brief sai com só 3 sinais.</li>
+<li>Usar só o que a manchete diz, sem nenhum fato, número, nome ou data a mais. Quando a manchete não basta para afirmar um efeito, o texto diz o que acompanhar.</li>
+<li>Manchete em português sai como foi publicada. Em outra língua, é traduzida de forma fiel e curta.</li>
+</ul>
+<h3>O peso de cada sinal</h3>
+<p>Cada sinal ganha um peso de 1 a 5 para o setor: <b>5</b> muda decisões desta semana, <b>3</b> merece atenção e <b>1</b> é contexto que vale saber. Os pesos de todos os setores, dia a dia, formam o <a href="/termometro/">Termômetro NowHawk</a>.</p></section>
+<section class="sec" aria-labelledby="m4"><h2 id="m4">O que é checado antes do envio</h2>
+<p>Antes de cada envio, o próprio sistema confere a resposta da inteligência artificial:</p>
+<ul class="chg">
+<li>de 3 a 5 sinais, sem repetir;</li>
+<li>cada sinal corresponde a uma manchete real da lista, com a fonte e o link dela;</li>
+<li>o peso vai de 1 a 5, e cada texto respeita o tamanho;</li>
+<li>a frase de abertura fala só dos sinais escolhidos;</li>
+<li>nenhum texto recomenda comprar, vender ou investir.</li>
+</ul>
+<p>Se algo falha, a IA reescreve uma vez, sabendo o que corrigir. Se a falha estiver só na abertura, ela é trocada por uma frase fixa com o sinal mais forte. Se o problema continuar, o brief daquele setor não sai com o erro.</p></section>
+<section class="sec" aria-labelledby="m5"><h2 id="m5">Os números e o resumo de hora em hora</h2>
+<p>Selic, dólar e IPCA vêm direto do Banco Central e do IBGE, sempre com a data a que se referem. O <a href="/expectativas/">Boletim Focus</a> mostra a mediana das projeções do mercado e quanto ela mudou em quatro semanas.</p>
+<p>O <a href="/conjuntura/">resumo da conjuntura</a> sai de hora em hora, das 6h às 22h: os três acontecimentos que mais importam para empresas no Brasil, com o motivo, o que acompanhar e a fonte, pelas mesmas regras.</p></section>
+<section class="sec" aria-labelledby="m6"><h2 id="m6">O que não fazemos</h2>
+<ul class="chg">
+<li>Não recomendamos comprar, vender ou manter investimentos. É informação e análise.</li>
+<li>Não tomamos lado político. Descrevemos posições.</li>
+<li>Não inventamos fatos, números ou nomes.</li>
+<li>Não vendemos nem alugamos dados de leitores. Veja a <a href="/privacidade/">privacidade</a>.</li>
+</ul></section>
+<section class="sec" aria-labelledby="m7"><h2 id="m7">Erros e correções</h2>
+<p>Erros podem acontecer: a IA pode entender mal uma manchete, e a própria fonte pode se corrigir depois. Por isso cada linha leva à fonte; confira antes de decidir. Se você achar um erro, responda o e-mail do Morning Brief ou escreva para contato@nowhawk.com, e a gente corrige.</p></section>
+<section class="sec" aria-labelledby="m8"><h2 id="m8">Quem faz</h2>
+<p>O NowHawk é um produto da NeuroplianceLAB. O responsável é Juvenal Tenório da Rocha (MEI, CNPJ 70.473.856/0001-60), em Três Corações (MG). Veja os <a href="/termos/">termos de uso</a>.</p></section>
+"""
+    setores.write(out_dir, 'metodo', page(title, desc, url, ld, icon_tag, html))
+    return url
+
+
+# ---------------------------------------------------------------- the NowHawk thermometer
+TERMO_START = date(2026, 12, 21)
+TERMO_CSS = """
+.tm{list-style:none;margin:22px 0 0;padding:0}
+.tm li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:6px 18px;padding:14px 0;border-top:1px solid var(--rule)}
+.tm .nm{font:400 22px/1.2 var(--serif)}.tm .nm a{color:inherit}
+.tm .bx{height:14px;border-radius:7px;background:rgba(21,52,201,.1);overflow:hidden;margin-top:6px}
+.tm .bx i{display:block;height:100%;border-radius:7px;background:var(--co)}
+.tm .nb{font-size:15px;color:#3B4056;margin-top:6px}.tm .nb b{color:var(--ink)}
+.tm .hd{grid-column:2;font-size:15px;color:#3B4056;max-width:62ch}.tm .hd a{color:inherit}
+@media(max-width:620px){.tm li{grid-template-columns:1fr}.tm .hd{grid-column:1}}
+"""
+
+
+def termometro_rows():
+    """One row per real Morning Brief edition (never the hand-made samples), oldest first."""
+    folder = os.path.join(DATA, 'briefs')
+    out = []
+    if not os.path.isdir(folder):
+        return out
+    for d in sorted(os.listdir(folder)):
+        if not re.match(r'^\d{4}-\d{2}-\d{2}$', d) or date.fromisoformat(d) < TERMO_START:
+            continue
+        for f in sorted(os.listdir(os.path.join(folder, d))):
+            b = load(os.path.join(folder, d, f), None) if f.endswith('.json') else None
+            if not b or b.get('kind') != 'edicao' or not b.get('sinais'):
+                continue
+            sig = b['sinais']
+            ws = [int(s.get('peso') or 0) for s in sig]
+            top = max(sig, key=lambda s: int(s.get('peso') or 0))
+            slug = b.get('sector') or f[:-5]
+            out.append({'data': d, 'setor': slug, 'nome': (brief.SECTOR.get(slug) or (slug, b.get('name') or slug))[1],
+                        'sinais': len(ws), 'sinais_fortes': sum(w >= 4 for w in ws), 'peso_total': sum(ws),
+                        'peso_maximo': max(ws), 'destaque': top.get('titulo', ''), 'fonte': top.get('fonte', ''),
+                        'link': top.get('url', '')})
+    return out
+
+
+def build_termometro(out_dir, icon_tag):
+    """Returns (url, lastmod or None, has_data)."""
+    url = SITE + 'termometro/'
+    rows = termometro_rows()
+    title = 'Termômetro NowHawk: quanto o noticiário pesou em cada setor | NowHawk'
+    desc = ('Todo dia útil, quantos sinais fortes cada setor da economia brasileira teve no noticiário, pelos pesos de 1 a 5 do '
+            'Morning Brief. Com histórico e dados abertos para baixar.')
+    trail = [('Início', SITE), ('Termômetro NowHawk', url)]
+    days = sorted({r['data'] for r in rows})
+    os.makedirs(os.path.join(out_dir, 'data'), exist_ok=True)
+    cols = ['data', 'setor', 'nome', 'sinais', 'sinais_fortes', 'peso_total', 'peso_maximo', 'destaque', 'fonte', 'link']
+    import csv
+    with open(os.path.join(out_dir, 'data', 'termometro.csv'), 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f)
+        w.writerow(cols)
+        for r in rows:
+            w.writerow([r[c] for c in cols])
+    with open(os.path.join(out_dir, 'data', 'termometro.json'), 'w', encoding='utf-8') as f:
+        json.dump({'nome': 'Termômetro NowHawk', 'fonte': url, 'licenca': 'CC BY 4.0', 'linhas': rows}, f, ensure_ascii=False)
+    graph = [{'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
+              'isPartOf': {'@id': SITE + '#website'}, 'publisher': arquivo.ORG, 'breadcrumb': {'@id': url + '#crumbs'}},
+             setores.crumbs_ld(url, trail)]
+    if rows:
+        graph.append({'@type': 'Dataset', '@id': url + '#dataset', 'name': 'Termômetro NowHawk', 'url': url,
+                      'description': ('Para cada setor da economia brasileira e cada dia útil, o número de sinais do Morning Brief do NowHawk, '
+                                      'quantos tiveram peso 4 ou 5 e a soma dos pesos de 1 a 5.'),
+                      'inLanguage': 'pt-BR', 'creator': arquivo.ORG, 'publisher': arquivo.ORG, 'isAccessibleForFree': True,
+                      'license': 'https://creativecommons.org/licenses/by/4.0/', 'temporalCoverage': f'{days[0]}/{days[-1]}',
+                      'spatialCoverage': {'@type': 'Country', 'name': 'Brasil'}, 'dateModified': days[-1],
+                      'keywords': ['termômetro setorial', 'noticiário econômico', 'setores da economia', 'Brasil'],
+                      'variableMeasured': ['sinais', 'sinais_fortes', 'peso_total', 'peso_maximo'],
+                      'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': SITE + 'data/termometro.csv'},
+                                       {'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': SITE + 'data/termometro.json'}]})
+    ld = {'@context': 'https://schema.org', '@graph': graph}
+    if rows:
+        last = days[-1]
+        today_rows = sorted([r for r in rows if r['data'] == last], key=lambda r: (-r['peso_total'], -r['sinais_fortes'], r['nome']))
+        lead_txt = (f'Em {dshort(date.fromisoformat(last))}, o setor com o noticiário mais pesado foi <b>{esc(today_rows[0]["nome"])}</b>: '
+                    f'{today_rows[0]["sinais_fortes"]} sinais fortes e peso total {today_rows[0]["peso_total"]}.')
+        items = ''.join(
+            f'<li><div class="nm"><a href="/setores/{esc(r["setor"])}/">{esc(r["nome"])}</a></div><div>'
+            f'<div class="bx" aria-hidden="true"><i style="width:{min(100, round(r["peso_total"] / 25 * 100))}%"></i></div>'
+            f'<div class="nb"><b>Peso {r["peso_total"]}</b> · {r["sinais_fortes"]} {"sinal forte" if r["sinais_fortes"] == 1 else "sinais fortes"} '
+            f'de {r["sinais"]}</div></div>'
+            f'<div class="hd">Mais forte: <a href="{esc(r["link"])}" rel="noopener">{esc(r["destaque"])}</a> ({esc(r["fonte"])})</div></li>'
+            for r in today_rows)
+        week = days[-5:]
+        by = {(r['data'], r['setor']): r for r in rows}
+        secs = [s for s in brief.SECTORS if any((d, s[0]) in by for d in week)]
+        head = ''.join(f'<th scope="col">{date.fromisoformat(d).strftime("%d/%m")}</th>' for d in week)
+        body = ''
+        for s in secs:
+            vals = [by[(d, s[0])]['peso_total'] if (d, s[0]) in by else None for d in week]
+            got = [v for v in vals if v is not None]
+            body += (f'<tr><th scope="row">{esc(s[1])}</th>' + ''.join(f'<td>{v if v is not None else "–"}</td>' for v in vals)
+                     + f'<td><b>{sum(got) / len(got):.1f}</b></td></tr>'.replace('.', ','))
+        table = (f'<div class="scroll"><table class="tbl wide"><caption class="src2" style="caption-side:bottom;text-align:left">'
+                 f'Peso total de cada setor por dia útil (de 0 a 25).</caption><thead><tr><th scope="col">Setor</th>{head}'
+                 f'<th scope="col">Média</th></tr></thead><tbody>{body}</tbody></table></div>')
+        now_html = f"""<section class="sec" aria-labelledby="t1"><h2 id="t1">Em {esc(dshort(date.fromisoformat(last)))}</h2>
+<ul class="tm">{items}</ul></section>
+<section class="sec" aria-labelledby="t2"><h2 id="t2">Nos últimos dias úteis</h2>{table}</section>"""
+        lastmod = last + 'T10:30:00Z'
+    else:
+        lead_txt = 'A medição começa em 21 de dezembro de 2026, com a primeira edição do Morning Brief. Volte depois das 7h.'
+        now_html = ''
+        lastmod = None
+    html = f"""{crumbs(trail)}
+<h1>Termômetro NowHawk.</h1>
+<p class="lead">Quanto o noticiário pesou em cada setor da economia, todo dia útil. {lead_txt}</p>
+{now_html}
+<section class="sec" aria-labelledby="t3"><h2 id="t3">Como é medido</h2>
+<p>Todo dia útil, o Morning Brief de cada setor escolhe de 3 a 5 sinais nas manchetes mais recentes e dá a cada um um peso de 1 a 5: <b>5</b> muda decisões desta semana, <b>3</b> merece atenção e <b>1</b> é contexto. O <a href="/metodo/">método</a> explica as regras.</p>
+<ul class="chg">
+<li><b>Peso total:</b> a soma dos pesos dos sinais do dia, de 0 a 25. Quanto maior, mais coisa relevante para o setor apareceu no noticiário.</li>
+<li><b>Sinais fortes:</b> quantos sinais tiveram peso 4 ou 5.</li>
+</ul>
+<p class="src2">O Termômetro mede a intensidade do noticiário relevante para cada setor, segundo os pesos que a inteligência artificial do NowHawk dá aos sinais. Não é indicador econômico nem previsão. Depende das manchetes publicadas nas fontes abertas que o NowHawk lê, e só conta edições reais, nunca exemplos.</p></section>
+<section class="sec" aria-labelledby="t4"><h2 id="t4">Dados abertos</h2>
+<p>O histórico completo pode ser baixado e usado livremente, com crédito ao NowHawk (licença CC BY 4.0): <a href="/data/termometro.csv">termometro.csv</a> e <a href="/data/termometro.json">termometro.json</a>.</p>
+<p class="src2">Como citar: Termômetro NowHawk, nowhawk.com/termometro, com a data consultada.</p></section>
+"""
+    css = CSS + TERMO_CSS
+    h = arquivo.head('pt', title, desc, url, None, ld, icon_tag, 'website', css,
+                     **({} if rows else {'robots': 'noindex, follow'}))
+    setores.write(out_dir, 'termometro', h + '<main class="w">\n' + html + arquivo.tail('pt'))
+    return url, lastmod, bool(rows)
+
+
 # ---------------------------------------------------------------- all
 def build_all(out_dir, home_html, data):
     """Returns sitemap rows [(url, changefreq, priority, lastmod, None)] and the urls new or changed today."""
@@ -685,6 +878,13 @@ def build_all(out_dir, home_html, data):
     build_quadro(out_dir, data)
     u = build_seu_site(out_dir, icon_tag, data)
     rows.append((u, 'monthly', '0.6', '2026-12-20', None))
+    u = build_metodo(out_dir, icon_tag)
+    rows.append((u, 'monthly', '0.7', '2026-12-20', None))
+    u, lm, has = build_termometro(out_dir, icon_tag)
+    if has:
+        rows.append((u, 'daily', '0.8', lm, None))
+        if lm[:10] == today.isoformat():
+            fresh.append(u)
     return rows, sorted(set(fresh))
 
 
@@ -703,4 +903,11 @@ def llms_extra(today, data):
     recs = focus_files()
     if recs:
         L.append(f'- Latest Boletim Focus: published {recs[-1]["publicado"]}. More: {focus_url(recs[-1])}')
+    rows = termometro_rows()
+    if rows:
+        last = max(r['data'] for r in rows)
+        top = sorted([r for r in rows if r['data'] == last], key=lambda r: (-r['peso_total'], -r['sinais_fortes']))[:3]
+        L.append(f'- Termômetro NowHawk, {last} (how heavy the news was for each sector, sum of signal weights 0-25): '
+                 + '; '.join(f"{r['nome']} {r['peso_total']} ({r['sinais_fortes']} strong signals)" for r in top)
+                 + f'. Open data: {SITE}data/termometro.csv. More: {SITE}termometro/')
     return ('\n## Calendar and latest releases\n\n' + '\n'.join(L) + '\n') if L else ''

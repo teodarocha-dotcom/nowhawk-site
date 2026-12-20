@@ -198,7 +198,8 @@ def tail(lang, extra=''):
             f'{setores.FOOT if lang == "pt" else FOOT_EN}\n</body>\n</html>\n')
 
 
-ORG = {'@type': 'Organization', '@id': SITE + '#org', 'name': 'NowHawk', 'url': SITE}
+ORG = {'@type': 'Organization', '@id': SITE + '#org', 'name': 'NowHawk', 'url': SITE,
+       'sameAs': ['https://www.instagram.com/nowhawkintelligence/']}
 
 
 # ---------------------------------------------------------------- conjuntura
