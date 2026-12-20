@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T13:00:10Z",
+ "updated": "2026-12-20T13:14:51Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T13:00:10Z",
-   "seconds": 1.1
+   "at": "2026-12-20T13:14:51Z",
+   "seconds": 0.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T13:00:10Z",
-   "seconds": 0.4
+   "at": "2026-12-20T13:14:51Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T13:00:10Z",
-   "seconds": 0.7
+   "at": "2026-12-20T13:14:51Z",
+   "seconds": 1.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T13:00:10Z",
+   "at": "2026-12-20T13:14:51Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T13:00:10Z",
-   "seconds": 2.7
+   "at": "2026-12-20T13:14:51Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,30 @@
  ],
  "mundo": [
   {
+   "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T13:13:48Z"
+  },
+  {
+   "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T13:05:44Z"
+  },
+  {
+   "title": "Researchers say ban on lesser-known psychedelics could hamper rollout of new medical treatments",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
+   "source": "The Guardian",
+   "time": "2026-12-20T13:00:08Z"
+  },
+  {
+   "title": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+   "source": "The Guardian",
+   "time": "2026-12-20T13:00:06Z"
+  },
+  {
    "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
    "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -216,18 +240,6 @@
    "time": "2026-12-20T12:46:41Z"
   },
   {
-   "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-   "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T12:33:11Z"
-  },
-  {
-   "title": "How severe is Iran’s energy crisis as winter sets in?",
-   "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T12:08:06Z"
-  },
-  {
    "title": "JD Vance booed by young conservatives at Turning Point event",
    "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -238,18 +250,6 @@
    "url": "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
    "source": "The Guardian",
    "time": "2026-12-20T12:00:10Z"
-  },
-  {
-   "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-   "source": "The Guardian",
-   "time": "2026-12-20T12:00:10Z"
-  },
-  {
-   "title": "Proposed changes to how personality disorders are classified could change treatment options",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
-   "source": "The Guardian",
-   "time": "2026-12-20T12:00:09Z"
   },
   {
    "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
