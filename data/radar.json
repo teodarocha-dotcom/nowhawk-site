@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T15:33:38Z",
+ "updated": "2026-12-20T15:47:37Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T15:33:38Z",
-   "seconds": 0.8
+   "at": "2026-12-20T15:47:37Z",
+   "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T15:33:38Z",
-   "seconds": 0.8
+   "at": "2026-12-20T15:47:37Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T15:33:38Z",
-   "seconds": 4.3
+   "at": "2026-12-20T15:47:37Z",
+   "seconds": 0.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T15:33:38Z",
+   "at": "2026-12-20T15:47:37Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T15:33:38Z",
-   "seconds": 1.8
+   "at": "2026-12-20T15:47:37Z",
+   "seconds": 13.5
   },
   "expectativas": {
    "ok": true,
@@ -106,6 +106,18 @@
  ],
  "agro": [
   {
+   "title": "Lula comemora nova escala 5×2 e admite possíveis dificuldades pontuais",
+   "url": "https://www.canalrural.com.br/politica/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T15:37:21Z"
+  },
+  {
+   "title": "O Brasil não compete com agricultores de outros países, mas contra a fome global",
+   "url": "https://www.canalrural.com.br/opiniao-noticias/o-brasil-nao-compete-com-agricultores-de-outros-paises-mas-contra-a-fome-global/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T15:16:45Z"
+  },
+  {
    "title": "No Brasil, o urgente dá audiência e o importante pode esperar",
    "url": "https://www.canalrural.com.br/opiniao-noticias/no-brasil-o-urgente-da-audiencia-e-o-importante-pode-esperar/",
    "source": "Canal Rural",
@@ -140,18 +152,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/previsao-de-calor-no-parana-indica-maximas-de-33-c-na-sexta-feira-25/",
    "source": "Canal Rural",
    "time": "2026-12-20T11:42:08Z"
-  },
-  {
-   "title": "Calor persistente deve levar máximas a 36 °C no RS até sexta-feira (25)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/calor-persistente-deve-levar-maximas-a-36-c-no-rs-ate-sexta-feira-25/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T11:41:05Z"
-  },
-  {
-   "title": "Onda de calor deve levar máximas a 35°C em Santa Catarina até sexta-feira (25)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/onda-de-calor-deve-levar-maximas-a-35c-em-santa-catarina-ate-sexta-feira-25/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T11:39:29Z"
   },
   {
    "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
@@ -204,10 +204,40 @@
  ],
  "mundo": [
   {
+   "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+   "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-20T15:40:00Z"
+  },
+  {
+   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+   "source": "France 24",
+   "time": "2026-12-20T15:37:00Z"
+  },
+  {
+   "title": "France holds teens on terror charges over suspected plot against hard-left",
+   "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
+   "source": "France 24",
+   "time": "2026-12-20T15:35:27Z"
+  },
+  {
+   "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+   "source": "The Guardian",
+   "time": "2026-12-20T15:33:41Z"
+  },
+  {
    "title": "Vance calls out hecklers as he's booed at conservative conference",
    "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-20T15:29:13Z"
+  },
+  {
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "source": "The Guardian",
+   "time": "2026-12-20T15:28:15Z"
   },
   {
    "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
@@ -244,36 +274,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-20T14:42:11Z"
-  },
-  {
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T14:38:23Z"
-  },
-  {
-   "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
-   "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-   "source": "The Guardian",
-   "time": "2026-12-20T14:31:02Z"
-  },
-  {
-   "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T14:30:55Z"
-  },
-  {
-   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-   "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
-   "source": "France 24",
-   "time": "2026-12-20T14:28:03Z"
-  },
-  {
-   "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
-   "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T14:15:27Z"
   }
  ],
  "brasil_no_mundo": [
@@ -293,12 +293,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
