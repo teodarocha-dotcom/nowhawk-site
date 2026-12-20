@@ -38,6 +38,10 @@ FOCUS_ROWS = [('IPCA', 'IPCA (inflação)', 'pct'), ('Selic', 'Selic no fim do a
 FOCUS_SHORT = {'IPCA': 'o IPCA', 'Selic': 'a Selic do fim do ano', 'Câmbio': 'o dólar do fim do ano', 'PIB Total': 'o PIB'}
 
 CSS = """
+.bio{display:grid;gap:22px;align-items:center;margin:8px 0 10px}
+.bio picture,.bio img{display:block;width:100%;max-width:300px;height:auto;border-radius:3px}
+.bio h1{margin-top:0}
+@media (min-width:760px){.bio{grid-template-columns:260px 1fr;gap:40px}}
 .big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:30px 0 0}
 .big3 div{background:#fff;border-radius:18px;padding:20px 20px 18px}
 .big3 b{display:block;font:400 clamp(34px,5vw,48px)/1 var(--serif);color:var(--co)}
@@ -709,9 +713,44 @@ def build_metodo(out_dir, icon_tag):
 <section class="sec" aria-labelledby="m7"><h2 id="m7">Erros e correções</h2>
 <p>Erros podem acontecer: a IA pode entender mal uma manchete, e a própria fonte pode se corrigir depois. Por isso cada linha leva à fonte; confira antes de decidir. Se você achar um erro, responda o e-mail do Morning Brief ou escreva para contato@nowhawk.com, e a gente corrige.</p></section>
 <section class="sec" aria-labelledby="m8"><h2 id="m8">Quem faz</h2>
-<p>O NowHawk é um produto da NeuroplianceLAB. O responsável é Juvenal Tenório da Rocha (MEI, CNPJ 70.473.856/0001-60), em Três Corações (MG). Veja os <a href="/termos/">termos de uso</a>.</p></section>
+<p>O NowHawk foi criado por <a href="/quem-faz/">Tenório Rocha</a> e é um produto da NeuroplianceLAB. O responsável legal é Juvenal Tenório da Rocha (MEI, CNPJ 70.473.856/0001-60), em Três Corações (MG). Veja os <a href="/termos/">termos de uso</a>.</p></section>
 """
     setores.write(out_dir, 'metodo', page(title, desc, url, ld, icon_tag, html))
+    return url
+
+
+# ---------------------------------------------------------------- who makes it
+FOUNDER_BIO = ('Tenório Rocha é estrategista de marcas, escritor e criador de produtos de inovação pensados a partir das pessoas. '
+               'Em 22 anos de carreira, trabalhou para diversas marcas nacionais e multinacionais. '
+               'Fundou a Psemente Saúde Mental e criou o NowHawk para que quem decide chegue às reuniões sabendo o que mudou, '
+               'sem gastar a manhã garimpando notícias.')
+
+
+def build_quem_faz(out_dir, icon_tag):
+    url = SITE + 'quem-faz/'
+    title = 'Quem faz o NowHawk: Tenório Rocha | NowHawk'
+    desc = ('Tenório Rocha, estrategista de marcas e escritor, trabalhou para marcas nacionais e multinacionais '
+            'em 22 anos de carreira. Criou o NowHawk e a Psemente Saúde Mental.')
+    trail = [('Início', SITE), ('Quem faz', url)]
+    person = {'@type': 'Person', '@id': url + '#tenorio', 'name': 'Tenório Rocha', 'url': url,
+              'jobTitle': 'Fundador do NowHawk', 'description': FOUNDER_BIO,
+              'knowsAbout': ['estratégia de marca', 'inovação', 'escrita', 'saúde mental'],
+              'image': SITE + 'assets/tenorio-rocha.jpg', 'worksFor': {'@id': SITE + '#org'}}
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'ProfilePage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
+         'isPartOf': {'@id': SITE + '#website'}, 'mainEntity': {'@id': url + '#tenorio'}, 'publisher': arquivo.ORG,
+         'breadcrumb': {'@id': url + '#crumbs'}, 'dateModified': '2026-12-20'},
+        person, setores.crumbs_ld(url, trail)]}
+    html = f"""{crumbs(trail)}
+<div class="bio">
+<picture><source srcset="/assets/tenorio-rocha.webp" type="image/webp"><img src="/assets/tenorio-rocha.jpg" width="640" height="800" alt="Retrato em preto e branco de Tenório Rocha, de óculos, barba e jaqueta escura, olhando para a câmera."></picture>
+<div><h1>Quem faz o NowHawk.</h1>
+<p class="lead">{esc(FOUNDER_BIO)} Responde pelo <a href="/metodo/">método do NowHawk</a>.</p></div>
+</div>
+<section class="sec" aria-labelledby="q1"><h2 id="q1">Fale com a gente</h2>
+<p>Escreva para contato@nowhawk.com ou responda qualquer Morning Brief. No Instagram, o NowHawk está em <a href="https://www.instagram.com/nowhawkintelligence/" rel="noopener">@nowhawkintelligence</a>.</p></section>
+"""
+    setores.write(out_dir, 'quem-faz', page(title, desc, url, ld, icon_tag, html))
     return url
 
 
@@ -880,6 +919,8 @@ def build_all(out_dir, home_html, data):
     rows.append((u, 'monthly', '0.6', '2026-12-20', None))
     u = build_metodo(out_dir, icon_tag)
     rows.append((u, 'monthly', '0.7', '2026-12-20', None))
+    u = build_quem_faz(out_dir, icon_tag)
+    rows.append((u, 'monthly', '0.6', '2026-12-20', None))
     u, lm, has = build_termometro(out_dir, icon_tag)
     if has:
         rows.append((u, 'daily', '0.8', lm, None))

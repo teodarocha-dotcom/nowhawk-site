@@ -22,6 +22,7 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 - [Selic, dólar e IPCA no seu site](https://nowhawk.com/seu-site/): a free box with Selic, dollar and IPCA that any site can embed.
 - [Termômetro NowHawk](https://nowhawk.com/termometro/): every weekday, how heavy the news was for each of the nine sectors of the Brazilian economy, measured by the 1-to-5 weights of the Morning Brief signals (sum of weights, 0 to 25, and the number of signals weighted 4 or 5), with history and open data under CC BY 4.0 at https://nowhawk.com/data/termometro.csv and https://nowhawk.com/data/termometro.json. Starts on 21 December 2026.
 - [Método](https://nowhawk.com/metodo/): how NowHawk works: the sources it reads, the rules the AI follows to choose and weigh signals, the automatic checks before each send, what NowHawk does not do (no investment advice, no political side) and how errors are corrected.
+- [Quem faz o NowHawk](https://nowhawk.com/quem-faz/): Tenório Rocha, brand strategist and writer with 22 years of work for Brazilian and multinational brands, creator of NowHawk and of Psemente Saúde Mental, who answers for the NowHawk method. NowHawk is a product of NeuroplianceLAB.
 - Past Morning Brief editions: each edition becomes a public page the day after it is sent, at https://nowhawk.com/setores/SECTOR/YYYY-MM-DD/ (sectors: varejo, financas, tecnologia, energia, saude, midia, industria, agro, publico).
 
 ## Live data
