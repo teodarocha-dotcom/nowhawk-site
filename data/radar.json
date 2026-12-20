@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T07:50:17Z",
+ "updated": "2026-12-20T08:04:54Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T07:50:17Z",
-   "seconds": 0.9
+   "at": "2026-12-20T08:04:54Z",
+   "seconds": 1.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T07:50:17Z",
-   "seconds": 0.8
+   "at": "2026-12-20T08:04:54Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T07:50:17Z",
-   "seconds": 2.0
+   "at": "2026-12-20T08:04:54Z",
+   "seconds": 1.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T07:50:17Z",
+   "at": "2026-12-20T08:04:54Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T07:50:17Z",
-   "seconds": 1.8
+   "at": "2026-12-20T08:04:54Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,12 @@
  ],
  "mundo": [
   {
+   "title": "British universities can no longer take international students for granted",
+   "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T07:47:06Z"
+  },
+  {
    "title": "BBQ was used to heat home, fire service says",
    "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -268,12 +274,6 @@
    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
    "source": "NPR",
    "time": "2026-12-20T06:27:11Z"
-  },
-  {
-   "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
-   "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T06:00:07Z"
   }
  ],
  "brasil_no_mundo": [
