@@ -1,0 +1,107 @@
+name: Voz do vídeo
+# Narration for the NowHawk promo video, with Google's Gemini text-to-speech voices.
+# Started by hand with a JSON list of lines; each line becomes one WAV in the "voz" artifact (kept 3 days).
+# The key lives only in the GEMINI_API_KEY secret and is never printed.
+on:
+  workflow_dispatch:
+    inputs:
+      falas:
+        description: 'JSON: [{"id": "pt-01", "voz": "Charon", "estilo": "calmo e confiante", "texto": "..."}]'
+        required: true
+        type: string
+      modelo:
+        description: 'Modelo de voz do Gemini'
+        required: false
+        default: 'gemini-3.8-flash-tts'
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: voz
+  cancel-in-progress: false
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Gerar as falas
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FALAS: ${{ inputs.falas }}
+          MODELO: ${{ inputs.modelo }}
+        run: |
+          python3 - <<'EOF'
+          import base64, json, os, re, sys, time, urllib.error, urllib.request, wave
+          key = os.environ.get('GEMINI_API_KEY', '').strip()
+          if not key:
+              sys.exit('Falta o segredo GEMINI_API_KEY')
+          model = (os.environ.get('MODELO') or 'gemini-3.8-flash-tts').strip()
+          if not re.fullmatch(r'[a-z0-9.\-]+', model):
+              sys.exit('nome de modelo inválido')
+          falas = json.loads(os.environ['FALAS'])
+          os.makedirs('voz', exist_ok=True)
+          url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
+
+          def body(f, legacy):
+              part = {'text': f['texto']}
+              if f.get('estilo') and not legacy:
+                  part['speech_metadata'] = {'style': f['estilo']}
+              text = part['text'] if not legacy or not f.get('estilo') else f"Say in a {f['estilo']} way: {part['text']}"
+              part['text'] = text
+              voice = {'prebuiltVoiceConfig': {'voiceName': f.get('voz', 'Charon')}} if legacy else {'voice': f.get('voz', 'Charon')}
+              return {'contents': [{'role': 'user', 'parts': [part]}],
+                      'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': voice}}}
+
+          def save(path, data):
+              raw = base64.b64decode(data['data'])
+              if raw[:4] == b'RIFF':
+                  open(path, 'wb').write(raw)
+                  return
+              m = re.search(r'rate=(\d+)', data.get('mimeType', ''))
+              with wave.open(path, 'wb') as w:
+                  w.setnchannels(1); w.setsampwidth(2); w.setframerate(int(m.group(1)) if m else 24000)
+                  w.writeframes(raw)
+
+          failed, legacy = 0, False
+          for f in falas:
+              if not re.fullmatch(r'[a-z]{2}-[0-9a-z\-]{1,20}', f.get('id', '')):
+                  print('id inválido'); failed += 1; continue
+              done = False
+              for attempt in range(5):
+                  req = urllib.request.Request(url, data=json.dumps(body(f, legacy)).encode(), method='POST',
+                                               headers={'x-goog-api-key': key, 'Content-Type': 'application/json'})
+                  try:
+                      with urllib.request.urlopen(req, timeout=240) as r:
+                          out = json.load(r)
+                      parts = out['candidates'][0]['content']['parts']
+                      data = next(p['inlineData'] for p in parts if 'inlineData' in p)
+                      save(f'voz/{f["id"]}.wav', data)
+                      print(f['id'], 'ok', data.get('mimeType', ''))
+                      done = True
+                      break
+                  except urllib.error.HTTPError as e:
+                      msg = e.read()[:500].decode('utf-8', 'replace')
+                      print(f['id'], 'HTTP', e.code, msg)
+                      if e.code == 400 and not legacy and ('speech_metadata' in msg or 'voice' in msg):
+                          legacy = True  # older request shape
+                          continue
+                      if e.code not in (429, 500, 502, 503, 504):
+                          break
+                      time.sleep(15 * (attempt + 1))
+                  except (KeyError, IndexError, StopIteration, ValueError) as e:
+                      print(f['id'], 'resposta sem áudio', type(e).__name__)
+                      time.sleep(5)
+                  except Exception as e:
+                      print(f['id'], 'erro', type(e).__name__, str(e)[:200])
+                      time.sleep(10)
+              failed += not done
+          print('falas com problema:', failed)
+          sys.exit(1 if failed else 0)
+          EOF
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: voz
+          path: voz/
+          retention-days: 3
+          if-no-files-found: ignore
