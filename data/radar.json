@@ -1,38 +1,45 @@
 {
- "updated": "2026-12-20T11:30:41Z",
+ "updated": "2026-12-20T11:45:29Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T11:30:41Z",
-   "seconds": 0.5
+   "at": "2026-12-20T11:45:29Z",
+   "seconds": 0.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T11:30:41Z",
-   "seconds": 0.3
+   "at": "2026-12-20T11:45:29Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T11:30:41Z",
-   "seconds": 0.4
+   "at": "2026-12-20T11:45:29Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T11:30:41Z",
+   "at": "2026-12-20T11:45:29Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T11:30:41Z",
-   "seconds": 0.5
+   "at": "2026-12-20T11:45:29Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-20T08:43:10Z",
-   "seconds": 1.7
+   "at": "2026-12-20T11:45:29Z",
+   "seconds": 2.0
   }
  },
  "brasil": [
+  {
+   "title": "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T11:01:00Z",
+   "tag": "Cultura"
+  },
   {
    "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
@@ -95,13 +102,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T17:31:00Z",
    "tag": "Geral"
-  },
-  {
-   "title": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T17:08:00Z",
-   "tag": "Justiça"
   }
  ],
  "agro": [
@@ -204,6 +204,30 @@
  ],
  "mundo": [
   {
+   "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T11:34:16Z"
+  },
+  {
+   "title": "Jordan executes three men over deadly church shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T11:32:25Z"
+  },
+  {
+   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T11:22:57Z"
+  },
+  {
+   "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+   "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T11:22:43Z"
+  },
+  {
    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -234,12 +258,6 @@
    "time": "2026-12-20T11:00:03Z"
   },
   {
-   "title": "Jordan executes three men over deadly church shooting",
-   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T10:57:22Z"
-  },
-  {
    "title": "Pakistan and India summon diplomats over border incident",
    "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
    "source": "Al Jazeera",
@@ -256,33 +274,9 @@
    "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
    "source": "France 24",
    "time": "2026-12-20T10:28:20Z"
-  },
-  {
-   "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-   "url": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-20T10:16:00Z"
-  },
-  {
-   "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-   "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T10:05:09Z"
-  },
-  {
-   "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T10:05:08Z"
   }
  ],
  "brasil_no_mundo": [
-  {
-   "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-   "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T03:14:20Z"
-  },
   {
    "title": "Data centers are booming in Brazil. A climate fight is brewing",
    "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
