@@ -656,53 +656,41 @@ def build_seu_site(out_dir, icon_tag, data):
 # ---------------------------------------------------------------- method
 def build_metodo(out_dir, icon_tag):
     url = SITE + 'metodo/'
-    title = 'Método: como o NowHawk lê, escolhe, pesa e cita | NowHawk'
-    desc = ('Como o NowHawk trabalha: as fontes que lê a cada 15 minutos, como a inteligência artificial escolhe e pesa de 1 a 5 '
-            'os sinais de cada setor, o que é checado antes do envio e como corrigimos erros.')
-    trail = [('Início', SITE), ('Método', url)]
+    title = 'Nossos padrões: fontes, regras e correções | NowHawk'
+    desc = ('Os compromissos do NowHawk com quem decide: fontes públicas e citadas, só o que a fonte publicou, '
+            'nenhuma recomendação de investimento, nenhum lado político e correção de erros.')
+    trail = [('Início', SITE), ('Nossos padrões', url)]
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'AboutPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
          'isPartOf': {'@id': SITE + '#website'}, 'about': {'@id': SITE + '#org'}, 'publisher': arquivo.ORG,
          'breadcrumb': {'@id': url + '#crumbs'}, 'dateModified': '2026-12-20'},
         setores.crumbs_ld(url, trail)]}
     html = f"""{crumbs(trail)}
-<h1>Como o NowHawk trabalha.</h1>
-<p class="lead">Máquinas leem tudo, e cada linha mostra a fonte. Aqui está, sem segredo, de onde vem cada informação, como a inteligência artificial escolhe e pesa os sinais, o que é checado antes do envio e como corrigimos erros.</p>
-<section class="sec" aria-labelledby="m1"><h2 id="m1">As fontes</h2>
+<h1>Nossos padrões.</h1>
+<p class="lead">Quem decide precisa confiar no que lê. Estes são os compromissos que o NowHawk cumpre no radar ao vivo, em cada Morning Brief e em cada resumo da conjuntura.</p>
+<section class="sec" aria-labelledby="m1"><h2 id="m1">Cada linha mostra a fonte</h2>
+<p>Lemos fontes públicas e confiáveis, e cada informação leva à fonte, onde está o texto completo:</p>
 <ul class="chg">
 <li><b>Brasil:</b> Agência Brasil, a agência pública de notícias.</li>
 <li><b>Agronegócio:</b> Canal Rural e AgFeed.</li>
 <li><b>Mundo:</b> BBC, Al Jazeera, DW, France 24, The Guardian, NPR, ONU News, CNBC e The New York Times.</li>
-<li><b>Números:</b> Selic e dólar comercial do Banco Central do Brasil, IPCA do IBGE e as projeções do mercado do Boletim Focus, também do Banco Central.</li>
-<li><b>Mercados de previsão:</b> as probabilidades da Kalshi para perguntas como as próximas decisões do Federal Reserve, no radar ao vivo.</li>
+<li><b>Números:</b> Selic e dólar do Banco Central do Brasil, IPCA do IBGE e as projeções do mercado do Boletim Focus.</li>
 </ul>
-<p class="src2">Usamos o título e o link que cada fonte publica nos seus canais abertos, na língua original. Não copiamos as matérias: cada linha leva à fonte, onde está o texto completo.</p></section>
-<section class="sec" aria-labelledby="m2"><h2 id="m2">A cada 15 minutos</h2>
-<p>O radar ao vivo, na <a href="/">página inicial</a>, lê as fontes a cada 15 minutos e mostra as manchetes com a hora e a fonte de cada uma. Os números são atualizados assim que o Banco Central e o IBGE publicam.</p></section>
-<section class="sec" aria-labelledby="m3"><h2 id="m3">Como cada Morning Brief é escrito</h2>
-<p>Todo dia útil de manhã, para cada um dos <a href="/setores/">9 setores</a>, as manchetes mais recentes vão para um modelo de inteligência artificial da Anthropic, com regras fixas:</p>
+<p class="src2">Usamos o título e o link que cada fonte publica nos seus canais abertos, na língua original. Não copiamos as matérias.</p></section>
+<section class="sec" aria-labelledby="m2"><h2 id="m2">Só o que a fonte publicou</h2>
+<p>Nenhum fato, número, nome ou data além do que a fonte publicou. Quando a notícia não basta para afirmar um efeito, dizemos o que acompanhar, em vez de adivinhar. Manchetes em outra língua são traduzidas de forma fiel.</p></section>
+<section class="sec" aria-labelledby="m3"><h2 id="m3">Só o que muda decisões</h2>
+<p>Cada Morning Brief traz de 3 a 5 sinais que importam para empresas do <a href="/setores/">seu setor</a>, nunca dois sobre o mesmo fato. Crimes isolados, esportes, celebridades e curiosidades ficam de fora.</p>
+<p>Cada sinal tem um peso de 1 a 5: <b>5</b> muda decisões desta semana, <b>3</b> merece atenção e <b>1</b> é contexto que vale saber. Os pesos de todos os setores, dia a dia, formam o <a href="/termometro/">Termômetro NowHawk</a>.</p></section>
+<section class="sec" aria-labelledby="m4"><h2 id="m4">Inteligência artificial, com regras e checagem</h2>
+<p>Usamos inteligência artificial para ler as fontes e escrever os sinais, sempre com regras fixas. Antes de cada envio, uma checagem automática confere se cada sinal corresponde a uma notícia real, com a fonte e o link, e se nenhum texto recomenda investimento. O que não passa na checagem não é enviado.</p></section>
+<section class="sec" aria-labelledby="m5"><h2 id="m5">No horário, todo dia</h2>
 <ul class="chg">
-<li>Escolher de 3 a 5 manchetes que mais importam hoje para empresas do setor no Brasil, de preferência fatos com consequência concreta: decisões, números, regras, conflitos e mercados.</li>
-<li>Nunca duas manchetes sobre o mesmo fato. Crimes isolados, esportes, celebridades e curiosidades ficam de fora.</li>
-<li>O teste de cada sinal: um diretor de empresa deste setor mudaria algo nesta semana por causa dele? Com poucas manchetes do setor, o brief sai com só 3 sinais.</li>
-<li>Usar só o que a manchete diz, sem nenhum fato, número, nome ou data a mais. Quando a manchete não basta para afirmar um efeito, o texto diz o que acompanhar.</li>
-<li>Manchete em português sai como foi publicada. Em outra língua, é traduzida de forma fiel e curta.</li>
-</ul>
-<h3>O peso de cada sinal</h3>
-<p>Cada sinal ganha um peso de 1 a 5 para o setor: <b>5</b> muda decisões desta semana, <b>3</b> merece atenção e <b>1</b> é contexto que vale saber. Os pesos de todos os setores, dia a dia, formam o <a href="/termometro/">Termômetro NowHawk</a>.</p></section>
-<section class="sec" aria-labelledby="m4"><h2 id="m4">O que é checado antes do envio</h2>
-<p>Antes de cada envio, o próprio sistema confere a resposta da inteligência artificial:</p>
-<ul class="chg">
-<li>de 3 a 5 sinais, sem repetir;</li>
-<li>cada sinal corresponde a uma manchete real da lista, com a fonte e o link dela;</li>
-<li>o peso vai de 1 a 5, e cada texto respeita o tamanho;</li>
-<li>a frase de abertura fala só dos sinais escolhidos;</li>
-<li>nenhum texto recomenda comprar, vender ou investir.</li>
-</ul>
-<p>Se algo falha, a IA reescreve uma vez, sabendo o que corrigir. Se a falha estiver só na abertura, ela é trocada por uma frase fixa com o sinal mais forte. Se o problema continuar, o brief daquele setor não sai com o erro.</p></section>
-<section class="sec" aria-labelledby="m5"><h2 id="m5">Os números e o resumo de hora em hora</h2>
-<p>Selic, dólar e IPCA vêm direto do Banco Central e do IBGE, sempre com a data a que se referem. O <a href="/expectativas/">Boletim Focus</a> mostra a mediana das projeções do mercado e quanto ela mudou em quatro semanas.</p>
-<p>O <a href="/conjuntura/">resumo da conjuntura</a> sai de hora em hora, das 6h às 22h: os três acontecimentos que mais importam para empresas no Brasil, com o motivo, o que acompanhar e a fonte, pelas mesmas regras.</p></section>
+<li>O <a href="/">radar ao vivo</a> se atualiza a cada 15 minutos.</li>
+<li>O Morning Brief chega todo dia útil, antes das 7h.</li>
+<li>O <a href="/conjuntura/">resumo da conjuntura</a> sai de hora em hora, das 6h às 22h.</li>
+<li>Selic, dólar, IPCA e o <a href="/expectativas/">Boletim Focus</a> vêm direto do Banco Central e do IBGE, sempre com a data a que se referem.</li>
+</ul></section>
 <section class="sec" aria-labelledby="m6"><h2 id="m6">O que não fazemos</h2>
 <ul class="chg">
 <li>Não recomendamos comprar, vender ou manter investimentos. É informação e análise.</li>
@@ -711,13 +699,12 @@ def build_metodo(out_dir, icon_tag):
 <li>Não vendemos nem alugamos dados de leitores. Veja a <a href="/privacidade/">privacidade</a>.</li>
 </ul></section>
 <section class="sec" aria-labelledby="m7"><h2 id="m7">Erros e correções</h2>
-<p>Erros podem acontecer: a IA pode entender mal uma manchete, e a própria fonte pode se corrigir depois. Por isso cada linha leva à fonte; confira antes de decidir. Se você achar um erro, responda o e-mail do Morning Brief ou escreva para contato@nowhawk.com, e a gente corrige.</p></section>
+<p>Erros podem acontecer, e a própria fonte pode se corrigir depois. Por isso cada linha leva à fonte: confira antes de decidir. Se você achar um erro, responda o Morning Brief ou escreva para contato@nowhawk.com, e a gente corrige.</p></section>
 <section class="sec" aria-labelledby="m8"><h2 id="m8">Quem faz</h2>
-<p>O NowHawk foi criado por <a href="/quem-faz/">Tenório Rocha</a> e é um produto da NeuroplianceLAB. O responsável legal é Juvenal Tenório da Rocha (MEI, CNPJ 70.473.856/0001-60), em Três Corações (MG). Veja os <a href="/termos/">termos de uso</a>.</p></section>
+<p>O NowHawk foi criado por <a href="/quem-faz/">Tenório Rocha</a> e é um produto da NeuroplianceLAB (CNPJ 70.473.856/0001-60). Veja os <a href="/termos/">termos de uso</a>.</p></section>
 """
     setores.write(out_dir, 'metodo', page(title, desc, url, ld, icon_tag, html))
     return url
-
 
 # ---------------------------------------------------------------- who makes it
 FOUNDER_BIO = ('Tenório Rocha é estrategista de marcas, escritor e criador de produtos de inovação pensados a partir das pessoas. '
@@ -745,7 +732,7 @@ def build_quem_faz(out_dir, icon_tag):
 <div class="bio">
 <picture><source srcset="/assets/tenorio-rocha.webp" type="image/webp"><img src="/assets/tenorio-rocha.jpg" width="640" height="800" alt="Retrato em preto e branco de Tenório Rocha, de óculos, barba e jaqueta escura, olhando para a câmera."></picture>
 <div><h1>Quem faz o NowHawk.</h1>
-<p class="lead">{esc(FOUNDER_BIO)} Responde pelo <a href="/metodo/">método do NowHawk</a>.</p></div>
+<p class="lead">{esc(FOUNDER_BIO)} Responde pelos <a href="/metodo/">padrões do NowHawk</a>.</p></div>
 </div>
 <section class="sec" aria-labelledby="q1"><h2 id="q1">Fale com a gente</h2>
 <p>Escreva para contato@nowhawk.com ou responda qualquer Morning Brief. No Instagram, o NowHawk está em <a href="https://www.instagram.com/nowhawkintelligence/" rel="noopener">@nowhawkintelligence</a>.</p></section>
@@ -864,7 +851,7 @@ def build_termometro(out_dir, icon_tag):
 <p class="lead">Quanto o noticiário pesou em cada setor da economia, todo dia útil. {lead_txt}</p>
 {now_html}
 <section class="sec" aria-labelledby="t3"><h2 id="t3">Como é medido</h2>
-<p>Todo dia útil, o Morning Brief de cada setor escolhe de 3 a 5 sinais nas manchetes mais recentes e dá a cada um um peso de 1 a 5: <b>5</b> muda decisões desta semana, <b>3</b> merece atenção e <b>1</b> é contexto. O <a href="/metodo/">método</a> explica as regras.</p>
+<p>Todo dia útil, o Morning Brief de cada setor escolhe de 3 a 5 sinais nas manchetes mais recentes e dá a cada um um peso de 1 a 5: <b>5</b> muda decisões desta semana, <b>3</b> merece atenção e <b>1</b> é contexto. Os <a href="/metodo/">nossos padrões</a> explicam as regras.</p>
 <ul class="chg">
 <li><b>Peso total:</b> a soma dos pesos dos sinais do dia, de 0 a 25. Quanto maior, mais coisa relevante para o setor apareceu no noticiário.</li>
 <li><b>Sinais fortes:</b> quantos sinais tiveram peso 4 ou 5.</li>
