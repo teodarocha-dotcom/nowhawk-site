@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T20:11:05Z",
+ "updated": "2026-12-20T20:26:03Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T20:11:05Z",
-   "seconds": 1.6
+   "at": "2026-12-20T20:26:03Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T20:11:05Z",
-   "seconds": 2.0
+   "at": "2026-12-20T20:26:03Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T20:11:05Z",
-   "seconds": 2.9
+   "at": "2026-12-20T20:26:03Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T20:11:05Z",
+   "at": "2026-12-20T20:26:03Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T20:11:05Z",
-   "seconds": 0.7
+   "at": "2026-12-20T20:26:03Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T20:19:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T12:48:00Z",
    "tag": "Saúde"
-  },
-  {
-   "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T12:24:00Z",
-   "tag": "Justiça"
   }
  ],
  "agro": [
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T20:19:08Z"
+  },
+  {
+   "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+   "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+   "source": "France 24",
+   "time": "2026-12-20T20:05:02Z"
+  },
+  {
+   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T20:01:23Z"
+  },
+  {
    "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
    "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
    "source": "The Guardian",
@@ -260,34 +278,16 @@
    "time": "2026-12-20T17:57:08Z"
   },
   {
-   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-   "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T17:55:17Z"
-  },
-  {
    "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
    "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
    "source": "France 24",
    "time": "2026-12-20T17:53:47Z"
   },
   {
-   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
-   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T17:46:07Z"
-  },
-  {
    "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
    "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
    "source": "The New York Times",
    "time": "2026-12-20T17:45:26Z"
-  },
-  {
-   "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T16:54:43Z"
   }
  ],
  "brasil_no_mundo": [
