@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T17:09:06Z",
+ "updated": "2026-12-20T17:23:51Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T17:09:06Z",
-   "seconds": 0.9
+   "at": "2026-12-20T17:23:51Z",
+   "seconds": 0.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T17:09:06Z",
-   "seconds": 0.7
+   "at": "2026-12-20T17:23:51Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T17:09:06Z",
-   "seconds": 1.9
+   "at": "2026-12-20T17:23:51Z",
+   "seconds": 0.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T17:09:06Z",
+   "at": "2026-12-20T17:23:51Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T17:09:06Z",
-   "seconds": 1.8
+   "at": "2026-12-20T17:23:51Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,20 @@
   }
  },
  "brasil": [
+  {
+   "title": "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia",
+   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T16:39:00Z",
+   "tag": "Esportes"
+  },
+  {
+   "title": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T16:36:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
@@ -88,23 +102,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-20T11:32:00Z",
    "tag": "Cultura"
-  },
-  {
-   "title": "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec",
-   "source": "Agência Brasil",
-   "time": "2026-12-20T11:01:00Z",
-   "tag": "Cultura"
-  },
-  {
-   "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T21:20:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
+  {
+   "title": "Dr Eliseu: alguém que teve muito a ensinar",
+   "url": "https://agfeed.com.br/campo-das-ideias/dr-eliseu-alguem-que-teve-muito-a-ensinar",
+   "source": "AgFeed",
+   "time": "2026-12-20T17:13:53Z"
+  },
   {
    "title": "Papai Noel de lancha? Natal será marcado por chuvas de 200 mm e temperaturas de até 40ºC",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/papai-noel-de-lancha-natal-sera-marcado-por-chuvas-de-200-mm-e-temperaturas-de-ate-40oc/",
@@ -194,15 +200,15 @@
    "url": "https://agfeed.com.br/negocios/mubadala-nao-consegue-adesao-para-realizar-leilao-e-ampliar-participacao-na-kepler-weber",
    "source": "AgFeed",
    "time": "2026-12-17T23:41:48Z"
-  },
-  {
-   "title": "Sem plano e com dívidas de R$ 700 milhões, Superbac recorre a recuperação judicial",
-   "url": "https://agfeed.com.br/negocios/sem-plano-e-com-dividas-de-r-700-milhoes-superbac-recorre-a-recuperacao-judicial",
-   "source": "AgFeed",
-   "time": "2026-12-17T23:13:43Z"
   }
  ],
  "mundo": [
+  {
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T17:12:28Z"
+  },
   {
    "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
@@ -268,12 +274,6 @@
    "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-20T15:40:00Z"
-  },
-  {
-   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-   "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
-   "source": "France 24",
-   "time": "2026-12-20T15:37:00Z"
   }
  ],
  "brasil_no_mundo": [
