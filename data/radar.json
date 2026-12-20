@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T02:31:46Z",
+ "updated": "2026-12-20T02:44:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T02:31:46Z",
+   "at": "2026-12-20T02:44:38Z",
    "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T02:31:46Z",
-   "seconds": 1.0
+   "at": "2026-12-20T02:44:38Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T02:31:46Z",
+   "at": "2026-12-20T02:44:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T02:31:46Z",
-   "seconds": 1.1
+   "at": "2026-12-20T02:44:38Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,18 @@
  ],
  "mundo": [
   {
+   "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+   "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+   "source": "The Guardian",
+   "time": "2026-12-20T02:27:23Z"
+  },
+  {
+   "title": "Thousands join Israel’s biggest protest yet against new government",
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T02:13:56Z"
+  },
+  {
    "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
    "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -155,22 +167,10 @@
    "time": "2026-12-19T23:59:51Z"
   },
   {
-   "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-   "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T23:46:30Z"
-  },
-  {
    "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
    "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
    "source": "The Guardian",
    "time": "2026-12-19T23:43:01Z"
-  },
-  {
-   "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-   "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-   "source": "The Guardian",
-   "time": "2026-12-19T23:39:51Z"
   }
  ],
  "brasil_no_mundo": [
