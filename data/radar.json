@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T00:46:53Z",
+ "updated": "2026-12-20T00:51:11Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T00:46:53Z",
-   "seconds": 0.8
+   "at": "2026-12-20T00:51:11Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T00:46:53Z",
-   "seconds": 0.6
+   "at": "2026-12-20T00:51:11Z",
+   "seconds": 1.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T00:46:53Z",
+   "at": "2026-12-20T00:51:11Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T00:46:53Z",
-   "seconds": 1.1
+   "at": "2026-12-20T00:51:11Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,18 @@
  ],
  "mundo": [
   {
+   "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+   "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T00:49:44Z"
+  },
+  {
+   "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+   "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T00:46:51Z"
+  },
+  {
    "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
    "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
    "source": "The Guardian",
@@ -159,18 +171,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-19T23:05:29Z"
-  },
-  {
-   "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-   "source": "NPR",
-   "time": "2026-12-19T22:27:10Z"
-  },
-  {
-   "title": "Chile suspends Anglo American copper mine after pollution spill",
-   "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-19T21:30:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -182,19 +182,19 @@
   }
  ],
  "indicadores": {
+  "dolar": {
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
+   "unit": "R$",
+   "date": "18/12/2026",
+   "source": "Banco Central Europeu, via Frankfurter"
+  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
    "date": "20/12/2026",
-   "source": "Banco Central do Brasil"
-  },
-  "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
-   "unit": "R$",
-   "date": "18/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
