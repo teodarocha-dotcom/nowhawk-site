@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-20T08:28:07Z",
+ "updated": "2026-12-20T08:43:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T08:28:07Z",
-   "seconds": 1.0
+   "at": "2026-12-20T08:43:10Z",
+   "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T08:28:07Z",
-   "seconds": 0.5
+   "at": "2026-12-20T08:43:10Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T08:28:07Z",
-   "seconds": 0.7
+   "at": "2026-12-20T08:43:10Z",
+   "seconds": 0.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T08:28:07Z",
+   "at": "2026-12-20T08:43:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T08:28:07Z",
-   "seconds": 2.4
+   "at": "2026-12-20T08:43:10Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-20T05:36:57Z",
-   "seconds": 1.6
+   "at": "2026-12-20T08:43:10Z",
+   "seconds": 1.7
   }
  },
  "brasil": [
@@ -204,6 +204,12 @@
  ],
  "mundo": [
   {
+   "title": "Hezbollah steps up Beirut protests with rally near Lebanese PM's office",
+   "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+   "source": "France 24",
+   "time": "2026-12-20T08:30:52Z"
+  },
+  {
    "title": "Russian drones turn Ukrainian city into kill zone",
    "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
    "source": "France 24",
@@ -268,12 +274,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-20T06:47:12Z"
-  },
-  {
-   "title": "Live: Ukraine launches new attack on key bridge to Crimea, Russia says",
-   "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
-   "source": "France 24",
-   "time": "2026-12-20T06:45:19Z"
   }
  ],
  "brasil_no_mundo": [
