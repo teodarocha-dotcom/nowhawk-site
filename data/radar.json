@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T16:54:03Z",
+ "updated": "2026-12-20T17:09:06Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T16:54:03Z",
-   "seconds": 1.7
+   "at": "2026-12-20T17:09:06Z",
+   "seconds": 0.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T16:54:03Z",
-   "seconds": 1.0
+   "at": "2026-12-20T17:09:06Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T16:54:03Z",
-   "seconds": 2.2
+   "at": "2026-12-20T17:09:06Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T16:54:03Z",
+   "at": "2026-12-20T17:09:06Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T16:54:03Z",
-   "seconds": 24.2
+   "at": "2026-12-20T17:09:06Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -34,11 +34,11 @@
  },
  "brasil": [
   {
-   "title": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
+   "title": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
    "source": "Agência Brasil",
-   "time": "2026-12-20T15:10:00Z",
-   "tag": "Meio Ambiente"
+   "time": "2026-12-20T16:16:00Z",
+   "tag": "Cultura"
   },
   {
    "title": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
@@ -46,6 +46,13 @@
    "source": "Agência Brasil",
    "time": "2026-12-20T15:10:00Z",
    "tag": "Cultura"
+  },
+  {
+   "title": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T15:10:00Z",
+   "tag": "Meio Ambiente"
   },
   {
    "title": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
@@ -95,16 +102,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T21:20:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T21:06:00Z",
-   "tag": "Geral"
   }
  ],
  "agro": [
+  {
+   "title": "Papai Noel de lancha? Natal será marcado por chuvas de 200 mm e temperaturas de até 40ºC",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/papai-noel-de-lancha-natal-sera-marcado-por-chuvas-de-200-mm-e-temperaturas-de-ate-40oc/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T17:05:08Z"
+  },
   {
    "title": "Resíduo tóxico da mandioca vira adubo e gera ganhos de R$ 7,9 milhões",
    "url": "https://www.canalrural.com.br/agricultura/residuo-toxico-da-mandioca-vira-adubo-e-gera-ganhos-de-r-79-milhoes/",
@@ -146,12 +152,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/previsao-indica-maximas-de-ate-40c-em-mato-grosso-do-sul-ate-sabado-26/",
    "source": "Canal Rural",
    "time": "2026-12-20T11:43:57Z"
-  },
-  {
-   "title": "Onda de calor deve levar máximas de até 39 °C a 17 municípios de Mato Grosso",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/onda-de-calor-deve-levar-maximas-de-ate-39-c-a-17-municipios-de-mato-grosso/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T11:43:02Z"
   },
   {
    "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
@@ -204,6 +204,18 @@
  ],
  "mundo": [
   {
+   "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T16:54:43Z"
+  },
+  {
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T16:46:28Z"
+  },
+  {
    "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
    "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
    "source": "The New York Times",
@@ -246,12 +258,6 @@
    "time": "2026-12-20T15:57:53Z"
   },
   {
-   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T15:55:49Z"
-  },
-  {
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -268,12 +274,6 @@
    "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
    "source": "France 24",
    "time": "2026-12-20T15:37:00Z"
-  },
-  {
-   "title": "France holds teens on terror charges over suspected plot against hard-left",
-   "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
-   "source": "France 24",
-   "time": "2026-12-20T15:35:27Z"
   }
  ],
  "brasil_no_mundo": [
@@ -293,12 +293,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6756,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6807,
+   "prev": 5.7256,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
