@@ -14,6 +14,7 @@
   "verified": true
  },
  "segment_id": "3733ae3d-89e9-44e8-86ee-5835b749a3f3",
+ "trial_segment_id": "e77974bc-07c1-4f51-bdf9-9462a495016b",
  "topics": {
   "varejo": "c6e5df63-2c98-403d-bb22-808bc1a4a640",
   "financas": "8f7ac349-b64e-401b-9ccf-48c5faf0bda9",
@@ -22,7 +23,8 @@
   "saude": "112ec496-57bd-405a-aebb-489feb24c3fe",
   "midia": "5bec99a5-8dfe-49a1-a07c-120de71980c5",
   "industria": "c2534410-ed18-4648-af3c-01f45a2581f0",
-  "publico": "5df2af77-91d8-4f5e-840c-4727bac31eb3"
+  "publico": "5df2af77-91d8-4f5e-840c-4727bac31eb3",
+  "agro": "62eaaf9a-f47f-4d04-869b-f90ef3b60c63"
  },
  "skip_dates": [],
  "active": [
