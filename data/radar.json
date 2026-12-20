@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T12:44:54Z",
+ "updated": "2026-12-20T13:00:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T12:44:54Z",
-   "seconds": 0.7
+   "at": "2026-12-20T13:00:10Z",
+   "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T12:44:54Z",
-   "seconds": 0.2
+   "at": "2026-12-20T13:00:10Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T12:44:54Z",
-   "seconds": 1.1
+   "at": "2026-12-20T13:00:10Z",
+   "seconds": 0.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T12:44:54Z",
+   "at": "2026-12-20T13:00:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T12:44:54Z",
-   "seconds": 1.2
+   "at": "2026-12-20T13:00:10Z",
+   "seconds": 2.7
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,18 @@
  ],
  "mundo": [
   {
+   "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+   "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-20T12:52:00Z"
+  },
+  {
+   "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+   "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T12:46:41Z"
+  },
+  {
    "title": "Drone attack in Sudan kills 13 civilians, rights group says",
    "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
    "source": "Al Jazeera",
@@ -252,12 +264,6 @@
    "time": "2026-12-20T11:32:25Z"
   },
   {
-   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T11:22:57Z"
-  },
-  {
    "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -268,12 +274,6 @@
    "url": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
    "source": "France 24",
    "time": "2026-12-20T11:11:09Z"
-  },
-  {
-   "title": "Paris seeks to revive bilateral relations with Tel Aviv",
-   "url": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv",
-   "source": "France 24",
-   "time": "2026-12-20T11:04:12Z"
   }
  ],
  "brasil_no_mundo": [
