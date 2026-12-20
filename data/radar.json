@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T00:57:22Z",
+ "updated": "2026-12-20T01:04:19Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T00:57:22Z",
-   "seconds": 1.0
+   "at": "2026-12-20T01:04:19Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T00:57:22Z",
-   "seconds": 1.7
+   "at": "2026-12-20T01:04:19Z",
+   "seconds": 0.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T00:57:22Z",
+   "at": "2026-12-20T01:04:19Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T00:57:22Z",
-   "seconds": 1.6
+   "at": "2026-12-20T01:04:19Z",
+   "seconds": 0.7
   },
   "expectativas": {
    "ok": true,
@@ -101,12 +101,6 @@
  ],
  "mundo": [
   {
-   "title": "Jordan to execute three men for deadly church attack, state media say",
-   "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T00:54:42Z"
-  },
-  {
    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
    "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -153,6 +147,12 @@
    "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-19T23:46:30Z"
+  },
+  {
+   "title": "Iran claims the US is arming dissidents. Is it true?",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T23:44:32Z"
   },
   {
    "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
