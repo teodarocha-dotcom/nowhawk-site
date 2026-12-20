@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T18:55:41Z",
+ "updated": "2026-12-20T18:56:25Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T18:55:41Z",
-   "seconds": 2.0
+   "at": "2026-12-20T18:56:25Z",
+   "seconds": 2.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T18:55:41Z",
-   "seconds": 0.8
+   "at": "2026-12-20T18:56:25Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T18:55:41Z",
+   "at": "2026-12-20T18:56:25Z",
    "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T18:55:41Z",
+   "at": "2026-12-20T18:56:25Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T18:55:41Z",
-   "seconds": 11.2
+   "at": "2026-12-20T18:56:25Z",
+   "seconds": 11.8
   },
   "expectativas": {
    "ok": true,
@@ -224,12 +224,6 @@
    "time": "2026-12-20T18:41:30Z"
   },
   {
-   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T18:37:44Z"
-  },
-  {
    "title": "Labour peers push back on Burnham plan to scrap House of Lords",
    "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
    "source": "The Guardian",
@@ -270,6 +264,12 @@
    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
    "source": "The New York Times",
    "time": "2026-12-20T16:54:43Z"
+  },
+  {
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T16:46:28Z"
   },
   {
    "title": "Trump claims US report on election fraud and foreign interference submitted",
