@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T08:58:00Z",
+ "updated": "2026-12-20T09:12:52Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T08:58:00Z",
-   "seconds": 1.0
+   "at": "2026-12-20T09:12:52Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T08:58:00Z",
+   "at": "2026-12-20T09:12:52Z",
    "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T08:58:00Z",
-   "seconds": 0.9
+   "at": "2026-12-20T09:12:52Z",
+   "seconds": 1.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T08:58:00Z",
+   "at": "2026-12-20T09:12:52Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T08:58:00Z",
-   "seconds": 2.0
+   "at": "2026-12-20T09:12:52Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,18 @@
  ],
  "mundo": [
   {
+   "title": "‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/they-should-be-muzzled-the-celebrity-craze-for-40000-trained-attack-dogs",
+   "source": "The Guardian",
+   "time": "2026-12-20T09:00:01Z"
+  },
+  {
+   "title": "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
+   "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+   "source": "The Guardian",
+   "time": "2026-12-20T08:58:49Z"
+  },
+  {
    "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
    "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
    "source": "The New York Times",
@@ -250,18 +262,6 @@
    "url": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
    "source": "The Guardian",
    "time": "2026-12-20T07:00:03Z"
-  },
-  {
-   "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
-   "source": "The Guardian",
-   "time": "2026-12-20T07:00:02Z"
-  },
-  {
-   "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-   "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-   "source": "The Guardian",
-   "time": "2026-12-20T07:00:02Z"
   },
   {
    "title": "Africa is not poor, but much of its wealth goes uncounted",
