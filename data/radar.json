@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T16:39:10Z",
+ "updated": "2026-12-20T16:54:03Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T16:39:10Z",
-   "seconds": 1.2
+   "at": "2026-12-20T16:54:03Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T16:39:10Z",
-   "seconds": 0.5
+   "at": "2026-12-20T16:54:03Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T16:39:10Z",
+   "at": "2026-12-20T16:54:03Z",
    "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T16:39:10Z",
+   "at": "2026-12-20T16:54:03Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T16:39:10Z",
-   "seconds": 1.8
+   "at": "2026-12-20T16:54:03Z",
+   "seconds": 24.2
   },
   "expectativas": {
    "ok": true,
@@ -240,7 +240,7 @@
    "time": "2026-12-20T15:59:49Z"
   },
   {
-   "title": "Ranulph Fiennes stepson calls for overhaul of power of attorney system",
+   "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
    "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
    "source": "The Guardian",
    "time": "2026-12-20T15:57:53Z"
@@ -293,12 +293,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
