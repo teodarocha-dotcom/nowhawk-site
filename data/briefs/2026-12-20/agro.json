@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-20",
+ "kind": "exemplo",
+ "sector": "agro",
+ "name": "Agronegócio",
+ "subject": "Agro: 5 sinais para este domingo",
+ "abertura": "Calor forte em várias regiões produtoras, o adiamento da reforma tributária e a suspensão de uma mina de cobre no Chile são os pontos de atenção do dia.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Onda de calor deve levar máximas a 41 °C em Mato Grosso do Sul",
+   "por_que": "Calor extremo em região de grãos e pecuária pode afetar lavouras e rebanhos. Acompanhe os próximos boletins do Inmet e relatos de produtores.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/onda-de-calor-deve-levar-maximas-a-41-c-em-mato-grosso-do-sul/",
+   "hora": "2026-12-20T02:35:59Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "por_que": "Dá mais tempo de adaptação a produtores e agroindústrias. Acompanhe o novo calendário e as regras de transição para créditos e cadeia de insumos.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "hora": "2026-12-19T20:26:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+   "por_que": "Pode alterar o prazo de recebimento de valores devidos pelo poder público. Vale checar se sua empresa tem precatórios a receber.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+   "hora": "2026-12-19T20:54:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Reta final do ano! Como estão os preços da soja no Brasil e o que esperar do mercado?",
+   "por_que": "Preço da soja orienta a comercialização e o caixa do produtor no início de 2027. Acompanhe o balanço de preços e as perspectivas citadas.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/reta-final-do-ano-como-estao-os-precos-da-soja-no-brasil-e-o-que-esperar-do-mercado/",
+   "hora": "2026-12-19T22:01:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
+   "por_que": "Decisões sobre responsabilidade em desastres ambientais podem influenciar o debate sobre risco e regras para mineração e áreas rurais próximas. Acompanhe a pauta do STF.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
+   "hora": "2026-12-19T16:16:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 20/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}
