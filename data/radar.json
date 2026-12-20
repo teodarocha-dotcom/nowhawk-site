@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-20T10:22:05Z",
+ "updated": "2026-12-20T10:23:13Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T10:22:05Z",
-   "seconds": 2.1
+   "at": "2026-12-20T10:23:13Z",
+   "seconds": 0.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T10:22:05Z",
-   "seconds": 0.5
+   "at": "2026-12-20T10:23:13Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T10:22:05Z",
-   "seconds": 2.2
+   "at": "2026-12-20T10:23:13Z",
+   "seconds": 1.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T10:22:05Z",
+   "at": "2026-12-20T10:23:13Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T10:22:05Z",
+   "at": "2026-12-20T10:23:13Z",
    "seconds": 1.6
   },
   "expectativas": {
@@ -222,7 +222,7 @@
    "time": "2026-12-20T10:10:31Z"
   },
   {
-   "title": "Huge storm threatening Xmas travels in US East Coast: What to know",
+   "title": "Huge storm threatening Christmas travels in US East Coast: What to know",
    "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-20T10:05:09Z"
