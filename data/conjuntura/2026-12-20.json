@@ -518,5 +518,55 @@
     "hora": "2026-12-20T15:50:30Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-20T20:11:36Z",
+  "abertura": "Brasil muda a escala de trabalho e o governo ajusta ministérios, enquanto a guerra no Mar Negro e o impasse no Senado dos EUA pesam no cenário externo.",
+  "abertura_en": "Brazil changes the work schedule and the government adjusts its cabinet, while the Black Sea war and a standoff in the US Senate weigh on the global outlook.",
+  "abertura_es": "Brasil cambia la jornada laboral y el gobierno ajusta su gabinete, mientras la guerra en el Mar Negro y el bloqueo en el Senado de EE. UU. pesan en el panorama externo.",
+  "itens": [
+   {
+    "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+    "titulo_en": "Lula celebrates new 5x2 work schedule and admits possible isolated difficulties",
+    "titulo_es": "Lula celebra la nueva escala 5x2 y admite posibles dificultades puntuales",
+    "por_que": "A nova escala muda a organização de turnos e escalas nas empresas. O próprio presidente admite dificuldades pontuais na adaptação.",
+    "por_que_en": "The new schedule changes how companies organize shifts and rosters. The president himself admits isolated difficulties in adapting.",
+    "por_que_es": "La nueva escala cambia cómo las empresas organizan turnos y horarios. El propio presidente admite dificultades puntuales en la adaptación.",
+    "acompanhar": "Regras de aplicação e os setores que relatarem dificuldades de adaptação.",
+    "acompanhar_en": "Application rules and the sectors that report difficulties adapting.",
+    "acompanhar_es": "Reglas de aplicación y los sectores que reporten dificultades de adaptación.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+    "hora": "2026-12-20T14:48:00Z"
+   },
+   {
+    "titulo": "Novos ataques à ponte da Crimeia de Putin param tráfego ferroviário, diz Ucrânia",
+    "titulo_en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "titulo_es": "Nuevos ataques al puente de Crimea de Putin detienen el tráfico ferroviario, dice Ucrania",
+    "por_que": "A guerra avança sobre rotas do Mar Negro, região ligada ao comércio de grãos e fertilizantes. Isso pode afetar fretes e custos de insumos.",
+    "por_que_en": "The war is reaching Black Sea routes, a region tied to grain and fertilizer trade. This may affect freight and input costs.",
+    "por_que_es": "La guerra alcanza rutas del Mar Negro, región ligada al comercio de granos y fertilizantes. Esto puede afectar fletes y costos de insumos.",
+    "acompanhar": "Novos ataques a navios no Mar Negro e reação dos preços de frete.",
+    "acompanhar_en": "New attacks on ships in the Black Sea and the reaction of freight prices.",
+    "acompanhar_es": "Nuevos ataques a buques en el Mar Negro y la reacción de los precios de flete.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-20T15:50:30Z"
+   },
+   {
+    "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+    "titulo_en": "Lula names Audo Faleiro to Foreign Ministry and keeps three more ministers",
+    "titulo_es": "Lula nombra a Audo Faleiro en Itamaraty y mantiene a tres ministros más",
+    "por_que": "A troca no Itamaraty define quem conduzirá a diplomacia e as negociações comerciais do país a partir de agora.",
+    "por_que_en": "The change at the Foreign Ministry defines who will lead the country's diplomacy and trade negotiations from now on.",
+    "por_que_es": "El cambio en Itamaraty define quién conducirá la diplomacia y las negociaciones comerciales del país de ahora en adelante.",
+    "acompanhar": "Primeiras posições do novo chanceler sobre comércio exterior e acordos.",
+    "acompanhar_en": "The new foreign minister's first positions on foreign trade and agreements.",
+    "acompanhar_es": "Primeras posiciones del nuevo canciller sobre comercio exterior y acuerdos.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+    "hora": "2026-12-20T16:36:00Z"
+   }
+  ]
  }
 ]
