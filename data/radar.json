@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T15:29:10Z",
+ "updated": "2026-12-20T15:33:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T15:29:10Z",
-   "seconds": 1.0
+   "at": "2026-12-20T15:33:38Z",
+   "seconds": 0.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T15:29:10Z",
-   "seconds": 0.6
+   "at": "2026-12-20T15:33:38Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T15:29:10Z",
-   "seconds": 5.0
+   "at": "2026-12-20T15:33:38Z",
+   "seconds": 4.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T15:29:10Z",
+   "at": "2026-12-20T15:33:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T15:29:10Z",
-   "seconds": 2.3
+   "at": "2026-12-20T15:33:38Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T14:48:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores",
@@ -95,13 +102,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T20:26:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Defesa Civil do Rio alerta para possível chuva forte na capital",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T20:05:00Z",
-   "tag": "Meio Ambiente"
   }
  ],
  "agro": [
@@ -204,6 +204,18 @@
  ],
  "mundo": [
   {
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T15:29:13Z"
+  },
+  {
+   "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+   "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T15:26:39Z"
+  },
+  {
    "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
    "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -262,18 +274,6 @@
    "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
    "source": "The New York Times",
    "time": "2026-12-20T14:15:27Z"
-  },
-  {
-   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-   "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-   "source": "NPR",
-   "time": "2026-12-20T14:12:40Z"
-  },
-  {
-   "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-   "source": "The Guardian",
-   "time": "2026-12-20T14:09:17Z"
   }
  ],
  "brasil_no_mundo": [
