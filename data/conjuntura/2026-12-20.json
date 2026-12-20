@@ -218,5 +218,55 @@
     "hora": "2026-12-20T12:08:06Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-20T13:59:38Z",
+  "abertura": "Calor forte e chuva intensa afetam várias regiões do Brasil, enquanto guerra na Ucrânia, tensões em Israel e no Líbano e ciberataques na Austrália marcam o cenário externo.",
+  "abertura_en": "Strong heat and heavy rain hit several regions of Brazil, while the war in Ukraine, tensions in Israel and Lebanon, and cyberattacks in Australia mark the global scene.",
+  "abertura_es": "Calor fuerte y lluvias intensas afectan varias regiones de Brasil, mientras la guerra en Ucrania, las tensiones en Israel y Líbano y los ciberataques en Australia marcan el escenario externo.",
+  "itens": [
+   {
+    "titulo": "Onda de calor deve levar máximas a 41 °C em Mato Grosso do Sul",
+    "titulo_en": "Heat wave expected to push highs to 41°C in Mato Grosso do Sul",
+    "titulo_es": "Ola de calor llevaría las máximas a 41 °C en Mato Grosso do Sul",
+    "por_que": "Calor extremo em várias regiões pode afetar o trabalho no campo, o transporte e o consumo de energia das empresas.",
+    "por_que_en": "Extreme heat across several regions can affect fieldwork, transport and companies' energy use.",
+    "por_que_es": "El calor extremo en varias regiones puede afectar el trabajo en el campo, el transporte y el consumo de energía de las empresas.",
+    "acompanhar": "Alertas de calor e boletins de previsão nos estados, até o fim da próxima semana.",
+    "acompanhar_en": "Heat alerts and forecast bulletins in the states through the end of next week.",
+    "acompanhar_es": "Alertas de calor y boletines de pronóstico en los estados hasta fines de la próxima semana.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/onda-de-calor-deve-levar-maximas-a-41-c-em-mato-grosso-do-sul/",
+    "hora": "2026-12-20T02:35:59Z"
+   },
+   {
+    "titulo": "Chuva deve superar 100 mm em três municípios do RS até quinta-feira (24)",
+    "titulo_en": "Rain expected to exceed 100 mm in three Rio Grande do Sul municipalities by Thursday (24)",
+    "titulo_es": "Lluvia superaría los 100 mm en tres municipios de Rio Grande do Sul hasta el jueves (24)",
+    "por_que": "Chuva forte pode atrapalhar estradas, entregas e operações no Rio Grande do Sul às vésperas do Natal.",
+    "por_que_en": "Heavy rain can disrupt roads, deliveries and operations in Rio Grande do Sul just before Christmas.",
+    "por_que_es": "La lluvia fuerte puede afectar carreteras, entregas y operaciones en Rio Grande do Sul vísperas de Navidad.",
+    "acompanhar": "Avisos da Defesa Civil e condições das rodovias no estado.",
+    "acompanhar_en": "Civil Defense warnings and highway conditions in the state.",
+    "acompanhar_es": "Avisos de Defensa Civil y condiciones de las carreteras en el estado.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/chuva-deve-superar-100-mm-em-tres-municipios-do-rs-ate-quinta-feira-24/",
+    "hora": "2026-12-20T11:38:00Z"
+   },
+   {
+    "titulo": "Ucrânia lança novo ataque à ponte de Kerch enquanto tensões entre Rússia e Europa aumentam",
+    "titulo_en": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+    "titulo_es": "Ucrania lanza nuevo ataque al puente de Kerch mientras suben las tensiones entre Rusia y Europa",
+    "por_que": "A escalada da guerra pode pressionar preços de energia e alimentos e a logística global, com reflexo em custos no Brasil.",
+    "por_que_en": "War escalation can pressure energy and food prices and global logistics, affecting costs in Brazil.",
+    "por_que_es": "La escalada de la guerra puede presionar los precios de energía y alimentos y la logística global, con efecto en costos en Brasil.",
+    "acompanhar": "Reação da Europa e novos ataques a rotas e portos do Mar Negro.",
+    "acompanhar_en": "Europe's response and new attacks on Black Sea routes and ports.",
+    "acompanhar_es": "Respuesta de Europa y nuevos ataques a rutas y puertos del Mar Negro.",
+    "fonte": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+    "hora": "2026-12-20T13:30:12Z"
+   }
+  ]
  }
 ]
