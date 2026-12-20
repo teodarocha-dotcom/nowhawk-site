@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T06:06:41Z",
+ "updated": "2026-12-20T06:21:23Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T06:06:41Z",
-   "seconds": 4.0
+   "at": "2026-12-20T06:21:23Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T06:06:41Z",
-   "seconds": 0.6
+   "at": "2026-12-20T06:21:23Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T06:06:41Z",
+   "at": "2026-12-20T06:21:23Z",
    "seconds": 1.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T06:06:41Z",
+   "at": "2026-12-20T06:21:23Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T06:06:41Z",
-   "seconds": 1.4
+   "at": "2026-12-20T06:21:23Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,18 @@
  ],
  "mundo": [
   {
+   "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+   "source": "The Guardian",
+   "time": "2026-12-20T06:00:59Z"
+  },
+  {
+   "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
+   "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
+   "source": "The Guardian",
+   "time": "2026-12-20T06:00:59Z"
+  },
+  {
    "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
    "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
    "source": "The New York Times",
@@ -262,18 +274,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-20T03:47:48Z"
-  },
-  {
-   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-   "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-20T03:30:00Z"
-  },
-  {
-   "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-   "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-   "source": "The Guardian",
-   "time": "2026-12-20T03:19:54Z"
   }
  ],
  "brasil_no_mundo": [
