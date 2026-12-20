@@ -93,6 +93,10 @@ def rel_save(data):
         json.dump(out, f, ensure_ascii=False, indent=0)
 
 
+REL_SCHEMA = {'type': 'object', 'properties': {'manter': {'type': 'array', 'items': {'type': 'integer'}}},
+              'required': ['manter'], 'additionalProperties': False}
+
+
 def judge(items):
     import urllib.error
     key = os.environ.get('ANTHROPIC_API_KEY', '').strip()
@@ -100,30 +104,37 @@ def judge(items):
     if not key or not new:
         return
     lines = '\n'.join(f'{i}. {it["title"]}' + (f' [{it["tag"]}]' if it.get('tag') else '') for i, it in enumerate(new))
-    body = json.dumps({'model': REL_MODEL, 'max_tokens': 800, 'system': REL_SYSTEM,
-                       'messages': [{'role': 'user', 'content': 'Manchetes:\n' + lines}]}).encode()
-    for attempt in range(2):
-        req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=body, method='POST', headers={
-            'Authorization': f'Bearer {key}', 'anthropic-version': '2026-10-21', 'content-type': 'application/json'})
+    base = {'model': REL_MODEL, 'max_tokens': 4000, 'system': REL_SYSTEM,
+            'messages': [{'role': 'user', 'content': 'Manchetes:\n' + lines}]}
+    # first with a fixed JSON shape and little thinking; if the API refuses those options, plain text
+    variants = [dict(base, output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': REL_SCHEMA}}), base]
+    err, v = 'no attempt', 0
+    for attempt in range(3):
+        req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=json.dumps(variants[v]).encode(),
+                                     method='POST', headers={'Authorization': f'Bearer {key}', 'anthropic-version': '2026-10-21',
+                                                             'content-type': 'application/json'})
         try:
-            with urllib.request.urlopen(req, timeout=45) as r:
+            with urllib.request.urlopen(req, timeout=60) as r:
                 out = json.load(r)
             text = ''.join(b.get('text', '') for b in out.get('content', []) if b.get('type') == 'text')
             m = re.search(r'\{.*\}', text, re.S)
-            keep = json.loads(m.group(0))['manter'] if m else None
-            if not isinstance(keep, list) or not all(isinstance(i, int) for i in keep):
-                raise ValueError('unexpected answer')
-            keep = {i for i in keep if 0 <= i < len(new)}
+            keep = json.loads(m.group(0)).get('manter') if m else None
+            if not isinstance(keep, list):
+                raise ValueError(f'unexpected answer (stop: {out.get("stop_reason")}, text: {text[:80]!r})')
+            keep = {int(i) for i in keep if str(i).strip().lstrip('-').isdigit() and 0 <= int(i) < len(new)}
             for i, it in enumerate(new):
                 REL[it['url']] = i in keep
             print(f'relevance: {len(keep)} of {len(new)} new headlines kept', file=sys.stderr)
             return
         except urllib.error.HTTPError as e:
-            err = f'HTTP {e.code}'
+            err = f'HTTP {e.code}: {e.read()[:160].decode("utf-8", "replace")}'
+            if e.code == 400 and v == 0:
+                v = 1
+                continue
             if e.code not in (408, 429, 500, 502, 503, 504, 529):
                 break
         except Exception as e:
-            err = str(e)[:120]
+            err = str(e)[:200]
         time.sleep(4)
     print(f'relevance check skipped ({err}); all headlines kept', file=sys.stderr)
 
