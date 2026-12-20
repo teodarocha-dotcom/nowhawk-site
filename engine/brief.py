@@ -315,7 +315,7 @@ def prompt(sector, items, nums, fx, today):
     return '\n'.join(lines)
 
 
-def ask_claude(model, system, user, tries=4):
+def ask_claude(model, system, user, tries=4, schema=None):
     key = os.environ.get('ANTHROPIC_API_KEY', '').strip()
     if not key:
         raise RuntimeError('ANTHROPIC_API_KEY ausente')
@@ -323,7 +323,7 @@ def ask_claude(model, system, user, tries=4):
         # Sonnet 5.5 thinks before answering (adaptive thinking); the thinking counts toward max_tokens
         'model': model, 'max_tokens': 12000, 'system': system,
         'messages': [{'role': 'user', 'content': user}],
-        'output_config': {'effort': 'medium', 'format': {'type': 'json_schema', 'schema': SCHEMA}},
+        'output_config': {'effort': 'medium', 'format': {'type': 'json_schema', 'schema': schema or SCHEMA}},
     }).encode()
     last = None
     for attempt in range(tries):

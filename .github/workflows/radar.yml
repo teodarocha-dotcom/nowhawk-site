@@ -50,6 +50,14 @@ jobs:
           git fetch --quiet origin main || true
           git show origin/main:data/brief-state.json > /tmp/brief-state.json 2>/dev/null || echo '{}' > /tmp/brief-state.json
           if BRIEF_STATE=/tmp/brief-state.json python3 engine/brief.py due; then gh workflow run brief.yml --ref main -f mode=send; fi
+      - name: Start the hourly Resumo da conjuntura when it is due (06:00-22:00 Brasília)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          git show origin/main:data/conjuntura.json > /tmp/conjuntura.json 2>/dev/null || echo '{}' > /tmp/conjuntura.json
+          if CJ_STATE=/tmp/conjuntura.json python3 engine/conjuntura.py due; then gh workflow run conjuntura.yml --ref main; fi
       - name: Prepare the site
         run: |
           mkdir -p _site/en _site/data _site/assets _site/.well-known

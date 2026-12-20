@@ -21,6 +21,21 @@ data = json.load(open(os.path.join(ROOT, 'data', 'radar.json'), encoding='utf-8'
 updated = datetime.fromisoformat(data['updated'].replace('Z', '+00:00'))
 
 
+def load_cj():
+    """The hourly Resumo da conjuntura (engine/conjuntura.py); shown while it is less than 12 hours old."""
+    try:
+        c = json.load(open(os.path.join(ROOT, 'data', 'conjuntura.json'), encoding='utf-8'))
+        t = datetime.fromisoformat(c['updated'].replace('Z', '+00:00'))
+    except (OSError, ValueError, KeyError, AttributeError):
+        return None, None
+    if datetime.now(timezone.utc) - t > timedelta(hours=12) or len(c.get('itens') or []) < 3:
+        return None, None
+    return c, t
+
+
+CJ, CJ_T = load_cj()
+
+
 def esc(s):
     return html.escape(str('' if s is None else s), quote=True)
 
@@ -106,6 +121,23 @@ def render(path, pt):
                        lambda _: '<div id="hero-radar">' + hero + '</div>', h, count=1)
         if not n:
             print('marker not found: hero-radar', file=sys.stderr)
+    if CJ:
+        loc, now_l = CJ_T.astimezone(tz), datetime.now(tz)
+        same = loc.date() == now_l.date()
+        if pt:
+            upd = f'Por IA, atualizado às {loc:%H:%M}' if same else f'Por IA, atualizado em {loc:%d/%m} às {loc:%H:%M}'
+        else:
+            upd = f'AI summary, updated at {loc:%H:%M} UTC' if same else f'AI summary, updated {loc:%d %b}, {loc:%H:%M} UTC'
+        sfx = '' if pt else '_en'
+        lab = ('Por que importa:', 'O que acompanhar:') if pt else ('Why it matters:', 'What to watch:')
+        lis = ''.join(
+            f'<li><a class="cj-t" href="{esc(safe_url(i.get("url")))}" target="_blank" rel="noopener">{esc(i.get("titulo" + sfx))}</a>'
+            f'<p><b>{lab[0]}</b> {esc(i.get("por_que" + sfx))}</p><p><b>{lab[1]}</b> {esc(i.get("acompanhar" + sfx))}</p>'
+            f'<span class="cj-s">{esc(i.get("fonte"))}, {stamp(i.get("hora"), tz, pt)}</span></li>' for i in CJ['itens'])
+        h = h.replace('<details class="cj" id="cj" hidden>', '<details class="cj" id="cj">', 1)
+        h = fill(h, r'(<span class="cj-u" id="cj-upd">).*?(</span>)', esc(upd))
+        h = fill(h, r'(<p class="cj-ab" id="cj-ab">).*?(</p>)', esc(CJ.get('abertura' + sfx)))
+        h = fill(h, r'(<ol class="cj-l" id="cj-l">).*?(</ol>)', lis)
     h = re.sub(r'"dateModified": "[^"]*"', f'"dateModified": "{data["updated"]}"', h, count=1)
     open(path, 'w', encoding='utf-8').write(h)
     print('rendered', path)

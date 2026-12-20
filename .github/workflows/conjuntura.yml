@@ -1,0 +1,44 @@
+name: Resumo da conjuntura
+# Started every hour from 06:00 to 22:00 (Brasília) by the radar chain, or by hand.
+# Writes data/conjuntura.json once; the next radar run puts it on the home page.
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Escrever agora, mesmo fora do horário'
+        required: false
+        default: false
+        type: boolean
+permissions:
+  contents: read
+concurrency:
+  group: conjuntura
+  cancel-in-progress: false
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - name: Write the summary
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CJ_FORCE: ${{ inputs.force && '1' || '' }}
+        run: python3 engine/conjuntura.py write
+      - name: Keep it in the repository
+        run: |
+          git config user.name "NowHawk Conjuntura"
+          git config user.email "radar@nowhawk.com"
+          if [ -f data/conjuntura.json ]; then git add data/conjuntura.json; fi
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Conjuntura $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do
+            if git pull --rebase --quiet origin main && git push --quiet origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 4
+          done
+          exit 1
