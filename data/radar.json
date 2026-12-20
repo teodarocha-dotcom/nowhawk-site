@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T16:33:15Z",
+ "updated": "2026-12-20T16:39:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T16:33:15Z",
-   "seconds": 1.5
+   "at": "2026-12-20T16:39:10Z",
+   "seconds": 1.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T16:33:15Z",
-   "seconds": 0.4
+   "at": "2026-12-20T16:39:10Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T16:33:15Z",
-   "seconds": 0.9
+   "at": "2026-12-20T16:39:10Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T16:33:15Z",
+   "at": "2026-12-20T16:39:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T16:33:15Z",
-   "seconds": 2.0
+   "at": "2026-12-20T16:39:10Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -204,16 +204,34 @@
  ],
  "mundo": [
   {
+   "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T16:34:34Z"
+  },
+  {
    "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
    "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
    "source": "The New York Times",
    "time": "2026-12-20T16:23:06Z"
   },
   {
+   "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+   "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T16:17:54Z"
+  },
+  {
    "title": "Trump says US report on election fraud and foreign interference submitted",
    "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
    "source": "The Guardian",
    "time": "2026-12-20T16:10:12Z"
+  },
+  {
+   "title": "Fourth baby dies from severe cold in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T16:02:09Z"
   },
   {
    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -240,12 +258,6 @@
    "time": "2026-12-20T15:50:30Z"
   },
   {
-   "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T15:40:39Z"
-  },
-  {
    "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
    "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -262,18 +274,6 @@
    "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
    "source": "France 24",
    "time": "2026-12-20T15:35:27Z"
-  },
-  {
-   "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
-   "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
-   "source": "The Guardian",
-   "time": "2026-12-20T15:33:54Z"
-  },
-  {
-   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T15:29:28Z"
   }
  ],
  "brasil_no_mundo": [
