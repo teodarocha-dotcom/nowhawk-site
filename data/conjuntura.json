@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-20T09:13:19Z",
- "abertura": "O governo adiou a reforma tributária e o setor produtivo reagiu bem, enquanto o calor extremo atinge várias regiões do país e o conflito no Oriente Médio segue em alta.",
- "abertura_en": "The government postponed the tax reform and the productive sector welcomed it, while extreme heat hits several regions of Brazil and tensions in the Middle East remain high.",
+ "updated": "2026-12-20T10:09:15Z",
+ "abertura": "Calor forte atinge várias regiões do país, enquanto protestos violentos em Israel, ataque a instalação de gás na Arábia Saudita e ciberataques na Austrália marcam o noticiário externo.",
+ "abertura_en": "Strong heat hits several regions of Brazil, while violent protests in Israel, an attack on a Saudi gas facility and cyberattacks in Australia mark the international news.",
  "itens": [
   {
-   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-   "titulo_en": "Productive sector praises the government's postponement of the tax reform",
-   "por_que": "O adiamento mantém as regras tributárias atuais por mais tempo e afeta o planejamento de custos, preços e investimentos das empresas.",
-   "por_que_en": "The delay keeps current tax rules in place longer, affecting companies' planning for costs, prices and investments.",
-   "acompanhar": "Nova data e novos prazos anunciados pelo governo para a reforma.",
-   "acompanhar_en": "The new date and deadlines the government announces for the reform.",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-   "hora": "2026-12-19T21:20:00Z"
-  },
-  {
    "titulo": "Onda de calor deve levar máximas a 41 °C em Mato Grosso do Sul",
-   "titulo_en": "Heat wave should push highs to 41 °C in Mato Grosso do Sul",
-   "por_que": "Calor extremo em vários estados pode afetar lavouras, rebanhos, transporte e jornada de trabalho ao ar livre, além de elevar o consumo de energia.",
-   "por_que_en": "Extreme heat across several states may affect crops, livestock, transport and outdoor work, and raise energy demand.",
-   "acompanhar": "Alertas meteorológicos e eventuais impactos na produção e no consumo de energia.",
-   "acompanhar_en": "Weather alerts and any impact on production and energy use.",
+   "titulo_en": "Heat wave expected to push highs to 41 °C in Mato Grosso do Sul",
+   "por_que": "Calor extremo pode afetar lavouras, rebanhos, logística e o ritmo de trabalho ao ar livre. Há previsão de 38 °C também em Goiás, Minas, Bahia, Piauí e Rondônia.",
+   "por_que_en": "Extreme heat can affect crops, livestock, logistics and outdoor work. Highs of 38 °C are also forecast for Goiás, Minas Gerais, Bahia, Piauí and Rondônia.",
+   "acompanhar": "Avisos meteorológicos e possíveis efeitos sobre consumo de energia e operações no campo.",
+   "acompanhar_en": "Weather alerts and possible effects on energy use and field operations.",
    "fonte": "Canal Rural",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/onda-de-calor-deve-levar-maximas-a-41-c-em-mato-grosso-do-sul/",
    "hora": "2026-12-20T02:35:59Z"
   },
   {
-   "titulo": "Guerra com o Irã: Teerã alerta EUA sobre riscos 'maiores' se combates forem retomados",
-   "titulo_en": "Iran war: Tehran warns US of 'greater' risks if fighting resumes",
-   "por_que": "Tensão no Oriente Médio pode mexer com preço do petróleo, frete e câmbio, que afetam custos e contratos de empresas no Brasil.",
-   "por_que_en": "Middle East tension can move oil prices, freight and exchange rates, which affect costs and contracts of companies in Brazil.",
-   "acompanhar": "Sinais de retomada dos combates e reação do petróleo e do dólar.",
-   "acompanhar_en": "Signs that fighting resumes, and the reaction of oil and the dollar.",
+   "titulo": "Coalizão liderada pela Arábia Saudita diz que drone houthi atingiu instalação de gás em Jidá",
+   "titulo_en": "Saudi-led coalition says Houthi drone hit a gas facility in Jeddah",
+   "por_que": "Ataque a infraestrutura de energia no Golfo eleva o risco para o fornecimento e para os preços de petróleo e gás, que afetam custos de empresas no Brasil.",
+   "por_que_en": "An attack on Gulf energy infrastructure raises risk to oil and gas supply and prices, which affect company costs in Brazil.",
+   "acompanhar": "Novos ataques, danos confirmados à produção e reação dos preços de petróleo e gás.",
+   "acompanhar_en": "New attacks, confirmed production damage and the reaction of oil and gas prices.",
    "fonte": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-   "hora": "2026-12-20T00:00:26Z"
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "hora": "2026-12-20T09:24:33Z"
+  },
+  {
+   "titulo": "Home Affairs, Aldi e Kmart estão entre os afetados por ciberataques enquanto a Austrália se prepara para mais",
+   "titulo_en": "Home Affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "por_que": "Ondas de ataque atingindo governo e varejo mostram o risco a dados e operações. Empresas com negócios ou fornecedores na Austrália podem ser afetadas.",
+   "por_que_en": "Waves of attacks hitting government and retail show the risk to data and operations. Companies with business or suppliers in Australia may be affected.",
+   "acompanhar": "Novos alvos e alertas de segurança digital que também sirvam a empresas no Brasil.",
+   "acompanhar_en": "New targets and cybersecurity alerts that also apply to companies in Brazil.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "hora": "2026-12-20T05:14:36Z"
   }
  ]
 }
