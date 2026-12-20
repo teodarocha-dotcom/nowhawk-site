@@ -72,6 +72,19 @@ jobs:
           [ -f favicon.svg ] && cp favicon.svg _site/ || true
       - name: Write the latest radar into the pages and the sitemap
         run: python3 engine/render.py _site
+      - name: Private dashboard (numbers encrypted with the DASH_PASSWORD secret; the log shows no number)
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          DASH_PASSWORD: ${{ secrets.DASH_PASSWORD }}
+          ASAAS_API_KEY: ${{ secrets.ASAAS_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          BRIEF_REPLY_TO: ${{ secrets.BRIEF_REPLY_TO }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if [ -n "$DASH_PASSWORD" ]; then pip install --quiet --disable-pip-version-check cryptography==50.0.1; fi
+          python3 engine/painel.py _site
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:

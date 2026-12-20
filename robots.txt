@@ -1,6 +1,7 @@
 # NowHawk: open to search engines and AI answer engines.
 User-agent: *
 Allow: /
+Disallow: /painel/
 
 # Named so each crawler reads an explicit welcome.
 User-agent: Googlebot
@@ -17,5 +18,6 @@ User-agent: Perplexity-User
 User-agent: Applebot
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /painel/
 
 Sitemap: https://nowhawk.com/sitemap.xml
