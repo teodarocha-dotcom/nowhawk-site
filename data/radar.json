@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T00:36:30Z",
+ "updated": "2026-12-20T00:41:17Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T00:36:30Z",
-   "seconds": 0.5
+   "at": "2026-12-20T00:41:17Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T00:36:30Z",
-   "seconds": 1.6
+   "at": "2026-12-20T00:41:17Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T00:36:30Z",
+   "at": "2026-12-20T00:41:17Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T00:36:30Z",
-   "seconds": 1.6
+   "at": "2026-12-20T00:41:17Z",
+   "seconds": 2.4
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "source": "The Guardian",
+   "time": "2026-12-20T00:29:45Z"
+  },
+  {
    "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
    "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -147,12 +153,6 @@
    "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
    "source": "The Guardian",
    "time": "2026-12-19T23:39:51Z"
-  },
-  {
-   "title": "King Charles to give Christmas message from Highgrove home for first time",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
-   "source": "The Guardian",
-   "time": "2026-12-19T23:16:17Z"
   },
   {
    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
