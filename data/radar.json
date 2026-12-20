@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-20T05:21:54Z",
+ "updated": "2026-12-20T05:36:57Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T05:21:54Z",
-   "seconds": 3.9
+   "at": "2026-12-20T05:36:57Z",
+   "seconds": 0.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T05:21:54Z",
-   "seconds": 0.4
+   "at": "2026-12-20T05:36:57Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T05:21:54Z",
-   "seconds": 2.2
+   "at": "2026-12-20T05:36:57Z",
+   "seconds": 1.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T05:21:54Z",
+   "at": "2026-12-20T05:36:57Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T05:21:54Z",
-   "seconds": 1.6
+   "at": "2026-12-20T05:36:57Z",
+   "seconds": 12.5
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-20T02:31:46Z",
-   "seconds": 1.2
+   "at": "2026-12-20T05:36:57Z",
+   "seconds": 1.6
   }
  },
  "brasil": [
@@ -204,10 +204,34 @@
  ],
  "mundo": [
   {
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T05:26:43Z"
+  },
+  {
+   "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+   "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T05:17:46Z"
+  },
+  {
+   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "source": "The Guardian",
+   "time": "2026-12-20T05:14:36Z"
+  },
+  {
    "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
    "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
    "source": "The New York Times",
    "time": "2026-12-20T05:01:06Z"
+  },
+  {
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T04:15:07Z"
   },
   {
    "title": "US Vice President JD Vance jeered at conservative convention",
@@ -240,40 +264,16 @@
    "time": "2026-12-20T03:07:36Z"
   },
   {
-   "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T02:47:23Z"
-  },
-  {
-   "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-   "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-   "source": "The Guardian",
-   "time": "2026-12-20T02:27:23Z"
-  },
-  {
    "title": "Serbia seeks international help to investigate factory explosion",
    "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-20T02:00:53Z"
   },
   {
-   "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-   "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T01:15:27Z"
-  },
-  {
    "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
    "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
    "source": "The New York Times",
    "time": "2026-12-20T01:07:41Z"
-  },
-  {
-   "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-   "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T00:59:35Z"
   }
  ],
  "brasil_no_mundo": [
@@ -299,12 +299,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
