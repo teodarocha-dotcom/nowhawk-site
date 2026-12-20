@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T14:47:40Z",
+ "updated": "2026-12-20T15:02:40Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T14:47:40Z",
-   "seconds": 0.6
+   "at": "2026-12-20T15:02:40Z",
+   "seconds": 0.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T14:47:40Z",
+   "at": "2026-12-20T15:02:40Z",
    "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T14:47:40Z",
-   "seconds": 3.8
+   "at": "2026-12-20T15:02:40Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T14:47:40Z",
+   "at": "2026-12-20T15:02:40Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T14:47:40Z",
-   "seconds": 2.9
+   "at": "2026-12-20T15:02:40Z",
+   "seconds": 13.0
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T14:16:00Z",
+   "tag": "Cultura"
+  },
   {
    "title": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina",
    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina",
@@ -95,13 +102,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T19:51:00Z",
    "tag": "Saúde"
-  },
-  {
-   "title": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T19:49:00Z",
-   "tag": "Esportes"
   }
  ],
  "agro": [
@@ -204,6 +204,18 @@
  ],
  "mundo": [
   {
+   "title": "Tops and flops: Which AI predictions came true in 2026?",
+   "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
+   "source": "France 24",
+   "time": "2026-12-20T14:58:21Z"
+  },
+  {
+   "title": "Christmas Day temperatures in UK could hit 15C, says Met Office",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+   "source": "The Guardian",
+   "time": "2026-12-20T14:49:43Z"
+  },
+  {
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -252,12 +264,6 @@
    "time": "2026-12-20T14:09:17Z"
   },
   {
-   "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
-   "source": "The Guardian",
-   "time": "2026-12-20T14:00:10Z"
-  },
-  {
    "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
    "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
    "source": "France 24",
@@ -268,12 +274,6 @@
    "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
    "source": "NPR",
    "time": "2026-12-20T13:41:34Z"
-  },
-  {
-   "title": "Christmas cheer in Indonesia masks fears for religious freedom",
-   "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
-   "source": "France 24",
-   "time": "2026-12-20T13:33:48Z"
   }
  ],
  "brasil_no_mundo": [
@@ -293,12 +293,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
