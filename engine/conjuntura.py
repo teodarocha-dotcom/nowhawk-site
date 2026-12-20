@@ -35,6 +35,7 @@ Regras, sem exceção:
 - Português do Brasil, frases curtas e diretas, sem jargão, sem exclamações e sem adjetivos de propaganda.
 - Título: se a manchete está em português, copie exatamente; se está em outra língua, traduza fiel e curta (até 14 palavras).
 - Por que importa: até 25 palavras, sobre o efeito para empresas no Brasil. O que acompanhar: até 15 palavras.
+- Não comente a própria manchete (nada de "a manchete não diz" ou "não informa"): diga o efeito ou o que acompanhar.
 - Abertura: uma frase de até 30 palavras com o quadro geral do momento.
 - Entregue também a versão em inglês de cada texto, com o mesmo sentido.
 - Nunca recomende comprar, vender ou investir em ativos, nem dê conselho jurídico, médico ou financeiro pessoal.
