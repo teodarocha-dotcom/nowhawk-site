@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T17:38:25Z",
+ "updated": "2026-12-20T17:40:26Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T17:38:25Z",
+   "at": "2026-12-20T17:40:26Z",
    "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T17:38:25Z",
-   "seconds": 0.3
+   "at": "2026-12-20T17:40:26Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T17:38:25Z",
-   "seconds": 4.5
+   "at": "2026-12-20T17:40:26Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T17:38:25Z",
+   "at": "2026-12-20T17:40:26Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T17:38:25Z",
-   "seconds": 1.3
+   "at": "2026-12-20T17:40:26Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -210,6 +210,12 @@
    "time": "2026-12-20T17:24:19Z"
   },
   {
+   "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
+   "source": "The Guardian",
+   "time": "2026-12-20T17:23:26Z"
+  },
+  {
    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -268,12 +274,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-20T15:50:30Z"
-  },
-  {
-   "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-   "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-20T15:40:00Z"
   }
  ],
  "brasil_no_mundo": [
