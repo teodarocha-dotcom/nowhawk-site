@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T06:36:26Z",
+ "updated": "2026-12-20T06:51:19Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T06:36:26Z",
-   "seconds": 0.7
+   "at": "2026-12-20T06:51:19Z",
+   "seconds": 0.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T06:36:26Z",
-   "seconds": 0.4
+   "at": "2026-12-20T06:51:19Z",
+   "seconds": 3.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T06:36:26Z",
-   "seconds": 3.5
+   "at": "2026-12-20T06:51:19Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T06:36:26Z",
+   "at": "2026-12-20T06:51:19Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T06:36:26Z",
-   "seconds": 2.0
+   "at": "2026-12-20T06:51:19Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -204,6 +204,24 @@
  ],
  "mundo": [
   {
+   "title": "The food banks relieving Christmas anxiety",
+   "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T06:47:12Z"
+  },
+  {
+   "title": "Live: Ukraine launches new attack on key bridge to Crimea, Russia says",
+   "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
+   "source": "France 24",
+   "time": "2026-12-20T06:45:19Z"
+  },
+  {
+   "title": "India news: Army divers join rescue efforts at coal mine",
+   "url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-20T06:45:00Z"
+  },
+  {
    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
    "source": "NPR",
@@ -256,24 +274,6 @@
    "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-20T05:17:46Z"
-  },
-  {
-   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-   "source": "The Guardian",
-   "time": "2026-12-20T05:14:36Z"
-  },
-  {
-   "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
-   "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T05:01:06Z"
-  },
-  {
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-20T04:15:07Z"
   }
  ],
  "brasil_no_mundo": [
