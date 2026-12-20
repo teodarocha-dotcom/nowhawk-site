@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T00:14:30Z",
+ "updated": "2026-12-20T00:29:24Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T00:14:30Z",
-   "seconds": 1.1
+   "at": "2026-12-20T00:29:24Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T00:14:30Z",
-   "seconds": 1.4
+   "at": "2026-12-20T00:29:24Z",
+   "seconds": 1.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T00:14:30Z",
+   "at": "2026-12-20T00:29:24Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T00:14:30Z",
-   "seconds": 1.7
+   "at": "2026-12-20T00:29:24Z",
+   "seconds": 12.9
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,18 @@
  ],
  "mundo": [
   {
+   "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+   "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-20T00:26:00Z"
+  },
+  {
+   "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T00:00:26Z"
+  },
+  {
    "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
    "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
    "source": "The New York Times",
@@ -143,12 +155,6 @@
    "time": "2026-12-19T23:16:17Z"
   },
   {
-   "title": "UN set for caretaker leader: Here’s what we know",
-   "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-19T23:11:19Z"
-  },
-  {
    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
    "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -165,12 +171,6 @@
    "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-19T21:30:00Z"
-  },
-  {
-   "title": "Nigeria faces widespread electricity outage",
-   "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-   "source": "France 24",
-   "time": "2026-12-19T21:17:44Z"
   }
  ],
  "brasil_no_mundo": [
@@ -190,12 +190,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
