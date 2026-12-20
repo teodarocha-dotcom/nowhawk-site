@@ -318,5 +318,55 @@
     "hora": "2026-12-20T14:42:11Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-20T16:04:10Z",
+  "abertura": "A nova escala 5x2 domina a pauta de trabalho no Brasil, enquanto a guerra na Ucrânia e a tensão no Líbano e no Irã mantêm o cenário externo instável.",
+  "abertura_en": "The new 5x2 work schedule dominates Brazil's labor agenda, while the war in Ukraine and tensions in Lebanon and Iran keep the global outlook unstable.",
+  "abertura_es": "La nueva jornada 5x2 domina la agenda laboral de Brasil, mientras la guerra en Ucrania y la tensión en Líbano e Irán mantienen inestable el panorama externo.",
+  "itens": [
+   {
+    "titulo": "Lula comemora nova escala 5×2 e admite possíveis dificuldades pontuais",
+    "titulo_en": "Lula celebrates new 5x2 work schedule and admits possible isolated difficulties",
+    "titulo_es": "Lula celebra la nueva jornada 5x2 y admite posibles dificultades puntuales",
+    "por_que": "A nova escala muda a organização do trabalho nas empresas. O próprio presidente admite dificuldades pontuais na transição.",
+    "por_que_en": "The new schedule changes how companies organize work. The president himself admits some isolated difficulties in the transition.",
+    "por_que_es": "La nueva jornada cambia la organización del trabajo en las empresas. El propio presidente admite dificultades puntuales en la transición.",
+    "acompanhar": "Regras de aplicação e prazos de adaptação para cada tipo de empresa.",
+    "acompanhar_en": "Application rules and adaptation deadlines for each type of company.",
+    "acompanhar_es": "Reglas de aplicación y plazos de adaptación para cada tipo de empresa.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/politica/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais/",
+    "hora": "2026-12-20T15:37:21Z"
+   },
+   {
+    "titulo": "Novos ataques à ponte da Crimeia, de Putin, param tráfego ferroviário, diz Ucrânia",
+    "titulo_en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "titulo_es": "Nuevos ataques al puente de Crimea de Putin detienen el tráfico ferroviario, dice Ucrania",
+    "por_que": "A guerra segue se intensificando e as tensões entre Rússia e Europa crescem. Isso pesa sobre energia, grãos e fertilizantes, insumos importantes para o Brasil.",
+    "por_que_en": "The war keeps escalating and Russia-Europe tensions are rising. This weighs on energy, grain and fertilizers, key inputs for Brazil.",
+    "por_que_es": "La guerra sigue intensificándose y crecen las tensiones entre Rusia y Europa. Esto afecta energía, granos y fertilizantes, insumos clave para Brasil.",
+    "acompanhar": "Reação da Rússia e efeitos nos preços de energia e fertilizantes.",
+    "acompanhar_en": "Russia's response and effects on energy and fertilizer prices.",
+    "acompanhar_es": "La respuesta de Rusia y los efectos en los precios de energía y fertilizantes.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-20T15:50:30Z"
+   },
+   {
+    "titulo": "Explosão perto de Teerã mata duas pessoas em suspeita de assassinato",
+    "titulo_en": "Explosion near Tehran kills two in suspected assassination",
+    "titulo_es": "Explosión cerca de Teherán mata a dos personas en un presunto asesinato",
+    "por_que": "Instabilidade no Irã e no Líbano eleva o risco no Oriente Médio, região ligada ao preço do petróleo e ao comércio global.",
+    "por_que_en": "Instability in Iran and Lebanon raises risk in the Middle East, a region tied to oil prices and global trade.",
+    "por_que_es": "La inestabilidad en Irán y Líbano eleva el riesgo en Medio Oriente, región ligada al precio del petróleo y al comercio global.",
+    "acompanhar": "Resposta do governo iraniano e novos protestos do Hezbollah em Beirute.",
+    "acompanhar_en": "Iran's government response and further Hezbollah protests in Beirut.",
+    "acompanhar_es": "La respuesta del gobierno iraní y nuevas protestas de Hezbolá en Beirut.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+    "hora": "2026-12-20T14:58:40Z"
+   }
+  ]
  }
 ]
