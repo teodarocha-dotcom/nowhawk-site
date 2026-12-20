@@ -700,8 +700,8 @@ def build_metodo(out_dir, icon_tag):
 </ul></section>
 <section class="sec" aria-labelledby="m7"><h2 id="m7">Erros e correções</h2>
 <p>Erros podem acontecer, e a própria fonte pode se corrigir depois. Por isso cada linha leva à fonte: confira antes de decidir. Se você achar um erro, responda o Morning Brief ou escreva para contato@nowhawk.com, e a gente corrige.</p></section>
-<section class="sec" aria-labelledby="m8"><h2 id="m8">Quem faz</h2>
-<p>O NowHawk foi criado por <a href="/quem-faz/">Tenório Rocha</a> e é um produto da NeuroplianceLAB (CNPJ 70.473.856/0001-60). Veja os <a href="/termos/">termos de uso</a>.</p></section>
+<section class="sec" aria-labelledby="m8"><h2 id="m8">Quem presta o serviço</h2>
+<p>O NowHawk é um produto da NeuroplianceLAB: 70.473.856 (MEI), CNPJ 70.473.856/0001-60, Praça Mons. Fonseca, 2, Centro, Três Corações (MG), CEP 37410-107. Para falar com a gente, escreva para contato@nowhawk.com ou responda qualquer e-mail do Morning Brief.</p></section>
 """
     setores.write(out_dir, 'metodo', page(title, desc, url, ld, icon_tag, html))
     return url
