@@ -56,26 +56,121 @@ def clean(text, limit=180):
     return text if len(text) <= limit else text[:limit - 1].rsplit(' ', 1)[0] + '…'
 
 
-# ---------------------------------------------------------------- Brazil
-def brasil():
-    """Agência Brasil, the public news agency. Its content may be reproduced with credit."""
-    raw = get('https://agenciabrasil.ebc.com.br/feed/ultimasnoticias/feed.xml')
-    root = ET.fromstring(raw)
-    items = []
-    for it in root.iter('item'):
-        title = clean(it.findtext('title'))
-        link = (it.findtext('link') or '').strip()
-        when = it.findtext('pubDate')
-        if not title or not link.startswith('http'):
-            continue
+# ---------------------------------------------------------------- Relevance
+# A small AI model reads only the headline (and the agency's section) and says which ones matter to people who run
+# companies. It never rewrites anything: headlines stay exactly as the source published them. Verdicts are kept in
+# data/relevancia.json, so each headline is judged once. If the model is unavailable, every headline is kept.
+REL_FILE = os.path.join(ROOT, 'data', 'relevancia.json')
+REL_MODEL = 'claude-haiku-5-5'
+REL_SYSTEM = (
+    'Você filtra manchetes para o NowHawk, um serviço de inteligência para executivos brasileiros que decidem sobre '
+    'empresas e negócios. Para cada manchete numerada, decida se ela interessa a quem decide em empresas.\n'
+    'MANTENHA: economia, juros, inflação, câmbio, mercados, empresas e setores, comércio exterior, tarifas, energia, '
+    'petróleo, commodities, agro, tecnologia como negócio, leis, regulação, decisões de governo, decisões de tribunais com '
+    'efeito geral, eleições e política institucional, bancos centrais, geopolítica, guerras, conflitos, sanções, '
+    'diplomacia, clima e desastres com efeito econômico, saúde pública como política de governo.\n'
+    'DESCARTE: esportes, cultura, entretenimento, programação de TV e rádio, celebridades, realeza, vida pessoal e '
+    'declarações pessoais de figuras públicas, crimes e processos de pessoas comuns, histórias humanas sem efeito econômico '
+    'ou político, previsão do tempo, estilo de vida, dicas.\n'
+    'Na dúvida, mantenha. Responda só com JSON: {"manter": [números das manchetes a manter]}')
+REL = {}
+
+
+def rel_load():
+    try:
+        with open(REL_FILE, encoding='utf-8') as f:
+            REL.update({k: bool(v) for k, v in json.load(f).items()})
+    except (OSError, ValueError, AttributeError):
+        pass
+
+
+def rel_save(data):
+    shown = {it['url'] for k in ('brasil', 'mundo', 'brasil_no_mundo') for it in (data.get(k) or [])}
+    keep = list(REL.items())[-800:]
+    out = dict(keep)
+    out.update({u: REL[u] for u in shown if u in REL})
+    with open(REL_FILE, 'w', encoding='utf-8') as f:
+        json.dump(out, f, ensure_ascii=False, indent=0)
+
+
+def judge(items):
+    import urllib.error
+    key = os.environ.get('ANTHROPIC_API_KEY', '').strip()
+    new = [it for it in items if it['url'] not in REL][:60]
+    if not key or not new:
+        return
+    lines = '\n'.join(f'{i}. {it["title"]}' + (f' [{it["tag"]}]' if it.get('tag') else '') for i, it in enumerate(new))
+    body = json.dumps({'model': REL_MODEL, 'max_tokens': 800, 'system': REL_SYSTEM,
+                       'messages': [{'role': 'user', 'content': 'Manchetes:\n' + lines}]}).encode()
+    for attempt in range(2):
+        req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=body, method='POST', headers={
+            'Authorization': f'Bearer {key}', 'anthropic-version': '2026-10-21', 'content-type': 'application/json'})
         try:
-            t = parsedate_to_datetime(when)
-        except Exception:
+            with urllib.request.urlopen(req, timeout=45) as r:
+                out = json.load(r)
+            text = ''.join(b.get('text', '') for b in out.get('content', []) if b.get('type') == 'text')
+            m = re.search(r'\{.*\}', text, re.S)
+            keep = json.loads(m.group(0))['manter'] if m else None
+            if not isinstance(keep, list) or not all(isinstance(i, int) for i in keep):
+                raise ValueError('unexpected answer')
+            keep = {i for i in keep if 0 <= i < len(new)}
+            for i, it in enumerate(new):
+                REL[it['url']] = i in keep
+            print(f'relevance: {len(keep)} of {len(new)} new headlines kept', file=sys.stderr)
+            return
+        except urllib.error.HTTPError as e:
+            err = f'HTTP {e.code}'
+            if e.code not in (408, 429, 500, 502, 503, 504, 529):
+                break
+        except Exception as e:
+            err = str(e)[:120]
+        time.sleep(4)
+    print(f'relevance check skipped ({err}); all headlines kept', file=sys.stderr)
+
+
+def relevant(items, floor=4):
+    """Drop what the model judged irrelevant, but never leave a column almost empty."""
+    judge(items)
+    kept = [it for it in items if REL.get(it['url'], True)]
+    return kept if len(kept) >= min(floor, len(items)) else items
+
+
+# ---------------------------------------------------------------- Brazil
+# Agência Brasil, the public news agency (content may be reproduced with credit). Each feed holds its last 10 items,
+# so the latest-news feed alone fills up with sport and culture on quiet days: read the sections that matter too.
+BR_FEEDS = ['ultimasnoticias', 'economia', 'politica', 'justica', 'saude', 'meio-ambiente']
+BR_KEEP = {'Economia', 'Política', 'Justiça', 'Saúde', 'Meio Ambiente'}
+BR_SKIP_TITLE = re.compile(r'^(TV Brasil|Rádio Nacional|Rádio MEC|Canal Gov)\b', re.I)
+
+
+def brasil():
+    items, errors, seen = [], [], set()
+    for sec in BR_FEEDS:
+        try:
+            root = ET.fromstring(get(f'https://agenciabrasil.ebc.com.br/rss/{sec}/feed.xml'))
+        except Exception as e:
+            errors.append(f'{sec}: {e}')
             continue
-        cat = clean(it.findtext('category') or '', 40)
-        items.append({'title': title, 'url': link, 'source': 'Agência Brasil', 'time': iso(t), 'tag': cat})
+        for it in root.iter('item'):
+            title = clean(it.findtext('title'))
+            link = (it.findtext('link') or '').strip()
+            cat = clean(it.findtext('category') or '', 40)
+            if not title or not link.startswith('http') or link in seen or cat not in BR_KEEP or BR_SKIP_TITLE.search(title):
+                continue
+            try:
+                t = parsedate_to_datetime(it.findtext('pubDate'))
+            except Exception:
+                continue
+            if iso(t) > iso(NOW):
+                continue
+            seen.add(link)
+            items.append({'title': title, 'url': link, 'source': 'Agência Brasil', 'time': iso(t), 'tag': cat})
+    if not items:
+        raise RuntimeError('; '.join(errors)[:200] or 'no items')
+    if errors:
+        print('Agência Brasil feeds with problems: ' + '; '.join(errors), file=sys.stderr)
     items.sort(key=lambda x: x['time'], reverse=True)
-    return items[:12]
+    return relevant(items[:30])[:12]
 
 
 # ---------------------------------------------------------------- World
@@ -185,6 +280,7 @@ def mundo():
             continue
         seen.add(key)
         items.append(it)
+    items = relevant(items[:60]) + items[60:]
     WORLD_POOL[:] = items
     if errors:
         print('world feeds with problems: ' + '; '.join(errors), file=sys.stderr)
@@ -487,6 +583,7 @@ def main():
             last = json.load(f)
     except (OSError, ValueError):
         last = {}
+    rel_load()
     data = {'updated': iso(NOW), 'status': {}}
     for name, fn in SOURCES:
         started = time.time()
@@ -512,6 +609,10 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    try:
+        rel_save(data)
+    except OSError as e:
+        print(f'relevance file: {e}', file=sys.stderr)
     ok = sum(1 for s in data['status'].values() if s['ok'])
     print(f'radar updated {data["updated"]}: {ok}/{len(SOURCES)} sources ok')
 

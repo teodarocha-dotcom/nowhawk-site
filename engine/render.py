@@ -113,7 +113,10 @@ def render(path, lang):
     up = updated.astimezone(tz).strftime('%H:%M')
     h = fill(h, r'(<b id="rd-time">).*?(</b>)', up)
     h = fill(h, r'(<span id="hr-upd">).*?(</span>)', f'{esc(T["at"])} {up}')
-    top = sorted(wd[:3] + br[:3], key=lambda x: str(x.get('time')), reverse=True)[:3]
+    if lang == 'pt':  # the Portuguese home leads with Brazil: two Brazilian headlines, then the world
+        top = (br[:2] + wd[:1] + br[2:3] + wd[1:3])[:3]
+    else:
+        top = sorted(wd[:3] + br[:3], key=lambda x: str(x.get('time')), reverse=True)[:3]
     dot = '<span class="new"></span>'
     hero = ''.join(f'<div class="bi"><div class="m">{dot if i < 2 else ""}{esc(it.get("source"))}, '
                    f'{stamp(it.get("time"), tz, pt)}</div>{link(it, "h")}</div>' for i, it in enumerate(top))
