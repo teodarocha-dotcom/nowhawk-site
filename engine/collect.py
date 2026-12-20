@@ -140,6 +140,34 @@ def feed_items(source, url):
 
 WORLD_POOL = []
 
+# Brazilian farm and agribusiness press, for the Agronegócio brief: headline, link and time only.
+AGRO_FEEDS = [
+    ('Canal Rural', 'https://www.canalrural.com.br/feed/'),
+    ('AgFeed', 'https://agfeed.com.br/feed/'),
+]
+
+
+def agro():
+    pool, errors = [], []
+    for source, url in AGRO_FEEDS:
+        try:
+            pool += feed_items(source, url)
+        except Exception as e:
+            errors.append(f'{source}: {e}')
+    if not pool:
+        raise RuntimeError('; '.join(errors)[:200])
+    if errors:
+        print('agro feeds with problems: ' + '; '.join(errors), file=sys.stderr)
+    seen, out, per = set(), [], {}
+    for it in sorted(pool, key=lambda x: x['time'], reverse=True):
+        key = re.sub(r'[^a-z0-9]', '', it['title'].lower())[:60]
+        if key in seen or it['time'] > iso(NOW) or per.get(it['source'], 0) >= 8:
+            continue
+        seen.add(key)
+        per[it['source']] = per.get(it['source'], 0) + 1
+        out.append(it)
+    return out[:16]
+
 
 def mundo():
     pool, errors = [], []
@@ -449,7 +477,7 @@ def expectativas():
 
 # ---------------------------------------------------------------- Main
 # Kalshi (mercados) was dropped in Dec 2026: Brazil blocks prediction markets as unlicensed betting.
-SOURCES = [('brasil', brasil), ('mundo', mundo), ('brasil_no_mundo', brasil_no_mundo),
+SOURCES = [('brasil', brasil), ('agro', agro), ('mundo', mundo), ('brasil_no_mundo', brasil_no_mundo),
            ('indicadores', indicadores), ('expectativas', expectativas)]
 
 

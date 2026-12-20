@@ -1,6 +1,6 @@
 """NowHawk subscriptions, paid through Asaas, delivered by the Morning Brief.
 
-  python3 engine/asaas.py setup    create the 16 payment links (8 sectors x monthly / annual) once and save
+  python3 engine/asaas.py setup    create the payment links (each sector x monthly / annual) once and save
                                    their public addresses in data/assinar.json; safe to run again
   python3 engine/asaas.py sync     find who paid, add them to the Morning Brief with a welcome email,
                                    take out who stopped paying; runs with every radar update

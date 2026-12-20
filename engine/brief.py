@@ -11,7 +11,7 @@ readers who said yes. The robot:
   4. schedules one Resend Broadcast per sector, to the readers of that sector.
 
 Usage:
-  python3 engine/brief.py build     write the 8 versions to brief_out/ (no e-mail)
+  python3 engine/brief.py build     write one version per sector to brief_out/ (no e-mail)
   python3 engine/brief.py preview   build and e-mail every version to BRIEF_TEST_TO
   python3 engine/brief.py send      build and schedule the broadcasts (only when enabled)
   python3 engine/brief.py due       exit 0 when today's brief is due now (radar chain)
@@ -71,6 +71,10 @@ SECTORS = [
     ('industria', 'Indústria e logística', 'Indústria',
      'produção industrial, tarifas e comércio exterior, cadeias de suprimento, frete, portos e rotas marítimas, '
      'commodities e insumos, câmbio, infraestrutura, conflitos que afetam rotas'),
+    ('agro', 'Agronegócio', 'Agro',
+     'safra e clima no campo, preços de grãos, carnes, café, açúcar e etanol, exportações e acordos comerciais, câmbio, '
+     'crédito rural e Plano Safra, juros, insumos e fertilizantes, frete e logística, regras ambientais e rastreabilidade, '
+     'sanidade animal e vegetal, terras e biocombustíveis'),
     ('publico', 'Setor público', 'Setor público',
      'decisões do governo federal, Congresso e Judiciário, contas públicas e impostos, eleições, política externa, '
      'segurança pública, decisões de outros governos que afetam o Brasil'),
@@ -89,6 +93,7 @@ DEFAULT_CONFIG = {
     'model': 'claude-sonnet-5-5',
     'domain': {'name': 'nowhawk.com', 'region': 'sa-east-1', 'id': None, 'verified': False},
     'segment_id': None,
+    'trial_segment_id': None,  # the free week (Semana grátis)
     'topics': {s[0]: None for s in SECTORS},
     'skip_dates': [],
 }
@@ -182,10 +187,10 @@ def history_pool(hours=26):
     snapshots.append(load(RADAR, {}))
     by = {}
     for snap in snapshots:
-        for sec in ('brasil', 'brasil_no_mundo', 'mundo'):
+        for sec in ('brasil', 'agro', 'brasil_no_mundo', 'mundo'):
             for it in snap.get(sec) or []:
                 if it.get('url') and it.get('title') and it['url'] not in by:
-                    by[it['url']] = dict(it, region='brasil' if sec == 'brasil' else 'mundo')
+                    by[it['url']] = dict(it, region=sec if sec in ('brasil', 'agro') else 'mundo')
     return list(by.values())
 
 
@@ -194,6 +199,14 @@ def candidates(now, max_world=110):
     pool = [it for it in history_pool() if it.get('time', '') >= since]
     pool.sort(key=lambda x: x['time'], reverse=True)
     br = [it for it in pool if it['region'] == 'brasil'][:80]
+    agro, per_agro = [], {}  # farm and agribusiness press, at most 20 per outlet and 40 in all
+    for it in pool:
+        if it['region'] != 'agro' or per_agro.get(it['source'], 0) >= 20:
+            continue
+        per_agro[it['source']] = per_agro.get(it['source'], 0) + 1
+        agro.append(it)
+        if len(agro) >= 40:
+            break
     world, per = [], {}
     for it in pool:
         if it['region'] != 'mundo':
@@ -207,6 +220,8 @@ def candidates(now, max_world=110):
     items = []
     for i, it in enumerate(br, 1):
         items.append(dict(it, id=f'B{i}'))
+    for i, it in enumerate(agro, 1):
+        items.append(dict(it, id=f'A{i}'))
     for i, it in enumerate(world, 1):
         items.append(dict(it, id=f'M{i}'))
     return items

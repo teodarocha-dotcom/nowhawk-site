@@ -26,9 +26,10 @@ ALVO = {
     'saude': 'a saúde, os planos e a indústria farmacêutica',
     'midia': 'a mídia, a publicidade e o entretenimento',
     'industria': 'a indústria, a logística e o comércio exterior',
+    'agro': 'o agronegócio, do campo à exportação',
     'publico': 'o governo, o Congresso e quem se relaciona com eles',
 }
-DE = {'publico': 'do setor público'}
+DE = {'publico': 'do setor público', 'agro': 'do agronegócio'}
 
 EXTRA_CSS = """
 .btn-co{background:var(--co);color:#fff}

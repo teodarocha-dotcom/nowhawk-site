@@ -1,6 +1,6 @@
 """One-time and occasional Resend setup for the Morning Brief.
 
-  python3 engine/brief_setup.py setup     add nowhawk.com, the "Morning Brief" segment and one topic per sector;
+  python3 engine/brief_setup.py setup     add nowhawk.com, the "Morning Brief" and "Semana grátis" segments and one topic per sector;
                                           prints the DNS records to add at the domain registrar
   python3 engine/brief_setup.py verify    ask Resend to check the DNS records and save the result
   python3 engine/brief_setup.py contacts  add or update the readers listed in the BRIEF_CONTACTS secret,
@@ -54,6 +54,12 @@ def setup(cfg):
         seg = brief.resend('POST', '/segments', {'name': 'Morning Brief'})
         print('lista "Morning Brief" criada')
     cfg['segment_id'] = seg['id']
+    # people on the free week: also in "Morning Brief", so they get the e-mail; this list only marks when the week ends
+    trial = next((x for x in listing('/segments') if x.get('name') == 'Semana grátis'), None)
+    if not trial:
+        trial = brief.resend('POST', '/segments', {'name': 'Semana grátis'})
+        print('lista "Semana grátis" criada')
+    cfg['trial_segment_id'] = trial['id']
 
     existing = {x.get('name'): x.get('id') for x in listing('/topics')}
     for slug, name, *_ in brief.SECTORS:
