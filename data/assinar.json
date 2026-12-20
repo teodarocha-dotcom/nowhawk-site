@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:50Z",
+ "updated": "2026-12-20T03:22Z",
  "callback": true,
  "links": {
   "varejo": {
@@ -95,6 +95,18 @@
    "anual": {
     "id": "487zrkx9s6pqabpw",
     "url": "https://www.asaas.com/000/c/487zrkx9s6pqabpw",
+    "valor": 199.0
+   }
+  },
+  "agro": {
+   "mensal": {
+    "id": "wpxw90pmnauygrr1",
+    "url": "https://www.asaas.com/000/c/wpxw90pmnauygrr1",
+    "valor": 19.9
+   },
+   "anual": {
+    "id": "2fmz5nlq3hord334",
+    "url": "https://www.asaas.com/000/c/2fmz5nlq3hord334",
     "valor": 199.0
    }
   }
