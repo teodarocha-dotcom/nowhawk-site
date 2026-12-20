@@ -118,5 +118,55 @@
     "hora": "2026-12-20T09:24:33Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-20T12:00:47Z",
+  "abertura": "Calor forte e chuva intensa afetam várias regiões do país, enquanto tensão no Oriente Médio e ataques no Mar Negro seguem no radar externo.",
+  "abertura_en": "Strong heat and heavy rain affect several regions of Brazil, while tension in the Middle East and attacks in the Black Sea remain on the external radar.",
+  "abertura_es": "Calor intenso y lluvias fuertes afectan varias regiones de Brasil, mientras la tensión en Medio Oriente y los ataques en el Mar Negro siguen en el radar externo.",
+  "itens": [
+   {
+    "titulo": "Onda de calor deve levar máximas a 41 °C em Mato Grosso do Sul",
+    "titulo_en": "Heat wave should push highs to 41°C in Mato Grosso do Sul",
+    "titulo_es": "Ola de calor llevaría las máximas a 41 °C en Mato Grosso do Sul",
+    "por_que": "Calor extremo pode reduzir o ritmo do trabalho ao ar livre e elevar o consumo de energia em empresas do estado.",
+    "por_que_en": "Extreme heat can slow outdoor work and raise energy use for companies in the state.",
+    "por_que_es": "El calor extremo puede frenar el trabajo al aire libre y elevar el consumo de energía de las empresas del estado.",
+    "acompanhar": "Alertas de órgãos de meteorologia e a demanda por energia nos próximos dias.",
+    "acompanhar_en": "Weather agency alerts and energy demand over the coming days.",
+    "acompanhar_es": "Alertas de los organismos meteorológicos y la demanda de energía en los próximos días.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/onda-de-calor-deve-levar-maximas-a-41-c-em-mato-grosso-do-sul/",
+    "hora": "2026-12-20T02:35:59Z"
+   },
+   {
+    "titulo": "Chuva deve superar 100 mm em três municípios do RS até quinta-feira (24)",
+    "titulo_en": "Rain should exceed 100 mm in three Rio Grande do Sul municipalities by Thursday (24)",
+    "titulo_es": "La lluvia superaría los 100 mm en tres municipios de Rio Grande do Sul hasta el jueves (24)",
+    "por_que": "Chuva forte pode atrasar entregas e transporte e atingir operações em cidades gaúchas na semana do Natal.",
+    "por_que_en": "Heavy rain can delay deliveries and transport and hit operations in Rio Grande do Sul cities during Christmas week.",
+    "por_que_es": "La lluvia fuerte puede retrasar entregas y transporte y afectar operaciones en ciudades gaúchas en la semana de Navidad.",
+    "acompanhar": "Avisos da Defesa Civil e condições das estradas no estado.",
+    "acompanhar_en": "Civil Defense warnings and road conditions in the state.",
+    "acompanhar_es": "Avisos de Defensa Civil y condiciones de las carreteras del estado.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/chuva-deve-superar-100-mm-em-tres-municipios-do-rs-ate-quinta-feira-24/",
+    "hora": "2026-12-20T11:38:00Z"
+   },
+   {
+    "titulo": "Presidente da Romênia culpa a Rússia por ataques de drones a 3 navios no Mar Negro",
+    "titulo_en": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+    "titulo_es": "Presidente de Rumania culpa a Rusia por ataques con drones a 3 barcos en el Mar Negro",
+    "por_que": "O Mar Negro é rota de grãos e fertilizantes. Ataques a navios podem elevar custos de frete e seguro para quem importa e exporta.",
+    "por_que_en": "The Black Sea is a route for grain and fertilizer. Attacks on ships can raise freight and insurance costs for importers and exporters.",
+    "por_que_es": "El Mar Negro es ruta de granos y fertilizantes. Los ataques a barcos pueden elevar costos de flete y seguro para importadores y exportadores.",
+    "acompanhar": "Preços de frete, seguro marítimo e fertilizantes nos próximos dias.",
+    "acompanhar_en": "Freight, marine insurance and fertilizer prices in the coming days.",
+    "acompanhar_es": "Precios de flete, seguro marítimo y fertilizantes en los próximos días.",
+    "fonte": "France 24",
+    "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+    "hora": "2026-12-20T10:02:02Z"
+   }
+  ]
  }
 ]
