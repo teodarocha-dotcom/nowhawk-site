@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T17:40:26Z",
+ "updated": "2026-12-20T17:47:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T17:40:26Z",
-   "seconds": 1.1
+   "at": "2026-12-20T17:47:10Z",
+   "seconds": 19.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T17:40:26Z",
-   "seconds": 0.4
+   "at": "2026-12-20T17:47:10Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T17:40:26Z",
-   "seconds": 2.5
+   "at": "2026-12-20T17:47:10Z",
+   "seconds": 16.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T17:40:26Z",
+   "at": "2026-12-20T17:47:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T17:40:26Z",
-   "seconds": 1.9
+   "at": "2026-12-20T17:47:10Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -34,11 +34,11 @@
  },
  "brasil": [
   {
-   "title": "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
+   "title": "Maioria dos consumidores deixa compras de Natal para a última semana",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
    "source": "Agência Brasil",
-   "time": "2026-12-20T16:39:00Z",
-   "tag": "Esportes"
+   "time": "2026-12-20T17:16:00Z",
+   "tag": "Economia"
   },
   {
    "title": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
@@ -46,20 +46,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-20T16:36:00Z",
    "tag": "Política"
-  },
-  {
-   "title": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
-   "source": "Agência Brasil",
-   "time": "2026-12-20T16:16:00Z",
-   "tag": "Cultura"
-  },
-  {
-   "title": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
-   "source": "Agência Brasil",
-   "time": "2026-12-20T15:10:00Z",
-   "tag": "Cultura"
   },
   {
    "title": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
@@ -76,32 +62,60 @@
    "tag": "Política"
   },
   {
-   "title": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
-   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores",
+   "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
    "source": "Agência Brasil",
-   "time": "2026-12-20T14:41:00Z",
-   "tag": "Educação"
+   "time": "2026-12-19T21:20:00Z",
+   "tag": "Economia"
   },
   {
-   "title": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
+   "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
    "source": "Agência Brasil",
-   "time": "2026-12-20T14:16:00Z",
-   "tag": "Cultura"
+   "time": "2026-12-19T20:54:00Z",
+   "tag": "Economia"
   },
   {
-   "title": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina",
+   "title": "Governo aceita aumentar período de testes da reforma tributária",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
    "source": "Agência Brasil",
-   "time": "2026-12-20T13:21:00Z",
-   "tag": "Cultura"
+   "time": "2026-12-19T20:26:00Z",
+   "tag": "Economia"
   },
   {
-   "title": "Presente de Natal: vencedores do Jabuti compartilham dicas de livros",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
+   "title": "Defesa Civil do Rio alerta para possível chuva forte na capital",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
    "source": "Agência Brasil",
-   "time": "2026-12-20T11:32:00Z",
-   "tag": "Cultura"
+   "time": "2026-12-19T20:05:00Z",
+   "tag": "Meio Ambiente"
+  },
+  {
+   "title": "Brasil deve registrar menor número de casos de malária em 48 anos",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T19:51:00Z",
+   "tag": "Saúde"
+  },
+  {
+   "title": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T17:51:00Z",
+   "tag": "Justiça"
+  },
+  {
+   "title": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T17:08:00Z",
+   "tag": "Justiça"
+  },
+  {
+   "title": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+   "source": "Agência Brasil",
+   "time": "2026-12-19T16:35:00Z",
+   "tag": "Justiça"
   }
  ],
  "agro": [
@@ -204,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "source": "The New York Times",
+   "time": "2026-12-20T17:38:55Z"
+  },
+  {
    "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
    "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
    "source": "The New York Times",
@@ -232,12 +252,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-20T16:46:28Z"
-  },
-  {
-   "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T16:34:34Z"
   },
   {
    "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
