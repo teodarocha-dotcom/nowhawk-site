@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T01:15:57Z",
+ "updated": "2026-12-20T01:24:50Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T01:15:57Z",
-   "seconds": 0.9
+   "at": "2026-12-20T01:24:50Z",
+   "seconds": 3.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T01:15:57Z",
-   "seconds": 1.8
+   "at": "2026-12-20T01:24:50Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T01:15:57Z",
+   "at": "2026-12-20T01:24:50Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T01:15:57Z",
-   "seconds": 2.4
+   "at": "2026-12-20T01:24:50Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -101,6 +101,12 @@
  ],
  "mundo": [
   {
+   "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-20T01:15:27Z"
+  },
+  {
    "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
    "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
    "source": "The New York Times",
@@ -165,12 +171,6 @@
    "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
    "source": "The Guardian",
    "time": "2026-12-19T23:39:51Z"
-  },
-  {
-   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-19T23:05:29Z"
   }
  ],
  "brasil_no_mundo": [
