@@ -26,11 +26,15 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Collect open sources
         run: python3 engine/collect.py
+      - name: Update the release history (Focus, IPCA, Selic, official calendar; at most once an hour)
+        continue-on-error: true
+        run: python3 engine/historico.py
       - name: Keep the latest radar in the repository
         run: |
           git config user.name "NowHawk Radar"
           git config user.email "radar@nowhawk.com"
           git add data/radar.json
+          for f in data/focus data/ipca.json data/selic.json data/agenda.json data/historico-state.json; do if [ -e "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "No change"; else
             git commit -m "Radar $(date -u +%Y-%m-%dT%H:%MZ)"
             # Another run may have saved the radar meanwhile: keep this run's newer data, never conflict markers.
