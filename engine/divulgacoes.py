@@ -562,7 +562,7 @@ body{font-family:'Instrument Sans',system-ui,-apple-system,'Segoe UI',Roboto,san
 .q li small{display:block;font-size:12.5px;color:#737C9E;margin-top:2px}
 .q p{display:flex;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;margin:10px 0 0;padding-top:8px;border-top:1px solid #E2E4EC;font-size:12.5px;color:#5A6180}
 .q a{color:#1534C9;font-weight:600;text-decoration:none}.q a:hover{text-decoration:underline}
-@media(max-width:340px){.q ul{grid-template-columns:1fr 1fr}}"""
+@media(max-width:380px){.q{padding:12px 12px 10px}.q ul{gap:6px}.q li b{font-size:21px}.q li span{font-size:12px}.q p{font-size:11.5px}}"""
 
 
 def quadro_cells(data):
@@ -608,7 +608,7 @@ def build_quadro(out_dir, data):
     print('built', SITE + 'quadro/')
 
 
-EMBED = ('<iframe src="https://nowhawk.com/quadro/" title="Selic, dólar e IPCA hoje" width="100%" height="150" '
+EMBED = ('<iframe src="https://nowhawk.com/quadro/" title="Selic, dólar e IPCA hoje" width="100%" height="160" '
          'style="border:0;max-width:560px" loading="lazy"></iframe>\n'
          '<p style="font:13px sans-serif;margin:4px 0 0">Indicadores: <a href="https://nowhawk.com/indicadores/">NowHawk</a></p>')
 
@@ -640,7 +640,7 @@ def build_seu_site(out_dir, icon_tag, data):
 <section class="sec qa" aria-labelledby="qa-t"><h2 id="qa-t">Perguntas</h2>
 <details><summary>É de graça mesmo?</summary><p>Sim. Pode usar em sites pessoais, de empresas, de associações e de imprensa.</p></details>
 <details><summary>De onde vêm os números?</summary><p>A Selic e o dólar vêm do Banco Central do Brasil, e o IPCA, do IBGE. O quadro mostra o mesmo que a página <a href="/indicadores/">Selic, dólar e IPCA hoje</a>.</p></details>
-<details><summary>Posso mudar o tamanho?</summary><p>Sim. Mude a altura no código (height). A largura se ajusta ao espaço, até 560 pixels.</p></details>
+<details><summary>Posso mudar o tamanho?</summary><p>A largura se ajusta sozinha ao espaço, até 560 pixels. Se o quadro aparecer cortado, aumente a altura no código (height).</p></details>
 </section>
 '''
     css = CSS + '\n' + '\n'.join(x for x in QUADRO_CSS.split('\n') if x.startswith('.q'))
