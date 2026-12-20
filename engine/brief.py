@@ -315,6 +315,19 @@ SCHEMA = {  # structured output: Claude answers with JSON in this shape
 }
 
 ADVICE = re.compile(r'\b(compre|comprem|venda|vendam|recomendamos|recomendo|invista|invistam|aposte|apostem)\b', re.I)
+# "venda" is also a noun ("a venda da safra"): after an article or preposition it is not advice
+NOUN_BEFORE = {'a', 'à', 'as', 'da', 'das', 'na', 'nas', 'de', 'pela', 'pelas', 'para', 'uma', 'sua', 'suas', 'em',
+               'com', 'sem', 'cada', 'primeira', 'nova', 'própria', 'à', 'prévia', 'ponto'}
+
+
+def advises(text):
+    for m in ADVICE.finditer(text):
+        if m.group(1).lower() == 'venda':
+            before = re.findall(r'[\wÀ-ÿ]+', text[:m.start()].lower())
+            if before and before[-1] in NOUN_BEFORE:
+                continue
+        return True
+    return False
 
 
 def prompt(sector, items, nums, fx, today):
@@ -366,6 +379,10 @@ def ask_claude(model, system, user, tries=4, schema=None):
 
 
 OPENING_OK = {'brasil', 'selic', 'ipca', 'copom', 'focus', 'pib', 'banco', 'central', 'dolar'}
+# Brazilian regions, states and biomes: an opening may sum up "Mato Grosso do Sul" as "Centro-Oeste"
+OPENING_OK |= set('''norte nordeste sul sudeste centro oeste acre alagoas amapa amazonas bahia ceara distrito federal
+espirito santo goias maranhao mato grosso minas gerais para paraiba parana pernambuco piaui rio janeiro grande do da
+rondonia roraima catarina sao paulo sergipe tocantins matopiba amazonia cerrado pantanal caatinga'''.split())
 
 
 def plain(w):
@@ -417,7 +434,7 @@ def check(answer, items):
     if stray:
         problems.append('a abertura cita ' + ', '.join(dict.fromkeys(stray)) + ', que não está nos sinais escolhidos: fale só deles')
     text = ab + ' ' + ' '.join(s.get('por_que', '') for s in sig)
-    if ADVICE.search(text):
+    if advises(text):
         problems.append('não recomende comprar, vender ou investir')
     return problems
 

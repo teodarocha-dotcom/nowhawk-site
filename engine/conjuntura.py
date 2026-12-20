@@ -106,7 +106,7 @@ def check(answer, items):
         if not (answer.get(k) or '').strip() or len(answer[k].split()) > 44:
             problems.append(f'{k} vazia ou longa demais')
     text = ' '.join([answer.get('abertura', '')] + [i.get('por_que', '') + ' ' + i.get('acompanhar', '') for i in its])
-    if brief.ADVICE.search(text):
+    if brief.advises(text):
         problems.append('não recomende comprar, vender ou investir')
     return problems
 
