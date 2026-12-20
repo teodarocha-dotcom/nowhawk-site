@@ -95,7 +95,7 @@ a{color:inherit}:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
 .top{background:var(--co);color:#fff}.top .w{max-width:1180px;display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
 .brand{display:flex;align-items:center;gap:10px;padding:10px 0;text-decoration:none;font:700 21px var(--sans);letter-spacing:-.02em}.brand svg{width:40px;height:auto;fill:#fff}
 .cta{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;background:#fff;color:var(--co);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
-.crumbs{font-size:14px;color:var(--mute);margin:26px 0 0}.crumbs a{text-decoration:none;display:inline-block;padding:12px 0}.crumbs a:hover{text-decoration:underline}
+.crumbs{font-size:14px;color:var(--mute);margin:26px 0 0}.crumbs a{text-decoration:none;display:inline-block;padding:12px 6px;margin:0 -6px}.crumbs a:hover{text-decoration:underline}
 h1{font:400 clamp(48px,8vw,84px)/.96 var(--serif);letter-spacing:-.01em;margin:6px 0 0}
 .lead{font-size:clamp(18px,2vw,21px);margin:20px 0 0;max-width:46ch}
 .upd{display:flex;gap:10px;align-items:baseline;margin:28px 0 0;padding:14px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);font-size:15px;color:var(--mute)}
@@ -116,7 +116,7 @@ h1{font:400 clamp(48px,8vw,84px)/.96 var(--serif);letter-spacing:-.01em;margin:6
 .box h2{font:400 clamp(30px,4vw,40px)/1.08 var(--serif);margin:0}.box p{color:var(--pale);margin:12px 0 22px;max-width:52ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;background:#fff;color:var(--co);font-weight:600;text-decoration:none}
 .foot{background:var(--ink);color:#AEB4CC;font-size:14px;padding:36px 0}.foot .w{max-width:1180px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-.foot nav{display:flex;flex-wrap:wrap;gap:0 22px}.foot a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.foot a:hover{color:#fff}.foot .cr{color:#7F88AA;font-size:13px;width:100%}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 22px}.foot a{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}.foot a:hover{color:#fff}.foot .cr{color:#7F88AA;font-size:13px;width:100%}
 @media(max-width:560px){.box{padding:26px 22px}.btn{width:100%}.mk li{flex-direction:column;gap:4px}.mk li b{text-align:left}.top .brand{font-size:19px}.brand svg{width:34px}}
 """
 
