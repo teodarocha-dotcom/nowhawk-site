@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-19",
+ "kind": "exemplo",
+ "sector": "saude",
+ "name": "Saúde e farma",
+ "subject": "Saúde: 4 sinais para este sábado",
+ "abertura": "Poucos fatos de saúde com efeito direto hoje: malária no menor nível em 48 anos, mudança na influenza A no Rio e um exame de sangue para câncer liberado nos EUA.",
+ "sinais": [
+  {
+   "peso": 3,
+   "titulo": "Rio alerta para mudança na circulação do vírus da Influenza A",
+   "por_que": "Pode alterar a demanda por atendimento e vacinas nas próximas semanas. Acompanhar se outros estados emitirem alertas e se autoridades de saúde ajustarem recomendações.}",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+   "hora": "2026-12-19T12:48:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
+   "por_que": "Indica avanço no controle da doença. Acompanhar se os números oficiais se confirmam e se o resultado influencia prioridades de gasto público em vigilância.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+   "hora": "2026-12-19T19:51:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "FDA aprova exame de sangue para câncer, mas ele salva vidas?",
+   "por_que": "Decisão do regulador americano costuma servir de referência para o debate no Brasil. Acompanhar se a Anvisa receberá pedido de registro para exame semelhante.",
+   "fonte": "DW",
+   "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf",
+   "hora": "2026-12-19T15:36:00Z"
+  },
+  {
+   "peso": 1,
+   "titulo": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+   "por_que": "Conectividade é base para telessaúde e sistemas digitais no SUS. Acompanhar se unidades de saúde atendidas passam a usar serviços remotos.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
+   "hora": "2026-12-19T11:42:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 20/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

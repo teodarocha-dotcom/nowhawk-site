@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-19",
+ "kind": "exemplo",
+ "sector": "publico",
+ "name": "Setor público",
+ "subject": "Setor público: 4 sinais para este sábado",
+ "abertura": "Governo recua no calendário da reforma tributária, o STF mexe no pagamento de precatórios e Lula critica o orçamento de R$ 68 bilhões para emendas.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "por_que": "Muda o prazo de adaptação das empresas a novos tributos. Acompanhar a nova data e as regras de transição que o governo vai detalhar.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "hora": "2026-12-19T20:26:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+   "por_que": "Afeta fornecedores e credores do Estado que esperam receber. Acompanhar os critérios do colegiado e quais pagamentos podem ser suspensos.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+   "hora": "2026-12-19T20:54:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+   "por_que": "Indica tensão entre Planalto e Congresso sobre o Orçamento. Acompanhar se haverá veto ou negociação, com efeito sobre repasses e contas públicas.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+   "hora": "2026-12-19T01:59:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Receita recupera R$ 30 bilhões em negociações tributárias",
+   "por_que": "Mostra o peso da arrecadação via negociação com contribuintes nas contas do governo. Acompanhar se o canal continua aberto a empresas em 2027.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
+   "hora": "2026-12-19T12:24:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 20/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

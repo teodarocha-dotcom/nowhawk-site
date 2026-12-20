@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-19",
+ "kind": "exemplo",
+ "sector": "varejo",
+ "name": "Varejo e consumo",
+ "subject": "Varejo: 4 sinais para este sábado",
+ "abertura": "A reforma tributária ganha mais tempo de testes, com impacto direto no planejamento fiscal do varejo, enquanto o recorde de gasto de turistas e a disputa por precatórios completam o dia.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "por_que": "Prolonga a transição para os impostos sobre consumo. Varejistas devem acompanhar o novo calendário e os prazos de adaptação de sistemas e preços.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "hora": "2026-12-19T20:26:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "por_que": "Indica apoio empresarial ao adiamento. Acompanhe se haverá mudança nas datas de cobrança dos novos tributos e o que o Congresso fará.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "hora": "2026-12-19T21:20:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+   "por_que": "Reforça a demanda de visitantes por comércio, alimentação e serviços. Vale observar o efeito em regiões turísticas e no câmbio.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+   "hora": "2026-12-19T15:05:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+   "por_que": "Pode alterar o ritmo de pagamento de dívidas públicas. Fornecedores do governo devem acompanhar as decisões do colegiado sobre prazos e valores.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+   "hora": "2026-12-19T20:54:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 20/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-19",
+ "kind": "exemplo",
+ "sector": "tecnologia",
+ "name": "Tecnologia",
+ "subject": "Tecnologia: 5 sinais para este sábado",
+ "abertura": "Ataques com apoio de IA sobrecarregam empresas de cibersegurança, e o ciberataque à ferrovia espanhola reforça o risco de dados; no Brasil, a reforma tributária ganha mais tempo de testes.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "'Todos são alvo agora': ataques com IA deixam empresas de cibersegurança no limite",
+   "por_que": "Fornecedores de segurança com capacidade esgotada podem demorar mais a atender. Vale checar prazos de resposta a incidentes nos contratos e a prontidão da equipe interna.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "hora": "2026-12-19T17:00:41Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Operadora ferroviária da Espanha sofre ciberataque e tem dados pessoais comprometidos",
+   "por_que": "Mostra o risco sobre infraestrutura e dados de clientes. Empresas no Brasil devem acompanhar as obrigações da LGPD em caso de vazamento e rever seus planos de resposta.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+   "hora": "2026-12-19T20:24:59Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "por_que": "Mais tempo de testes adia a adaptação definitiva de sistemas fiscais. Empresas de tecnologia devem acompanhar o novo calendário, que define a demanda por ajustes em software e ERP.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "hora": "2026-12-19T20:26:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Chile suspende mina de cobre da Anglo American após vazamento poluente",
+   "por_que": "O cobre é insumo de chips, data centers e redes elétricas. Acompanhar se a suspensão se prolonga e se afeta oferta e custos.",
+   "fonte": "DW",
+   "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+   "hora": "2026-12-19T21:30:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Brasil adere à Carta Internacional de Dados Abertos",
+   "por_que": "Pode indicar mais abertura de dados públicos. Acompanhar se vêm regras ou prazos que afetem empresas que usam ou fornecem dados ao governo.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
+   "hora": "2026-12-19T17:31:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 20/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

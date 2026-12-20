@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-19",
+ "kind": "exemplo",
+ "sector": "industria",
+ "name": "Indústria e logística",
+ "subject": "Indústria: 5 sinais para este sábado",
+ "abertura": "Conflitos no Golfo e no Mar Negro atingem rotas e energia, a mina da Anglo American no Chile para, e a reforma tributária ganha mais tempo de testes no Brasil.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Irã mira transferências entre navios: pode reduzir o transporte marítimo em Ormuz?",
+   "por_que": "Ormuz é rota central de energia e carga. Acompanhe seguros, fretes marítimos e preço de combustíveis, que podem pressionar custos logísticos de quem importa e exporta.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+   "hora": "2026-12-19T13:29:43Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Romênia acusa Rússia de atacar três navios de carga em águas do país da Otan",
+   "por_que": "Ataques a navios comerciais no Mar Negro afetam rotas de grãos e fertilizantes. Acompanhe fretes, seguros e insumos agrícolas importados pelo Brasil.",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "hora": "2026-12-19T17:22:40Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Mina de cobre da Anglo American no Chile é obrigada a suspender operações após vazamento",
+   "por_que": "Suspensão em mina de cobre pode reduzir oferta do metal. Acompanhe preço e prazos de fornecimento para cadeias de cabos, motores e equipamentos elétricos.",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "hora": "2026-12-19T19:07:20Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "por_que": "Mais tempo de testes adia a plena vigência das novas regras. Acompanhe o calendário final para ajustar sistemas fiscais, contratos e preços.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "hora": "2026-12-19T20:26:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Houthis dizem ter atacado usinas de energia sauditas e pedem evacuação de portos",
+   "por_que": "Ameaça a portos e energia na região pode alterar rotas e prazos no Mar Vermelho. Acompanhe desvios de navios e custo do frete.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "hora": "2026-12-19T20:02:06Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 20/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-19",
+ "kind": "exemplo",
+ "sector": "energia",
+ "name": "Energia e clima",
+ "subject": "Energia: 5 sinais para este sábado",
+ "abertura": "Ataques e ameaças no Golfo e no Estreito de Ormuz, a suspensão de uma mina de cobre no Chile e chuvas extremas no Equador dominam o setor de energia e clima.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Houthis dizem ter atacado usinas elétricas da Arábia Saudita e pedem evacuação de portos",
+   "por_que": "Risco direto à infraestrutura de energia de um grande produtor. Acompanhar o efeito sobre o frete marítimo e sobre o preço do petróleo e dos combustíveis no Brasil.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "hora": "2026-12-19T20:02:06Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Irã mira transferências entre navios: pode reduzir o transporte marítimo em Ormuz?",
+   "por_que": "Ormuz é rota central do petróleo. Acompanhar se a pressão sobre o transporte afeta oferta, seguros e preços dos derivados que o Brasil importa.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+   "hora": "2026-12-19T13:29:43Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Guerra com o Irã: Teerã alerta EUA sobre riscos 'maiores' se os combates forem retomados",
+   "por_que": "Uma retomada dos combates elevaria a incerteza sobre a oferta de petróleo e gás. Acompanhar sinais de cessar-fogo e movimentos no mercado de energia.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "hora": "2026-12-20T00:00:26Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Mina de cobre da Anglo American no Chile é obrigada a suspender operações após vazamento",
+   "por_que": "A suspensão por poluição mostra o rigor ambiental sobre a mineração. Acompanhar o efeito na oferta de cobre e o precedente para mineradoras com operações no Brasil.",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "hora": "2026-12-19T19:07:20Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Pelo menos 12 mortos no Equador após chuvas catastróficas alimentadas pelo El Niño",
+   "por_que": "O El Niño pode alterar chuvas na região. Acompanhar o impacto sobre hidrelétricas, a oferta de energia e a infraestrutura de empresas na América do Sul.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+   "hora": "2026-12-19T18:33:08Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 20/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

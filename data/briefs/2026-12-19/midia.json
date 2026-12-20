@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-19",
+ "kind": "exemplo",
+ "sector": "midia",
+ "name": "Mídia e entretenimento",
+ "subject": "Mídia: 4 sinais para este sábado",
+ "abertura": "Poucos fatos movem o setor hoje: o MPF processa redes sociais por ataques a uma pessoa, e o debate sobre IA e segurança digital avança no exterior.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
+   "por_que": "Plataformas viram rés em ação sobre ataques online. Acompanhe o que a Justiça decidirá sobre a responsabilidade das redes por conteúdo de usuários e as exigências de moderação.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa",
+   "hora": "2026-12-19T14:41:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "'Todo mundo é alvo agora': ataques com IA deixam empresas de cibersegurança 'no limite'",
+   "por_que": "Ataques com IA elevam o risco para empresas com dados de audiência e assinantes. Vale checar planos de resposta a incidentes e a capacidade dos fornecedores.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "hora": "2026-12-19T17:00:41Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Como uma versão pirata de GTA VI só para console rodou em PCs, em parte graças à IA",
+   "por_que": "Mostra a IA facilitando a pirataria de conteúdo. Acompanhe os efeitos para direitos autorais e para a proteção de lançamentos de grande valor no país.",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "hora": "2026-12-19T09:46:52Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Varejistas dos EUA retiram brinquedos com IA que falavam de sexo antes do Natal",
+   "por_que": "Sinaliza pressão sobre produtos com IA voltados a crianças. Acompanhe se reguladores e varejistas no Brasil passam a exigir regras para conteúdo gerado por IA.",
+   "fonte": "DW",
+   "url": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-rdf",
+   "hora": "2026-12-19T16:43:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 20/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

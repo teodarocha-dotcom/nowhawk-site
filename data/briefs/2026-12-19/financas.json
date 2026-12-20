@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-19",
+ "kind": "exemplo",
+ "sector": "financas",
+ "name": "Serviços financeiros",
+ "subject": "Finanças: 5 sinais para este sábado",
+ "abertura": "Precatórios ganham um colegiado com poder de suspender pagamentos, e o governo cede em prazos da reforma tributária; o orçamento de emendas segue em debate.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+   "por_que": "Pode afetar o fluxo de pagamentos da dívida judicial do setor público e quem tem esses créditos. Acompanhar quando o colegiado começa a atuar e quais critérios usará.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+   "hora": "2026-12-19T20:54:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "por_que": "Mais tempo de testes muda o calendário de adaptação de sistemas, contratos e preços em bancos e seguradoras. Acompanhar o novo cronograma e as regras da transição.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "hora": "2026-12-19T20:26:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+   "por_que": "Emendas pesam nas contas públicas e na margem do Executivo. Acompanhar se haverá veto ou negociação, com efeito em meta fiscal, dívida e juros futuros.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+   "hora": "2026-12-19T01:59:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Receita recupera R$ 30 bilhões em negociações tributárias",
+   "por_que": "Indica o peso da arrecadação extra nas contas do governo. Acompanhar se esse resultado se repete e como entra na avaliação fiscal.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
+   "hora": "2026-12-19T12:24:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Chile suspende mina de cobre da Anglo American após vazamento poluente",
+   "por_que": "Fornecimento de cobre e a mineradora podem sentir o impacto. Acompanhar a duração da suspensão e a reação do mercado de commodities, relevante para crédito e câmbio.",
+   "fonte": "DW",
+   "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+   "hora": "2026-12-19T21:30:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 20/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}
