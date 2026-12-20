@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T12:00:18Z",
+ "updated": "2026-12-20T12:15:14Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T12:00:18Z",
-   "seconds": 1.0
+   "at": "2026-12-20T12:15:14Z",
+   "seconds": 1.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T12:00:18Z",
-   "seconds": 0.8
+   "at": "2026-12-20T12:15:14Z",
+   "seconds": 6.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T12:00:18Z",
-   "seconds": 0.7
+   "at": "2026-12-20T12:15:14Z",
+   "seconds": 1.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T12:00:18Z",
+   "at": "2026-12-20T12:15:14Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T12:00:18Z",
-   "seconds": 1.2
+   "at": "2026-12-20T12:15:14Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Presente de Natal: vencedores do Jabuti compartilham dicas de livros",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
+   "source": "Agência Brasil",
+   "time": "2026-12-20T11:32:00Z",
+   "tag": "Cultura"
+  },
   {
    "title": "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC",
    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec",
@@ -95,16 +102,33 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T17:51:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "Brasil adere à Carta Internacional de Dados Abertos",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T17:31:00Z",
-   "tag": "Geral"
   }
  ],
  "agro": [
+  {
+   "title": "Previsão indica máximas de até 40°C em Mato Grosso do Sul até sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/previsao-indica-maximas-de-ate-40c-em-mato-grosso-do-sul-ate-sabado-26/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T11:43:57Z"
+  },
+  {
+   "title": "Onda de calor deve levar máximas de até 39 °C a 17 municípios de Mato Grosso",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/onda-de-calor-deve-levar-maximas-de-ate-39-c-a-17-municipios-de-mato-grosso/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T11:43:02Z"
+  },
+  {
+   "title": "Previsão de calor no Paraná indica máximas de 33 °C na sexta-feira (25)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/previsao-de-calor-no-parana-indica-maximas-de-33-c-na-sexta-feira-25/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T11:42:08Z"
+  },
+  {
+   "title": "Calor persistente deve levar máximas a 36 °C no RS até sexta-feira (25)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/calor-persistente-deve-levar-maximas-a-36-c-no-rs-ate-sexta-feira-25/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T11:41:05Z"
+  },
   {
    "title": "Onda de calor deve levar máximas a 35°C em Santa Catarina até sexta-feira (25)",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/onda-de-calor-deve-levar-maximas-a-35c-em-santa-catarina-ate-sexta-feira-25/",
@@ -128,30 +152,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/go/onda-de-calor-deve-levar-maximas-a-38-c-em-goias-ate-sabado-26/",
    "source": "Canal Rural",
    "time": "2026-12-20T02:39:04Z"
-  },
-  {
-   "title": "Onda de calor deve levar máximas de até 38 °C a 10 cidades de Minas Gerais",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/onda-de-calor-deve-levar-maximas-de-ate-38-c-a-10-cidades-de-minas-gerais/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T02:37:08Z"
-  },
-  {
-   "title": "Onda de calor deve levar máximas a 41 °C em Mato Grosso do Sul",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/onda-de-calor-deve-levar-maximas-a-41-c-em-mato-grosso-do-sul/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T02:35:59Z"
-  },
-  {
-   "title": "Onda de calor deve levar máximas a 38 °C no Piauí até quinta-feira (24)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/onda-de-calor-deve-levar-maximas-a-38-c-no-piaui-ate-quinta-feira-24/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T02:34:23Z"
-  },
-  {
-   "title": "Rondônia deve ter máximas de até 38°C entre terça-feira (22) e sábado (26)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ro/rondonia-deve-ter-maximas-de-ate-38c-entre-terca-feira-22-e-sabado-26/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T02:33:17Z"
   },
   {
    "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
@@ -204,6 +204,30 @@
  ],
  "mundo": [
   {
+   "title": "JD Vance booed by young conservatives at Turning Point event",
+   "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-20T12:02:00Z"
+  },
+  {
+   "title": "‘A pivotal time’: early 20th-century photographs offer glimpse of a vanished Britain",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
+   "source": "The Guardian",
+   "time": "2026-12-20T12:00:10Z"
+  },
+  {
+   "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+   "source": "The Guardian",
+   "time": "2026-12-20T12:00:10Z"
+  },
+  {
+   "title": "Proposed changes to how personality disorders are classified could change treatment options",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
+   "source": "The Guardian",
+   "time": "2026-12-20T12:00:09Z"
+  },
+  {
    "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
    "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
    "source": "The New York Times",
@@ -234,46 +258,22 @@
    "time": "2026-12-20T11:14:22Z"
   },
   {
-   "title": "No 10 tries to find source of briefing against king in House of Lords row",
-   "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
-   "source": "The Guardian",
-   "time": "2026-12-20T11:07:07Z"
+   "title": "73,000 people rallied across France amid heavy police presence",
+   "url": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
+   "source": "France 24",
+   "time": "2026-12-20T11:11:09Z"
   },
   {
-   "title": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+   "title": "Paris seeks to revive bilateral relations with Tel Aviv",
+   "url": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv",
+   "source": "France 24",
+   "time": "2026-12-20T11:04:12Z"
+  },
+  {
+   "title": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
    "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
    "source": "France 24",
    "time": "2026-12-20T11:00:27Z"
-  },
-  {
-   "title": "Animal health regulator refused to visit salmon farms where 2.6m fish died",
-   "url": "https://www.theguardian.com/environment/2026/dec/20/animal-health-regulator-refused-to-visit-salmon-farms-where-26m-fish-died",
-   "source": "The Guardian",
-   "time": "2026-12-20T11:00:04Z"
-  },
-  {
-   "title": "Health experts issue Christmas warning after early start to UK flu season",
-   "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu",
-   "source": "The Guardian",
-   "time": "2026-12-20T11:00:03Z"
-  },
-  {
-   "title": "Pakistan and India summon diplomats over border incident",
-   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T10:38:22Z"
-  },
-  {
-   "title": "Hezbollah supporters set for show of force in major Beirut rally",
-   "url": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
-   "source": "France 24",
-   "time": "2026-12-20T10:35:48Z"
-  },
-  {
-   "title": "Bangladesh deploys thousands of security personnel after protest deaths",
-   "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
-   "source": "France 24",
-   "time": "2026-12-20T10:28:20Z"
   }
  ],
  "brasil_no_mundo": [
