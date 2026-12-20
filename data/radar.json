@@ -1,25 +1,30 @@
 {
- "updated": "2026-12-20T03:07:47Z",
+ "updated": "2026-12-20T03:21:48Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T03:07:47Z",
-   "seconds": 0.6
+   "at": "2026-12-20T03:21:48Z",
+   "seconds": 1.1
+  },
+  "agro": {
+   "ok": true,
+   "at": "2026-12-20T03:21:48Z",
+   "seconds": 1.1
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T03:07:47Z",
-   "seconds": 3.6
+   "at": "2026-12-20T03:21:48Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T03:07:47Z",
+   "at": "2026-12-20T03:21:48Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T03:07:47Z",
-   "seconds": 11.7
+   "at": "2026-12-20T03:21:48Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -97,6 +102,104 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T17:08:00Z",
    "tag": "Justiça"
+  }
+ ],
+ "agro": [
+  {
+   "title": "Onda de calor deve levar máximas de até 38 °C a oito municípios da Bahia",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/onda-de-calor-deve-levar-maximas-de-ate-38-c-a-oito-municipios-da-bahia/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T02:40:47Z"
+  },
+  {
+   "title": "Onda de calor deve levar máximas a 38 °C em Goiás até sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/go/onda-de-calor-deve-levar-maximas-a-38-c-em-goias-ate-sabado-26/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T02:39:04Z"
+  },
+  {
+   "title": "Onda de calor deve levar máximas de até 38 °C a 10 cidades de Minas Gerais",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/onda-de-calor-deve-levar-maximas-de-ate-38-c-a-10-cidades-de-minas-gerais/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T02:37:08Z"
+  },
+  {
+   "title": "Onda de calor deve levar máximas a 41 °C em Mato Grosso do Sul",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/onda-de-calor-deve-levar-maximas-a-41-c-em-mato-grosso-do-sul/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T02:35:59Z"
+  },
+  {
+   "title": "Onda de calor deve levar máximas a 38 °C no Piauí até quinta-feira (24)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/onda-de-calor-deve-levar-maximas-a-38-c-no-piaui-ate-quinta-feira-24/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T02:34:23Z"
+  },
+  {
+   "title": "Rondônia deve ter máximas de até 38°C entre terça-feira (22) e sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ro/rondonia-deve-ter-maximas-de-ate-38c-entre-terca-feira-22-e-sabado-26/",
+   "source": "Canal Rural",
+   "time": "2026-12-20T02:33:17Z"
+  },
+  {
+   "title": "Morre Eliseu Alves, fundador da Embrapa e um dos nomes que transformaram a agricultura brasileira",
+   "url": "https://www.canalrural.com.br/agricultura/morre-eliseu-alves-fundador-da-embrapa-e-um-dos-nomes-que-transformaram-a-agricultura-brasileira/",
+   "source": "Canal Rural",
+   "time": "2026-12-19T22:43:23Z"
+  },
+  {
+   "title": "Reta final do ano! Como estão os preços da soja no Brasil e o que esperar do mercado?",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/reta-final-do-ano-como-estao-os-precos-da-soja-no-brasil-e-o-que-esperar-do-mercado/",
+   "source": "Canal Rural",
+   "time": "2026-12-19T22:01:00Z"
+  },
+  {
+   "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
+   "url": "https://agfeed.com.br/caminhos-do-agro/a-lucrativa-pecuaria-de-roraima-que-ja-tem-ate-terroir-com-carne-premium",
+   "source": "AgFeed",
+   "time": "2026-12-19T11:39:10Z"
+  },
+  {
+   "title": "Raízen “reestreia” na Bolsa com queda de 35% nos novos papeis de conversão da dívida",
+   "url": "https://agfeed.com.br/negocios/raizen-reestreia-na-bolsa-com-queda-de-35-nos-novos-papeis-de-conversao-da-divida",
+   "source": "AgFeed",
+   "time": "2026-12-18T22:16:34Z"
+  },
+  {
+   "title": "Tem frango na cerveja: maior maltaria do País, Agrária tem plano de R$ 1,7 bi para entrar em aves",
+   "url": "https://agfeed.com.br/negocios/tem-frango-na-cerveja-maior-maltaria-do-pais-agraria-tem-plano-de-r-17-bi-para-entrar-em-aves",
+   "source": "AgFeed",
+   "time": "2026-12-18T21:41:40Z"
+  },
+  {
+   "title": "ARTIGO – Onde estão os biocombustíveis nos resultados da COP31?",
+   "url": "https://agfeed.com.br/campo-das-ideias/artigo-onde-estao-os-biocombustiveis-nos-resultados-da-cop31",
+   "source": "AgFeed",
+   "time": "2026-12-18T20:33:16Z"
+  },
+  {
+   "title": "Balcão Agrícola registra primeiros contratos a termo para atuar em ‘ponto cego’ do mercado físico de commodities",
+   "url": "https://agfeed.com.br/negocios/balcao-agricola-registra-primeiros-contratos-a-termo-para-atuar-em-ponto-cego-do-mercado-fisico-de-commodities",
+   "source": "AgFeed",
+   "time": "2026-12-18T14:31:54Z"
+  },
+  {
+   "title": "Leilões extrajudiciais de terras crescem no ritmo da inadimplência e da execução de garantias pelos bancos",
+   "url": "https://agfeed.com.br/economia/leiloes-extrajudiciais-de-terras-crescem-no-ritmo-da-inadimplencia-e-da-execucao-de-garantias-pelos-bancos",
+   "source": "AgFeed",
+   "time": "2026-12-18T10:34:45Z"
+  },
+  {
+   "title": "Mubadala não consegue adesão para realizar leilão e ampliar participação na Kepler Weber",
+   "url": "https://agfeed.com.br/negocios/mubadala-nao-consegue-adesao-para-realizar-leilao-e-ampliar-participacao-na-kepler-weber",
+   "source": "AgFeed",
+   "time": "2026-12-17T23:41:48Z"
+  },
+  {
+   "title": "Sem plano e com dívidas de R$ 700 milhões, Superbac recorre a recuperação judicial",
+   "url": "https://agfeed.com.br/negocios/sem-plano-e-com-dividas-de-r-700-milhoes-superbac-recorre-a-recuperacao-judicial",
+   "source": "AgFeed",
+   "time": "2026-12-17T23:13:43Z"
   }
  ],
  "mundo": [
@@ -190,12 +293,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6756,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6807,
+   "prev": 5.7256,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",

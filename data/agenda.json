@@ -1,7 +1,7 @@
 {
  "fonte": "IBGE, calendário de divulgações",
- "de": "2026-12-05",
- "ate": "2027-01-09",
+ "de": "2026-12-06",
+ "ate": "2027-01-10",
  "ibge": [
   {
    "data": "2026-12-08",
@@ -35,6 +35,24 @@
    "hora": "",
    "nome": "IPCA-15, a prévia da inflação",
    "produto": "Índice Nacional de Preços ao Consumidor Amplo 15",
+   "ref": "",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "",
+   "nome": "PNAD Contínua: o desemprego",
+   "produto": "Pesquisa Nacional por Amostra de Domicílios Contínua Mensal",
+   "ref": "",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "",
+   "nome": "Produção da indústria",
+   "produto": "Pesquisa Industrial Mensal: Produção Física - Brasil",
    "ref": "",
    "fonte": "IBGE",
    "url": ""
