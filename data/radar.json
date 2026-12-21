@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T20:46:52Z",
+ "updated": "2026-12-21T21:01:35Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T20:46:52Z",
-   "seconds": 3.0
+   "at": "2026-12-21T21:01:35Z",
+   "seconds": 3.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T20:46:52Z",
+   "at": "2026-12-21T21:01:35Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T20:46:52Z",
-   "seconds": 2.4
+   "at": "2026-12-21T21:01:35Z",
+   "seconds": 1.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T20:46:52Z",
-   "seconds": 2.4
+   "at": "2026-12-21T21:01:35Z",
+   "seconds": 2.9
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Congresso aprova tornar obsolescência programada uma prática abusiva",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T20:45:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario",
@@ -109,21 +116,32 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T14:07:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T13:45:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
   {
+   "title": "Preços do milho em Chicago fecham o dia em alta com decisão dos EUA sobre o etanol",
+   "url": "https://www.canalrural.com.br/agricultura/precos-do-milho-em-chicago-fecham-o-dia-em-alta-com-decisao-dos-eua-sobre-o-etanol/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T20:39:00Z"
+  },
+  {
    "title": "Com dívida milionária e cheques voadores, Frigorífico 3 Irmãos fecha e deixa produtores sem respostas",
-   "url": "https://agfeed.com.br/negocios/com-r-35-milhoes-em-dividas-e-cheques-voadores-frigorifico-3-irmaos-encerra-atividades-e-deixa-produtores-sem-respostas",
+   "url": "https://agfeed.com.br/negocios/com-divida-milionaria-e-cheques-voadores-frigorifico-3-irmaos-fecha-e-deixa-produtores-sem-respostas",
    "source": "AgFeed",
    "time": "2026-12-21T20:32:42Z"
+  },
+  {
+   "title": "ANP abre consulta pública sobre acordo para entidade administradora do mercado de gás",
+   "url": "https://www.canalrural.com.br/economia/anp-abre-consulta-publica-sobre-acordo-para-entidade-administradora-do-mercado-de-gas/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T20:27:34Z"
+  },
+  {
+   "title": "Ecoforte amplia em R$ 8,8 milhões apoio a redes de agroecologia e produção orgânica",
+   "url": "https://www.canalrural.com.br/agricultura/ecoforte-amplia-em-r-88-milhoes-apoio-a-redes-de-agroecologia-e-producao-organica/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T20:25:45Z"
   },
   {
    "title": "ANP abre consulta pública sobre fim da formulação de gasolina e diesel",
@@ -154,24 +172,6 @@
    "url": "https://www.canalrural.com.br/agricultura/mato-grosso-do-sul-lanca-operacao-el-nino-para-prevenir-populacao-dos-danos-de-chuvas-extremas/",
    "source": "Canal Rural",
    "time": "2026-12-21T18:57:31Z"
-  },
-  {
-   "title": "Verão começa hoje com calorão acima de 40°C na semana do Natal; temporais, alagamentos e deslizamentos ameaçam o parte do país",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/verao-comeca-hoje-com-calorao-acima-de-40c-na-semana-do-natal-temporais-alagamentos-e-deslizamentos-ameacam-o-parte-do-pais/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T18:47:57Z"
-  },
-  {
-   "title": "Turquia autoriza importação de envoltórios bovinos tratados do Brasil",
-   "url": "https://www.canalrural.com.br/economia/turquia-autoriza-importacao-de-envoltorios-bovinos-tratados-do-brasil/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T18:46:57Z"
-  },
-  {
-   "title": "Trigo: pior safra do Paraná em 20 anos e quebra no RS derrubam produção no Sul",
-   "url": "https://www.canalrural.com.br/agricultura/trigo/trigo-pior-safra-do-parana-em-20-anos-e-quebra-no-rs-derrubam-producao-no-sul/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T18:42:40Z"
   },
   {
    "title": "Setor de máquinas agrícolas encolhe à metade em quatro anos e já vê demanda represada de R$ 40 bi",
@@ -211,6 +211,24 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T20:46:23Z"
+  },
+  {
+   "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+   "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-21T20:46:00Z"
+  },
+  {
+   "title": "America’s New Grip on Cuba",
+   "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
+   "source": "The New York Times",
+   "time": "2026-12-21T20:45:26Z"
+  },
   {
    "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
@@ -264,24 +282,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
    "source": "The New York Times",
    "time": "2026-12-21T17:47:53Z"
-  },
-  {
-   "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-   "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-   "source": "The Guardian",
-   "time": "2026-12-21T16:50:44Z"
-  },
-  {
-   "title": "Greenland's PM says plan made in case he was seized by US",
-   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T16:47:35Z"
-  },
-  {
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T15:54:41Z"
   }
  ],
  "brasil_no_mundo": [
