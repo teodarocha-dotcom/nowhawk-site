@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-20T23:45:55Z",
+ "updated": "2026-12-21T00:00:45Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-20T23:45:55Z",
-   "seconds": 2.3
+   "at": "2026-12-21T00:00:45Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-20T23:45:55Z",
-   "seconds": 1.3
+   "at": "2026-12-21T00:00:45Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-20T23:45:55Z",
-   "seconds": 2.3
+   "at": "2026-12-21T00:00:45Z",
+   "seconds": 3.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-20T23:45:55Z",
+   "at": "2026-12-21T00:00:45Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-20T23:45:55Z",
+   "at": "2026-12-21T00:00:45Z",
    "seconds": 2.0
   },
   "expectativas": {
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+   "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T23:31:06Z"
+  },
+  {
    "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
    "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
    "source": "NPR",
@@ -234,6 +240,12 @@
    "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-20T21:28:00Z"
+  },
+  {
+   "title": "Investigation reveals French students sent to help Israeli army",
+   "url": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
+   "source": "France 24",
+   "time": "2026-12-20T20:53:13Z"
   },
   {
    "title": "A Deadly Virus Nears a Megacity",
@@ -276,21 +288,15 @@
    "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
    "source": "The Guardian",
    "time": "2026-12-20T19:09:32Z"
-  },
-  {
-   "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-20T19:04:00Z"
-  },
-  {
-   "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-   "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T18:41:30Z"
   }
  ],
  "brasil_no_mundo": [
+  {
+   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+   "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T23:31:06Z"
+  },
   {
    "title": "Data centers are booming in Brazil. A climate fight is brewing",
    "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
@@ -303,7 +309,7 @@
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
-   "date": "20/12/2026",
+   "date": "21/12/2026",
    "source": "Banco Central do Brasil"
   },
   "dolar": {
