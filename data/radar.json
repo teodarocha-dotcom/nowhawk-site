@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T23:17:03Z",
+ "updated": "2026-12-21T23:32:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T23:17:03Z",
+   "at": "2026-12-21T23:32:08Z",
    "seconds": 3.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T23:17:03Z",
-   "seconds": 0.5
+   "at": "2026-12-21T23:32:08Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T23:17:03Z",
-   "seconds": 2.5
+   "at": "2026-12-21T23:32:08Z",
+   "seconds": 1.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T23:17:03Z",
-   "seconds": 2.0
+   "at": "2026-12-21T23:32:08Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T23:18:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T17:46:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Regulamentação da Inteligência Artificial fica para fevereiro",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T17:35:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
