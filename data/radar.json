@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T06:04:49Z",
+ "updated": "2026-12-21T06:19:32Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T06:04:49Z",
-   "seconds": 2.4
+   "at": "2026-12-21T06:19:32Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T06:04:49Z",
-   "seconds": 0.9
+   "at": "2026-12-21T06:19:32Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T06:04:49Z",
-   "seconds": 4.2
+   "at": "2026-12-21T06:19:32Z",
+   "seconds": 4.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T06:04:49Z",
+   "at": "2026-12-21T06:19:32Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T06:04:49Z",
-   "seconds": 1.9
+   "at": "2026-12-21T06:19:32Z",
+   "seconds": 12.8
   },
   "expectativas": {
    "ok": true,
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
-   "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+   "title": "Frontline staff cast doubt on viability of Andy Burnham’s rough sleeper pledge",
+   "url": "https://www.theguardian.com/society/2026/dec/21/homelessness-burnham-rough-sleeper-pledge-frontline-staff-doubt",
    "source": "The Guardian",
-   "time": "2026-12-21T05:45:55Z"
+   "time": "2026-12-21T06:00:29Z"
+  },
+  {
+   "title": "Drivers in Great Britain given right to challenge ‘rip-off’ private parking fines",
+   "url": "https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges",
+   "source": "The Guardian",
+   "time": "2026-12-21T06:00:27Z"
+  },
+  {
+   "title": "China confirms first Mers virus cases since 2015, including one death",
+   "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+   "source": "The Guardian",
+   "time": "2026-12-21T05:58:56Z"
   },
   {
    "title": "AI wedding bells set off alarm bells at OpenAI",
@@ -236,12 +248,6 @@
    "time": "2026-12-21T05:20:53Z"
   },
   {
-   "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
-   "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
-   "source": "The Guardian",
-   "time": "2026-12-21T05:01:25Z"
-  },
-  {
    "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
    "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
    "source": "The New York Times",
@@ -252,12 +258,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
    "source": "The New York Times",
    "time": "2026-12-21T05:01:06Z"
-  },
-  {
-   "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
-   "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
-   "source": "The Guardian",
-   "time": "2026-12-21T05:00:26Z"
   },
   {
    "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
@@ -313,12 +313,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
