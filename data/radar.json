@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T13:36:47Z",
+ "updated": "2026-12-21T13:51:44Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T13:36:47Z",
-   "seconds": 2.4
+   "at": "2026-12-21T13:51:44Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T13:36:47Z",
-   "seconds": 0.5
+   "at": "2026-12-21T13:51:44Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T13:36:47Z",
-   "seconds": 2.9
+   "at": "2026-12-21T13:51:44Z",
+   "seconds": 5.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T13:36:47Z",
-   "seconds": 3.0
+   "at": "2026-12-21T13:51:44Z",
+   "seconds": 1.1
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T13:45:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
@@ -109,16 +116,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T19:51:00Z",
    "tag": "Saúde"
-  },
-  {
-   "title": "STF fará audiência para discutir reparação a vítimas de Brumadinho",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T16:16:00Z",
-   "tag": "Justiça"
   }
  ],
  "agro": [
+  {
+   "title": "Abrafrigo pede diferimento tributário para frigoríficos na reforma",
+   "url": "https://www.canalrural.com.br/economia/abrafrigo-pede-diferimento-tributario-para-frigorificos-na-reforma/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T13:27:50Z"
+  },
   {
    "title": "Paradoxo do agro nacional é um desafio para o próximo governo",
    "url": "https://agfeed.com.br/campo-das-ideias/paradoxo-do-agro-nacional-e-um-desafio-para-o-proximo-governo",
@@ -168,12 +174,6 @@
    "time": "2026-12-21T12:03:18Z"
   },
   {
-   "title": "Mercado do milho desacelera às vésperas do Natal e preços recuam",
-   "url": "https://www.canalrural.com.br/agricultura/milho/mercado-do-milho-desacelera-as-vesperas-do-natal-e-precos-recuam/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T12:02:08Z"
-  },
-  {
    "title": "A “crise de crédito” e os sinais para 2027 na visão de André Pessôa",
    "url": "https://agfeed.com.br/economia/a-crise-de-credito-e-os-sinais-para-2027-na-visao-de-andre-pessoa",
    "source": "AgFeed",
@@ -218,10 +218,46 @@
  ],
  "mundo": [
   {
+   "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+   "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
+   "source": "France 24",
+   "time": "2026-12-21T13:47:40Z"
+  },
+  {
+   "title": "Why deadly mining accidents persist across Asia",
+   "url": "https://www.dw.com/en/why-deadly-mining-accidents-persist-across-asia/a-80270270?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-21T13:44:00Z"
+  },
+  {
+   "title": "Why are Iran's top universities slipping in the rankings?",
+   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-21T13:36:00Z"
+  },
+  {
    "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
    "source": "The New York Times",
    "time": "2026-12-21T13:33:52Z"
+  },
+  {
+   "title": "French foreign minister Barrot briefly enters Gaza",
+   "url": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
+   "source": "France 24",
+   "time": "2026-12-21T13:29:45Z"
+  },
+  {
+   "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T13:24:24Z"
+  },
+  {
+   "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T13:13:56Z"
   },
   {
    "title": "China threatens 'measures' against US laws to restrict AI chip exports",
@@ -248,46 +284,10 @@
    "time": "2026-12-21T12:49:50Z"
   },
   {
-   "title": "🔴 Israel names Meir Cohen as first ambassador to Morocco, reciprocating kingdom's move",
-   "url": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
-   "source": "France 24",
-   "time": "2026-12-21T12:46:04Z"
-  },
-  {
-   "title": "Israel names first-ever ambassador to Morocco, reciprocating kingdom's move",
-   "url": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
-   "source": "France 24",
-   "time": "2026-12-21T12:45:40Z"
-  },
-  {
    "title": "EU investigators visit Serbia to review blasts at explosives factory",
    "url": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T12:45:00Z"
-  },
-  {
-   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T12:12:28Z"
-  },
-  {
-   "title": "French FM enters Gaza, calls on Israel to lift blockade",
-   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T12:12:28Z"
-  },
-  {
-   "title": "Mike Johnson warns of ‘harmful lawfare’ after overriding Trump’s Epstein veto | First Thing",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/first-thing-mike-johnson-overriding-trump-epstein-veto",
-   "source": "The Guardian",
-   "time": "2026-12-21T12:11:49Z"
-  },
-  {
-   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-   "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-   "source": "NPR",
-   "time": "2026-12-21T12:00:25Z"
   }
  ],
  "brasil_no_mundo": [
