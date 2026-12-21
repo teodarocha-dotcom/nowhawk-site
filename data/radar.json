@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T16:59:48Z",
+ "updated": "2026-12-21T17:01:27Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T16:59:48Z",
-   "seconds": 2.9
+   "at": "2026-12-21T17:01:27Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T16:59:48Z",
-   "seconds": 0.3
+   "at": "2026-12-21T17:01:27Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T16:59:48Z",
-   "seconds": 2.5
+   "at": "2026-12-21T17:01:27Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T16:59:48Z",
-   "seconds": 1.6
+   "at": "2026-12-21T17:01:27Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -208,12 +208,6 @@
    "url": "https://agfeed.com.br/negocios/tem-frango-na-cerveja-maior-maltaria-do-pais-agraria-tem-plano-de-r-17-bi-para-entrar-em-aves",
    "source": "AgFeed",
    "time": "2026-12-18T21:41:40Z"
-  },
-  {
-   "title": "ARTIGO – Onde estão os biocombustíveis nos resultados da COP31?",
-   "url": "https://agfeed.com.br/campo-das-ideias/artigo-onde-estao-os-biocombustiveis-nos-resultados-da-cop31",
-   "source": "AgFeed",
-   "time": "2026-12-18T20:33:16Z"
   }
  ],
  "mundo": [
