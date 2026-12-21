@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-21T11:38:47Z",
+ "updated": "2026-12-21T11:39:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T11:38:47Z",
-   "seconds": 2.5
+   "at": "2026-12-21T11:39:38Z",
+   "seconds": 1.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T11:38:47Z",
-   "seconds": 1.1
+   "at": "2026-12-21T11:39:38Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T11:38:47Z",
-   "seconds": 3.2
+   "at": "2026-12-21T11:39:38Z",
+   "seconds": 4.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T11:38:47Z",
+   "at": "2026-12-21T11:39:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T11:38:47Z",
-   "seconds": 3.4
+   "at": "2026-12-21T11:39:38Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-21T11:38:47Z",
-   "seconds": 2.2
+   "at": "2026-12-21T11:39:38Z",
+   "seconds": 1.7
   }
  },
  "brasil": [
@@ -120,6 +120,18 @@
  ],
  "agro": [
   {
+   "title": "Dólar em queda faz preço do soja recuar, aponta Cepea",
+   "url": "https://www.canalrural.com.br/agricultura/soja/dolar-em-queda-faz-preco-do-soja-recuar-aponta-cepea/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T11:37:55Z"
+  },
+  {
+   "title": "Governo aceita adiar reforma tributária para março; veja o que muda para o produtor rural",
+   "url": "https://www.canalrural.com.br/economia/governo-aceita-adiar-reforma-tributaria-para-marco-veja-o-que-muda-para-o-produtor-rural/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T11:24:24Z"
+  },
+  {
    "title": "Preço do etanol sobe em 10 estados e no DF, diz ANP",
    "url": "https://www.canalrural.com.br/economia/preco-do-etanol-sobe-em-10-estados-e-no-df-diz-anp-2/",
    "source": "Canal Rural",
@@ -160,18 +172,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/previsao-de-onda-de-calor-deve-levar-maximas-de-ate-38-c-a-11-cidades-de-minas-gerais/",
    "source": "Canal Rural",
    "time": "2026-12-21T02:50:39Z"
-  },
-  {
-   "title": "Máximas de até 39 °C devem atingir duas cidades do Piauí",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/maximas-de-ate-39-c-devem-atingir-duas-cidades-do-piaui/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T02:49:31Z"
-  },
-  {
-   "title": "Onda de calor deve manter máximas de até 37 °C em São Paulo até domingo (27)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/sp/onda-de-calor-deve-manter-maximas-de-ate-37-c-em-sao-paulo-ate-domingo-27/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T02:48:01Z"
   },
   {
    "title": "Dr Eliseu: alguém que teve muito a ensinar",
@@ -217,18 +217,6 @@
   }
  ],
  "mundo": [
-  {
-   "title": "AfD's Alice Weidel maintains questionable China contacts — report",
-   "url": "https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-21T11:27:00Z"
-  },
-  {
-   "title": "Six in 10 rough sleepers offered route off streets last month under Burnham plan",
-   "url": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
-   "source": "The Guardian",
-   "time": "2026-12-21T11:25:56Z"
-  },
   {
    "title": "China threatens 'measures' against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
@@ -288,6 +276,18 @@
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
    "source": "The New York Times",
    "time": "2026-12-21T10:11:09Z"
+  },
+  {
+   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "source": "The New York Times",
+   "time": "2026-12-21T10:10:48Z"
+  },
+  {
+   "title": "Escalating US threats against Cuba raise fears of surprise attack",
+   "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+   "source": "The Guardian",
+   "time": "2026-12-21T10:00:31Z"
   }
  ],
  "brasil_no_mundo": [
