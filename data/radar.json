@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T17:18:53Z",
+ "updated": "2026-12-21T17:33:49Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T17:18:53Z",
-   "seconds": 2.5
+   "at": "2026-12-21T17:33:49Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T17:18:53Z",
-   "seconds": 0.3
+   "at": "2026-12-21T17:33:49Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T17:18:53Z",
-   "seconds": 1.9
+   "at": "2026-12-21T17:33:49Z",
+   "seconds": 4.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T17:18:53Z",
-   "seconds": 1.3
+   "at": "2026-12-21T17:33:49Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,30 @@
  ],
  "agro": [
   {
+   "title": "Adiamento de IBS e CBS pode evitar pressão sobre o caixa do produtor, diz consultoria tributária",
+   "url": "https://www.canalrural.com.br/agricultura/adiamento-de-ibs-e-cbs-pode-evitar-pressao-sobre-o-caixa-do-produtor-diz-consultoria-tributaria/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T17:16:38Z"
+  },
+  {
+   "title": "Top 10 Riders reúne elite do hipismo brasileiro e consagra Guilherme Foroni",
+   "url": "https://www.canalrural.com.br/feiras-e-eventos/top-10-riders-reune-elite-do-hipismo-brasileiro-e-consagra-guilherme-foroni/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T17:05:00Z"
+  },
+  {
+   "title": "Milho: por que os EUA podem mudar o rumo dos preços em 2027",
+   "url": "https://www.canalrural.com.br/agricultura/milho/milho-por-que-os-eua-podem-mudar-o-rumo-dos-precos-em-2027/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T16:56:27Z"
+  },
+  {
+   "title": "Inspeções de soja para exportação nos EUA caem 9,8% na semana",
+   "url": "https://www.canalrural.com.br/diversos/inspecoes-de-soja-para-exportacao-nos-eua-caem-98-na-semana/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T16:51:58Z"
+  },
+  {
    "title": "Portos e Aeroportos recomenda ajuste na meta de descarbonização da aviação para 2027",
    "url": "https://www.canalrural.com.br/politica/portos-e-aeroportos-recomenda-ajuste-na-meta-de-descarbonizacao-da-aviacao-para-2027/",
    "source": "Canal Rural",
@@ -148,30 +172,6 @@
    "url": "https://agfeed.com.br/economia/setor-de-maquinas-agricolas-encolhe-a-metade-em-quatro-anos-e-ja-ve-demanda-represada-de-r-40-bi",
    "source": "AgFeed",
    "time": "2026-12-21T15:06:13Z"
-  },
-  {
-   "title": "Estamos exportando arrogância ou alimentos?",
-   "url": "https://www.canalrural.com.br/opiniao-noticias/estamos-exportando-arrogancia-ou-alimentos/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T15:01:22Z"
-  },
-  {
-   "title": "Soja sobe mais de 2% em Chicago com clima no Brasil e demanda dos EUA",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-sobe-mais-de-2-em-chicago-com-clima-no-brasil-e-demanda-dos-eua/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T14:53:28Z"
-  },
-  {
-   "title": "Economia brasileira deve crescer menos em 2027, segundo projeções do BC",
-   "url": "https://www.canalrural.com.br/economia/economia-brasileira-deve-crescer-menos-em-2027-segundo-projecoes-do-bc/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T14:14:09Z"
-  },
-  {
-   "title": "Conab divulga 3º levantamento da safra de cana 2026/27 nesta terça-feira",
-   "url": "https://www.canalrural.com.br/agricultura/conab-divulga-3o-levantamento-da-safra-de-cana-2026-27-nesta-terca-feira/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T14:05:08Z"
   },
   {
    "title": "Paradoxo do agro nacional é um desafio para o próximo governo",
@@ -248,16 +248,16 @@
    "time": "2026-12-21T16:01:21Z"
   },
   {
+   "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
+   "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
+   "source": "The Guardian",
+   "time": "2026-12-21T16:00:39Z"
+  },
+  {
    "title": "China vows measures against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T15:54:41Z"
-  },
-  {
-   "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
-   "source": "The Guardian",
-   "time": "2026-12-21T15:47:38Z"
   },
   {
    "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
