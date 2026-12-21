@@ -98,5 +98,55 @@
     "hora": "2026-12-21T09:50:19Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-21T11:17:40Z",
+  "abertura": "Calor extremo e chuvas ligadas ao El Niño marcam o verão, enquanto ataques a navios no Estreito de Ormuz e novas regras de exportação de chips nos EUA pressionam o cenário externo.",
+  "abertura_en": "Extreme heat and El Niño-linked rains mark the summer, while ship attacks in the Strait of Hormuz and new US chip export rules weigh on the external outlook.",
+  "abertura_es": "El calor extremo y las lluvias vinculadas a El Niño marcan el verano, mientras los ataques a barcos en el estrecho de Ormuz y las nuevas reglas de exportación de chips en EE. UU. presionan el panorama externo.",
+  "itens": [
+   {
+    "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+    "titulo_en": "El Niño summer will bring excessive heat and extreme rain",
+    "titulo_es": "El verano bajo el efecto de El Niño traerá calor excesivo y lluvias extremas",
+    "por_que": "Calor e chuva forte podem afetar logística, produção, consumo de energia e a rotina de equipes em várias regiões do país.",
+    "por_que_en": "Heat and heavy rain can affect logistics, production, energy use and staff routines across several regions of the country.",
+    "por_que_es": "El calor y la lluvia fuerte pueden afectar la logística, la producción, el consumo de energía y la rutina de los equipos en varias regiones del país.",
+    "acompanhar": "Alertas meteorológicos regionais e possíveis interrupções em transporte e fornecimento de energia.",
+    "acompanhar_en": "Regional weather alerts and possible disruptions to transport and power supply.",
+    "acompanhar_es": "Alertas meteorológicos regionales y posibles interrupciones en el transporte y el suministro de energía.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+    "hora": "2026-12-21T11:02:00Z"
+   },
+   {
+    "titulo": "Mais dois navios são atacados em Ormuz, e o Irã segue desafiador",
+    "titulo_en": "Two more ships attacked in Hormuz as Iran remains defiant",
+    "titulo_es": "Dos barcos más son atacados en Ormuz mientras Irán se mantiene desafiante",
+    "por_que": "Ormuz é rota importante do petróleo mundial. Ataques a navios podem encarecer frete, seguro e combustíveis, com reflexo nos custos das empresas.",
+    "por_que_en": "Hormuz is a key route for world oil. Ship attacks can raise freight, insurance and fuel costs, affecting company expenses.",
+    "por_que_es": "Ormuz es una ruta clave del petróleo mundial. Los ataques a barcos pueden encarecer fletes, seguros y combustibles, y afectar los costos de las empresas.",
+    "acompanhar": "Preço do petróleo, custo de frete e seguro marítimo nos próximos dias.",
+    "acompanhar_en": "Oil prices, freight costs and marine insurance over the coming days.",
+    "acompanhar_es": "Precio del petróleo, costo de fletes y seguro marítimo en los próximos días.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+    "hora": "2026-12-21T08:37:50Z"
+   },
+   {
+    "titulo": "Senado dos EUA aprova controles de exportação de chips em meio a escândalo da Nvidia",
+    "titulo_en": "US Senate passes chip export controls amid Nvidia scandal",
+    "titulo_es": "El Senado de EE. UU. aprueba controles a la exportación de chips en medio del escándalo de Nvidia",
+    "por_que": "Regras mais rígidas para chips de IA podem afetar o acesso e o preço de tecnologia usada por empresas no Brasil.",
+    "por_que_en": "Stricter rules on AI chips may affect access to and prices of technology used by companies in Brazil.",
+    "por_que_es": "Reglas más estrictas para chips de IA pueden afectar el acceso y el precio de tecnología que usan las empresas en Brasil.",
+    "acompanhar": "Tramitação do projeto na Câmara e eventual sanção, além do alcance sobre países como o Brasil.",
+    "acompanhar_en": "The bill's path in the House and any signing, and its reach over countries like Brazil.",
+    "acompanhar_es": "La tramitación del proyecto en la Cámara, su eventual promulgación y su alcance sobre países como Brasil.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+    "hora": "2026-12-21T01:46:28Z"
+   }
+  ]
  }
 ]
