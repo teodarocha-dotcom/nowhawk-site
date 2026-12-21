@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T20:02:00Z",
+ "updated": "2026-12-21T20:17:19Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T20:02:00Z",
-   "seconds": 3.2
+   "at": "2026-12-21T20:17:19Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T20:02:00Z",
-   "seconds": 1.2
+   "at": "2026-12-21T20:17:19Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T20:02:00Z",
-   "seconds": 3.1
+   "at": "2026-12-21T20:17:19Z",
+   "seconds": 4.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T20:02:00Z",
-   "seconds": 1.9
+   "at": "2026-12-21T20:17:19Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T20:00:50Z"
+  },
+  {
    "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
    "source": "The New York Times",
@@ -224,13 +230,19 @@
    "time": "2026-12-21T19:35:52Z"
   },
   {
+   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T18:35:49Z"
+  },
+  {
    "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
    "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T18:26:21Z"
   },
   {
-   "title": "Manchester City owners received £110m in taxpayer-funded property loans",
+   "title": "Manchester City owners received £120m in taxpayer-funded property loans",
    "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
    "source": "The Guardian",
    "time": "2026-12-21T18:00:41Z"
@@ -266,22 +278,10 @@
    "time": "2026-12-21T16:47:35Z"
   },
   {
-   "title": "Serbian police arrest former PM and eight others over corruption",
-   "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T16:08:26Z"
-  },
-  {
    "title": "China vows measures against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T15:54:41Z"
-  },
-  {
-   "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-   "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-   "source": "France 24",
-   "time": "2026-12-21T15:11:15Z"
   }
  ],
  "brasil_no_mundo": [
