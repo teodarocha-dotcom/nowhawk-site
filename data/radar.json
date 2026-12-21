@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T13:21:43Z",
+ "updated": "2026-12-21T13:36:47Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T13:21:43Z",
-   "seconds": 1.5
+   "at": "2026-12-21T13:36:47Z",
+   "seconds": 2.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T13:21:43Z",
-   "seconds": 0.4
+   "at": "2026-12-21T13:36:47Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T13:21:43Z",
-   "seconds": 1.5
+   "at": "2026-12-21T13:36:47Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T13:21:43Z",
-   "seconds": 1.5
+   "at": "2026-12-21T13:36:47Z",
+   "seconds": 3.0
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+   "source": "The New York Times",
+   "time": "2026-12-21T13:33:52Z"
+  },
+  {
    "title": "China threatens 'measures' against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -282,12 +288,6 @@
    "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
    "source": "NPR",
    "time": "2026-12-21T12:00:25Z"
-  },
-  {
-   "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-   "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T11:59:08Z"
   }
  ],
  "brasil_no_mundo": [
