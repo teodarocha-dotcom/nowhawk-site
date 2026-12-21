@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T16:00:41Z",
+ "updated": "2026-12-21T16:04:07Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T16:00:41Z",
-   "seconds": 2.6
+   "at": "2026-12-21T16:04:07Z",
+   "seconds": 1.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T16:00:41Z",
-   "seconds": 0.4
+   "at": "2026-12-21T16:04:07Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T16:00:41Z",
-   "seconds": 2.1
+   "at": "2026-12-21T16:04:07Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T16:00:41Z",
-   "seconds": 1.2
+   "at": "2026-12-21T16:04:07Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
@@ -120,12 +120,6 @@
  ],
  "agro": [
   {
-   "title": "ANP abre nova consulta sobre especificação do etanol para uso aquaviário",
-   "url": "https://www.canalrural.com.br/politica/anp-abre-nova-consulta-sobre-especificacao-do-etanol-para-uso-aquaviario/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T15:50:01Z"
-  },
-  {
    "title": "Rio Grande do Sul participa da revisão de plano para emergências zoossanitárias",
    "url": "https://www.canalrural.com.br/pecuaria/rio-grande-do-sul-participa-da-revisao-de-plano-para-emergencias-zoossanitarias/",
    "source": "Canal Rural",
@@ -174,6 +168,12 @@
    "time": "2026-12-21T13:59:10Z"
   },
   {
+   "title": "Abrafrigo pede diferimento tributário para frigoríficos na reforma",
+   "url": "https://www.canalrural.com.br/economia/abrafrigo-pede-diferimento-tributario-para-frigorificos-na-reforma/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T13:27:50Z"
+  },
+  {
    "title": "Paradoxo do agro nacional é um desafio para o próximo governo",
    "url": "https://agfeed.com.br/campo-das-ideias/paradoxo-do-agro-nacional-e-um-desafio-para-o-proximo-governo",
    "source": "AgFeed",
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "source": "The New York Times",
+   "time": "2026-12-21T16:02:04Z"
+  },
+  {
    "title": "China vows measures against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T15:54:41Z"
+  },
+  {
+   "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+   "source": "The Guardian",
+   "time": "2026-12-21T15:47:38Z"
   },
   {
    "title": "US Senate bans sexual relationships between senators and staffers",
@@ -240,12 +252,6 @@
    "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
    "source": "France 24",
    "time": "2026-12-21T15:11:15Z"
-  },
-  {
-   "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-   "source": "The Guardian",
-   "time": "2026-12-21T15:07:24Z"
   },
   {
    "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T13:36:00Z"
-  },
-  {
-   "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T13:33:52Z"
   }
  ],
  "brasil_no_mundo": [
