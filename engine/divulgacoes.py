@@ -662,7 +662,7 @@ def build_metodo(out_dir, icon_tag):
     trail = [('Início', SITE), ('Nossos padrões', url)]
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'AboutPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
-         'isPartOf': {'@id': SITE + '#website'}, 'about': {'@id': SITE + '#org'}, 'publisher': arquivo.ORG,
+         'isPartOf': {'@id': SITE + '#website'}, 'about': arquivo.ORG, 'publisher': arquivo.ORG,
          'breadcrumb': {'@id': url + '#crumbs'}, 'dateModified': '2026-12-20'},
         setores.crumbs_ld(url, trail)]}
     html = f"""{crumbs(trail)}
@@ -722,7 +722,7 @@ def build_quem_faz(out_dir, icon_tag):
     person = {'@type': 'Person', '@id': url + '#tenorio', 'name': 'Tenório Rocha', 'url': url,
               'jobTitle': 'Fundador do NowHawk', 'description': FOUNDER_BIO,
               'knowsAbout': ['estratégia de marca', 'inovação', 'escrita', 'saúde mental'],
-              'image': SITE + 'assets/tenorio-rocha.jpg', 'worksFor': {'@id': SITE + '#org'}}
+              'image': SITE + 'assets/tenorio-rocha.jpg', 'worksFor': arquivo.ORG}
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'ProfilePage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
          'isPartOf': {'@id': SITE + '#website'}, 'mainEntity': {'@id': url + '#tenorio'}, 'publisher': arquivo.ORG,

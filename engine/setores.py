@@ -11,7 +11,7 @@ import re
 from datetime import date, datetime, timedelta
 
 import brief
-from pages import BRT, CSS, SITE, brand, esc
+from pages import BRT, CSS, ORG_REF, SITE, brand, esc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARCHIVE = os.path.join(ROOT, 'data', 'briefs')
@@ -262,7 +262,7 @@ def service_ld(url, slug=None):
         '@type': 'Offer', 'name': nm, 'price': price, 'priceCurrency': 'BRL', 'availability': 'https://schema.org/InStock',
         'url': SITE + (f'?setor={slug}' if slug else '') + '#start',
         'priceSpecification': {'@type': 'UnitPriceSpecification', 'price': price, 'priceCurrency': 'BRL', 'billingDuration': per}}
-    return {'@type': 'Service', '@id': url + '#service', 'name': name, 'provider': {'@id': SITE + '#org'},
+    return {'@type': 'Service', '@id': url + '#service', 'name': name, 'provider': ORG_REF,
             'serviceType': 'Boletim diário de inteligência de mercado por e-mail', 'areaServed': 'BR', 'inLanguage': 'pt-BR',
             'offers': [offer('Plano mensal', '19.90', 'P1M'), offer('Plano anual', '199.00', 'P1Y')]}
 
@@ -299,7 +299,7 @@ def build_sector(slug, rec, out_dir, icon_tag, mark, past=''):
     ]
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
-         'isPartOf': {'@id': SITE + '#website'}, 'publisher': {'@id': SITE + '#org'}, 'breadcrumb': {'@id': url + '#crumbs'},
+         'isPartOf': {'@id': SITE + '#website'}, 'publisher': ORG_REF, 'breadcrumb': {'@id': url + '#crumbs'},
          'mainEntity': {'@id': url + '#service'}, **({'dateModified': rec['date']} if rec else {})},
         crumbs_ld(url, [('Início', SITE), ('Setores', SITE + 'setores/'), (name, url)]),
         service_ld(url, slug),
@@ -347,7 +347,7 @@ def build_index(picked, out_dir, icon_tag):
             'antes das 7h, os sinais que mais importam, com a fonte de cada linha.')
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
-         'isPartOf': {'@id': SITE + '#website'}, 'publisher': {'@id': SITE + '#org'}, 'breadcrumb': {'@id': url + '#crumbs'},
+         'isPartOf': {'@id': SITE + '#website'}, 'publisher': ORG_REF, 'breadcrumb': {'@id': url + '#crumbs'},
          'mainEntity': {'@type': 'ItemList', 'itemListElement': [
              {'@type': 'ListItem', 'position': i + 1, 'name': s[1], 'url': f'{url}{s[0]}/'} for i, s in enumerate(sector_list())]}},
         crumbs_ld(url, [('Início', SITE), ('Setores', url)]),
@@ -386,7 +386,7 @@ def build_exemplo(picked, out_dir, icon_tag, mark):
             '3 a 5 sinais do seu setor, o motivo de cada um e a fonte.')
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
-         'isPartOf': {'@id': SITE + '#website'}, 'publisher': {'@id': SITE + '#org'}, 'breadcrumb': {'@id': url + '#crumbs'},
+         'isPartOf': {'@id': SITE + '#website'}, 'publisher': ORG_REF, 'breadcrumb': {'@id': url + '#crumbs'},
          'about': {'@id': SITE + '#morning-brief'}, **({'dateModified': rec['date']} if rec else {})},
         crumbs_ld(url, [('Início', SITE), ('Brief de exemplo', url)]),
     ]}

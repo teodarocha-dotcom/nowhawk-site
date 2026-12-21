@@ -13,6 +13,8 @@ import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 SITE = 'https://nowhawk.com/'
+# Full organization node: Google reads each page alone, so a bare {'@id'} has no name there.
+ORG_REF = {'@type': 'Organization', '@id': SITE + '#org', 'name': 'NowHawk', 'url': SITE}
 BRT = timezone(timedelta(hours=-3))
 MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
 
@@ -162,7 +164,7 @@ def build_indicadores(data, out_dir, home_html):
     faq = [{'@type': 'Question', 'name': x['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': x['a'] + ' ' + x['src']}} for x in qa]
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
-         'isPartOf': {'@id': SITE + '#website'}, 'publisher': {'@id': SITE + '#org'}, 'dateModified': data['updated'],
+         'isPartOf': {'@id': SITE + '#website'}, 'publisher': ORG_REF, 'dateModified': data['updated'],
          'primaryImageOfPage': SITE + 'assets/og-pt-3.png', 'breadcrumb': {'@id': url + '#crumbs'}},
         {'@type': 'BreadcrumbList', '@id': url + '#crumbs', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Início', 'item': SITE},
@@ -172,7 +174,7 @@ def build_indicadores(data, out_dir, home_html):
          'description': 'Manchetes do Brasil e do mundo, Selic meta, dólar comercial, IPCA acumulado em 12 meses e as projeções '
                         'do Boletim Focus, coletados de fontes públicas, com fonte, link e horário de cada item.',
          'url': url, 'isAccessibleForFree': True, 'inLanguage': ['pt-BR', 'en'], 'dateModified': data['updated'],
-         'creator': {'@id': SITE + '#org'}, 'spatialCoverage': 'Brasil',
+         'creator': ORG_REF, 'spatialCoverage': 'Brasil',
          'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': SITE + 'data/radar.json'}]},
     ]}
     ld_txt = json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')
@@ -338,7 +340,7 @@ def build_expectativas(data, out_dir, home_html):
             {'@type': 'Question', 'name': use_q, 'acceptedAnswer': {'@type': 'Answer', 'text': use_a}}]
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
-         'isPartOf': {'@id': SITE + '#website'}, 'publisher': {'@id': SITE + '#org'}, 'dateModified': data['updated'],
+         'isPartOf': {'@id': SITE + '#website'}, 'publisher': ORG_REF, 'dateModified': data['updated'],
          'primaryImageOfPage': SITE + 'assets/og-pt-3.png', 'breadcrumb': {'@id': url + '#crumbs'}},
         {'@type': 'BreadcrumbList', '@id': url + '#crumbs', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Início', 'item': SITE},
@@ -348,7 +350,7 @@ def build_expectativas(data, out_dir, home_html):
          'description': 'Medianas das projeções do Boletim Focus do Banco Central do Brasil para inflação, Selic, câmbio, PIB, '
                         'desemprego e contas públicas, com a mediana de quatro semanas antes e o caminho esperado da Selic.',
          'url': url, 'isAccessibleForFree': True, 'inLanguage': 'pt-BR', 'dateModified': data['updated'],
-         'creator': {'@id': SITE + '#org'}, 'isBasedOn': e.get('url'), 'spatialCoverage': 'Brasil',
+         'creator': ORG_REF, 'isBasedOn': e.get('url'), 'spatialCoverage': 'Brasil',
          'temporalCoverage': f'{years[0]}/{years[-1]}',
          'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': SITE + 'data/radar.json'}]},
     ]}
