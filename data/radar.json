@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T00:15:52Z",
+ "updated": "2026-12-21T00:30:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T00:15:52Z",
-   "seconds": 2.4
+   "at": "2026-12-21T00:30:38Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T00:15:52Z",
-   "seconds": 1.2
+   "at": "2026-12-21T00:30:38Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T00:15:52Z",
-   "seconds": 2.8
+   "at": "2026-12-21T00:30:38Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T00:15:52Z",
+   "at": "2026-12-21T00:30:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T00:15:52Z",
-   "seconds": 1.2
+   "at": "2026-12-21T00:30:38Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "source": "The Guardian",
+   "time": "2026-12-21T00:19:42Z"
+  },
+  {
+   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T00:00:00Z"
+  },
+  {
    "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
    "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
    "source": "The Guardian",
@@ -272,22 +284,10 @@
    "time": "2026-12-20T20:05:02Z"
   },
   {
-   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T20:01:23Z"
-  },
-  {
    "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
    "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
    "source": "The Guardian",
    "time": "2026-12-20T19:52:11Z"
-  },
-  {
-   "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
-   "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
-   "source": "The Guardian",
-   "time": "2026-12-20T19:24:32Z"
   }
  ],
  "brasil_no_mundo": [
