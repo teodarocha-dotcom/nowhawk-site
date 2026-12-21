@@ -298,5 +298,55 @@
     "hora": "2026-12-21T11:02:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-21T15:21:27Z",
+  "abertura": "Juros e inflação futuros mudam nas projeções do mercado, o STF começa um julgamento sobre decisões individuais, e a guerra de chips entre EUA e China ganha medidas novas.",
+  "abertura_en": "Market forecasts for interest rates and inflation shift, the Supreme Court begins a trial on single-judge rulings, and the US-China chip dispute brings new measures.",
+  "abertura_es": "Las proyecciones de mercado para tasas e inflación cambian, el Supremo inicia un juicio sobre decisiones individuales y la disputa de chips entre EE. UU. y China suma nuevas medidas.",
+  "itens": [
+   {
+    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+    "titulo_en": "Market raises 2027 inflation expectation and lowers interest rate forecast",
+    "titulo_es": "El mercado eleva la expectativa de inflación en 2027 y reduce la de tasas de interés",
+    "por_que": "Inflação esperada maior e juros projetados menores mudam o custo de crédito e o planejamento de preços e investimentos das empresas em 2027.",
+    "por_que_en": "Higher expected inflation and lower projected interest rates change credit costs and companies' price and investment planning for 2027.",
+    "por_que_es": "Una inflación esperada mayor y tasas proyectadas menores cambian el costo del crédito y la planificación de precios e inversiones de las empresas en 2027.",
+    "acompanhar": "Próximos boletins Focus e as decisões do Banco Central sobre a Selic.",
+    "acompanhar_en": "Upcoming Focus reports and Central Bank decisions on the Selic rate.",
+    "acompanhar_es": "Próximos boletines Focus y decisiones del Banco Central sobre la Selic.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+    "hora": "2026-12-21T13:45:00Z"
+   },
+   {
+    "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
+    "titulo_en": "Trial on single-judge decisions at the Supreme Court begins today",
+    "titulo_es": "Hoy comienza el juicio sobre decisiones monocráticas en el Supremo Tribunal Federal",
+    "por_que": "O resultado pode definir como decisões individuais de ministros afetam leis, contratos e disputas que envolvem empresas.",
+    "por_que_en": "The outcome may define how individual ministers' decisions affect laws, contracts and disputes involving companies.",
+    "por_que_es": "El resultado puede definir cómo las decisiones individuales de los ministros afectan leyes, contratos y disputas que involucran a empresas.",
+    "acompanhar": "Os votos dos ministros e a data de conclusão do julgamento.",
+    "acompanhar_en": "The ministers' votes and the date the trial concludes.",
+    "acompanhar_es": "Los votos de los ministros y la fecha de conclusión del juicio.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+    "hora": "2026-12-21T14:07:00Z"
+   },
+   {
+    "titulo": "China promete medidas contra leis dos EUA que restringem exportação de chips de IA",
+    "titulo_en": "China vows measures against US laws to restrict AI chip exports",
+    "titulo_es": "China promete medidas contra leyes de EE. UU. que restringen la exportación de chips de IA",
+    "por_que": "A disputa tecnológica entre os dois maiores parceiros comerciais do Brasil pode afetar cadeias de suprimento, preços de eletrônicos e o comércio.",
+    "por_que_en": "The tech dispute between Brazil's two largest trade partners may affect supply chains, electronics prices and trade.",
+    "por_que_es": "La disputa tecnológica entre los dos mayores socios comerciales de Brasil puede afectar cadenas de suministro, precios de electrónicos y el comercio.",
+    "acompanhar": "Quais medidas a China anunciará e a reação dos EUA.",
+    "acompanhar_en": "Which measures China announces and how the US responds.",
+    "acompanhar_es": "Qué medidas anunciará China y cómo responderá EE. UU.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-21T14:30:59Z"
+   }
+  ]
  }
 ]
