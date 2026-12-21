@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T10:43:18Z",
+ "updated": "2026-12-21T10:52:22Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T10:43:18Z",
+   "at": "2026-12-21T10:52:22Z",
    "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T10:43:18Z",
-   "seconds": 0.2
+   "at": "2026-12-21T10:52:22Z",
+   "seconds": 4.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T10:43:18Z",
-   "seconds": 1.8
+   "at": "2026-12-21T10:52:22Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T10:43:18Z",
+   "at": "2026-12-21T10:52:22Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T10:43:18Z",
-   "seconds": 2.6
+   "at": "2026-12-21T10:52:22Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -224,6 +224,18 @@
    "time": "2026-12-21T10:36:32Z"
   },
   {
+   "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+   "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+   "source": "The Guardian",
+   "time": "2026-12-21T10:34:37Z"
+  },
+  {
+   "title": "Lack of economic hope in UK puts democracy at risk, study finds",
+   "url": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study",
+   "source": "The Guardian",
+   "time": "2026-12-21T10:30:26Z"
+  },
+  {
    "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
    "source": "The New York Times",
@@ -276,18 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T09:41:29Z"
-  },
-  {
-   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T09:28:34Z"
-  },
-  {
-   "title": "Storm Diane batters Spain with 20-metre waves",
-   "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-   "source": "The Guardian",
-   "time": "2026-12-21T09:28:17Z"
   }
  ],
  "brasil_no_mundo": [
@@ -299,13 +299,20 @@
   }
  ],
  "indicadores": {
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "21/12/2026",
+   "source": "Banco Central do Brasil"
+  },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6756,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6807,
+   "prev": 5.7256,
    "unit": "R$",
    "date": "18/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
@@ -313,13 +320,6 @@
    "unit": "%",
    "date": "01/11/2026",
    "source": "IBGE"
-  },
-  "selic": {
-   "label": "Selic meta",
-   "value": 13.75,
-   "unit": "% a.a.",
-   "date": "21/12/2026",
-   "source": "Banco Central do Brasil"
   }
  },
  "expectativas": {
