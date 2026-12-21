@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T05:05:23Z",
+ "updated": "2026-12-21T05:20:15Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T05:05:23Z",
-   "seconds": 1.4
+   "at": "2026-12-21T05:20:15Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T05:05:23Z",
-   "seconds": 0.4
+   "at": "2026-12-21T05:20:15Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T05:05:23Z",
-   "seconds": 2.0
+   "at": "2026-12-21T05:20:15Z",
+   "seconds": 5.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T05:05:23Z",
+   "at": "2026-12-21T05:20:15Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T05:05:23Z",
-   "seconds": 1.0
+   "at": "2026-12-21T05:20:15Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+   "source": "The Guardian",
+   "time": "2026-12-21T05:01:25Z"
+  },
+  {
+   "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+   "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+   "source": "The Guardian",
+   "time": "2026-12-21T05:01:25Z"
+  },
+  {
    "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
    "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
    "source": "The New York Times",
@@ -230,16 +242,16 @@
    "time": "2026-12-21T05:01:06Z"
   },
   {
+   "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+   "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+   "source": "The Guardian",
+   "time": "2026-12-21T05:00:26Z"
+  },
+  {
    "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
    "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T04:34:18Z"
-  },
-  {
-   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-   "source": "The Guardian",
-   "time": "2026-12-21T04:07:50Z"
   },
   {
    "title": "Iraq, Kurdish authorities reach border deal amid tensions",
@@ -276,18 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
    "source": "The New York Times",
    "time": "2026-12-21T02:50:08Z"
-  },
-  {
-   "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-   "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-   "source": "The Guardian",
-   "time": "2026-12-21T02:00:16Z"
-  },
-  {
-   "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T00:28:22Z"
   }
  ],
  "brasil_no_mundo": [
