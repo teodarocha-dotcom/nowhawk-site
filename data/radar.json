@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T04:50:38Z",
+ "updated": "2026-12-21T05:05:23Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T04:50:38Z",
-   "seconds": 2.3
+   "at": "2026-12-21T05:05:23Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T04:50:38Z",
+   "at": "2026-12-21T05:05:23Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T04:50:38Z",
-   "seconds": 2.2
+   "at": "2026-12-21T05:05:23Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T04:50:38Z",
+   "at": "2026-12-21T05:05:23Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T04:50:38Z",
-   "seconds": 1.8
+   "at": "2026-12-21T05:05:23Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+   "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+   "source": "The New York Times",
+   "time": "2026-12-21T05:01:15Z"
+  },
+  {
+   "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+   "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+   "source": "The New York Times",
+   "time": "2026-12-21T05:01:06Z"
+  },
+  {
    "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
    "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
    "source": "Al Jazeera",
@@ -276,18 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T00:28:22Z"
-  },
-  {
-   "title": "We're optimistic about the new Spanish government",
-   "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T00:27:51Z"
-  },
-  {
-   "title": "US Senate passes export-control bill amid Nvidia concerns",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-   "source": "The Guardian",
-   "time": "2026-12-21T00:19:42Z"
   }
  ],
  "brasil_no_mundo": [
