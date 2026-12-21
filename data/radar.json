@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T01:22:34Z",
+ "updated": "2026-12-21T01:37:39Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T01:22:34Z",
-   "seconds": 1.4
+   "at": "2026-12-21T01:37:39Z",
+   "seconds": 2.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T01:22:34Z",
+   "at": "2026-12-21T01:37:39Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T01:22:34Z",
-   "seconds": 4.1
+   "at": "2026-12-21T01:37:39Z",
+   "seconds": 4.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T01:22:34Z",
+   "at": "2026-12-21T01:37:39Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T01:22:34Z",
-   "seconds": 12.5
+   "at": "2026-12-21T01:37:39Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T01:19:57Z"
+  },
+  {
+   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+   "source": "The Guardian",
+   "time": "2026-12-21T01:18:53Z"
+  },
+  {
    "title": "US Senate passes export-control bill amid Nvidia concerns",
    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
    "source": "The Guardian",
@@ -228,12 +240,6 @@
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T00:00:00Z"
-  },
-  {
-   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-   "source": "The Guardian",
-   "time": "2026-12-20T23:32:03Z"
   },
   {
    "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
@@ -270,12 +276,6 @@
    "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
    "source": "The New York Times",
    "time": "2026-12-20T20:22:25Z"
-  },
-  {
-   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T20:19:08Z"
   },
   {
    "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
