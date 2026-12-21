@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T14:21:27Z",
+ "updated": "2026-12-21T14:36:28Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T14:21:27Z",
-   "seconds": 2.8
+   "at": "2026-12-21T14:36:28Z",
+   "seconds": 3.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T14:21:27Z",
+   "at": "2026-12-21T14:36:28Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T14:21:27Z",
-   "seconds": 5.4
+   "at": "2026-12-21T14:36:28Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T14:21:27Z",
-   "seconds": 13.7
+   "at": "2026-12-21T14:36:28Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -34,8 +34,8 @@
  },
  "brasil": [
   {
-   "title": "Começa hoje julgamento sobre decisões monocromáticas no STF",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocromaticas-no-stf",
+   "title": "Começa hoje julgamento sobre decisões monocráticas no STF",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
    "source": "Agência Brasil",
    "time": "2026-12-21T14:07:00Z",
    "tag": "Justiça"
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T14:34:22Z"
+  },
+  {
+   "title": "China threatens measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T14:30:59Z"
+  },
+  {
    "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
    "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
    "source": "The Guardian",
@@ -276,18 +288,6 @@
    "url": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
    "source": "France 24",
    "time": "2026-12-21T13:29:45Z"
-  },
-  {
-   "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T13:24:24Z"
-  },
-  {
-   "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-   "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T13:13:56Z"
   }
  ],
  "brasil_no_mundo": [
