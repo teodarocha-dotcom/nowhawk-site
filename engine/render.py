@@ -175,6 +175,13 @@ try:  # release pages (Boletim Focus, IPCA, Copom, agenda) and the free box for 
         f.write(divulgacoes.llms_extra(datetime.now(BRT).date(), data))
 except Exception as e:  # pragma: no cover
     print('divulgacoes: ' + str(e)[:300], file=sys.stderr)
+try:  # articles published first on nowhawk.com (approved texts), linked to their LinkedIn and YouTube versions
+    import artigos  # noqa: E402
+    at_rows, at_fresh = artigos.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
+    arq_rows += at_rows
+    fresh += at_fresh
+except Exception as e:  # pragma: no cover
+    print('artigos: ' + str(e)[:300], file=sys.stderr)
 try:  # sample brief and sector pages, from the editions in data/briefs/
     import setores  # noqa: E402
     past = (lambda slug: arquivo.editions_list(pub.get(slug))) if pub else None

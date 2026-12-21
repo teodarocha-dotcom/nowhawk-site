@@ -82,7 +82,7 @@ TXT = {
 FOOT_EN = ('<footer class="foot"><div class="w"><span>© 2026 NowHawk. All rights reserved.</span>'
            '<nav aria-label="Footer"><a href="/en/">Home</a><a href="/en/#radar">Live radar</a><a href="/en/big-picture/">Big picture</a>'
            '<a href="/exemplo/">Sample brief</a><a href="/setores/">Sectors</a><a href="/indicadores/">Indicators</a><a href="/copom/">Copom</a>'
-           '<a href="/en/#start">Subscribe</a><a href="/termos/">Terms</a><a href="/privacidade/">Privacy</a><a href="/">Português</a></nav>'
+           '<a href="/en/#start">Subscribe</a><a href="/termos/">Terms</a><a href="/privacidade/">Privacy</a><a href="/">Português</a><a href="https://www.youtube.com/@nowhawk" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/company/nowhawk/" rel="me noopener">LinkedIn</a><a href="https://www.instagram.com/nowhawkintelligence/" rel="me noopener">Instagram</a></nav>'
            '<span class="cr">Site by NeuroplianceLAB</span></div></footer>')
 
 
