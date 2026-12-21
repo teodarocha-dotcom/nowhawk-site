@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T15:27:09Z",
+ "updated": "2026-12-21T15:33:45Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T15:27:09Z",
-   "seconds": 2.0
+   "at": "2026-12-21T15:33:45Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T15:27:09Z",
-   "seconds": 1.0
+   "at": "2026-12-21T15:33:45Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T15:27:09Z",
-   "seconds": 3.4
+   "at": "2026-12-21T15:33:45Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T15:27:09Z",
-   "seconds": 1.5
+   "at": "2026-12-21T15:33:45Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
+   "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+   "source": "The Guardian",
+   "time": "2026-12-21T15:27:50Z"
+  },
+  {
    "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
    "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
    "source": "France 24",
@@ -240,12 +246,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T14:34:22Z"
-  },
-  {
-   "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-   "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-   "source": "The Guardian",
-   "time": "2026-12-21T14:31:15Z"
   },
   {
    "title": "China vows measures against US laws to restrict AI chip exports",
