@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T23:41:44Z",
+ "updated": "2026-12-21T23:56:54Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T23:41:44Z",
-   "seconds": 4.2
+   "at": "2026-12-21T23:56:54Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T23:41:44Z",
-   "seconds": 1.0
+   "at": "2026-12-21T23:56:54Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T23:41:44Z",
-   "seconds": 1.7
+   "at": "2026-12-21T23:56:54Z",
+   "seconds": 2.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T23:41:44Z",
-   "seconds": 2.2
+   "at": "2026-12-21T23:56:54Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "US: House approves restrictions on chip exports",
+   "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-21T23:49:00Z"
+  },
+  {
    "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
    "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -276,12 +282,6 @@
    "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T21:39:00Z"
-  },
-  {
-   "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-   "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T21:21:22Z"
   }
  ],
  "brasil_no_mundo": [
