@@ -598,5 +598,55 @@
     "hora": "2026-12-21T17:35:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-21T21:17:24Z",
+  "abertura": "A reforma tributária foi adiada para março de 2027, o STF julga limites às decisões individuais e a regulação da IA fica para fevereiro, num cenário de mercado com inflação esperada maior.",
+  "abertura_en": "The tax reform was postponed to March 2027, the Supreme Court is judging limits on single-judge rulings, and AI regulation slips to February, as markets expect higher inflation.",
+  "abertura_es": "La reforma tributaria se aplazó para marzo de 2027, el Supremo juzga límites a las decisiones individuales y la regulación de la IA queda para febrero, con mercado que espera más inflación.",
+  "itens": [
+   {
+    "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+    "titulo_en": "Toffoli ratifies agreement that postpones the tax reform by two months",
+    "titulo_es": "Toffoli homologa acuerdo que aplaza la reforma tributaria por dos meses",
+    "por_que": "Empresas ganham dois meses para adaptar sistemas, contratos e preços às novas regras de tributos. O início passa para 1º de março de 2027.",
+    "por_que_en": "Companies get two more months to adapt systems, contracts and prices to the new tax rules. The start moves to March 1, 2027.",
+    "por_que_es": "Las empresas ganan dos meses para adaptar sistemas, contratos y precios a las nuevas reglas de impuestos. El inicio pasa al 1 de marzo de 2027.",
+    "acompanhar": "A avaliação do adiamento pelo Plenário do STF e o calendário de transição.",
+    "acompanhar_en": "The Supreme Court plenary's review of the postponement and the transition calendar.",
+    "acompanhar_es": "La evaluación del aplazamiento por el Pleno del STF y el calendario de transición.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+    "hora": "2026-12-21T17:46:00Z"
+   },
+   {
+    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+    "titulo_en": "Market raises 2027 inflation expectation and lowers interest rate forecast",
+    "titulo_es": "El mercado eleva la expectativa de inflación de 2027 y reduce la de tasa de interés",
+    "por_que": "Inflação esperada maior pressiona custos e preços. Juros esperados menores podem baratear o crédito para financiar capital de giro e investimentos.",
+    "por_que_en": "Higher expected inflation pressures costs and prices. Lower expected interest rates could make credit cheaper for working capital and investment.",
+    "por_que_es": "Una inflación esperada mayor presiona costos y precios. Tasas esperadas menores pueden abaratar el crédito para capital de trabajo e inversión.",
+    "acompanhar": "Os próximos números de inflação e as decisões do Banco Central sobre os juros.",
+    "acompanhar_en": "Upcoming inflation figures and the Central Bank's interest rate decisions.",
+    "acompanhar_es": "Las próximas cifras de inflación y las decisiones del Banco Central sobre la tasa.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+    "hora": "2026-12-21T13:45:00Z"
+   },
+   {
+    "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
+    "titulo_en": "Artificial Intelligence regulation is left for February",
+    "titulo_es": "La regulación de la Inteligencia Artificial queda para febrero",
+    "por_que": "Empresas que usam ou vendem soluções de IA seguem sem regras definidas e têm mais tempo para planejar a adequação.",
+    "por_que_en": "Companies that use or sell AI solutions still lack defined rules and have more time to plan compliance.",
+    "por_que_es": "Las empresas que usan o venden soluciones de IA siguen sin reglas definidas y tienen más tiempo para planificar su adecuación.",
+    "acompanhar": "O texto que for apresentado em fevereiro e as obrigações previstas para empresas.",
+    "acompanhar_en": "The text presented in February and the obligations it sets for companies.",
+    "acompanhar_es": "El texto que se presente en febrero y las obligaciones previstas para las empresas.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
+    "hora": "2026-12-21T17:35:00Z"
+   }
+  ]
  }
 ]
