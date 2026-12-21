@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T14:06:21Z",
+ "updated": "2026-12-21T14:21:27Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T14:06:21Z",
-   "seconds": 1.7
+   "at": "2026-12-21T14:21:27Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T14:06:21Z",
+   "at": "2026-12-21T14:21:27Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T14:06:21Z",
-   "seconds": 4.7
+   "at": "2026-12-21T14:21:27Z",
+   "seconds": 5.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T14:06:21Z",
-   "seconds": 1.5
+   "at": "2026-12-21T14:21:27Z",
+   "seconds": 13.7
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Começa hoje julgamento sobre decisões monocromáticas no STF",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocromaticas-no-stf",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T14:07:00Z",
+   "tag": "Justiça"
+  },
   {
    "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
@@ -109,16 +116,27 @@
    "source": "Agência Brasil",
    "time": "2026-12-19T20:26:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Brasil deve registrar menor número de casos de malária em 48 anos",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T19:51:00Z",
-   "tag": "Saúde"
   }
  ],
  "agro": [
+  {
+   "title": "Economia brasileira deve crescer menos em 2027, segundo projeções do BC",
+   "url": "https://www.canalrural.com.br/economia/economia-brasileira-deve-crescer-menos-em-2027-segundo-projecoes-do-bc/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T14:14:09Z"
+  },
+  {
+   "title": "Conab divulga 3º levantamento da safra de cana 2026/27 nesta terça-feira",
+   "url": "https://www.canalrural.com.br/agricultura/conab-divulga-3o-levantamento-da-safra-de-cana-2026-27-nesta-terca-feira/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T14:05:08Z"
+  },
+  {
+   "title": "IBGE divulga agenda da semana com ações do Censo Agropecuário e levantamentos de safra",
+   "url": "https://www.canalrural.com.br/agricultura/ibge-divulga-agenda-da-semana-com-acoes-do-censo-agropecuario-e-levantamentos-de-safra/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T13:59:10Z"
+  },
   {
    "title": "Abrafrigo pede diferimento tributário para frigoríficos na reforma",
    "url": "https://www.canalrural.com.br/economia/abrafrigo-pede-diferimento-tributario-para-frigorificos-na-reforma/",
@@ -154,24 +172,6 @@
    "url": "https://www.canalrural.com.br/economia/focus-reduz-projecao-da-selic-no-fim-de-2027-para-1275/",
    "source": "Canal Rural",
    "time": "2026-12-21T12:13:36Z"
-  },
-  {
-   "title": "Focus mantém projeção do IPCA de 2026 em 5,20%",
-   "url": "https://www.canalrural.com.br/economia/focus-mantem-projecao-do-ipca-de-2026-em-520/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T12:06:21Z"
-  },
-  {
-   "title": "Previsão de onda de calor deve levar máximas a 40 °C em Minas Gerais até domingo (27)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/previsao-de-onda-de-calor-deve-levar-maximas-a-40-c-em-minas-gerais-ate-domingo-27/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T12:04:43Z"
-  },
-  {
-   "title": "Calor deve levar máximas a 40°C em sete municípios de Mato Grosso do Sul",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/calor-deve-levar-maximas-a-40c-em-sete-municipios-de-mato-grosso-do-sul/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T12:03:18Z"
   },
   {
    "title": "A “crise de crédito” e os sinais para 2027 na visão de André Pessôa",
@@ -218,16 +218,28 @@
  ],
  "mundo": [
   {
+   "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+   "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+   "source": "The Guardian",
+   "time": "2026-12-21T14:05:38Z"
+  },
+  {
    "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
    "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
    "source": "France 24",
    "time": "2026-12-21T14:01:14Z"
   },
   {
-   "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-   "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+   "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
    "source": "The Guardian",
-   "time": "2026-12-21T13:49:18Z"
+   "time": "2026-12-21T14:00:39Z"
+  },
+  {
+   "title": "Train GPs to spot signs of bipolar to speed up diagnoses, experts urge",
+   "url": "https://www.theguardian.com/society/2026/dec/21/bipolar-diagnoses-gp-training-experts",
+   "source": "The Guardian",
+   "time": "2026-12-21T14:00:39Z"
   },
   {
    "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
@@ -236,8 +248,8 @@
    "time": "2026-12-21T13:47:40Z"
   },
   {
-   "title": "Why deadly mining accidents persist across Asia",
-   "url": "https://www.dw.com/en/why-deadly-mining-accidents-persist-across-asia/a-80270270?maca=en-rss-en-all-1573-rdf",
+   "title": "Why Asia continues to struggle with deadly mining accidents",
+   "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T13:44:00Z"
   },
@@ -276,18 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T13:13:56Z"
-  },
-  {
-   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T13:12:53Z"
-  },
-  {
-   "title": "European investigators to help Serbia establish cause of deadly explosion",
-   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T13:08:30Z"
   }
  ],
  "brasil_no_mundo": [
