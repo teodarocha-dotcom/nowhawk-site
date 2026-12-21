@@ -597,6 +597,15 @@ SOURCES = [('brasil', brasil), ('agro', agro), ('mundo', mundo), ('brasil_no_mun
            ('indicadores', indicadores), ('expectativas', expectativas)]
 
 
+def focus_monday(exp):
+    """Monday 11:00-15:00 UTC while the stored Focus still predates last Friday: skip the 3-hour cache."""
+    from datetime import timedelta
+    if NOW.weekday() != 0 or not 11 <= NOW.hour < 15:
+        return False
+    friday = (NOW - timedelta(days=3)).strftime('%Y-%m-%d')
+    return (exp or {}).get('date', '') < friday
+
+
 def main():
     try:
         with open(OUT, encoding='utf-8') as f:
@@ -609,7 +618,8 @@ def main():
         started = time.time()
         st_last = (last.get('status') or {}).get(name) or {}
         if name == 'expectativas' and last.get(name) and st_last.get('ok') and st_last.get('at') and \
-                (NOW - datetime.fromisoformat(st_last['at'].replace('Z', '+00:00'))).total_seconds() < 3 * 3600:
+                (NOW - datetime.fromisoformat(st_last['at'].replace('Z', '+00:00'))).total_seconds() < 3 * 3600 and \
+                not focus_monday(last.get(name)):
             data[name], data['status'][name] = last[name], st_last
             continue
         try:

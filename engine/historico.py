@@ -186,7 +186,11 @@ def main():
     last = state.get('at')
     if last and not os.environ.get('HIST_FORCE'):
         age = (NOW - datetime.fromisoformat(last.replace('Z', '+00:00'))).total_seconds()
-        if age < 55 * 60:
+        # Monday morning (11:00-15:00 UTC) until this week's Focus file exists: check every run, so the
+        # new report reaches the site minutes after the Banco Central publishes it.
+        focus_wait = (NOW.weekday() == 0 and 11 <= NOW.hour < 15
+                      and not os.path.exists(os.path.join(DATA, 'focus', NOW.strftime('%Y-%m-%d') + '.json')))
+        if age < 55 * 60 and not focus_wait:
             print('historico: ran less than an hour ago')
             return 0
     for name, fn in (('focus', focus), ('ipca', ipca), ('selic', selic), ('agenda', agenda)):
