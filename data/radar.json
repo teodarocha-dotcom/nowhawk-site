@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-21T09:33:44Z",
+ "updated": "2026-12-21T09:48:29Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T09:33:44Z",
+   "at": "2026-12-21T09:48:29Z",
    "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T09:33:44Z",
-   "seconds": 0.8
+   "at": "2026-12-21T09:48:29Z",
+   "seconds": 1.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T09:33:44Z",
-   "seconds": 3.5
+   "at": "2026-12-21T09:48:29Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
-   "ok": true,
+   "ok": false,
    "at": "2026-12-21T09:33:44Z",
-   "seconds": 0.0
+   "error": "empty result"
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T09:33:44Z",
+   "at": "2026-12-21T09:48:29Z",
    "seconds": 1.8
   },
   "expectativas": {
@@ -218,10 +218,40 @@
  ],
  "mundo": [
   {
+   "title": "Palestinians hope Israel's new prime minister will bring a change after years of war",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6082605/palestinians-hope-israels-new-prime-minister-will-bring-a-change-after-years-of-war",
+   "source": "NPR",
+   "time": "2026-12-21T09:45:01Z"
+  },
+  {
+   "title": "At least 50 killed in coal mine explosion in eastern India",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6085166/at-least-50-killed-in-coal-mine-explosion-in-eastern-india",
+   "source": "NPR",
+   "time": "2026-12-21T09:44:27Z"
+  },
+  {
+   "title": "Netanyahu accused of fueling protests against Israel's new government",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6086798/netanyahu-accused-of-fueling-protests-against-israels-new-government",
+   "source": "NPR",
+   "time": "2026-12-21T09:44:12Z"
+  },
+  {
+   "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T09:41:29Z"
+  },
+  {
    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
    "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T09:28:34Z"
+  },
+  {
+   "title": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
+   "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+   "source": "The Guardian",
+   "time": "2026-12-21T09:28:17Z"
   },
   {
    "title": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
@@ -258,36 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T08:37:50Z"
-  },
-  {
-   "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-   "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-   "source": "The Guardian",
-   "time": "2026-12-21T08:31:35Z"
-  },
-  {
-   "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T08:28:59Z"
-  },
-  {
-   "title": "Iran’s security establishment is taking over rationing and losing cover",
-   "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T08:03:43Z"
-  },
-  {
-   "title": "India news: Opposition demands debate on SIR in Parliament",
-   "url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-21T07:38:00Z"
-  },
-  {
-   "title": "A Deadly Virus Nears a Megacity",
-   "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T06:39:23Z"
   }
  ],
  "brasil_no_mundo": [
