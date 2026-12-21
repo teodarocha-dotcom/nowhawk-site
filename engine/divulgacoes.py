@@ -67,6 +67,9 @@ CSS = """
 .src2{font-size:14px;color:var(--mute);margin:12px 0 0;max-width:66ch}
 .embed{display:block;width:100%;min-height:150px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:14px;border-radius:14px;border:1.5px solid var(--rule);background:#fff;color:var(--ink);resize:vertical}
 .prev{margin:18px 0 0;max-width:560px}
+.cite{list-style:none;margin:16px 0 0;padding:0}
+.cite li{padding:16px 0;border-top:1px solid var(--rule);max-width:66ch}
+.cite li p{margin:0}.cite .src{font-size:14px;color:var(--mute);margin-top:6px}.cite .src a{color:inherit}
 @media(max-width:620px){.big3{grid-template-columns:1fr}.cal>li{grid-template-columns:1fr}.tbl th,.tbl td{padding:12px 10px}}
 """
 
@@ -755,6 +758,16 @@ TERMO_CSS = """
 """
 
 
+def nfortes(n):
+    return f'{n} sinal forte' if n == 1 else f'{n} sinais fortes'
+
+
+def termometro_top(rows):
+    """The latest day and its sectors, heaviest first."""
+    last = max(r['data'] for r in rows)
+    return last, sorted([r for r in rows if r['data'] == last], key=lambda r: (-r['peso_total'], -r['sinais_fortes'], r['nome']))
+
+
 def termometro_rows():
     """One row per real Morning Brief edition (never the hand-made samples), oldest first."""
     folder = os.path.join(DATA, 'briefs')
@@ -817,7 +830,7 @@ def build_termometro(out_dir, icon_tag):
         last = days[-1]
         today_rows = sorted([r for r in rows if r['data'] == last], key=lambda r: (-r['peso_total'], -r['sinais_fortes'], r['nome']))
         lead_txt = (f'Em {dshort(date.fromisoformat(last))}, o setor com o noticiário mais pesado foi <b>{esc(today_rows[0]["nome"])}</b>: '
-                    f'{today_rows[0]["sinais_fortes"]} sinais fortes e peso total {today_rows[0]["peso_total"]}.')
+                    f'{nfortes(today_rows[0]["sinais_fortes"])} e peso total {today_rows[0]["peso_total"]} de 25.')
         items = ''.join(
             f'<li><div class="nm"><a href="/setores/{esc(r["setor"])}/">{esc(r["nome"])}</a></div><div>'
             f'<div class="bx" aria-hidden="true"><i style="width:{min(100, round(r["peso_total"] / 25 * 100))}%"></i></div>'
@@ -859,6 +872,7 @@ def build_termometro(out_dir, icon_tag):
 <p class="src2">O Termômetro mede a intensidade do noticiário relevante para cada setor, segundo os pesos que a inteligência artificial do NowHawk dá aos sinais. Não é indicador econômico nem previsão. Depende das manchetes publicadas nas fontes abertas que o NowHawk lê, e só conta edições reais, nunca exemplos.</p></section>
 <section class="sec" aria-labelledby="t4"><h2 id="t4">Dados abertos</h2>
 <p>O histórico completo pode ser baixado e usado livremente, com crédito ao NowHawk (licença CC BY 4.0): <a href="/data/termometro.csv">termometro.csv</a> e <a href="/data/termometro.json">termometro.json</a>.</p>
+<p>Como citar: <b>Fonte: Termômetro NowHawk (nowhawk.com/termometro).</b> Números prontos para citar e contato para imprensa em <a href="/imprensa/">NowHawk para imprensa</a>.</p>
 <p class="src2">Como citar: Termômetro NowHawk, nowhawk.com/termometro, com a data consultada.</p></section>
 """
     css = CSS + TERMO_CSS
@@ -866,6 +880,86 @@ def build_termometro(out_dir, icon_tag):
                      **({} if rows else {'robots': 'noindex, follow'}))
     setores.write(out_dir, 'termometro', h + '<main class="w">\n' + html + arquivo.tail('pt'))
     return url, lastmod, bool(rows)
+
+
+# ---------------------------------------------------------------- press and citation page
+def build_imprensa(out_dir, icon_tag, data, today):
+    """Numbers ready to quote, how to cite, open data and contact. Rebuilt with every radar update."""
+    url = SITE + 'imprensa/'
+    title = 'NowHawk para imprensa: números prontos para citar | NowHawk'
+    desc = ('Selic, dólar, IPCA, Boletim Focus e o Termômetro NowHawk em frases prontas para citar, com a fonte de cada número, '
+            'dados abertos e contato para jornalistas, criadores e pesquisadores.')
+    ind = data.get('indicadores') or {}
+    facts = []
+    s = ind.get('selic') or {}
+    if s.get('value') is not None:
+        facts.append((f'A Selic meta está em {br(s["value"], 2)}% ao ano (Banco Central do Brasil, {s.get("date", "")}).',
+                      '/indicadores/', 'Selic, dólar e IPCA hoje'))
+    d = ind.get('dolar') or {}
+    if d.get('value') is not None:
+        facts.append((f'O dólar comercial fechou em R$ {br(d["value"], 2)} em {d.get("date", "")} (Banco Central do Brasil).',
+                      '/indicadores/', 'Selic, dólar e IPCA hoje'))
+    months = ipca_months()
+    if months:
+        md, m = months[-1]
+        facts.append((f'O IPCA de {MESES[md.month - 1]} de {md.year} foi de {br(float(m["mes"]), 2)}% no mês '
+                      f'e de {br(float(m["doze"]), 2)}% em 12 meses (IBGE).',
+                      ipca_url(md).replace(SITE, '/'), 'IPCA, mês a mês'))
+    recs = focus_files()
+    if recs:
+        r = recs[-1]
+        y = r['years'][0]
+        bits = [f'{lbl} em {fv(cell(r, k, y).get("m"), kind)}' for k, lbl, kind in
+                (('Selic', 'a Selic', 'pct'), ('IPCA', 'o IPCA', 'pct'), ('Câmbio', 'o dólar', 'brl'), ('PIB Total', 'o PIB', 'pct'))
+                if cell(r, k, y).get('m') is not None]
+        if bits:
+            joined = bits[0] if len(bits) == 1 else ', '.join(bits[:-1]) + ' e ' + bits[-1]
+            facts.append((f'Para o fim de {y}, o mercado espera {joined} '
+                          f'(Boletim Focus do Banco Central de {dshort(date.fromisoformat(r["publicado"]))}).',
+                          focus_url(r).replace(SITE, '/'), 'Boletim Focus desta semana'))
+    nxt = next(((date.fromisoformat(a), date.fromisoformat(b)) for a, b, c in COPOM if date.fromisoformat(b) >= today), None)
+    if nxt:
+        facts.append((f'A próxima reunião do Copom é em {meeting_txt(*nxt)}, com a decisão no fim da tarde de {dmy(nxt[1])}.',
+                      '/copom/', 'Copom: próxima reunião'))
+    rows = termometro_rows()
+    if rows:
+        last, top = termometro_top(rows)
+        t0 = top[0]
+        facts.append((f'Segundo o Termômetro NowHawk, em {dshort(date.fromisoformat(last))} o setor com o noticiário mais pesado foi '
+                      f'{t0["nome"]}: peso {t0["peso_total"]} de 25 e {nfortes(t0["sinais_fortes"])}.',
+                      '/termometro/', 'Termômetro NowHawk'))
+    lis = ''.join(f'<li><p>{esc(t).replace("R$ ", "R$&nbsp;")}</p><p class="src"><a href="{h}">{esc(lbl)}</a></p></li>' for t, h, lbl in facts)
+    trail = [('Início', SITE), ('Imprensa', url)]
+    stamp = datetime.now(BRT)
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
+         'isPartOf': {'@id': SITE + '#website'}, 'about': arquivo.ORG, 'publisher': arquivo.ORG,
+         'dateModified': z(stamp), 'breadcrumb': {'@id': url + '#crumbs'}},
+        setores.crumbs_ld(url, trail)]}
+    html = f"""{crumbs(trail)}
+<h1>Para imprensa, criadores e pesquisadores.</h1>
+<p class="lead">O NowHawk é um serviço de inteligência para quem decide: lê fontes públicas do Brasil e do mundo a cada 15 minutos e publica números e dados abertos com a fonte de cada linha. Pode citar à vontade.</p>
+<p class="note">Atualizado em {esc(stamp.strftime('%d/%m/%Y, %H:%M'))} (horário de Brasília).</p>
+<section class="sec" aria-labelledby="p1"><h2 id="p1">Números de hoje, prontos para citar</h2>
+<ul class="cite">{lis}</ul></section>
+<section class="sec" aria-labelledby="p2"><h2 id="p2">Como citar</h2>
+<p>Para os indicadores: <b>Fonte: NowHawk (nowhawk.com), com dados do Banco Central do Brasil e do IBGE.</b></p>
+<p>Para o Termômetro: <b>Fonte: Termômetro NowHawk (nowhawk.com/termometro).</b> Os dados do Termômetro são abertos, sob a licença CC BY 4.0: basta citar a fonte.</p></section>
+<section class="sec" aria-labelledby="p3"><h2 id="p3">Dados abertos e ferramentas grátis</h2>
+<ul>
+<li><a href="/data/termometro.csv">Termômetro NowHawk em CSV</a> e <a href="/data/termometro.json">em JSON</a>: um registro por setor e por dia útil.</li>
+<li><a href="/data/radar.json">Radar ao vivo em JSON</a>: manchetes e indicadores com fonte, link e horário, a cada 15 minutos.</li>
+<li><a href="/seu-site/">Quadro grátis com Selic, dólar e IPCA</a> para colocar em qualquer site.</li>
+<li><a href="/boletim-focus/">Todas as edições do Boletim Focus</a> e <a href="/ipca/">todos os IPCAs</a>, uma página para cada.</li>
+</ul></section>
+<section class="sec" aria-labelledby="p4"><h2 id="p4">Sobre o NowHawk</h2>
+<p>Todo dia útil, antes das 7h, o Morning Brief chega por e-mail com os 3 a 5 fatos que podem mudar decisões em um de nove setores, cada um com peso de 1 a 5, o motivo e a fonte. Criado por <a href="/quem-faz/">Tenório Rocha</a>. Os compromissos editoriais estão em <a href="/metodo/">Nossos padrões</a>. O NowHawk não faz recomendação de investimento e não toma lado político.</p>
+<p><a href="/assets/logo.png">Baixar o logo (PNG)</a></p></section>
+<section class="sec" aria-labelledby="p5"><h2 id="p5">Fale com a gente</h2>
+<p>Pedidos de entrevista, dados ou esclarecimentos: contato@nowhawk.com.</p></section>
+"""
+    setores.write(out_dir, 'imprensa', page(title, desc, url, ld, icon_tag, html))
+    return url, z(stamp)
 
 
 # ---------------------------------------------------------------- all
@@ -908,6 +1002,8 @@ def build_all(out_dir, home_html, data):
     rows.append((u, 'monthly', '0.7', '2026-12-20', None))
     u = build_quem_faz(out_dir, icon_tag)
     rows.append((u, 'monthly', '0.6', '2026-12-20', None))
+    u, lm = build_imprensa(out_dir, icon_tag, data, today)
+    rows.append((u, 'daily', '0.7', lm, None))
     u, lm, has = build_termometro(out_dir, icon_tag)
     if has:
         rows.append((u, 'daily', '0.8', lm, None))

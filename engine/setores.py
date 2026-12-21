@@ -100,6 +100,7 @@ EXTRA_CSS = """
 FOOT = ('<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span>'
         '<nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/conjuntura/">Resumo da conjuntura</a><a href="/exemplo/">Brief de exemplo</a>'
         '<a href="/setores/">Setores</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/copom/">Copom</a><a href="/agenda/">Agenda econômica</a>'
+        '<a href="/termometro/">Termômetro</a><a href="/metodo/">Nossos padrões</a><a href="/quem-faz/">Quem faz</a><a href="/imprensa/">Imprensa</a>'
         '<a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a></nav>'
         '<span class="cr">Site criado por NeuroplianceLAB</span></div></footer>')
 
