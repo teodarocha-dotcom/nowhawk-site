@@ -182,6 +182,13 @@ try:  # articles published first on nowhawk.com (approved texts), linked to thei
     fresh += at_fresh
 except Exception as e:  # pragma: no cover
     print('artigos: ' + str(e)[:300], file=sys.stderr)
+try:  # /radar-executivo/: what an executive news radar is (approved text)
+    import radar_executivo  # noqa: E402
+    rx_rows, rx_fresh = radar_executivo.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
+    arq_rows += rx_rows
+    fresh += rx_fresh
+except Exception as e:  # pragma: no cover
+    print('radar_executivo: ' + str(e)[:300], file=sys.stderr)
 try:  # sample brief and sector pages, from the editions in data/briefs/
     import setores  # noqa: E402
     past = (lambda slug: arquivo.editions_list(pub.get(slug))) if pub else None
