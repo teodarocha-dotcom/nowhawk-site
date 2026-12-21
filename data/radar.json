@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T09:58:23Z",
+ "updated": "2026-12-21T10:13:39Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T09:58:23Z",
-   "seconds": 2.0
+   "at": "2026-12-21T10:13:39Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T09:58:23Z",
-   "seconds": 0.7
+   "at": "2026-12-21T10:13:39Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T09:58:23Z",
-   "seconds": 5.9
+   "at": "2026-12-21T10:13:39Z",
+   "seconds": 4.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T09:58:23Z",
+   "at": "2026-12-21T10:13:39Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T09:58:23Z",
-   "seconds": 2.0
+   "at": "2026-12-21T10:13:39Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+   "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+   "source": "The New York Times",
+   "time": "2026-12-21T10:01:18Z"
+  },
+  {
+   "title": "Escalating US threats against Cuba raise fears of surprise attack",
+   "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+   "source": "The Guardian",
+   "time": "2026-12-21T10:00:31Z"
+  },
+  {
    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
    "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
    "source": "NPR",
@@ -236,13 +248,19 @@
    "time": "2026-12-21T09:50:19Z"
   },
   {
+   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T09:47:43Z"
+  },
+  {
    "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
    "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
    "source": "The New York Times",
    "time": "2026-12-21T09:46:24Z"
   },
   {
-   "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
+   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T09:41:29Z"
@@ -254,7 +272,7 @@
    "time": "2026-12-21T09:28:34Z"
   },
   {
-   "title": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
+   "title": "Storm Diane batters Spain with 20-metre waves",
    "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
    "source": "The Guardian",
    "time": "2026-12-21T09:28:17Z"
@@ -270,24 +288,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
    "source": "The Guardian",
    "time": "2026-12-21T09:16:13Z"
-  },
-  {
-   "title": "Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn",
-   "url": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts",
-   "source": "The Guardian",
-   "time": "2026-12-21T09:00:30Z"
-  },
-  {
-   "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-   "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T08:45:38Z"
-  },
-  {
-   "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T08:37:50Z"
   }
  ],
  "brasil_no_mundo": [
