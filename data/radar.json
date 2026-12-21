@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T23:02:15Z",
+ "updated": "2026-12-21T23:17:03Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T23:02:15Z",
-   "seconds": 2.7
+   "at": "2026-12-21T23:17:03Z",
+   "seconds": 3.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T23:02:15Z",
-   "seconds": 0.4
+   "at": "2026-12-21T23:17:03Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T23:02:15Z",
-   "seconds": 2.8
+   "at": "2026-12-21T23:17:03Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T23:02:15Z",
-   "seconds": 1.4
+   "at": "2026-12-21T23:17:03Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T23:02:00Z",
+   "tag": "Justiça"
+  },
   {
    "title": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
@@ -109,16 +116,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T17:35:00Z",
    "tag": "Política"
-  },
-  {
-   "title": "Pix bate recorde e supera 331 milhões de transações em um dia",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T16:41:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
+  {
+   "title": "Selo verde mostra que 96% dos produtores de café de MG estão aptos a exportar para a UE",
+   "url": "https://www.canalrural.com.br/agricultura/selo-verde-mostra-que-96-dos-produtores-de-cafe-de-mg-estao-aptos-a-exportar-para-a-ue/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T22:54:19Z"
+  },
   {
    "title": "Café forte em 2027: indústria está mais rentável, mas produtores não têm pressa para vender",
    "url": "https://agfeed.com.br/economia/cafe-forte-em-2027-industria-esta-mais-rentavel-mas-produtores-nao-tem-pressa-para-vender",
@@ -174,12 +180,6 @@
    "time": "2026-12-21T20:27:34Z"
   },
   {
-   "title": "Ecoforte amplia em R$ 8,8 milhões apoio a redes de agroecologia e produção orgânica",
-   "url": "https://www.canalrural.com.br/agricultura/ecoforte-amplia-em-r-88-milhoes-apoio-a-redes-de-agroecologia-e-producao-organica/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T20:25:45Z"
-  },
-  {
    "title": "Setor de máquinas agrícolas encolhe à metade em quatro anos e já vê demanda represada de R$ 40 bi",
    "url": "https://agfeed.com.br/economia/setor-de-maquinas-agricolas-encolhe-a-metade-em-quatro-anos-e-ja-ve-demanda-represada-de-r-40-bi",
    "source": "AgFeed",
@@ -212,6 +212,18 @@
  ],
  "mundo": [
   {
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T23:06:49Z"
+  },
+  {
+   "title": "Why Canada is asking citizens to keep cash on hand",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T23:02:47Z"
+  },
+  {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -228,12 +240,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
    "source": "The New York Times",
    "time": "2026-12-21T22:51:03Z"
-  },
-  {
-   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T22:44:35Z"
   },
   {
    "title": "California sues DraftKings for allegedly running illegal sports betting platform",
@@ -276,12 +282,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T21:21:22Z"
-  },
-  {
-   "title": "South Africa border plans take shape",
-   "url": "https://www.france24.com/en/south-africa-border-plans-take-shape",
-   "source": "France 24",
-   "time": "2026-12-21T21:20:22Z"
   }
  ],
  "brasil_no_mundo": [
