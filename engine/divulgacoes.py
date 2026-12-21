@@ -872,8 +872,7 @@ def build_termometro(out_dir, icon_tag):
 <p class="src2">O Termômetro mede a intensidade do noticiário relevante para cada setor, segundo os pesos que a inteligência artificial do NowHawk dá aos sinais. Não é indicador econômico nem previsão. Depende das manchetes publicadas nas fontes abertas que o NowHawk lê, e só conta edições reais, nunca exemplos.</p></section>
 <section class="sec" aria-labelledby="t4"><h2 id="t4">Dados abertos</h2>
 <p>O histórico completo pode ser baixado e usado livremente, com crédito ao NowHawk (licença CC BY 4.0): <a href="/data/termometro.csv">termometro.csv</a> e <a href="/data/termometro.json">termometro.json</a>.</p>
-<p>Como citar: <b>Fonte: Termômetro NowHawk (nowhawk.com/termometro).</b> Números prontos para citar e contato para imprensa em <a href="/imprensa/">NowHawk para imprensa</a>.</p>
-<p class="src2">Como citar: Termômetro NowHawk, nowhawk.com/termometro, com a data consultada.</p></section>
+<p class="src2">Como citar: Termômetro NowHawk, nowhawk.com/termometro, com a data consultada. Números prontos para citar e contato para imprensa em <a href="/imprensa/">NowHawk para imprensa</a>.</p></section>
 """
     css = CSS + TERMO_CSS
     h = arquivo.head('pt', title, desc, url, None, ld, icon_tag, 'website', css,
