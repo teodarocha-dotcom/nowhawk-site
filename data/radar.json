@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-21T03:07:35Z",
+ "updated": "2026-12-21T03:22:27Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T03:07:35Z",
-   "seconds": 2.1
+   "at": "2026-12-21T03:22:27Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T03:07:35Z",
-   "seconds": 0.3
+   "at": "2026-12-21T03:22:27Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T03:07:35Z",
-   "seconds": 3.0
+   "at": "2026-12-21T03:22:27Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T03:07:35Z",
+   "at": "2026-12-21T03:22:27Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T03:07:35Z",
-   "seconds": 1.3
+   "at": "2026-12-21T03:22:27Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-21T00:15:52Z",
-   "seconds": 1.8
+   "at": "2026-12-21T03:22:27Z",
+   "seconds": 1.5
   }
  },
  "brasil": [
@@ -120,6 +120,30 @@
  ],
  "agro": [
   {
+   "title": "Onda de calor deve levar máximas a 38 °C em 9 municípios de Goiás",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/go/onda-de-calor-deve-levar-maximas-a-38-c-em-9-municipios-de-goias/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T02:51:44Z"
+  },
+  {
+   "title": "Previsão de onda de calor deve levar máximas de até 38 °C a 11 cidades de Minas Gerais",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/previsao-de-onda-de-calor-deve-levar-maximas-de-ate-38-c-a-11-cidades-de-minas-gerais/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T02:50:39Z"
+  },
+  {
+   "title": "Máximas de até 39 °C devem atingir duas cidades do Piauí",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/maximas-de-ate-39-c-devem-atingir-duas-cidades-do-piaui/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T02:49:31Z"
+  },
+  {
+   "title": "Onda de calor deve manter máximas de até 37 °C em São Paulo até domingo (27)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/sp/onda-de-calor-deve-manter-maximas-de-ate-37-c-em-sao-paulo-ate-domingo-27/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T02:48:01Z"
+  },
+  {
    "title": "Arroz, suínos e algodão lideram impactos do fim da escala 6×1 no agro",
    "url": "https://www.canalrural.com.br/agricultura/arroz-suinos-e-algodao-lideram-impacto-do-fim-da-escala-6x1-no-agro/",
    "source": "Canal Rural",
@@ -144,34 +168,10 @@
    "time": "2026-12-20T20:05:00Z"
   },
   {
-   "title": "Técnica de poda permite renovar cafezal sem interromper a produção",
-   "url": "https://www.canalrural.com.br/agricultura/cafe/tecnica-de-poda-permite-renovar-cafezal-sem-interromper-a-producao/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T18:02:00Z"
-  },
-  {
    "title": "Dr Eliseu: alguém que teve muito a ensinar",
    "url": "https://agfeed.com.br/campo-das-ideias/dr-eliseu-alguem-que-teve-muito-a-ensinar",
    "source": "AgFeed",
    "time": "2026-12-20T17:13:53Z"
-  },
-  {
-   "title": "Papai Noel de lancha? Natal será marcado por chuvas de 200 mm e temperaturas de até 40ºC",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/papai-noel-de-lancha-natal-sera-marcado-por-chuvas-de-200-mm-e-temperaturas-de-ate-40oc/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T17:05:08Z"
-  },
-  {
-   "title": "Resíduo tóxico da mandioca vira adubo e gera ganhos de R$ 7,9 milhões",
-   "url": "https://www.canalrural.com.br/agricultura/residuo-toxico-da-mandioca-vira-adubo-e-gera-ganhos-de-r-79-milhoes/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T16:03:00Z"
-  },
-  {
-   "title": "Lula comemora nova escala 5×2 e admite possíveis dificuldades pontuais",
-   "url": "https://www.canalrural.com.br/politica/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T15:37:21Z"
   },
   {
    "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T03:20:39Z"
+  },
   {
    "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
@@ -282,12 +288,6 @@
    "url": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
    "source": "France 24",
    "time": "2026-12-20T20:53:13Z"
-  },
-  {
-   "title": "A Deadly Virus Nears a Megacity",
-   "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-   "source": "The New York Times",
-   "time": "2026-12-20T20:22:25Z"
   }
  ],
  "brasil_no_mundo": [
