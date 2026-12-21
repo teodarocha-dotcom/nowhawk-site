@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T16:18:15Z",
+ "updated": "2026-12-21T16:28:50Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T16:18:15Z",
-   "seconds": 4.6
+   "at": "2026-12-21T16:28:50Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T16:18:15Z",
+   "at": "2026-12-21T16:28:50Z",
    "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T16:18:15Z",
-   "seconds": 2.9
+   "at": "2026-12-21T16:28:50Z",
+   "seconds": 3.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T16:18:15Z",
-   "seconds": 2.1
+   "at": "2026-12-21T16:28:50Z",
+   "seconds": 1.1
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "ANP abre nova consulta sobre especificação do etanol para uso aquaviário",
+   "url": "https://www.canalrural.com.br/politica/anp-abre-nova-consulta-sobre-especificacao-do-etanol-para-uso-aquaviario/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T15:50:01Z"
+  },
+  {
    "title": "Rio Grande do Sul participa da revisão de plano para emergências zoossanitárias",
    "url": "https://www.canalrural.com.br/pecuaria/rio-grande-do-sul-participa-da-revisao-de-plano-para-emergencias-zoossanitarias/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-21T13:59:10Z"
   },
   {
-   "title": "Abrafrigo pede diferimento tributário para frigoríficos na reforma",
-   "url": "https://www.canalrural.com.br/economia/abrafrigo-pede-diferimento-tributario-para-frigorificos-na-reforma/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T13:27:50Z"
-  },
-  {
    "title": "Paradoxo do agro nacional é um desafio para o próximo governo",
    "url": "https://agfeed.com.br/campo-das-ideias/paradoxo-do-agro-nacional-e-um-desafio-para-o-proximo-governo",
    "source": "AgFeed",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Serbian police arrest former PM and eight others over corruption",
+   "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T16:08:26Z"
+  },
   {
    "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T13:44:00Z"
-  },
-  {
-   "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T13:40:58Z"
   }
  ],
  "brasil_no_mundo": [
@@ -308,10 +308,10 @@
   },
   "dolar": {
    "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
+   "value": 5.6759,
+   "prev": 5.6807,
    "unit": "R$",
-   "date": "18/12/2026",
+   "date": "21/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
