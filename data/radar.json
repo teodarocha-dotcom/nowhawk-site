@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T17:33:49Z",
+ "updated": "2026-12-21T17:48:34Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T17:33:49Z",
-   "seconds": 1.8
+   "at": "2026-12-21T17:48:34Z",
+   "seconds": 3.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T17:33:49Z",
+   "at": "2026-12-21T17:48:34Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T17:33:49Z",
-   "seconds": 4.0
+   "at": "2026-12-21T17:48:34Z",
+   "seconds": 1.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T17:33:49Z",
-   "seconds": 1.2
+   "at": "2026-12-21T17:48:34Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Regulamentação da Inteligência Artificial fica para fevereiro",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T17:35:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Pix bate recorde e supera 331 milhões de transações em um dia",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-20T14:48:00Z",
    "tag": "Política"
-  },
-  {
-   "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T21:20:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
@@ -248,16 +248,16 @@
    "time": "2026-12-21T16:01:21Z"
   },
   {
-   "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
-   "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
-   "source": "The Guardian",
-   "time": "2026-12-21T16:00:39Z"
-  },
-  {
    "title": "China vows measures against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T15:54:41Z"
+  },
+  {
+   "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+   "source": "The Guardian",
+   "time": "2026-12-21T15:47:38Z"
   },
   {
    "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
