@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T16:04:07Z",
+ "updated": "2026-12-21T16:18:15Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T16:04:07Z",
-   "seconds": 1.2
+   "at": "2026-12-21T16:18:15Z",
+   "seconds": 4.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T16:04:07Z",
-   "seconds": 0.3
+   "at": "2026-12-21T16:18:15Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T16:04:07Z",
-   "seconds": 2.4
+   "at": "2026-12-21T16:18:15Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T16:04:07Z",
-   "seconds": 1.0
+   "at": "2026-12-21T16:18:15Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -224,6 +224,18 @@
    "time": "2026-12-21T16:02:04Z"
   },
   {
+   "title": "At least three killed after Israel shells UNRWA building in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T16:01:21Z"
+  },
+  {
+   "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
+   "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
+   "source": "The Guardian",
+   "time": "2026-12-21T16:00:39Z"
+  },
+  {
    "title": "China vows measures against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -240,12 +252,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/21/senate-sexual-relationship-ban",
    "source": "The Guardian",
    "time": "2026-12-21T15:44:12Z"
-  },
-  {
-   "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
-   "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-   "source": "The Guardian",
-   "time": "2026-12-21T15:27:50Z"
   },
   {
    "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
@@ -282,12 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T13:40:58Z"
-  },
-  {
-   "title": "Why are Iran's top universities slipping in the rankings?",
-   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-21T13:36:00Z"
   }
  ],
  "brasil_no_mundo": [
