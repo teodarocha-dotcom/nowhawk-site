@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T14:51:15Z",
+ "updated": "2026-12-21T15:06:02Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T14:51:15Z",
-   "seconds": 2.8
+   "at": "2026-12-21T15:06:02Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T14:51:15Z",
-   "seconds": 1.4
+   "at": "2026-12-21T15:06:02Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T14:51:15Z",
-   "seconds": 1.8
+   "at": "2026-12-21T15:06:02Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,13 +23,13 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T14:51:15Z",
-   "seconds": 2.2
+   "at": "2026-12-21T15:06:02Z",
+   "seconds": 2.4
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-21T12:04:54Z",
-   "seconds": 1.8
+   "at": "2026-12-21T15:06:02Z",
+   "seconds": 1.6
   }
  },
  "brasil": [
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+   "source": "The Guardian",
+   "time": "2026-12-21T14:54:25Z"
+  },
+  {
    "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
    "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
    "source": "Al Jazeera",
@@ -244,12 +250,6 @@
   {
    "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
    "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "source": "The Guardian",
-   "time": "2026-12-21T14:00:39Z"
-  },
-  {
-   "title": "Train GPs to spot signs of bipolar to speed up diagnoses, experts urge",
-   "url": "https://www.theguardian.com/society/2026/dec/21/bipolar-diagnoses-gp-training-experts",
    "source": "The Guardian",
    "time": "2026-12-21T14:00:39Z"
   },
