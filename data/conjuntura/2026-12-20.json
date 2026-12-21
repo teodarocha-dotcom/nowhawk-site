@@ -768,5 +768,55 @@
     "hora": "2026-12-20T23:31:06Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-21T01:15:39Z",
+  "abertura": "Fim da escala 6x1 e proteção a depósitos do BRB dominam o noticiário doméstico, enquanto o Senado americano aprova controle de exportações e tensões no Oriente Médio seguem.",
+  "abertura_en": "The end of the 6x1 work schedule and protection for BRB deposits dominate domestic news, while the US Senate passes export controls and Middle East tensions continue.",
+  "abertura_es": "El fin de la jornada 6x1 y la protección de los depósitos del BRB dominan las noticias internas, mientras el Senado de EE. UU. aprueba controles de exportación y siguen las tensiones en Medio Oriente.",
+  "itens": [
+   {
+    "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+    "titulo_en": "Lula celebrates new 5x2 schedule and admits possible isolated difficulties",
+    "titulo_es": "Lula celebra la nueva jornada 5x2 y admite posibles dificultades puntuales",
+    "por_que": "A mudança de escala afeta a organização de turnos, custos de pessoal e a operação de empresas em todo o país.",
+    "por_que_en": "The schedule change affects shift planning, payroll costs and operations of companies across the country.",
+    "por_que_es": "El cambio de jornada afecta la organización de turnos, los costos de personal y la operación de empresas en todo el país.",
+    "acompanhar": "Regras de transição e setores que apontarem dificuldades na adaptação.",
+    "acompanhar_en": "Transition rules and sectors that report difficulties adapting.",
+    "acompanhar_es": "Reglas de transición y sectores que reporten dificultades de adaptación.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+    "hora": "2026-12-20T14:48:00Z"
+   },
+   {
+    "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+    "titulo_en": "Federal government issues provisional measure to protect deposits at BRB",
+    "titulo_es": "El gobierno federal emite una medida provisoria para proteger los depósitos en el BRB",
+    "por_que": "Mexe com a confiança no sistema financeiro. Empresas com caixa ou operações no BRB têm interesse direto nas regras da medida.",
+    "por_que_en": "It bears on confidence in the financial system. Companies with cash or operations at BRB have a direct interest in the measure's rules.",
+    "por_que_es": "Incide en la confianza en el sistema financiero. Las empresas con caja u operaciones en el BRB tienen interés directo en las reglas de la medida.",
+    "acompanhar": "Texto da medida, alcance da proteção e tramitação no Congresso.",
+    "acompanhar_en": "The measure's text, scope of protection and passage through Congress.",
+    "acompanhar_es": "Texto de la medida, alcance de la protección y trámite en el Congreso.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+    "hora": "2026-12-20T20:19:00Z"
+   },
+   {
+    "titulo": "Senado dos EUA aprova projeto de controle de exportações em meio a preocupações com a Nvidia",
+    "titulo_en": "US Senate passes export-control bill amid Nvidia concerns",
+    "titulo_es": "El Senado de EE. UU. aprueba proyecto de control de exportaciones en medio de preocupaciones por Nvidia",
+    "por_que": "Regras americanas de exportação podem afetar o acesso a tecnologia e chips usados por empresas brasileiras, com reflexo em custos e prazos.",
+    "por_que_en": "US export rules may affect access to technology and chips used by Brazilian companies, with effects on costs and lead times.",
+    "por_que_es": "Las reglas estadounidenses de exportación pueden afectar el acceso a tecnología y chips usados por empresas brasileñas, con efecto en costos y plazos.",
+    "acompanhar": "Texto final, sanção presidencial e efeitos sobre fornecedores de tecnologia.",
+    "acompanhar_en": "Final text, presidential signature and effects on technology suppliers.",
+    "acompanhar_es": "Texto final, promulgación presidencial y efectos sobre proveedores de tecnología.",
+    "fonte": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+    "hora": "2026-12-21T00:19:42Z"
+   }
+  ]
  }
 ]
