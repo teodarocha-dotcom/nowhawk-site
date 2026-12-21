@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T12:07:35Z",
+ "updated": "2026-12-21T12:22:34Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T12:07:35Z",
-   "seconds": 1.8
+   "at": "2026-12-21T12:22:34Z",
+   "seconds": 3.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T12:07:35Z",
-   "seconds": 0.3
+   "at": "2026-12-21T12:22:34Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T12:07:35Z",
-   "seconds": 4.6
+   "at": "2026-12-21T12:22:34Z",
+   "seconds": 4.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T12:07:35Z",
-   "seconds": 1.9
+   "at": "2026-12-21T12:22:34Z",
+   "seconds": 2.8
   },
   "expectativas": {
    "ok": true,
@@ -120,58 +120,58 @@
  ],
  "agro": [
   {
-   "title": "Dólar em queda faz preço do soja recuar, aponta Cepea",
-   "url": "https://www.canalrural.com.br/agricultura/soja/dolar-em-queda-faz-preco-do-soja-recuar-aponta-cepea/",
+   "title": "Focus mantém projeção do IPCA de 2026 em 5,20%",
+   "url": "https://www.canalrural.com.br/economia/focus-mantem-projecao-do-ipca-de-2026-em-520/",
    "source": "Canal Rural",
-   "time": "2026-12-21T11:37:55Z"
+   "time": "2026-12-21T12:06:21Z"
   },
   {
-   "title": "Governo aceita adiar reforma tributária para março; veja o que muda para o produtor rural",
-   "url": "https://www.canalrural.com.br/economia/governo-aceita-adiar-reforma-tributaria-para-marco-veja-o-que-muda-para-o-produtor-rural/",
+   "title": "Previsão de onda de calor deve levar máximas a 40 °C em Minas Gerais até domingo (27)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/previsao-de-onda-de-calor-deve-levar-maximas-a-40-c-em-minas-gerais-ate-domingo-27/",
    "source": "Canal Rural",
-   "time": "2026-12-21T11:24:24Z"
+   "time": "2026-12-21T12:04:43Z"
   },
   {
-   "title": "Preço do etanol sobe em 10 estados e no DF, diz ANP",
-   "url": "https://www.canalrural.com.br/economia/preco-do-etanol-sobe-em-10-estados-e-no-df-diz-anp-2/",
+   "title": "Calor deve levar máximas a 40°C em sete municípios de Mato Grosso do Sul",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/calor-deve-levar-maximas-a-40c-em-sete-municipios-de-mato-grosso-do-sul/",
    "source": "Canal Rural",
-   "time": "2026-12-21T11:22:53Z"
+   "time": "2026-12-21T12:03:18Z"
   },
   {
-   "title": "Verão começa com calor acima da média e chuva irregular sob efeito do El Niño",
-   "url": "https://www.canalrural.com.br/diversos/verao-comeca-com-calor-acima-da-media-e-chuva-irregular-sob-efeito-do-el-nino/",
+   "title": "Mercado do milho desacelera às vésperas do Natal e preços recuam",
+   "url": "https://www.canalrural.com.br/agricultura/milho/mercado-do-milho-desacelera-as-vesperas-do-natal-e-precos-recuam/",
    "source": "Canal Rural",
-   "time": "2026-12-21T11:09:52Z"
+   "time": "2026-12-21T12:02:08Z"
   },
   {
-   "title": "Morre Eliseu Alves, fundador e ex-presidente da Embrapa, aos 95 anos",
-   "url": "https://www.canalrural.com.br/agricultura/morre-eliseu-alves-fundador-e-ex-presidente-da-embrapa-aos-95-anos/",
+   "title": "Climatempo prevê máximas de até 34°C no Paraná na sexta-feira (25)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/climatempo-preve-maximas-de-ate-34c-no-parana-na-sexta-feira-25/",
    "source": "Canal Rural",
-   "time": "2026-12-21T11:07:38Z"
+   "time": "2026-12-21T12:01:41Z"
   },
   {
-   "title": "Chuva forte e temporais atingem o Brasil nesta semana; veja a previsão até o Natal",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/chuva-forte-e-temporais-atingem-o-brasil-nesta-semana-veja-a-previsao-ate-o-natal/",
+   "title": "Calor deve levar máximas a 38 °C em 24 municípios de Rondônia até sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ro/calor-deve-levar-maximas-a-38-c-em-24-municipios-de-rondonia-ate-sabado-26/",
    "source": "Canal Rural",
-   "time": "2026-12-21T11:01:42Z"
+   "time": "2026-12-21T12:00:48Z"
+  },
+  {
+   "title": "Onda de calor deve levar máximas a 37 °C no Rio Grande do Sul até sexta-feira (25)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/onda-de-calor-deve-levar-maximas-a-37-c-no-rio-grande-do-sul-ate-sexta-feira-25/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T11:59:46Z"
+  },
+  {
+   "title": "Calor de até 35 °C deve atingir 20 municípios de Santa Catarina até sexta-feira (25)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/calor-de-ate-35-c-deve-atingir-20-municipios-de-santa-catarina-ate-sexta-feira-25/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T11:58:47Z"
   },
   {
    "title": "A “crise de crédito” e os sinais para 2027 na visão de André Pessôa",
    "url": "https://agfeed.com.br/economia/a-crise-de-credito-e-os-sinais-para-2027-na-visao-de-andre-pessoa",
    "source": "AgFeed",
    "time": "2026-12-21T10:24:10Z"
-  },
-  {
-   "title": "Onda de calor deve levar máximas a 38 °C em 9 municípios de Goiás",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/go/onda-de-calor-deve-levar-maximas-a-38-c-em-9-municipios-de-goias/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T02:51:44Z"
-  },
-  {
-   "title": "Previsão de onda de calor deve levar máximas de até 38 °C a 11 cidades de Minas Gerais",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/previsao-de-onda-de-calor-deve-levar-maximas-de-ate-38-c-a-11-cidades-de-minas-gerais/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T02:50:39Z"
   },
   {
    "title": "Dr Eliseu: alguém que teve muito a ensinar",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Mike Johnson warns of ‘harmful lawfare’ after overriding Trump’s Epstein veto | First Thing",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/first-thing-mike-johnson-overriding-trump-epstein-veto",
+   "source": "The Guardian",
+   "time": "2026-12-21T12:11:49Z"
+  },
   {
    "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
    "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study",
    "source": "The Guardian",
    "time": "2026-12-21T10:30:26Z"
-  },
-  {
-   "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
-   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T10:14:39Z"
   }
  ],
  "brasil_no_mundo": [
