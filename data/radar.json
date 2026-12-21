@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-21T11:39:38Z",
+ "updated": "2026-12-21T11:54:39Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T11:39:38Z",
-   "seconds": 1.2
+   "at": "2026-12-21T11:54:39Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T11:39:38Z",
-   "seconds": 0.9
+   "at": "2026-12-21T11:54:39Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T11:39:38Z",
-   "seconds": 4.3
+   "at": "2026-12-21T11:54:39Z",
+   "seconds": 3.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T11:39:38Z",
+   "at": "2026-12-21T11:54:39Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T11:39:38Z",
-   "seconds": 1.4
+   "at": "2026-12-21T11:54:39Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-21T11:39:38Z",
-   "seconds": 1.7
+   "at": "2026-12-21T11:54:39Z",
+   "seconds": 1.8
   }
  },
  "brasil": [
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "Germany: Resistance is mounting against the shift to the right",
+   "url": "https://www.dw.com/en/germany-resistance-is-mounting-against-the-shift-to-the-right/a-80270065?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-21T11:51:00Z"
+  },
+  {
+   "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
+   "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T11:34:23Z"
+  },
+  {
+   "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+   "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T11:25:43Z"
+  },
+  {
    "title": "China threatens 'measures' against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -240,12 +258,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T10:50:14Z"
-  },
-  {
-   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T10:43:05Z"
   },
   {
    "title": "European investigators to help Serbia establish cause of deadly explosion",
@@ -276,18 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
    "source": "The New York Times",
    "time": "2026-12-21T10:11:09Z"
-  },
-  {
-   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T10:10:48Z"
-  },
-  {
-   "title": "Escalating US threats against Cuba raise fears of surprise attack",
-   "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-   "source": "The Guardian",
-   "time": "2026-12-21T10:00:31Z"
   }
  ],
  "brasil_no_mundo": [
