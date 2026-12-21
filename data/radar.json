@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T17:01:27Z",
+ "updated": "2026-12-21T17:16:19Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T17:01:27Z",
-   "seconds": 1.8
+   "at": "2026-12-21T17:16:19Z",
+   "seconds": 2.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T17:01:27Z",
-   "seconds": 0.4
+   "at": "2026-12-21T17:16:19Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T17:01:27Z",
-   "seconds": 1.8
+   "at": "2026-12-21T17:16:19Z",
+   "seconds": 3.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T17:01:27Z",
-   "seconds": 1.2
+   "at": "2026-12-21T17:16:19Z",
+   "seconds": 2.8
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "Israel increases security minister’s protection after violent rightwing protests",
+   "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+   "source": "The Guardian",
+   "time": "2026-12-21T16:50:44Z"
+  },
+  {
    "title": "Greenland's PM says plan made in case he was seized by US",
    "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -240,12 +246,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T16:01:21Z"
-  },
-  {
-   "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
-   "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
-   "source": "The Guardian",
-   "time": "2026-12-21T16:00:39Z"
   },
   {
    "title": "China vows measures against US laws to restrict AI chip exports",
