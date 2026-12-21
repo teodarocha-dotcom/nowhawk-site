@@ -785,6 +785,11 @@ def mode_send(cfg):
         try:
             out = resend('POST', '/broadcasts', payload)
         except Exception as e:
+            if 'has no contacts' in str(e):  # nobody reads this sector yet: nothing to send, not an error
+                state['sent'][slug] = 'sem leitores'
+                save(STATE, state)
+                print(f'{slug}: sem leitores hoje')
+                continue
             failed[slug] = str(e)[:300]
             print(f'{slug}: envio falhou: {e}', file=sys.stderr)
             if 'HTTP 4' in str(e) and 'HTTP 429' not in str(e):
