@@ -398,5 +398,55 @@
     "hora": "2026-12-21T11:02:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-21T17:16:51Z",
+  "abertura": "Mercado projeta mais inflação e juros menores em 2027, o STF começa julgamento sobre decisões monocráticas e ataques a navios em Ormuz seguem.",
+  "abertura_en": "Markets project higher 2027 inflation and lower interest rates, the Supreme Court begins a trial on single-judge rulings, and attacks on ships in Hormuz continue.",
+  "abertura_es": "El mercado proyecta más inflación y tasas menores en 2027, el STF inicia un juicio sobre decisiones monocráticas y siguen los ataques a barcos en Ormuz.",
+  "itens": [
+   {
+    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+    "titulo_en": "Market raises 2027 inflation expectation and lowers interest rate forecast",
+    "titulo_es": "El mercado eleva la expectativa de inflación para 2027 y reduce la de tasas de interés",
+    "por_que": "Inflação esperada maior e juros projetados menores mudam o cálculo de custo de crédito, reajuste de preços e planejamento de 2027 das empresas.",
+    "por_que_en": "Higher expected inflation and lower projected interest rates change the calculation of credit costs, price adjustments and 2027 planning for companies.",
+    "por_que_es": "Mayor inflación esperada y tasas proyectadas menores cambian el cálculo del costo del crédito, el reajuste de precios y la planificación de 2027 de las empresas.",
+    "acompanhar": "Próximos boletins Focus e as decisões do Banco Central sobre a Selic.",
+    "acompanhar_en": "Upcoming Focus reports and Central Bank decisions on the Selic rate.",
+    "acompanhar_es": "Próximos boletines Focus y las decisiones del Banco Central sobre la Selic.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+    "hora": "2026-12-21T13:45:00Z"
+   },
+   {
+    "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
+    "titulo_en": "Trial on single-judge decisions at the Supreme Court begins today",
+    "titulo_es": "Comienza hoy el juicio sobre decisiones monocráticas en el STF",
+    "por_que": "O resultado pode definir como decisões individuais de ministros valem, o que afeta a segurança jurídica de empresas com processos no tribunal.",
+    "por_que_en": "The outcome may define how individual justices' decisions apply, affecting legal certainty for companies with cases before the court.",
+    "por_que_es": "El resultado puede definir cómo valen las decisiones individuales de los ministros, lo que afecta la seguridad jurídica de empresas con procesos en el tribunal.",
+    "acompanhar": "Votos dos ministros e a tese final fixada pelo plenário.",
+    "acompanhar_en": "Justices' votes and the final thesis set by the full court.",
+    "acompanhar_es": "Votos de los ministros y la tesis final fijada por el pleno.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+    "hora": "2026-12-21T14:07:00Z"
+   },
+   {
+    "titulo": "Mais dois navios são atacados em Ormuz e o Irã segue desafiador",
+    "titulo_en": "Two more ships attacked in Hormuz as Iran remains defiant",
+    "titulo_es": "Dos barcos más son atacados en Ormuz y Irán se mantiene desafiante",
+    "por_que": "Ormuz é rota de petróleo. Ataques a navios podem pressionar frete, seguro e combustíveis, com reflexo nos custos de empresas brasileiras.",
+    "por_que_en": "Hormuz is an oil route. Attacks on ships may pressure freight, insurance and fuel, affecting costs for Brazilian companies.",
+    "por_que_es": "Ormuz es una ruta de petróleo. Los ataques a barcos pueden presionar fletes, seguros y combustibles, con efecto en los costos de empresas brasileñas.",
+    "acompanhar": "Preço do petróleo, fretes marítimos e novos ataques na região.",
+    "acompanhar_en": "Oil prices, sea freight rates and new attacks in the region.",
+    "acompanhar_es": "Precio del petróleo, fletes marítimos y nuevos ataques en la región.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+    "hora": "2026-12-21T08:37:50Z"
+   }
+  ]
  }
 ]
