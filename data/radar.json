@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T12:04:54Z",
+ "updated": "2026-12-21T12:07:35Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T12:04:54Z",
-   "seconds": 2.0
+   "at": "2026-12-21T12:07:35Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T12:04:54Z",
-   "seconds": 0.7
+   "at": "2026-12-21T12:07:35Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T12:04:54Z",
-   "seconds": 4.5
+   "at": "2026-12-21T12:07:35Z",
+   "seconds": 4.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T12:04:54Z",
-   "seconds": 1.8
+   "at": "2026-12-21T12:07:35Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -224,6 +224,12 @@
    "time": "2026-12-21T12:00:25Z"
   },
   {
+   "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+   "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T11:59:08Z"
+  },
+  {
    "title": "European investigators to help Serbia establish cause of deadly explosion",
    "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -234,6 +240,12 @@
    "url": "https://www.dw.com/en/germany-resistance-is-mounting-against-the-shift-to-the-right/a-80270065?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T11:51:00Z"
+  },
+  {
+   "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
+   "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T11:34:23Z"
   },
   {
    "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
@@ -254,22 +266,10 @@
    "time": "2026-12-21T11:20:00Z"
   },
   {
-   "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-   "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T10:51:04Z"
-  },
-  {
    "title": "South East Water shareholders exploring possible sale",
    "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T10:50:14Z"
-  },
-  {
-   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T10:43:05Z"
   },
   {
    "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
