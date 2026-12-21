@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T21:47:02Z",
+ "updated": "2026-12-21T22:01:51Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T21:47:02Z",
-   "seconds": 3.4
+   "at": "2026-12-21T22:01:51Z",
+   "seconds": 2.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T21:47:02Z",
-   "seconds": 0.8
+   "at": "2026-12-21T22:01:51Z",
+   "seconds": 0.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T21:47:02Z",
-   "seconds": 2.5
+   "at": "2026-12-21T22:01:51Z",
+   "seconds": 3.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T21:47:02Z",
-   "seconds": 1.3
+   "at": "2026-12-21T22:01:51Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,30 @@
  ],
  "agro": [
   {
+   "title": "Óleo no litoral do Nordeste recua e segue sem registro de novas manchas no mar",
+   "url": "https://www.canalrural.com.br/politica/oleo-no-litoral-do-nordeste-recua-e-segue-sem-registro-de-novas-manchas-no-mar/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T21:53:01Z"
+  },
+  {
+   "title": "Soja fecha em forte alta em Chicago, com suporte do clima no Brasil e da demanda norte-americana",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-fecha-em-forte-alta-em-chicago-com-suporte-do-clima-no-brasil-e-da-demanda-norte-americana/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T21:52:09Z"
+  },
+  {
+   "title": "Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio",
+   "url": "https://www.canalrural.com.br/pecuaria/brasil-exportou-menos-carne-bovina-em-dezembro-mas-avancou-216-no-preco-medio/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T21:50:15Z"
+  },
+  {
+   "title": "Juros futuros fecham estáveis em sessão de liquidez reduzida",
+   "url": "https://www.canalrural.com.br/economia/juros-futuros-fecham-estaveis-em-sessao-de-liquidez-reduzida/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T21:38:13Z"
+  },
+  {
    "title": "Portaria define diretrizes para seguros em concessões de aeroportos, portos e hidrovias",
    "url": "https://www.canalrural.com.br/politica/portaria-define-diretrizes-para-seguros-em-concessoes-de-aeroportos-portos-e-hidrovias/",
    "source": "Canal Rural",
@@ -148,30 +172,6 @@
    "url": "https://www.canalrural.com.br/agricultura/ecoforte-amplia-em-r-88-milhoes-apoio-a-redes-de-agroecologia-e-producao-organica/",
    "source": "Canal Rural",
    "time": "2026-12-21T20:25:45Z"
-  },
-  {
-   "title": "ANP abre consulta pública sobre fim da formulação de gasolina e diesel",
-   "url": "https://www.canalrural.com.br/politica/anp-abre-consulta-publica-sobre-fim-da-formulacao-de-gasolina-e-diesel-2/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T20:17:36Z"
-  },
-  {
-   "title": "CVM absolve Seara e executivos em caso sobre contratos futuros de milho",
-   "url": "https://www.canalrural.com.br/economia/cvm-absolve-seara-e-executivos-em-caso-sobre-contratos-futuros-de-milho/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T20:12:07Z"
-  },
-  {
-   "title": "ANP abre consulta pública sobre acordo para habilitação de administradora do mercado de gás",
-   "url": "https://www.canalrural.com.br/politica/anp-abre-consulta-publica-sobre-acordo-para-habilitacao-de-administradora-do-mercado-de-gas/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T20:07:18Z"
-  },
-  {
-   "title": "Período do Natal terá chuva de 200 mm e temperaturas de até 40ºC",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/periodo-do-natal-tera-chuva-de-200-mm-e-temperaturas-de-ate-40oc/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T20:06:40Z"
   },
   {
    "title": "Setor de máquinas agrícolas encolhe à metade em quatro anos e já vê demanda represada de R$ 40 bi",
@@ -218,7 +218,7 @@
    "time": "2026-12-21T21:46:20Z"
   },
   {
-   "title": "US Congress passes export control legislation in wake of Nvidia scandal",
+   "title": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T21:43:20Z"
@@ -228,6 +228,12 @@
    "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T21:39:00Z"
+  },
+  {
+   "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+   "source": "The Guardian",
+   "time": "2026-12-21T21:34:35Z"
   },
   {
    "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
@@ -276,12 +282,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
    "source": "The New York Times",
    "time": "2026-12-21T20:26:17Z"
-  },
-  {
-   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T20:00:50Z"
   }
  ],
  "brasil_no_mundo": [
