@@ -348,5 +348,55 @@
     "hora": "2026-12-21T14:30:59Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-21T16:19:02Z",
+  "abertura": "Mercado revisa para cima a inflação de 2027 e para baixo os juros, enquanto o STF começa um julgamento relevante e o calor extremo se aproxima.",
+  "abertura_en": "Markets raise 2027 inflation expectations and lower interest rate forecasts, while the Supreme Court starts a key trial and extreme heat approaches.",
+  "abertura_es": "El mercado sube la expectativa de inflación de 2027 y baja la de tasas de interés, mientras el STF inicia un juicio relevante y se acerca el calor extremo.",
+  "itens": [
+   {
+    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+    "titulo_en": "Market raises 2027 inflation expectations and lowers interest rate forecast",
+    "titulo_es": "El mercado sube la expectativa de inflación de 2027 y reduce la de tasas de interés",
+    "por_que": "Inflação maior pesa nos custos e nos preços das empresas. Uma projeção de juros menor pode baratear o crédito, se for confirmada.",
+    "por_que_en": "Higher inflation weighs on company costs and prices. A lower interest rate forecast could make credit cheaper, if confirmed.",
+    "por_que_es": "Una inflación mayor pesa en los costos y precios de las empresas. Una proyección de tasas menor podría abaratar el crédito, si se confirma.",
+    "acompanhar": "Próximos boletins Focus e a decisão do Banco Central sobre a Selic.",
+    "acompanhar_en": "Upcoming Focus reports and the Central Bank's decision on the Selic rate.",
+    "acompanhar_es": "Próximos boletines Focus y la decisión del Banco Central sobre la Selic.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+    "hora": "2026-12-21T13:45:00Z"
+   },
+   {
+    "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
+    "titulo_en": "Trial on single-judge decisions at the Supreme Court begins today",
+    "titulo_es": "Comienza hoy el juicio sobre decisiones monocráticas en el STF",
+    "por_que": "O resultado pode mudar como decisões individuais de ministros valem no país, o que afeta a segurança jurídica para empresas.",
+    "por_que_en": "The outcome may change how individual justices' rulings apply in the country, affecting legal certainty for companies.",
+    "por_que_es": "El resultado puede cambiar cómo valen las decisiones individuales de los ministros, lo que afecta la seguridad jurídica de las empresas.",
+    "acompanhar": "Votos dos ministros e o resultado final do julgamento.",
+    "acompanhar_en": "Justices' votes and the final outcome of the trial.",
+    "acompanhar_es": "Votos de los ministros y el resultado final del juicio.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+    "hora": "2026-12-21T14:07:00Z"
+   },
+   {
+    "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+    "titulo_en": "El Niño summer will bring excessive heat and extreme rain",
+    "titulo_es": "El verano bajo el efecto de El Niño traerá calor excesivo y lluvias extremas",
+    "por_que": "Calor e chuva extrema podem afetar logística, produção e consumo de energia das empresas nas próximas semanas.",
+    "por_que_en": "Heat and extreme rain may affect logistics, production and energy use for companies in the coming weeks.",
+    "por_que_es": "El calor y la lluvia extrema pueden afectar la logística, la producción y el consumo de energía de las empresas en las próximas semanas.",
+    "acompanhar": "Alertas meteorológicos regionais e possíveis interrupções em estradas e operações.",
+    "acompanhar_en": "Regional weather alerts and possible disruptions to roads and operations.",
+    "acompanhar_es": "Alertas meteorológicos regionales y posibles interrupciones en carreteras y operaciones.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+    "hora": "2026-12-21T11:02:00Z"
+   }
+  ]
  }
 ]
