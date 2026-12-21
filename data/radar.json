@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T13:51:44Z",
+ "updated": "2026-12-21T14:06:21Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T13:51:44Z",
-   "seconds": 2.7
+   "at": "2026-12-21T14:06:21Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T13:51:44Z",
+   "at": "2026-12-21T14:06:21Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T13:51:44Z",
-   "seconds": 5.6
+   "at": "2026-12-21T14:06:21Z",
+   "seconds": 4.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T13:51:44Z",
-   "seconds": 1.1
+   "at": "2026-12-21T14:06:21Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
+   "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
+   "source": "France 24",
+   "time": "2026-12-21T14:01:14Z"
+  },
+  {
+   "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+   "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+   "source": "The Guardian",
+   "time": "2026-12-21T13:49:18Z"
+  },
+  {
    "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
    "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
    "source": "France 24",
@@ -228,6 +240,12 @@
    "url": "https://www.dw.com/en/why-deadly-mining-accidents-persist-across-asia/a-80270270?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T13:44:00Z"
+  },
+  {
+   "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T13:40:58Z"
   },
   {
    "title": "Why are Iran's top universities slipping in the rankings?",
@@ -270,24 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T13:08:30Z"
-  },
-  {
-   "title": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
-   "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
-   "source": "France 24",
-   "time": "2026-12-21T12:52:04Z"
-  },
-  {
-   "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-   "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
-   "source": "The Guardian",
-   "time": "2026-12-21T12:49:50Z"
-  },
-  {
-   "title": "EU investigators visit Serbia to review blasts at explosives factory",
-   "url": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-21T12:45:00Z"
   }
  ],
  "brasil_no_mundo": [
