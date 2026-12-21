@@ -698,5 +698,55 @@
     "hora": "2026-12-21T21:43:20Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-21T23:17:36Z",
+  "abertura": "A reforma tributária pode ser adiada em dois meses por acordo no STF, enquanto o tribunal julga decisões individuais e o mercado revê as projeções de inflação e juros.",
+  "abertura_en": "The tax reform may be postponed by two months under a Supreme Court agreement, while the court judges individual rulings and the market revises its inflation and interest rate forecasts.",
+  "abertura_es": "La reforma tributaria podría aplazarse dos meses por un acuerdo en el Supremo, mientras el tribunal juzga decisiones individuales y el mercado revisa sus proyecciones de inflación y tasas.",
+  "itens": [
+   {
+    "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+    "titulo_en": "Toffoli ratifies agreement that postpones tax reform by two months",
+    "titulo_es": "Toffoli homologa acuerdo que aplaza la reforma tributaria por dos meses",
+    "por_que": "Mudar o calendário da reforma tributária altera o prazo para empresas ajustarem sistemas, contratos e preços às novas regras.",
+    "por_que_en": "Changing the tax reform timeline alters the deadline for companies to adjust systems, contracts and prices to the new rules.",
+    "por_que_es": "Cambiar el calendario de la reforma tributaria altera el plazo para que las empresas ajusten sistemas, contratos y precios a las nuevas reglas.",
+    "acompanhar": "O voto do plenário do STF sobre o adiamento para março.",
+    "acompanhar_en": "The Supreme Court plenary vote on the postponement to March.",
+    "acompanhar_es": "El voto del pleno del Supremo sobre el aplazamiento a marzo.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+    "hora": "2026-12-21T17:46:00Z"
+   },
+   {
+    "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+    "titulo_en": "Supreme Court precedent will block fiscal 'bomb' measures at all levels of government",
+    "titulo_es": "Súmula del STF bloqueará pautas-bomba fiscales en todos los niveles de gobierno",
+    "por_que": "Limitar medidas que elevam gastos públicos sem previsão pode afetar a saúde fiscal de União, estados e municípios, e quem contrata com eles.",
+    "por_que_en": "Limiting measures that raise public spending without provision may affect the fiscal health of federal, state and local governments, and of those who contract with them.",
+    "por_que_es": "Limitar medidas que elevan el gasto público sin previsión puede afectar la salud fiscal de la Unión, estados y municipios, y de quienes contratan con ellos.",
+    "acompanhar": "O texto final da súmula e como ela será aplicada.",
+    "acompanhar_en": "The final text of the precedent and how it will be applied.",
+    "acompanhar_es": "El texto final de la súmula y cómo se aplicará.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+    "hora": "2026-12-21T22:34:00Z"
+   },
+   {
+    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+    "titulo_en": "Market raises 2027 inflation expectation and lowers its interest rate forecast",
+    "titulo_es": "El mercado eleva la expectativa de inflación para 2027 y reduce la de tasas de interés",
+    "por_que": "Inflação esperada maior e juros projetados menores mudam o cálculo de custos, preços e crédito para empresas no próximo ano.",
+    "por_que_en": "Higher expected inflation and lower projected interest rates change the calculation of costs, prices and credit for companies next year.",
+    "por_que_es": "Una inflación esperada mayor y tasas proyectadas menores cambian el cálculo de costos, precios y crédito para las empresas el próximo año.",
+    "acompanhar": "As próximas projeções do mercado e as decisões do Banco Central.",
+    "acompanhar_en": "The next market projections and Central Bank decisions.",
+    "acompanhar_es": "Las próximas proyecciones del mercado y las decisiones del Banco Central.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+    "hora": "2026-12-21T13:45:00Z"
+   }
+  ]
  }
 ]
