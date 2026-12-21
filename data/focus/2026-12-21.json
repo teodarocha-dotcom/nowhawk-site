@@ -64,7 +64,48 @@
    }
   }
  },
- "selic_reunioes": [],
+ "selic_reunioes": [
+  {
+   "reuniao": "R1/2027",
+   "m": 13.75,
+   "n": 147
+  },
+  {
+   "reuniao": "R2/2027",
+   "m": 13.75,
+   "n": 146
+  },
+  {
+   "reuniao": "R3/2027",
+   "m": 13.75,
+   "n": 146
+  },
+  {
+   "reuniao": "R4/2027",
+   "m": 13.75,
+   "n": 146
+  },
+  {
+   "reuniao": "R5/2027",
+   "m": 13.5,
+   "n": 146
+  },
+  {
+   "reuniao": "R6/2027",
+   "m": 13.25,
+   "n": 146
+  },
+  {
+   "reuniao": "R7/2027",
+   "m": 13.0,
+   "n": 146
+  },
+  {
+   "reuniao": "R8/2027",
+   "m": 12.75,
+   "n": 149
+  }
+ ],
  "fonte": "Banco Central do Brasil, Boletim Focus",
  "url": "https://www.bcb.gov.br/publicacoes/focus",
  "visto": "2026-12-21T12:05:05Z"
