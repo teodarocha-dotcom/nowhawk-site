@@ -1,0 +1,47 @@
+name: WhatsApp teste
+# Sends today's Morning Brief of one sector by WhatsApp (text + voice note), from Meta's free test number.
+# Started by hand only. Token, phone number id, recipient numbers and the name live in secrets and are never printed.
+on:
+  workflow_dispatch:
+    inputs:
+      setor:
+        description: 'Setor'
+        required: true
+        default: 'financas'
+        type: choice
+        options: [financas, varejo, tecnologia, energia, saude, midia, industria, agro, publico]
+      modo:
+        description: 'texto_e_audio, so_texto, ou modelo (manda o hello_world da Meta para abrir a conversa)'
+        required: true
+        default: 'texto_e_audio'
+        type: choice
+        options: [texto_e_audio, so_texto, modelo]
+      voz:
+        description: 'Voz do Gemini (se não existir, usa Charon)'
+        required: false
+        default: 'Charon'
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: whatsapp-teste
+  cancel-in-progress: false
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: ffmpeg
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Enviar
+        env:
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_ID: ${{ secrets.WHATSAPP_PHONE_ID }}
+          WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+          WHATSAPP_NOME: ${{ secrets.WHATSAPP_NOME }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SETOR: ${{ inputs.setor }}
+          MODO: ${{ inputs.modo }}
+          VOZ: ${{ inputs.voz }}
+        run: python3 engine/whatsapp_teste.py
