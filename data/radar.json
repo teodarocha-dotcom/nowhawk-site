@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T08:19:17Z",
+ "updated": "2026-12-21T08:34:01Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T08:19:17Z",
-   "seconds": 1.8
+   "at": "2026-12-21T08:34:01Z",
+   "seconds": 1.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T08:19:17Z",
-   "seconds": 0.3
+   "at": "2026-12-21T08:34:01Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T08:19:17Z",
-   "seconds": 6.4
+   "at": "2026-12-21T08:34:01Z",
+   "seconds": 5.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T08:19:17Z",
+   "at": "2026-12-21T08:34:01Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T08:19:17Z",
-   "seconds": 2.2
+   "at": "2026-12-21T08:34:01Z",
+   "seconds": 13.1
   },
   "expectativas": {
    "ok": true,
@@ -218,22 +218,28 @@
  ],
  "mundo": [
   {
+   "title": "Iran’s security establishment is taking over rationing and losing cover",
+   "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T08:03:43Z"
+  },
+  {
+   "title": "China confirms three MERS cases to WHO",
+   "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T07:58:16Z"
+  },
+  {
+   "title": "How Israel turned Jordan’s water scarcity into political dependency",
+   "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T07:58:14Z"
+  },
+  {
    "title": "India news: Opposition demands debate on SIR in Parliament",
    "url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T07:38:00Z"
-  },
-  {
-   "title": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
-   "url": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
-   "source": "The Guardian",
-   "time": "2026-12-21T07:00:29Z"
-  },
-  {
-   "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
-   "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
-   "source": "The Guardian",
-   "time": "2026-12-21T07:00:27Z"
   },
   {
    "title": "A Deadly Virus Nears a Megacity",
@@ -254,16 +260,22 @@
    "time": "2026-12-21T06:00:29Z"
   },
   {
+   "title": "Drivers in Great Britain given right to challenge ‘rip-off’ private parking fines",
+   "url": "https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges",
+   "source": "The Guardian",
+   "time": "2026-12-21T06:00:27Z"
+  },
+  {
+   "title": "China confirms first Mers virus cases since 2015, including one death",
+   "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+   "source": "The Guardian",
+   "time": "2026-12-21T05:58:56Z"
+  },
+  {
    "title": "AI wedding bells set off alarm bells at OpenAI",
    "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T05:40:00Z"
-  },
-  {
-   "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-   "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T05:20:53Z"
   },
   {
    "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
@@ -276,18 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
    "source": "The New York Times",
    "time": "2026-12-21T05:01:06Z"
-  },
-  {
-   "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-   "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T04:34:18Z"
-  },
-  {
-   "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T03:41:30Z"
   }
  ],
  "brasil_no_mundo": [
