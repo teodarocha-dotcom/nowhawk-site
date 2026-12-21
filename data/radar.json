@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T22:32:20Z",
+ "updated": "2026-12-21T22:47:23Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T22:32:20Z",
-   "seconds": 2.4
+   "at": "2026-12-21T22:47:23Z",
+   "seconds": 3.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T22:32:20Z",
-   "seconds": 4.7
+   "at": "2026-12-21T22:47:23Z",
+   "seconds": 0.1
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T22:32:20Z",
-   "seconds": 2.8
+   "at": "2026-12-21T22:47:23Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T22:32:20Z",
-   "seconds": 12.3
+   "at": "2026-12-21T22:47:23Z",
+   "seconds": 2.8
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T22:34:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T16:41:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Governadores do Nordeste discutem recursos e crise climática com União",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T14:36:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
@@ -212,6 +212,18 @@
  ],
  "mundo": [
   {
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T22:44:35Z"
+  },
+  {
+   "title": "California sues DraftKings for allegedly running illegal sports betting platform",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
+   "source": "The Guardian",
+   "time": "2026-12-21T22:34:24Z"
+  },
+  {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -248,12 +260,6 @@
    "time": "2026-12-21T21:39:00Z"
   },
   {
-   "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-   "source": "The Guardian",
-   "time": "2026-12-21T21:34:35Z"
-  },
-  {
    "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
    "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
    "source": "Al Jazeera",
@@ -276,12 +282,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
    "source": "The New York Times",
    "time": "2026-12-21T21:01:43Z"
-  },
-  {
-   "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-   "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T20:59:09Z"
   }
  ],
  "brasil_no_mundo": [
@@ -293,18 +293,18 @@
   }
  ],
  "indicadores": {
+  "dolar": {
+   "label": "Dólar",
+   "value": 5.6755,
+   "prev": null,
+   "unit": "R$",
+   "date": "21/12/2026",
+   "source": "Banco Central Europeu, via Frankfurter"
+  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
-   "date": "21/12/2026",
-   "source": "Banco Central do Brasil"
-  },
-  "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6759,
-   "prev": 5.6807,
-   "unit": "R$",
    "date": "21/12/2026",
    "source": "Banco Central do Brasil"
   },
