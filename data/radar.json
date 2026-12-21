@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T19:46:54Z",
+ "updated": "2026-12-21T20:02:00Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T19:46:54Z",
-   "seconds": 2.6
+   "at": "2026-12-21T20:02:00Z",
+   "seconds": 3.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T19:46:54Z",
-   "seconds": 0.4
+   "at": "2026-12-21T20:02:00Z",
+   "seconds": 1.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T19:46:54Z",
-   "seconds": 2.8
+   "at": "2026-12-21T20:02:00Z",
+   "seconds": 3.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T19:46:54Z",
-   "seconds": 1.7
+   "at": "2026-12-21T20:02:00Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -121,7 +121,7 @@
  "agro": [
   {
    "title": "Mato Grosso do Sul lança Operação El Niño para prevenir população dos danos de chuvas extremas",
-   "url": "https://www.canalrural.com.br/nacional/mato-grosso-do-sul-lanca-operacao-el-nino-para-prevenir-populacao-dos-danos-de-chuvas-extremas/",
+   "url": "https://www.canalrural.com.br/agricultura/mato-grosso-do-sul-lanca-operacao-el-nino-para-prevenir-populacao-dos-danos-de-chuvas-extremas/",
    "source": "Canal Rural",
    "time": "2026-12-21T18:57:31Z"
   },
