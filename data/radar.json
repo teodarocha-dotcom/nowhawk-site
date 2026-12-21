@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-21T11:24:08Z",
+ "updated": "2026-12-21T11:38:47Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T11:24:08Z",
-   "seconds": 1.4
+   "at": "2026-12-21T11:38:47Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T11:24:08Z",
-   "seconds": 0.4
+   "at": "2026-12-21T11:38:47Z",
+   "seconds": 1.1
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T11:24:08Z",
-   "seconds": 2.6
+   "at": "2026-12-21T11:38:47Z",
+   "seconds": 3.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T11:24:08Z",
+   "at": "2026-12-21T11:38:47Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T11:24:08Z",
-   "seconds": 2.0
+   "at": "2026-12-21T11:38:47Z",
+   "seconds": 3.4
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-21T09:58:23Z",
-   "seconds": 2.4
+   "at": "2026-12-21T11:38:47Z",
+   "seconds": 2.2
   }
  },
  "brasil": [
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "AfD's Alice Weidel maintains questionable China contacts — report",
+   "url": "https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-21T11:27:00Z"
+  },
+  {
+   "title": "Six in 10 rough sleepers offered route off streets last month under Burnham plan",
+   "url": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
+   "source": "The Guardian",
+   "time": "2026-12-21T11:25:56Z"
+  },
+  {
+   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T11:21:05Z"
+  },
+  {
    "title": "Toxic toys: Why Christmas gifts can seriously harm your children",
    "url": "https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -270,24 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
    "source": "The New York Times",
    "time": "2026-12-21T10:11:09Z"
-  },
-  {
-   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T10:10:48Z"
-  },
-  {
-   "title": "Escalating US threats against Cuba raise fears of surprise attack",
-   "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-   "source": "The Guardian",
-   "time": "2026-12-21T10:00:31Z"
-  },
-  {
-   "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-   "source": "NPR",
-   "time": "2026-12-21T09:51:22Z"
   }
  ],
  "brasil_no_mundo": [
