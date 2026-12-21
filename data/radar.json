@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T15:44:38Z",
+ "updated": "2026-12-21T16:00:41Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T15:44:38Z",
-   "seconds": 3.3
+   "at": "2026-12-21T16:00:41Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T15:44:38Z",
+   "at": "2026-12-21T16:00:41Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T15:44:38Z",
-   "seconds": 1.4
+   "at": "2026-12-21T16:00:41Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T15:44:38Z",
-   "seconds": 1.8
+   "at": "2026-12-21T16:00:41Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -34,8 +34,8 @@
  },
  "brasil": [
   {
-   "title": "Governadores do Nordeste discutem investimentos e clima com União",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-investimentos-e-clima-com-uniao",
+   "title": "Governadores do Nordeste discutem recursos e crise climática com União",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao",
    "source": "Agência Brasil",
    "time": "2026-12-21T14:36:00Z",
    "tag": "Política"
@@ -120,6 +120,18 @@
  ],
  "agro": [
   {
+   "title": "ANP abre nova consulta sobre especificação do etanol para uso aquaviário",
+   "url": "https://www.canalrural.com.br/politica/anp-abre-nova-consulta-sobre-especificacao-do-etanol-para-uso-aquaviario/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T15:50:01Z"
+  },
+  {
+   "title": "Rio Grande do Sul participa da revisão de plano para emergências zoossanitárias",
+   "url": "https://www.canalrural.com.br/pecuaria/rio-grande-do-sul-participa-da-revisao-de-plano-para-emergencias-zoossanitarias/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T15:27:19Z"
+  },
+  {
    "title": "Importação chinesa de milho cai 52,8% em novembro",
    "url": "https://www.canalrural.com.br/agricultura/importacao-chinesa-de-milho-cai-528-em-novembro/",
    "source": "Canal Rural",
@@ -162,22 +174,10 @@
    "time": "2026-12-21T13:59:10Z"
   },
   {
-   "title": "Abrafrigo pede diferimento tributário para frigoríficos na reforma",
-   "url": "https://www.canalrural.com.br/economia/abrafrigo-pede-diferimento-tributario-para-frigorificos-na-reforma/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T13:27:50Z"
-  },
-  {
    "title": "Paradoxo do agro nacional é um desafio para o próximo governo",
    "url": "https://agfeed.com.br/campo-das-ideias/paradoxo-do-agro-nacional-e-um-desafio-para-o-proximo-governo",
    "source": "AgFeed",
    "time": "2026-12-21T13:09:59Z"
-  },
-  {
-   "title": "Juros futuros sobem com avanço do dólar e pressão inflacionária",
-   "url": "https://www.canalrural.com.br/economia/juros-futuros-sobem-com-avanco-do-dolar-e-pressao-inflacionaria/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T12:51:45Z"
   },
   {
    "title": "A “crise de crédito” e os sinais para 2027 na visão de André Pessôa",
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T15:54:41Z"
+  },
+  {
+   "title": "US Senate bans sexual relationships between senators and staffers",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/senate-sexual-relationship-ban",
+   "source": "The Guardian",
+   "time": "2026-12-21T15:44:12Z"
+  },
+  {
    "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
    "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
    "source": "The Guardian",
@@ -236,22 +248,10 @@
    "time": "2026-12-21T15:07:24Z"
   },
   {
-   "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
-   "source": "The Guardian",
-   "time": "2026-12-21T14:54:25Z"
-  },
-  {
    "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
    "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T14:34:22Z"
-  },
-  {
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T14:30:59Z"
   },
   {
    "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
