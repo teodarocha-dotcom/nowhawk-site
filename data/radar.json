@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-21T11:54:39Z",
+ "updated": "2026-12-21T12:04:54Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T11:54:39Z",
-   "seconds": 2.1
+   "at": "2026-12-21T12:04:54Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T11:54:39Z",
-   "seconds": 0.8
+   "at": "2026-12-21T12:04:54Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T11:54:39Z",
-   "seconds": 3.1
+   "at": "2026-12-21T12:04:54Z",
+   "seconds": 4.5
   },
   "brasil_no_mundo": {
-   "ok": true,
+   "ok": false,
    "at": "2026-12-21T11:54:39Z",
-   "seconds": 0.0
+   "error": "empty result"
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T11:54:39Z",
-   "seconds": 2.0
+   "at": "2026-12-21T12:04:54Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-21T11:54:39Z",
+   "at": "2026-12-21T12:04:54Z",
    "seconds": 1.8
   }
  },
@@ -218,16 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+   "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+   "source": "NPR",
+   "time": "2026-12-21T12:00:25Z"
+  },
+  {
+   "title": "European investigators to help Serbia establish cause of deadly explosion",
+   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T11:55:17Z"
+  },
+  {
    "title": "Germany: Resistance is mounting against the shift to the right",
    "url": "https://www.dw.com/en/germany-resistance-is-mounting-against-the-shift-to-the-right/a-80270065?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T11:51:00Z"
-  },
-  {
-   "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
-   "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T11:34:23Z"
   },
   {
    "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
@@ -260,10 +266,10 @@
    "time": "2026-12-21T10:50:14Z"
   },
   {
-   "title": "European investigators to help Serbia establish cause of deadly explosion",
-   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T10:36:32Z"
+   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T10:43:05Z"
   },
   {
    "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
    "source": "The New York Times",
    "time": "2026-12-21T10:14:39Z"
-  },
-  {
-   "title": "What We Know About Iran’s Military Budget",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T10:11:09Z"
   }
  ],
  "brasil_no_mundo": [
@@ -323,8 +323,8 @@
   }
  },
  "expectativas": {
-  "date": "2026-12-11",
-  "prev_date": "2026-11-13",
+  "date": "2026-12-18",
+  "prev_date": "2026-11-19",
   "years": [
    "2027",
    "2028",
@@ -333,138 +333,138 @@
   "anuais": {
    "Câmbio": {
     "2027": {
-     "prev": 5.45,
-     "m": 5.5022,
-     "n": 116
+     "prev": 5.5,
+     "m": 5.55,
+     "n": 122
     },
     "2028": {
-     "prev": 5.4821,
-     "m": 5.6,
-     "n": 93
-    },
-    "2029": {
      "prev": 5.5,
      "m": 5.6,
-     "n": 88
+     "n": 96
+    },
+    "2029": {
+     "prev": 5.5469,
+     "m": 5.61,
+     "n": 91
     }
    },
    "Dívida líquida do setor público": {
     "2027": {
-     "prev": 74.5,
-     "m": 74.455,
-     "n": 54
+     "prev": 74.45,
+     "m": 74.4,
+     "n": 59
     },
     "2028": {
-     "prev": 78.17,
+     "prev": 78.1876,
      "m": 78.3,
-     "n": 51
+     "n": 55
     },
     "2029": {
      "prev": 80.9,
-     "m": 81.0251,
-     "n": 44
+     "m": 80.8,
+     "n": 48
     }
    },
    "IGP-M": {
     "2027": {
-     "prev": 4.3547,
-     "m": 4.7,
-     "n": 65
+     "prev": 4.52,
+     "m": 4.728,
+     "n": 71
     },
     "2028": {
      "prev": 4.0,
      "m": 4.0,
-     "n": 61
+     "n": 63
     },
     "2029": {
-     "prev": 3.92,
+     "prev": 3.94,
      "m": 4.0,
-     "n": 56
+     "n": 58
     }
    },
    "IPCA": {
     "2027": {
-     "prev": 5.0,
-     "m": 5.3188,
-     "n": 145
+     "prev": 5.1214,
+     "m": 5.3765,
+     "n": 149
     },
     "2028": {
      "prev": 4.0,
-     "m": 4.02,
-     "n": 129
+     "m": 4.0728,
+     "n": 133
     },
     "2029": {
      "prev": 4.0,
      "m": 4.0,
-     "n": 121
+     "n": 123
     }
    },
    "PIB Total": {
     "2027": {
-     "prev": 1.0224,
-     "m": 0.7,
-     "n": 115
+     "prev": 0.9995,
+     "m": 0.6,
+     "n": 124
     },
     "2028": {
-     "prev": 1.8,
-     "m": 1.585,
-     "n": 88
+     "prev": 1.7071,
+     "m": 1.6,
+     "n": 93
     },
     "2029": {
      "prev": 2.0,
-     "m": 2.0,
-     "n": 76
+     "m": 1.97,
+     "n": 81
     }
    },
    "Resultado primário": {
     "2027": {
      "prev": -0.4,
-     "m": -0.3093,
-     "n": 57
+     "m": -0.2,
+     "n": 62
     },
     "2028": {
-     "prev": -0.2501,
-     "m": -0.3,
-     "n": 52
+     "prev": -0.3,
+     "m": -0.15,
+     "n": 56
     },
     "2029": {
      "prev": -0.115,
-     "m": -0.01,
-     "n": 45
+     "m": 0.0001,
+     "n": 49
     }
    },
    "Selic": {
     "2027": {
-     "prev": 12.75,
-     "m": 13.0,
-     "n": 143
+     "prev": 13.0,
+     "m": 12.75,
+     "n": 149
     },
     "2028": {
      "prev": 11.0,
      "m": 11.0,
-     "n": 125
+     "n": 134
     },
     "2029": {
      "prev": 10.5,
      "m": 10.5,
-     "n": 111
+     "n": 115
     }
    },
    "Taxa de desocupação": {
     "2027": {
      "prev": 5.7,
      "m": 5.7,
-     "n": 70
+     "n": 77
     },
     "2028": {
      "prev": 6.2,
      "m": 6.2,
-     "n": 56
+     "n": 60
     },
     "2029": {
      "prev": 6.5,
      "m": 6.5,
-     "n": 51
+     "n": 55
     }
    }
   },
@@ -472,42 +472,42 @@
    {
     "reuniao": "R1/2027",
     "m": 13.75,
-    "n": 142
+    "n": 147
    },
    {
     "reuniao": "R2/2027",
     "m": 13.75,
-    "n": 141
+    "n": 146
    },
    {
     "reuniao": "R3/2027",
     "m": 13.75,
-    "n": 140
+    "n": 146
    },
    {
     "reuniao": "R4/2027",
     "m": 13.75,
-    "n": 140
+    "n": 146
    },
    {
     "reuniao": "R5/2027",
     "m": 13.5,
-    "n": 140
+    "n": 146
    },
    {
     "reuniao": "R6/2027",
     "m": 13.25,
-    "n": 139
+    "n": 146
    },
    {
     "reuniao": "R7/2027",
     "m": 13.0,
-    "n": 139
+    "n": 146
    },
    {
     "reuniao": "R8/2027",
-    "m": 13.0,
-    "n": 143
+    "m": 12.75,
+    "n": 149
    }
   ],
   "source": "Banco Central do Brasil, Boletim Focus",
