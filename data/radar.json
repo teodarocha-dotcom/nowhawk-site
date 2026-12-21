@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T18:03:19Z",
+ "updated": "2026-12-21T18:18:04Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T18:03:19Z",
-   "seconds": 3.5
+   "at": "2026-12-21T18:18:04Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T18:03:19Z",
+   "at": "2026-12-21T18:18:04Z",
    "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T18:03:19Z",
-   "seconds": 4.7
+   "at": "2026-12-21T18:18:04Z",
+   "seconds": 3.9
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,13 +23,13 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T18:03:19Z",
-   "seconds": 1.1
+   "at": "2026-12-21T18:18:04Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-21T15:06:02Z",
-   "seconds": 1.6
+   "at": "2026-12-21T18:18:04Z",
+   "seconds": 2.2
   }
  },
  "brasil": [
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "Manchester City owners received £110m in taxpayer-funded property loans",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
+   "source": "The Guardian",
+   "time": "2026-12-21T18:00:41Z"
+  },
+  {
    "title": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley",
    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
    "source": "The Guardian",
@@ -240,12 +246,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T16:47:35Z"
-  },
-  {
-   "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-   "source": "The Guardian",
-   "time": "2026-12-21T16:32:03Z"
   },
   {
    "title": "Serbian police arrest former PM and eight others over corruption",
