@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T08:49:09Z",
+ "updated": "2026-12-21T09:04:00Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T08:49:09Z",
-   "seconds": 1.9
+   "at": "2026-12-21T09:04:00Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T08:49:09Z",
-   "seconds": 0.2
+   "at": "2026-12-21T09:04:00Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T08:49:09Z",
-   "seconds": 2.0
+   "at": "2026-12-21T09:04:00Z",
+   "seconds": 3.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T08:49:09Z",
+   "at": "2026-12-21T09:04:00Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T08:49:09Z",
-   "seconds": 2.4
+   "at": "2026-12-21T09:04:00Z",
+   "seconds": 2.8
   },
   "expectativas": {
    "ok": true,
@@ -218,10 +218,28 @@
  ],
  "mundo": [
   {
+   "title": "Bangladesh tightens security ahead of Hasina's possible return, after deadly clashes kill 9",
+   "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
+   "source": "France 24",
+   "time": "2026-12-21T08:58:14Z"
+  },
+  {
+   "title": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
+   "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+   "source": "France 24",
+   "time": "2026-12-21T08:49:30Z"
+  },
+  {
    "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
    "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
    "source": "The New York Times",
    "time": "2026-12-21T08:45:38Z"
+  },
+  {
+   "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T08:37:50Z"
   },
   {
    "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
@@ -230,22 +248,16 @@
    "time": "2026-12-21T08:31:35Z"
   },
   {
+   "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T08:28:59Z"
+  },
+  {
    "title": "Iran’s security establishment is taking over rationing and losing cover",
    "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T08:03:43Z"
-  },
-  {
-   "title": "China confirms three MERS cases to WHO",
-   "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T07:58:16Z"
-  },
-  {
-   "title": "How Israel turned Jordan’s water scarcity into political dependency",
-   "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T07:58:14Z"
   },
   {
    "title": "India news: Opposition demands debate on SIR in Parliament",
@@ -276,27 +288,9 @@
    "url": "https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges",
    "source": "The Guardian",
    "time": "2026-12-21T06:00:27Z"
-  },
-  {
-   "title": "AI wedding bells set off alarm bells at OpenAI",
-   "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-21T05:40:00Z"
-  },
-  {
-   "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T05:29:11Z"
   }
  ],
  "brasil_no_mundo": [
-  {
-   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
-   "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T23:31:06Z"
-  },
   {
    "title": "Data centers are booming in Brazil. A climate fight is brewing",
    "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
