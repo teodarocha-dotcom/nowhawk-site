@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T14:36:28Z",
+ "updated": "2026-12-21T14:51:15Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T14:36:28Z",
-   "seconds": 3.4
+   "at": "2026-12-21T14:51:15Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T14:36:28Z",
-   "seconds": 0.4
+   "at": "2026-12-21T14:51:15Z",
+   "seconds": 1.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T14:36:28Z",
-   "seconds": 2.2
+   "at": "2026-12-21T14:51:15Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T14:36:28Z",
-   "seconds": 1.9
+   "at": "2026-12-21T14:51:15Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Governadores do Nordeste discutem investimentos e clima com União",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-investimentos-e-clima-com-uniao",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T14:36:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Começa hoje julgamento sobre decisões monocráticas no STF",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
@@ -108,13 +115,6 @@
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
    "source": "Agência Brasil",
    "time": "2026-12-19T20:54:00Z",
-   "tag": "Economia"
-  },
-  {
-   "title": "Governo aceita aumentar período de testes da reforma tributária",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-   "source": "Agência Brasil",
-   "time": "2026-12-19T20:26:00Z",
    "tag": "Economia"
   }
  ],
@@ -224,16 +224,16 @@
    "time": "2026-12-21T14:34:22Z"
   },
   {
+   "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+   "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+   "source": "The Guardian",
+   "time": "2026-12-21T14:31:15Z"
+  },
+  {
    "title": "China threatens measures against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T14:30:59Z"
-  },
-  {
-   "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-   "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-   "source": "The Guardian",
-   "time": "2026-12-21T14:05:38Z"
   },
   {
    "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
