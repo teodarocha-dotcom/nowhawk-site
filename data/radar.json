@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T18:32:50Z",
+ "updated": "2026-12-21T18:47:29Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T18:32:50Z",
-   "seconds": 1.7
+   "at": "2026-12-21T18:47:29Z",
+   "seconds": 2.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T18:32:50Z",
-   "seconds": 0.3
+   "at": "2026-12-21T18:47:29Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T18:32:50Z",
-   "seconds": 1.5
+   "at": "2026-12-21T18:47:29Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T18:32:50Z",
-   "seconds": 1.2
+   "at": "2026-12-21T18:47:29Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Ação humana responde por 51,1% das mortes por calor entre pobres",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T18:30:00Z",
+   "tag": "Meio Ambiente"
+  },
   {
    "title": "Toffoli homologa acordo que adia reforma tributária em dois meses",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-20T17:16:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
-   "source": "Agência Brasil",
-   "time": "2026-12-20T16:36:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
