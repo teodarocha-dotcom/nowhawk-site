@@ -648,5 +648,55 @@
     "hora": "2026-12-21T17:35:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-21T22:18:05Z",
+  "abertura": "Brasil adia a reforma tributária em dois meses, o mercado revê projeções de inflação e juros, e os EUA aprovam limites à exportação de chips de IA.",
+  "abertura_en": "Brazil delays its tax reform by two months, the market revises inflation and interest rate projections, and the US passes limits on AI chip exports.",
+  "abertura_es": "Brasil aplaza la reforma tributaria por dos meses, el mercado revisa sus proyecciones de inflación y tasas, y EE. UU. aprueba límites a la exportación de chips de IA.",
+  "itens": [
+   {
+    "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+    "titulo_en": "Toffoli ratifies agreement that delays tax reform by two months",
+    "titulo_es": "Toffoli homologa acuerdo que aplaza la reforma tributaria por dos meses",
+    "por_que": "O adiamento muda o calendário de adaptação de sistemas, contratos e preços das empresas à nova tributação, com prazo adicional para se prepararem.",
+    "por_que_en": "The delay changes the timeline for companies to adapt systems, contracts and pricing to the new taxation, giving them extra time to prepare.",
+    "por_que_es": "El aplazamiento cambia el calendario para que las empresas adapten sistemas, contratos y precios a la nueva tributación, con plazo adicional para prepararse.",
+    "acompanhar": "Decisão do plenário do STF sobre o adiamento para março.",
+    "acompanhar_en": "The STF plenary decision on the postponement to March.",
+    "acompanhar_es": "La decisión del pleno del STF sobre el aplazamiento a marzo.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+    "hora": "2026-12-21T17:46:00Z"
+   },
+   {
+    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+    "titulo_en": "Market raises 2027 inflation expectation and lowers interest rate forecast",
+    "titulo_es": "El mercado eleva la expectativa de inflación para 2027 y reduce la de tasas de interés",
+    "por_que": "Projeções de inflação e juros orientam o custo do crédito, o reajuste de preços e o planejamento de investimentos das empresas para 2027.",
+    "por_que_en": "Inflation and interest rate projections guide credit costs, price adjustments and companies' investment planning for 2027.",
+    "por_que_es": "Las proyecciones de inflación y tasas orientan el costo del crédito, el reajuste de precios y la planificación de inversiones de las empresas para 2027.",
+    "acompanhar": "Próximas projeções do mercado e a reação dos juros futuros.",
+    "acompanhar_en": "Next market projections and the reaction of futures interest rates.",
+    "acompanhar_es": "Las próximas proyecciones del mercado y la reacción de las tasas futuras.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+    "hora": "2026-12-21T13:45:00Z"
+   },
+   {
+    "titulo": "Congresso dos EUA aprova restrições à exportação de chips de IA após escândalo da Nvidia",
+    "titulo_en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "titulo_es": "El Congreso de EE. UU. aprueba restricciones a la exportación de chips de IA tras el escándalo de Nvidia",
+    "por_que": "Chips de IA são base de tecnologia e serviços digitais. Regras de exportação podem afetar oferta e custo de equipamentos para empresas no Brasil.",
+    "por_que_en": "AI chips underpin technology and digital services. Export rules could affect supply and equipment costs for companies in Brazil.",
+    "por_que_es": "Los chips de IA son la base de tecnología y servicios digitales. Las reglas de exportación pueden afectar la oferta y el costo de equipos para empresas en Brasil.",
+    "acompanhar": "Resposta da China, que prometeu medidas, e o texto final das regras.",
+    "acompanhar_en": "China's response, which has promised measures, and the final text of the rules.",
+    "acompanhar_es": "La respuesta de China, que prometió medidas, y el texto final de las reglas.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-21T21:43:20Z"
+   }
+  ]
  }
 ]
