@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T03:22:27Z",
+ "updated": "2026-12-21T03:37:01Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T03:22:27Z",
-   "seconds": 1.9
+   "at": "2026-12-21T03:37:01Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T03:22:27Z",
+   "at": "2026-12-21T03:37:01Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T03:22:27Z",
-   "seconds": 2.1
+   "at": "2026-12-21T03:37:01Z",
+   "seconds": 4.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T03:22:27Z",
+   "at": "2026-12-21T03:37:01Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T03:22:27Z",
-   "seconds": 1.6
+   "at": "2026-12-21T03:37:01Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,10 +218,34 @@
  ],
  "mundo": [
   {
+   "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+   "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+   "source": "France 24",
+   "time": "2026-12-21T03:25:56Z"
+  },
+  {
    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T03:20:39Z"
+  },
+  {
+   "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+   "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+   "source": "France 24",
+   "time": "2026-12-21T03:15:25Z"
+  },
+  {
+   "title": "Copper mine in Chile still spilling contaminated water into river",
+   "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T03:15:23Z"
+  },
+  {
+   "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+   "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T03:03:25Z"
   },
   {
    "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
@@ -242,12 +266,6 @@
    "time": "2026-12-21T01:46:28Z"
   },
   {
-   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T01:19:57Z"
-  },
-  {
    "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
    "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
    "source": "The Guardian",
@@ -260,12 +278,6 @@
    "time": "2026-12-21T00:19:42Z"
   },
   {
-   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T00:00:00Z"
-  },
-  {
    "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
    "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
    "source": "NPR",
@@ -276,18 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-20T22:19:15Z"
-  },
-  {
-   "title": "Serbia to seek international help over arms factory blast",
-   "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-20T21:28:00Z"
-  },
-  {
-   "title": "Investigation reveals French students sent to help Israeli army",
-   "url": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
-   "source": "France 24",
-   "time": "2026-12-20T20:53:13Z"
   }
  ],
  "brasil_no_mundo": [
