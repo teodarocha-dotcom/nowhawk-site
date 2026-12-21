@@ -199,7 +199,7 @@ def tail(lang, extra=''):
 
 
 ORG = {'@type': 'Organization', '@id': SITE + '#org', 'name': 'NowHawk', 'url': SITE,
-       'sameAs': ['https://www.instagram.com/nowhawkintelligence/', 'https://www.linkedin.com/company/nowhawk/'],
+       'sameAs': ['https://www.instagram.com/nowhawkintelligence/', 'https://www.linkedin.com/company/nowhawk/', 'https://www.youtube.com/@nowhawk'],
        'founder': {'@type': 'Person', 'name': 'Tenório Rocha', 'url': SITE + 'quem-faz/'}}
 
 
