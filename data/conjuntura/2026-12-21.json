@@ -248,5 +248,55 @@
     "hora": "2026-12-21T13:12:53Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-21T14:22:13Z",
+  "abertura": "Mercado revisa para cima a inflação de 2027, governo aceita adiar a reforma tributária e o El Niño traz calor extremo ao verão.",
+  "abertura_en": "Markets raise 2027 inflation expectations, the government accepts delaying tax reform, and El Niño brings extreme heat to the summer.",
+  "abertura_es": "El mercado eleva la expectativa de inflación de 2027, el gobierno acepta aplazar la reforma tributaria y El Niño trae calor extremo al verano.",
+  "itens": [
+   {
+    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+    "titulo_en": "Market raises 2027 inflation expectation and lowers interest rate forecast",
+    "titulo_es": "El mercado eleva la expectativa de inflación de 2027 y reduce la de tasas de interés",
+    "por_que": "Inflação esperada maior pesa nos preços e nos custos das empresas. A projeção menor de juros indica crédito um pouco mais barato no fim de 2027.",
+    "por_que_en": "Higher expected inflation weighs on prices and company costs. A lower interest rate forecast points to somewhat cheaper credit by the end of 2027.",
+    "por_que_es": "Una inflación esperada mayor pesa sobre precios y costos de las empresas. Una proyección menor de tasas apunta a crédito algo más barato a fines de 2027.",
+    "acompanhar": "Próximos boletins Focus e as decisões do Banco Central sobre a Selic.",
+    "acompanhar_en": "Upcoming Focus reports and the Central Bank's decisions on the Selic rate.",
+    "acompanhar_es": "Próximos boletines Focus y las decisiones del Banco Central sobre la Selic.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+    "hora": "2026-12-21T13:45:00Z"
+   },
+   {
+    "titulo": "Governo aceita adiar reforma tributária para março; veja o que muda para o produtor rural",
+    "titulo_en": "Government accepts delaying tax reform to March; see what changes for rural producers",
+    "titulo_es": "El gobierno acepta aplazar la reforma tributaria hasta marzo; vea qué cambia para el productor rural",
+    "por_que": "O adiamento muda o calendário de adaptação de sistemas, contratos e preços das empresas à nova tributação.",
+    "por_que_en": "The delay changes the timeline for companies to adapt systems, contracts and pricing to the new taxation.",
+    "por_que_es": "El aplazamiento cambia el calendario para que las empresas adapten sistemas, contratos y precios a la nueva tributación.",
+    "acompanhar": "Regras e datas definidas para março e pedidos de setores por tratamento específico.",
+    "acompanhar_en": "Rules and dates set for March, and sector requests for specific treatment.",
+    "acompanhar_es": "Reglas y fechas definidas para marzo y pedidos de sectores por tratamiento específico.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/governo-aceita-adiar-reforma-tributaria-para-marco-veja-o-que-muda-para-o-produtor-rural/",
+    "hora": "2026-12-21T11:24:24Z"
+   },
+   {
+    "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+    "titulo_en": "El Niño summer to bring excessive heat and extreme rain",
+    "titulo_es": "Verano bajo el efecto de El Niño traerá calor excesivo y lluvias extremas",
+    "por_que": "Calor e chuva extremos podem afetar logística, produção, consumo de energia e o abastecimento em várias regiões.",
+    "por_que_en": "Extreme heat and rain can affect logistics, production, energy use and supply in several regions.",
+    "por_que_es": "El calor y la lluvia extremos pueden afectar la logística, la producción, el consumo de energía y el abastecimiento en varias regiones.",
+    "acompanhar": "Alertas de calor e chuva nas regiões onde sua empresa opera.",
+    "acompanhar_en": "Heat and rain alerts in the regions where your company operates.",
+    "acompanhar_es": "Alertas de calor y lluvia en las regiones donde opera su empresa.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+    "hora": "2026-12-21T11:02:00Z"
+   }
+  ]
  }
 ]
