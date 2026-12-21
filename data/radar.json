@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T22:47:23Z",
+ "updated": "2026-12-21T23:02:15Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T22:47:23Z",
-   "seconds": 3.4
+   "at": "2026-12-21T23:02:15Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T22:47:23Z",
-   "seconds": 0.1
+   "at": "2026-12-21T23:02:15Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T22:47:23Z",
-   "seconds": 3.0
+   "at": "2026-12-21T23:02:15Z",
+   "seconds": 2.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T22:47:23Z",
-   "seconds": 2.8
+   "at": "2026-12-21T23:02:15Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -186,7 +186,7 @@
    "time": "2026-12-21T15:06:13Z"
   },
   {
-   "title": "Paradoxo do agro nacional é um desafio para o próximo governo",
+   "title": "ARTIGO – Paradoxo do agro nacional é um desafio para o próximo governo",
    "url": "https://agfeed.com.br/campo-das-ideias/paradoxo-do-agro-nacional-e-um-desafio-para-o-proximo-governo",
    "source": "AgFeed",
    "time": "2026-12-21T13:09:59Z"
@@ -212,6 +212,24 @@
  ],
  "mundo": [
   {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T22:52:24Z"
+  },
+  {
+   "title": "Israel's new government is facing massive protests and violence",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
+   "source": "NPR",
+   "time": "2026-12-21T22:51:28Z"
+  },
+  {
+   "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+   "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+   "source": "The New York Times",
+   "time": "2026-12-21T22:51:03Z"
+  },
+  {
    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
    "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -222,12 +240,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
    "source": "The Guardian",
    "time": "2026-12-21T22:34:24Z"
-  },
-  {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T22:31:20Z"
   },
   {
    "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
@@ -270,18 +282,6 @@
    "url": "https://www.france24.com/en/south-africa-border-plans-take-shape",
    "source": "France 24",
    "time": "2026-12-21T21:20:22Z"
-  },
-  {
-   "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
-   "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-   "source": "France 24",
-   "time": "2026-12-21T21:18:17Z"
-  },
-  {
-   "title": "America’s New Grip on Cuba",
-   "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T21:01:43Z"
   }
  ],
  "brasil_no_mundo": [
@@ -293,18 +293,18 @@
   }
  ],
  "indicadores": {
-  "dolar": {
-   "label": "Dólar",
-   "value": 5.6755,
-   "prev": null,
-   "unit": "R$",
-   "date": "21/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
-  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
+   "date": "21/12/2026",
+   "source": "Banco Central do Brasil"
+  },
+  "dolar": {
+   "label": "Dólar comercial",
+   "value": 5.6759,
+   "prev": 5.6807,
+   "unit": "R$",
    "date": "21/12/2026",
    "source": "Banco Central do Brasil"
   },
