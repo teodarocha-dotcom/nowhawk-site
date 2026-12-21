@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T21:31:33Z",
+ "updated": "2026-12-21T21:47:02Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T21:31:33Z",
-   "seconds": 3.6
+   "at": "2026-12-21T21:47:02Z",
+   "seconds": 3.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T21:31:33Z",
-   "seconds": 0.4
+   "at": "2026-12-21T21:47:02Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T21:31:33Z",
-   "seconds": 1.8
+   "at": "2026-12-21T21:47:02Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T21:31:33Z",
-   "seconds": 25.9
+   "at": "2026-12-21T21:47:02Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T21:39:00Z",
+   "tag": "Meio Ambiente"
+  },
   {
    "title": "Congresso aprova tornar obsolescência programada uma prática abusiva",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T14:36:00Z",
    "tag": "Política"
-  },
-  {
-   "title": "Começa hoje julgamento sobre decisões monocráticas no STF",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T14:07:00Z",
-   "tag": "Justiça"
   }
  ],
  "agro": [
@@ -212,6 +212,24 @@
  ],
  "mundo": [
   {
+   "title": "French hard left, far right protest at being kept in the dark about alleged terror plot",
+   "url": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
+   "source": "France 24",
+   "time": "2026-12-21T21:46:20Z"
+  },
+  {
+   "title": "US Congress passes export control legislation in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T21:43:20Z"
+  },
+  {
+   "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+   "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-21T21:39:00Z"
+  },
+  {
    "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
    "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
    "source": "Al Jazeera",
@@ -228,12 +246,6 @@
    "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
    "source": "France 24",
    "time": "2026-12-21T21:18:17Z"
-  },
-  {
-   "title": "Security Council picks top official Catherine Pollard as interim UN chief",
-   "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-   "source": "France 24",
-   "time": "2026-12-21T21:08:25Z"
   },
   {
    "title": "America’s New Grip on Cuba",
@@ -270,18 +282,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T20:00:50Z"
-  },
-  {
-   "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-   "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T19:35:52Z"
-  },
-  {
-   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T18:35:49Z"
   }
  ],
  "brasil_no_mundo": [
@@ -301,12 +301,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6755,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6759,
+   "prev": 5.6807,
    "unit": "R$",
    "date": "21/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
