@@ -198,5 +198,55 @@
     "hora": "2026-12-21T11:02:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-21T13:22:26Z",
+  "abertura": "Juros futuros sobem com dólar e inflação, o governo aceita adiar a reforma tributária e a tensão EUA–China sobre chips de IA aumenta.",
+  "abertura_en": "Futures rates rise with the dollar and inflation, the government agrees to delay tax reform, and US–China tension over AI chips grows.",
+  "abertura_es": "Las tasas futuras suben con el dólar y la inflación, el gobierno acepta aplazar la reforma tributaria y crece la tensión EE. UU.–China por los chips de IA.",
+  "itens": [
+   {
+    "titulo": "Juros futuros sobem com avanço do dólar e pressão inflacionária",
+    "titulo_en": "Futures rates rise as the dollar advances and inflation pressure builds",
+    "titulo_es": "Las tasas futuras suben con el avance del dólar y la presión inflacionaria",
+    "por_que": "Juros futuros mais altos indicam expectativa de crédito mais caro e custo de financiamento maior para empresas que precisam se endividar.",
+    "por_que_en": "Higher futures rates point to expectations of costlier credit and higher financing costs for companies that need to borrow.",
+    "por_que_es": "Tasas futuras más altas indican expectativa de crédito más caro y mayor costo de financiamiento para empresas que necesitan endeudarse.",
+    "acompanhar": "Acompanhe o dólar, as projeções de inflação e a trajetória esperada da Selic.",
+    "acompanhar_en": "Watch the dollar, inflation forecasts and the expected path of the Selic rate.",
+    "acompanhar_es": "Siga el dólar, las proyecciones de inflación y la trayectoria esperada de la Selic.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/juros-futuros-sobem-com-avanco-do-dolar-e-pressao-inflacionaria/",
+    "hora": "2026-12-21T12:51:45Z"
+   },
+   {
+    "titulo": "Governo aceita adiar reforma tributária para março; veja o que muda para o produtor rural",
+    "titulo_en": "Government agrees to postpone tax reform to March; see what changes for rural producers",
+    "titulo_es": "El gobierno acepta aplazar la reforma tributaria a marzo; vea qué cambia para el productor rural",
+    "por_que": "O adiamento muda o calendário de adaptação a novas regras de impostos e pode afetar planejamento de custos, preços e sistemas das empresas.",
+    "por_que_en": "The delay changes the timeline for adapting to new tax rules and may affect companies' cost, pricing and systems planning.",
+    "por_que_es": "El aplazamiento cambia el calendario de adaptación a nuevas reglas de impuestos y puede afectar la planificación de costos, precios y sistemas de las empresas.",
+    "acompanhar": "Acompanhe a data formal da mudança e as regras de transição divulgadas.",
+    "acompanhar_en": "Watch the formal date of the change and the transition rules announced.",
+    "acompanhar_es": "Siga la fecha formal del cambio y las reglas de transición que se divulguen.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/governo-aceita-adiar-reforma-tributaria-para-marco-veja-o-que-muda-para-o-produtor-rural/",
+    "hora": "2026-12-21T11:24:24Z"
+   },
+   {
+    "titulo": "China ameaça adotar \"medidas\" contra leis dos EUA que restringem exportação de chips de IA",
+    "titulo_en": "China threatens 'measures' against US laws restricting AI chip exports",
+    "titulo_es": "China amenaza con \"medidas\" contra leyes de EE. UU. que restringen la exportación de chips de IA",
+    "por_que": "A disputa entre os dois maiores parceiros comerciais do Brasil pode afetar o comércio global e o acesso a tecnologia importada.",
+    "por_que_en": "The dispute between Brazil's two largest trading partners may affect global trade and access to imported technology.",
+    "por_que_es": "La disputa entre los dos mayores socios comerciales de Brasil puede afectar el comercio global y el acceso a tecnología importada.",
+    "acompanhar": "Acompanhe quais medidas a China anunciará e se haverá reação no comércio e no câmbio.",
+    "acompanhar_en": "Watch which measures China announces and whether trade and exchange rates react.",
+    "acompanhar_es": "Siga qué medidas anunciará China y si habrá reacción en el comercio y el tipo de cambio.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-21T13:12:53Z"
+   }
+  ]
  }
 ]
