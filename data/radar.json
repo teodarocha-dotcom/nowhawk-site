@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T23:32:08Z",
+ "updated": "2026-12-21T23:41:44Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T23:32:08Z",
-   "seconds": 3.4
+   "at": "2026-12-21T23:41:44Z",
+   "seconds": 4.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T23:32:08Z",
-   "seconds": 0.4
+   "at": "2026-12-21T23:41:44Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T23:32:08Z",
-   "seconds": 1.4
+   "at": "2026-12-21T23:41:44Z",
+   "seconds": 1.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T23:32:08Z",
-   "seconds": 1.5
+   "at": "2026-12-21T23:41:44Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "TSE vai apurar redução na frota de ônibus em Salvador durante eleição",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
+   "source": "Agência Brasil",
+   "time": "2026-12-21T23:32:00Z",
+   "tag": "Justiça"
+  },
   {
    "title": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T18:30:00Z",
    "tag": "Meio Ambiente"
-  },
-  {
-   "title": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T17:46:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
