@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-21",
+ "kind": "edicao",
+ "sector": "industria",
+ "name": "Indústria e logística",
+ "subject": "Indústria: 4 sinais para esta segunda",
+ "abertura": "Ataques a navios em Hormuz e golpes na ponte da Crimeia pressionam rotas marítimas e terrestres, enquanto o fim da escala 6×1 já aparece nas contas do agro.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Mais dois navios atacados em Hormuz enquanto o Irã segue desafiador",
+   "por_que": "Hormuz é rota de petróleo e carga. Acompanhe prêmios de seguro, desvios de rota e preço de combustíveis e fretes nas importações e exportações.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+   "hora": "2026-12-21T08:37:50Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Arroz, suínos e algodão lideram impactos do fim da escala 6×1 no agro",
+   "por_que": "Cadeias que dependem de mão de obra contínua, como as de agroindústria, devem rever turnos e custos. Vale mapear fornecedores desses setores.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/agricultura/arroz-suinos-e-algodao-lideram-impacto-do-fim-da-escala-6x1-no-agro/",
+   "hora": "2026-12-20T22:24:03Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Ucrânia diz que novos ataques à ponte da Crimeia cortaram totalmente o transporte",
+   "por_que": "Interrompe uma rota logística no Mar Negro. Acompanhe se o conflito afeta o fluxo de grãos e fertilizantes e os custos de frete.",
+   "fonte": "DW",
+   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+   "hora": "2026-12-20T19:04:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Senado dos EUA aprova controles de exportação de chips em meio a escândalo da Nvidia",
+   "por_que": "Indústrias que importam eletrônicos e componentes devem acompanhar se a regra chega a prazos de entrega e custos dos fornecedores.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+   "hora": "2026-12-21T01:46:28Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 21/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

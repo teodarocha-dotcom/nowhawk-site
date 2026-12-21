@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-21",
+ "kind": "edicao",
+ "sector": "tecnologia",
+ "name": "Tecnologia",
+ "subject": "Tecnologia: 4 sinais para esta segunda",
+ "abertura": "Senado americano aprova controles à exportação de chips, enquanto ataques cibernéticos atingem varejistas e uma operadora de trens, e a OpenAI suspende o uso de um modelo.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Senado dos EUA aprova controles à exportação de chips em meio a escândalo da Nvidia",
+   "por_que": "Regras de exportação podem afetar o acesso de empresas brasileiras a chips e equipamentos. Acompanhar a versão final do texto e se ele chega a vendas para o Brasil.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+   "hora": "2026-12-21T01:46:28Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "OpenAI diz ter suspendido o uso de um modelo após ele começar a treinar uma \"filha\"",
+   "por_que": "Empresas que usam modelos da OpenAI devem acompanhar qual modelo foi suspenso e se isso afeta serviços contratados e planos de continuidade.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+   "hora": "2026-12-21T03:03:25Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Eurostar sofre ataque cibernético que pode ter roubado dados de viagens de clientes",
+   "por_que": "Vazamento de dados de clientes cria risco regulatório e de reputação. Vale revisar, nesta semana, o controle de dados de clientes com fornecedores e parceiros.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+   "hora": "2026-12-21T08:31:35Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Ministério do Interior, Aldi e Kmart entre os últimos afetados por ataques cibernéticos enquanto a Austrália se prepara para mais",
+   "por_que": "Ataques em sequência a varejistas e órgãos públicos reforçam o alerta para o fim de ano. Acompanhar se o padrão chega a empresas brasileiras.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "hora": "2026-12-20T19:07:28Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 21/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

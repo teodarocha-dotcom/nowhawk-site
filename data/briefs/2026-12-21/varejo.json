@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-21",
+ "kind": "edicao",
+ "sector": "varejo",
+ "name": "Varejo e consumo",
+ "subject": "Varejo: 4 sinais para esta segunda",
+ "abertura": "A nova escala 5x2 e o comportamento de compras de Natal são os sinais mais próximos do varejo hoje, com ataques a Hormuz como ponto de atenção.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+   "por_que": "Fim da escala 6x1 mexe com jornada e custo de pessoal no varejo e em serviços. Acompanhar regras de transição e escalas de loja.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+   "hora": "2026-12-20T14:48:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
+   "por_que": "Vendas se concentram nos últimos dias antes do Natal. Vale reforçar estoque, equipe, entregas e atendimento nesta semana.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+   "hora": "2026-12-20T17:16:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Arroz, suínos e algodão lideram impactos do fim da escala 6×1 no agro",
+   "por_que": "Custo maior na produção pode chegar aos preços de alimentos. Acompanhar repasse em arroz e carne suína nas prateleiras.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/agricultura/arroz-suinos-e-algodao-lideram-impacto-do-fim-da-escala-6x1-no-agro/",
+   "hora": "2026-12-20T22:24:03Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Mais dois navios são atacados em Ormuz, e o Irã segue desafiador",
+   "por_que": "Risco no transporte marítimo pode afetar frete e prazos de importados. Acompanhar custos logísticos e pedidos em trânsito.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+   "hora": "2026-12-21T08:37:50Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 21/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

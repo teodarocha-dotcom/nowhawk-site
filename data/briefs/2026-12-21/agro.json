@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-21",
+ "kind": "edicao",
+ "sector": "agro",
+ "name": "Agronegócio",
+ "subject": "Agro: 4 sinais para esta segunda",
+ "abertura": "Fim da escala 6×1 pressiona arroz, suínos e algodão, enquanto o boi gordo perde força e o calor intenso mira os principais estados produtores.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Arroz, suínos e algodão lideram impactos do fim da escala 6×1 no agro",
+   "por_que": "Atividades que dependem de mão de obra contínua devem rever escalas e custos de pessoal. Acompanhe a regulamentação e o prazo de adaptação no campo.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/agricultura/arroz-suinos-e-algodao-lideram-impacto-do-fim-da-escala-6x1-no-agro/",
+   "hora": "2026-12-20T22:24:03Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Boi gordo perde força nos negócios na reta final do ano; veja os preços pelo Brasil",
+   "por_que": "Preços mais fracos afetam a margem do pecuarista e a negociação com frigoríficos. Acompanhe se a queda continua na volta das negociações em janeiro.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/",
+   "hora": "2026-12-20T22:01:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Onda de calor deve levar máximas de até 39 °C a 17 municípios de Mato Grosso",
+   "por_que": "Calor forte em estado de grande safra exige atenção a lavouras e rebanhos. Acompanhe a chuva prevista nos próximos dias.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/onda-de-calor-deve-levar-maximas-de-ate-39-c-a-17-municipios-de-mato-grosso/",
+   "hora": "2026-12-20T11:43:02Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Papai Noel de lancha? Natal será marcado por chuvas de 200 mm e temperaturas de até 40ºC",
+   "por_que": "Chuva forte e calor extremo podem atrapalhar colheita, transporte e a conservação de produtos. Acompanhe as regiões mais atingidas.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/papai-noel-de-lancha-natal-sera-marcado-por-chuvas-de-200-mm-e-temperaturas-de-ate-40oc/",
+   "hora": "2026-12-20T17:05:08Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 21/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

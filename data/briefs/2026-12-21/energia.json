@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-21",
+ "kind": "edicao",
+ "sector": "energia",
+ "name": "Energia e clima",
+ "subject": "Energia: 5 sinais para esta segunda",
+ "abertura": "Ataques a navios em Hormuz e mudanças na gestão do petróleo no Irã pesam no radar de energia, enquanto o calor e as chuvas pressionam a operação no Brasil.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Mais dois navios são atacados em Ormuz, enquanto o Irã segue desafiador",
+   "por_que": "Ormuz é rota central do petróleo. Acompanhe fretes, seguros e o preço do barril, que afetam combustíveis e custos de quem importa ou exporta no Brasil.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+   "hora": "2026-12-21T08:37:50Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Quem é Hamid Bovard, o novo ministro do Petróleo do Irã?",
+   "por_que": "Mudança no comando do petróleo iraniano pode alterar a política de produção e exportação. Acompanhe os primeiros sinais do ministro e a reação do mercado.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "hora": "2026-12-20T20:19:08Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Onda de calor deve manter máximas de até 37 °C em São Paulo até domingo (27)",
+   "por_que": "Calor prolongado eleva o consumo de eletricidade. Acompanhe a demanda no sistema elétrico e o risco de pressão sobre preços da energia no fim do ano.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/sp/onda-de-calor-deve-manter-maximas-de-ate-37-c-em-sao-paulo-ate-domingo-27/",
+   "hora": "2026-12-21T02:48:01Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Papai Noel de lancha? Natal será marcado por chuvas de 200 mm e temperaturas de até 40ºC",
+   "por_que": "Chuva forte e calor extremo no Natal testam redes de distribuição e operações em campo. Acompanhe interrupções de energia e planos de contingência.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/papai-noel-de-lancha-natal-sera-marcado-por-chuvas-de-200-mm-e-temperaturas-de-ate-40oc/",
+   "hora": "2026-12-20T17:05:08Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Mina de cobre no Chile continua despejando água contaminada em rio",
+   "por_que": "Acidente ambiental em mineradora tende a elevar a cobrança regulatória sobre o setor. Acompanhe a resposta das autoridades chilenas e o efeito na oferta de cobre.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+   "hora": "2026-12-21T03:15:23Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 21/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-21",
+ "kind": "edicao",
+ "sector": "saude",
+ "name": "Saúde e farma",
+ "subject": "Saúde: 3 sinais para esta segunda",
+ "abertura": "Surtos de ebola no Congo e de Mers na China pedem vigilância sanitária, e a falta de remédios na Inglaterra merece acompanhamento por causa da cadeia de suprimentos.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Surto de ebola no Congo ameaça grande cidade enquanto cresce o temor do pior cenário",
+   "por_que": "Acompanhe alertas da OMS e do Ministério da Saúde. Empresas com equipes ou operações na África central devem rever protocolos de viagem.",
+   "fonte": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+   "hora": "2026-12-20T15:26:39Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "China confirma os primeiros casos do vírus Mers desde 2015, incluindo uma morte",
+   "por_que": "Casos inéditos desde 2015 reforçam a vigilância. Acompanhe se a OMS emite novas recomendações de viagem ou de notificação.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+   "hora": "2026-12-21T05:58:56Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Crise de abastecimento de remédios na Inglaterra põe pacientes em risco, alertam farmacêuticos",
+   "por_que": "Acompanhe se a escassez inglesa atinge fornecedores e insumos compartilhados com empresas que atuam no Brasil.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+   "hora": "2026-12-21T05:01:25Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 21/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

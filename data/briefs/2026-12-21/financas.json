@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-21",
+ "kind": "edicao",
+ "sector": "financas",
+ "name": "Serviços financeiros",
+ "subject": "Finanças: 4 sinais para esta segunda",
+ "abertura": "A medida provisória para proteger depósitos no BRB é o fato mais direto para o setor; no exterior, o risco de ataques a navios em Hormuz e a regra contábil britânica pedem acompanhamento.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+   "por_que": "Mexe com a confiança em depósitos e com a regulação bancária. Acompanhe o texto da MP, quem fica coberto e se outros bancos pedirão regra equivalente.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+   "hora": "2026-12-20T20:19:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Mais dois navios são atacados em Ormuz enquanto o Irã segue desafiador",
+   "por_que": "Ataques em rota de petróleo podem pressionar câmbio, inflação e risco país. Acompanhe o petróleo, o dólar e a reação do Banco Central.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+   "hora": "2026-12-21T08:37:50Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Plano de reformular relatórios corporativos no Reino Unido põe poupadores em risco, alertam ativistas",
+   "por_que": "Mudança em regra de divulgação no Reino Unido pode alterar a base de informação de investidores. Acompanhe se grupos com ativos lá terão de ajustar relatórios.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts",
+   "hora": "2026-12-21T09:00:30Z"
+  },
+  {
+   "peso": 1,
+   "titulo": "Credores da Thames Water gastam mais de £100 mil em anúncios em redes sociais numa ação de relações públicas",
+   "por_que": "Mostra a disputa pública entre credores e uma empresa em reestruturação. Acompanhe como isso afeta a negociação da dívida e as condições para credores.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+   "hora": "2026-12-21T07:00:29Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 21/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

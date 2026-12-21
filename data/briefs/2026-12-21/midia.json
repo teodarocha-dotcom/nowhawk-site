@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-21",
+ "kind": "edicao",
+ "sector": "midia",
+ "name": "Mídia e entretenimento",
+ "subject": "Mídia: 3 sinais para esta segunda",
+ "abertura": "Regras de conteúdo pressionam plataformas na Índia e jogos no Irã, e o varejo concentra a demanda de Natal na última semana, janela final para anunciantes.",
+ "sinais": [
+  {
+   "peso": 3,
+   "titulo": "Novas regras da Índia levaram a Meta a remover 5,4 milhões de posts",
+   "por_que": "Regras nacionais de conteúdo geram remoções em larga escala nas plataformas. Vale acompanhar se exigências parecidas chegam a outros mercados em que a Meta atua.",
+   "fonte": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+   "hora": "2026-12-21T05:01:06Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
+   "por_que": "A demanda do varejo se concentra nos dias finais. Anunciantes e agências ainda podem ajustar verba e mensagens nessa janela curta.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+   "hora": "2026-12-20T17:16:00Z"
+  },
+  {
+   "peso": 1,
+   "titulo": "Irã proíbe a venda de GTA 6 por violência e nudez",
+   "por_que": "Restrição de conteúdo de games por critério moral num mercado. Acompanhe se editoras e distribuidoras enfrentam exigências semelhantes em outros países.",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "hora": "2026-12-20T09:37:08Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 21/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "18/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "13,00%",
+    "12,75%",
+    1
+   ],
+   [
+    "IPCA de 2027",
+    "5,32%",
+    "5,00%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,50",
+    "R$ 5,45",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,70%",
+    "1,02%",
+    -1
+   ]
+  ],
+  "date": "11/12",
+  "prev_date": "13/11"
+ }
+}

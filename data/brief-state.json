@@ -1,12 +1,24 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "sent": {
-  "varejo": "d59ea2fb-5478-4284-a567-540dfb4f472b",
-  "energia": "177027fb-effe-4fc8-a1e8-4e6cea8f2fd2",
-  "publico": "3e865799-02af-47af-9818-e5389a30788e"
+  "varejo": "db7a9a10-b57e-4533-ae9a-55f4662ae12e",
+  "financas": "recusado",
+  "tecnologia": "recusado",
+  "energia": "a3d8f4f5-2517-47fe-996d-f13506f1b70a",
+  "saude": "recusado",
+  "midia": "recusado",
+  "industria": "recusado",
+  "agro": "fb0186b8-3ce5-4812-83ad-6772c290a647",
+  "publico": "31377dfa-8ee4-445e-bcbb-addf1ca57d70"
  },
  "complete": true,
  "tries": 1,
- "at": "2026-12-19T22:06:36Z",
- "failed": {}
+ "at": "2026-12-21T09:19:58Z",
+ "failed": {
+  "financas": "Resend POST /broadcasts: HTTP 422: {\"statusCode\":422,\"message\":\"The audience you are sending has no contacts. Before sending the Broadcast, add contacts to the audience\",\"name\":\"validation_error\"}",
+  "tecnologia": "Resend POST /broadcasts: HTTP 422: {\"statusCode\":422,\"message\":\"The audience you are sending has no contacts. Before sending the Broadcast, add contacts to the audience\",\"name\":\"validation_error\"}",
+  "saude": "Resend POST /broadcasts: HTTP 422: {\"statusCode\":422,\"message\":\"The audience you are sending has no contacts. Before sending the Broadcast, add contacts to the audience\",\"name\":\"validation_error\"}",
+  "midia": "Resend POST /broadcasts: HTTP 422: {\"statusCode\":422,\"message\":\"The audience you are sending has no contacts. Before sending the Broadcast, add contacts to the audience\",\"name\":\"validation_error\"}",
+  "industria": "Resend POST /broadcasts: HTTP 422: {\"statusCode\":422,\"message\":\"The audience you are sending has no contacts. Before sending the Broadcast, add contacts to the audience\",\"name\":\"validation_error\"}"
+ }
 }
