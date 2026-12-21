@@ -37,7 +37,7 @@ jobs:
       - name: Enviar
         env:
           WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
-          WHATSAPP_PHONE_ID: ${{ secrets.WHATSAPP_PHONE_ID }}
+          WHATSAPP_PHONE_ID: ${{ secrets.WHATSAPP_PHONE_ID || '1437068759499578' }}  # Meta test number
           WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
           WHATSAPP_NOME: ${{ secrets.WHATSAPP_NOME }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
