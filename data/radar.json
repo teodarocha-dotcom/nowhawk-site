@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T11:17:09Z",
+ "updated": "2026-12-21T11:24:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T11:17:09Z",
-   "seconds": 3.7
+   "at": "2026-12-21T11:24:08Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T11:17:09Z",
-   "seconds": 0.2
+   "at": "2026-12-21T11:24:08Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T11:17:09Z",
-   "seconds": 1.6
+   "at": "2026-12-21T11:24:08Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T11:17:09Z",
+   "at": "2026-12-21T11:24:08Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T11:17:09Z",
-   "seconds": 1.1
+   "at": "2026-12-21T11:24:08Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,30 @@
  ],
  "agro": [
   {
+   "title": "Preço do etanol sobe em 10 estados e no DF, diz ANP",
+   "url": "https://www.canalrural.com.br/economia/preco-do-etanol-sobe-em-10-estados-e-no-df-diz-anp-2/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T11:22:53Z"
+  },
+  {
+   "title": "Verão começa com calor acima da média e chuva irregular sob efeito do El Niño",
+   "url": "https://www.canalrural.com.br/diversos/verao-comeca-com-calor-acima-da-media-e-chuva-irregular-sob-efeito-do-el-nino/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T11:09:52Z"
+  },
+  {
+   "title": "Morre Eliseu Alves, fundador e ex-presidente da Embrapa, aos 95 anos",
+   "url": "https://www.canalrural.com.br/agricultura/morre-eliseu-alves-fundador-e-ex-presidente-da-embrapa-aos-95-anos/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T11:07:38Z"
+  },
+  {
+   "title": "Chuva forte e temporais atingem o Brasil nesta semana; veja a previsão até o Natal",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/chuva-forte-e-temporais-atingem-o-brasil-nesta-semana-veja-a-previsao-ate-o-natal/",
+   "source": "Canal Rural",
+   "time": "2026-12-21T11:01:42Z"
+  },
+  {
    "title": "A “crise de crédito” e os sinais para 2027 na visão de André Pessôa",
    "url": "https://agfeed.com.br/economia/a-crise-de-credito-e-os-sinais-para-2027-na-visao-de-andre-pessoa",
    "source": "AgFeed",
@@ -148,30 +172,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/sp/onda-de-calor-deve-manter-maximas-de-ate-37-c-em-sao-paulo-ate-domingo-27/",
    "source": "Canal Rural",
    "time": "2026-12-21T02:48:01Z"
-  },
-  {
-   "title": "Arroz, suínos e algodão lideram impactos do fim da escala 6×1 no agro",
-   "url": "https://www.canalrural.com.br/agricultura/arroz-suinos-e-algodao-lideram-impacto-do-fim-da-escala-6x1-no-agro/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T22:24:03Z"
-  },
-  {
-   "title": "Boi gordo perde força nos negócios na reta final do ano; veja os preços pelo Brasil",
-   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T22:01:00Z"
-  },
-  {
-   "title": "‘Nada me deu mais prazer na vida do que a criação da Embrapa’, disse Eliseu Alves quando se aposentou",
-   "url": "https://www.canalrural.com.br/nacional/nada-me-deu-mais-prazer-na-vida-do-que-a-criacao-da-embrapa-disse-eliseu-alves-quando-se-aposentou/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T21:19:54Z"
-  },
-  {
-   "title": "Você viu? Pesquisa da Embrapa eleva produtividade da mandioca em 5 vezes",
-   "url": "https://www.canalrural.com.br/agricultura/voce-viu-pesquisa-da-embrapa-eleva-produtividade-da-mandioca-em-5-vezes/",
-   "source": "Canal Rural",
-   "time": "2026-12-20T20:05:00Z"
   },
   {
    "title": "Dr Eliseu: alguém que teve muito a ensinar",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Toxic toys: Why Christmas gifts can seriously harm your children",
+   "url": "https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-21T11:20:00Z"
+  },
   {
    "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
    "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
@@ -282,12 +288,6 @@
    "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
    "source": "NPR",
    "time": "2026-12-21T09:51:22Z"
-  },
-  {
-   "title": "Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast",
-   "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-   "source": "France 24",
-   "time": "2026-12-21T09:50:55Z"
   }
  ],
  "brasil_no_mundo": [
