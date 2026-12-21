@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T08:34:01Z",
+ "updated": "2026-12-21T08:49:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T08:34:01Z",
-   "seconds": 1.3
+   "at": "2026-12-21T08:49:09Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T08:34:01Z",
-   "seconds": 0.8
+   "at": "2026-12-21T08:49:09Z",
+   "seconds": 0.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T08:34:01Z",
-   "seconds": 5.9
+   "at": "2026-12-21T08:49:09Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T08:34:01Z",
+   "at": "2026-12-21T08:49:09Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T08:34:01Z",
-   "seconds": 13.1
+   "at": "2026-12-21T08:49:09Z",
+   "seconds": 2.4
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+   "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+   "source": "The New York Times",
+   "time": "2026-12-21T08:45:38Z"
+  },
+  {
+   "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+   "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+   "source": "The Guardian",
+   "time": "2026-12-21T08:31:35Z"
+  },
+  {
    "title": "Iran’s security establishment is taking over rationing and losing cover",
    "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
    "source": "Al Jazeera",
@@ -266,28 +278,16 @@
    "time": "2026-12-21T06:00:27Z"
   },
   {
-   "title": "China confirms first Mers virus cases since 2015, including one death",
-   "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-   "source": "The Guardian",
-   "time": "2026-12-21T05:58:56Z"
-  },
-  {
    "title": "AI wedding bells set off alarm bells at OpenAI",
    "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T05:40:00Z"
   },
   {
-   "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-   "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T05:01:15Z"
-  },
-  {
-   "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-   "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T05:01:06Z"
+   "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-21T05:29:11Z"
   }
  ],
  "brasil_no_mundo": [
