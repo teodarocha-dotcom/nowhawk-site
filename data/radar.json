@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T10:54:21Z",
+ "updated": "2026-12-21T11:02:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T10:54:21Z",
-   "seconds": 2.1
+   "at": "2026-12-21T11:02:08Z",
+   "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T10:54:21Z",
+   "at": "2026-12-21T11:02:08Z",
    "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T10:54:21Z",
-   "seconds": 1.9
+   "at": "2026-12-21T11:02:08Z",
+   "seconds": 1.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T10:54:21Z",
+   "at": "2026-12-21T11:02:08Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T10:54:21Z",
-   "seconds": 3.9
+   "at": "2026-12-21T11:02:08Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+   "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T10:51:04Z"
+  },
+  {
+   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T10:43:05Z"
+  },
+  {
    "title": "European investigators to help Serbia establish cause of deadly explosion",
    "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -276,18 +288,6 @@
    "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
    "source": "France 24",
    "time": "2026-12-21T09:50:19Z"
-  },
-  {
-   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T09:47:43Z"
-  },
-  {
-   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T09:41:29Z"
   }
  ],
  "brasil_no_mundo": [
@@ -299,19 +299,19 @@
   }
  ],
  "indicadores": {
+  "dolar": {
+   "label": "Dólar",
+   "value": 5.6756,
+   "prev": null,
+   "unit": "R$",
+   "date": "18/12/2026",
+   "source": "Banco Central Europeu, via Frankfurter"
+  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
    "date": "21/12/2026",
-   "source": "Banco Central do Brasil"
-  },
-  "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6807,
-   "prev": 5.7256,
-   "unit": "R$",
-   "date": "18/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
