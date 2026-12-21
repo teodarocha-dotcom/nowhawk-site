@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T04:35:56Z",
+ "updated": "2026-12-21T04:50:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T04:35:56Z",
+   "at": "2026-12-21T04:50:38Z",
    "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T04:35:56Z",
-   "seconds": 0.9
+   "at": "2026-12-21T04:50:38Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T04:35:56Z",
+   "at": "2026-12-21T04:50:38Z",
    "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T04:35:56Z",
+   "at": "2026-12-21T04:50:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T04:35:56Z",
-   "seconds": 1.6
+   "at": "2026-12-21T04:50:38Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+   "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T04:34:18Z"
+  },
+  {
    "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
    "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
    "source": "The Guardian",
@@ -252,12 +258,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-21T03:15:23Z"
-  },
-  {
-   "title": "OpenAI says it paused use of model after it began training ‘daughter’",
-   "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T03:03:25Z"
   },
   {
    "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
