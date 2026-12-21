@@ -15,7 +15,7 @@ on:
         default: 'gemini-3.8-flash-tts'
         type: string
 permissions:
-  contents: read
+  contents: write  # only to publish the WAVs on the voz-saida branch
 concurrency:
   group: voz
   cancel-in-progress: false
@@ -98,6 +98,19 @@ jobs:
           print('falas com problema:', failed)
           sys.exit(1 if failed else 0)
           EOF
+      - name: Publicar as falas no ramo voz-saida
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ -d voz ] && ls voz/*.wav >/dev/null 2>&1; then
+            cd voz
+            git init -q -b voz-saida
+            git config user.name "NowHawk Voz"; git config user.email "radar@nowhawk.com"
+            git add *.wav && git commit -qm "Falas $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" HEAD:refs/heads/voz-saida
+          fi
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
