@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-21T05:35:21Z",
+ "updated": "2026-12-21T05:50:04Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T05:35:21Z",
+   "at": "2026-12-21T05:50:04Z",
    "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T05:35:21Z",
-   "seconds": 0.5
+   "at": "2026-12-21T05:50:04Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T05:35:21Z",
-   "seconds": 2.8
+   "at": "2026-12-21T05:50:04Z",
+   "seconds": 5.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-21T05:35:21Z",
+   "at": "2026-12-21T05:50:04Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T05:35:21Z",
-   "seconds": 2.2
+   "at": "2026-12-21T05:50:04Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "AI wedding bells set off alarm bells at OpenAI",
+   "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-21T05:40:00Z"
+  },
+  {
    "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
    "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
    "source": "Al Jazeera",
@@ -282,12 +288,6 @@
    "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
    "source": "France 24",
    "time": "2026-12-21T03:15:25Z"
-  },
-  {
-   "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T02:50:08Z"
   }
  ],
  "brasil_no_mundo": [
