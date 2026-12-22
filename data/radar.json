@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T12:57:27Z",
+ "updated": "2026-12-22T13:12:17Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T12:57:27Z",
-   "seconds": 1.8
+   "at": "2026-12-22T13:12:17Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T12:57:27Z",
-   "seconds": 0.9
+   "at": "2026-12-22T13:12:17Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T12:57:27Z",
-   "seconds": 1.8
+   "at": "2026-12-22T13:12:17Z",
+   "seconds": 4.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T12:57:27Z",
-   "seconds": 1.9
+   "at": "2026-12-22T13:12:17Z",
+   "seconds": 11.1
   },
   "expectativas": {
    "ok": true,
@@ -166,57 +166,33 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/sp/calor-deve-levar-maximas-a-38-c-em-12-municipios-de-sao-paulo/",
    "source": "Canal Rural",
    "time": "2026-12-22T12:09:23Z"
-  },
-  {
-   "title": "Após recuo em 2026, Bauer busca irrigar crescimento no Brasil com tecnologia e crédito",
-   "url": "https://agfeed.com.br/negocios/apos-recuo-em-2026-bauer-busca-irrigar-crescimento-no-brasil-com-tecnologia-e-credito",
-   "source": "AgFeed",
-   "time": "2026-12-22T10:28:59Z"
-  },
-  {
-   "title": "Café forte em 2027: indústria está mais rentável, mas produtores não têm pressa para vender",
-   "url": "https://agfeed.com.br/economia/cafe-forte-em-2027-industria-esta-mais-rentavel-mas-produtores-nao-tem-pressa-para-vender",
-   "source": "AgFeed",
-   "time": "2026-12-21T22:30:45Z"
-  },
-  {
-   "title": "Com dívida milionária e cheques voadores, Frigorífico 3 Irmãos fecha e deixa produtores sem respostas",
-   "url": "https://agfeed.com.br/negocios/com-divida-milionaria-e-cheques-voadores-frigorifico-3-irmaos-fecha-e-deixa-produtores-sem-respostas",
-   "source": "AgFeed",
-   "time": "2026-12-21T20:32:42Z"
-  },
-  {
-   "title": "Setor de máquinas agrícolas encolhe à metade em quatro anos e já vê demanda represada de R$ 40 bi",
-   "url": "https://agfeed.com.br/economia/setor-de-maquinas-agricolas-encolhe-a-metade-em-quatro-anos-e-ja-ve-demanda-represada-de-r-40-bi",
-   "source": "AgFeed",
-   "time": "2026-12-21T15:06:13Z"
-  },
-  {
-   "title": "ARTIGO – Paradoxo do agro nacional é um desafio para o próximo governo",
-   "url": "https://agfeed.com.br/campo-das-ideias/paradoxo-do-agro-nacional-e-um-desafio-para-o-proximo-governo",
-   "source": "AgFeed",
-   "time": "2026-12-21T13:09:59Z"
-  },
-  {
-   "title": "A “crise de crédito” e os sinais para 2027 na visão de André Pessôa",
-   "url": "https://agfeed.com.br/economia/a-crise-de-credito-e-os-sinais-para-2027-na-visao-de-andre-pessoa",
-   "source": "AgFeed",
-   "time": "2026-12-21T10:24:10Z"
-  },
-  {
-   "title": "Dr Eliseu: alguém que teve muito a ensinar",
-   "url": "https://agfeed.com.br/campo-das-ideias/dr-eliseu-alguem-que-teve-muito-a-ensinar",
-   "source": "AgFeed",
-   "time": "2026-12-20T17:13:53Z"
-  },
-  {
-   "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
-   "url": "https://agfeed.com.br/caminhos-do-agro/a-lucrativa-pecuaria-de-roraima-que-ja-tem-ate-terroir-com-carne-premium",
-   "source": "AgFeed",
-   "time": "2026-12-19T11:39:10Z"
   }
  ],
  "mundo": [
+  {
+   "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T13:04:17Z"
+  },
+  {
+   "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+   "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+   "source": "The Guardian",
+   "time": "2026-12-22T13:00:04Z"
+  },
+  {
+   "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T12:57:35Z"
+  },
+  {
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T12:47:13Z"
+  },
   {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -228,12 +204,6 @@
    "url": "https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
    "source": "The Guardian",
    "time": "2026-12-22T12:26:31Z"
-  },
-  {
-   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T12:25:25Z"
   },
   {
    "title": "Burnham: allowing children to have mobile phones is like giving them cigarettes",
@@ -254,18 +224,6 @@
    "time": "2026-12-22T12:12:37Z"
   },
   {
-   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T12:11:00Z"
-  },
-  {
-   "title": "Gold poised for worst year since 2013 and first annual fall in four years",
-   "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-   "source": "The Guardian",
-   "time": "2026-12-22T12:00:04Z"
-  },
-  {
    "title": "As super El Niño peaks, impact will last through 2027",
    "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
    "source": "UN News",
@@ -282,12 +240,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T11:45:55Z"
-  },
-  {
-   "title": "US House approves chip export controls",
-   "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
-   "source": "France 24",
-   "time": "2026-12-22T11:27:20Z"
   }
  ],
  "brasil_no_mundo": [
@@ -307,12 +259,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6759,
-   "prev": 5.6807,
+   "label": "Dólar",
+   "value": 5.6755,
+   "prev": null,
    "unit": "R$",
    "date": "21/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
