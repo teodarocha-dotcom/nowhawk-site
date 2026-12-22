@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T16:18:36Z",
+ "updated": "2026-12-22T16:33:26Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T16:18:36Z",
-   "seconds": 1.4
+   "at": "2026-12-22T16:33:26Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T16:18:36Z",
-   "seconds": 0.3
+   "at": "2026-12-22T16:33:26Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T16:18:36Z",
-   "seconds": 3.5
+   "at": "2026-12-22T16:33:26Z",
+   "seconds": 2.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,13 +23,13 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T16:18:36Z",
-   "seconds": 4.3
+   "at": "2026-12-22T16:33:26Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-22T13:27:31Z",
-   "seconds": 1.9
+   "at": "2026-12-22T16:33:26Z",
+   "seconds": 2.2
   }
  },
  "brasil": [
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "UN appoints first interim secretary-general in 65 years",
+   "url": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T16:16:00Z"
+  },
+  {
    "title": "Knesset to probe claims of Iran strike",
    "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
    "source": "France 24",
@@ -242,12 +248,6 @@
    "time": "2026-12-22T15:48:05Z"
   },
   {
-   "title": "Red Cross executives to meet with Trump officials after reports of headquarters sale",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
-   "source": "The Guardian",
-   "time": "2026-12-22T15:42:23Z"
-  },
-  {
    "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
    "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
    "source": "The New York Times",
@@ -266,6 +266,12 @@
    "time": "2026-12-22T15:18:27Z"
   },
   {
+   "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+   "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+   "source": "The Guardian",
+   "time": "2026-12-22T15:12:44Z"
+  },
+  {
    "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
    "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
    "source": "Al Jazeera",
@@ -282,12 +288,6 @@
    "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
    "source": "NPR",
    "time": "2026-12-22T14:43:21Z"
-  },
-  {
-   "title": "Can West fend off North Korea's cryptocurrency hackers?",
-   "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T14:39:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -308,10 +308,10 @@
   },
   "dolar": {
    "label": "Dólar comercial",
-   "value": 5.6759,
-   "prev": 5.6807,
+   "value": 5.6635,
+   "prev": 5.6759,
    "unit": "R$",
-   "date": "21/12/2026",
+   "date": "22/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
