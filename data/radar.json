@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T07:54:05Z",
+ "updated": "2026-12-22T08:08:50Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T07:54:05Z",
-   "seconds": 2.5
+   "at": "2026-12-22T08:08:50Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T07:54:05Z",
-   "seconds": 1.5
+   "at": "2026-12-22T08:08:50Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T07:54:05Z",
-   "seconds": 2.6
+   "at": "2026-12-22T08:08:50Z",
+   "seconds": 4.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T07:54:05Z",
-   "seconds": 2.1
+   "at": "2026-12-22T08:08:50Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -212,28 +212,34 @@
  ],
  "mundo": [
   {
+   "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
+   "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
+   "source": "The Guardian",
+   "time": "2026-12-22T08:00:03Z"
+  },
+  {
+   "title": "Children may have been given access to underage gambling for Christmas",
+   "url": "https://www.theguardian.com/business/2026/dec/22/children-access-gambling-christmas-video-games-rainbet",
+   "source": "The Guardian",
+   "time": "2026-12-22T08:00:02Z"
+  },
+  {
    "title": "Government borrows less than expected in November",
    "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "time": "2026-12-22T07:38:43Z"
+   "time": "2026-12-22T07:59:00Z"
+  },
+  {
+   "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+   "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T07:43:20Z"
   },
   {
    "title": "UK borrows less than expected in November as debt interest rates fall",
    "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
    "source": "The Guardian",
    "time": "2026-12-22T07:29:05Z"
-  },
-  {
-   "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "source": "The Guardian",
-   "time": "2026-12-22T07:26:22Z"
-  },
-  {
-   "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
-   "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
-   "source": "The Guardian",
-   "time": "2026-12-22T07:12:12Z"
   },
   {
    "title": "India news: New orders bar foreigners from joining protests",
@@ -266,22 +272,16 @@
    "time": "2026-12-22T06:45:00Z"
   },
   {
+   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T06:00:17Z"
+  },
+  {
    "title": "America’s New Grip on Cuba",
    "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
    "source": "The New York Times",
-   "time": "2026-12-22T05:52:41Z"
-  },
-  {
-   "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-   "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T05:30:27Z"
-  },
-  {
-   "title": "Australia says 'offshore' cybercriminals are behind series of hacks",
-   "url": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T04:51:00Z"
+   "time": "2026-12-22T05:52:42Z"
   }
  ],
  "brasil_no_mundo": [
