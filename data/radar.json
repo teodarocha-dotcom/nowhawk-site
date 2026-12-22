@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T18:33:02Z",
+ "updated": "2026-12-22T18:48:15Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T18:33:02Z",
-   "seconds": 2.8
+   "at": "2026-12-22T18:48:15Z",
+   "seconds": 3.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T18:33:02Z",
-   "seconds": 0.9
+   "at": "2026-12-22T18:48:15Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T18:33:02Z",
-   "seconds": 4.4
+   "at": "2026-12-22T18:48:15Z",
+   "seconds": 3.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T18:33:02Z",
-   "seconds": 9.5
+   "at": "2026-12-22T18:48:15Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -34,8 +34,8 @@
  },
  "brasil": [
   {
-   "title": "Com 3.379 casos de Mpox em 2026, Brasil reforça vacinação",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--Mpox-em-2026-brasil-reforca-vacinacao",
+   "title": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
    "source": "Agência Brasil",
    "time": "2026-12-22T17:33:00Z",
    "tag": "Saúde"
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Trump announces deal to sell Red Cross building to his library foundation",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T18:41:08Z"
+  },
+  {
    "title": "Red Cross executives to meet with Trump officials after learning of headquarters’ sale",
    "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
    "source": "The Guardian",
@@ -234,12 +240,6 @@
    "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
    "source": "The New York Times",
    "time": "2026-12-22T18:18:15Z"
-  },
-  {
-   "title": "Trump announces deal to sell Red Cross building to his library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T18:10:32Z"
   },
   {
    "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
