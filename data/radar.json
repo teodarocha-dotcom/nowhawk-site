@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T12:23:06Z",
+ "updated": "2026-12-22T12:38:04Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T12:23:06Z",
-   "seconds": 2.0
+   "at": "2026-12-22T12:38:04Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T12:23:06Z",
-   "seconds": 0.5
+   "at": "2026-12-22T12:38:04Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T12:23:06Z",
-   "seconds": 4.0
+   "at": "2026-12-22T12:38:04Z",
+   "seconds": 3.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T12:23:06Z",
-   "seconds": 1.6
+   "at": "2026-12-22T12:38:04Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -120,58 +120,58 @@
  ],
  "agro": [
   {
+   "title": "Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta Cepea",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-leve-alta-em-sao-paulo-mas-mercado-segue-lento-aponta-cepea/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T12:18:53Z"
+  },
+  {
+   "title": "Safra de cana 2026/27 deve alcançar 694,2 milhões de toneladas, diz Conab",
+   "url": "https://www.canalrural.com.br/agricultura/safra-de-cana-2026-27-deve-alcancar-6942-milhoes-de-toneladas-diz-conab/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T12:16:28Z"
+  },
+  {
+   "title": "Mato Grosso deve ter máximas de até 40 °C entre quinta-feira (24) e sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/mato-grosso-deve-ter-maximas-de-ate-40-c-entre-quinta-feira-24-e-sabado-26/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T12:14:38Z"
+  },
+  {
+   "title": "Calor deve levar máximas a 34 °C em seis municípios do Paraná",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/calor-deve-levar-maximas-a-34-c-em-seis-municipios-do-parana/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T12:13:41Z"
+  },
+  {
+   "title": "Calor deve levar máximas de até 38 °C a 14 municípios do RS",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/calor-deve-levar-maximas-de-ate-38-c-a-14-municipios-do-rs/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T12:11:46Z"
+  },
+  {
+   "title": "Previsão indica calor de até 40 °C em 21 municípios de Santa Catarina",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/previsao-indica-calor-de-ate-40-c-em-21-municipios-de-santa-catarina/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T12:10:45Z"
+  },
+  {
+   "title": "Calor deve levar máximas a 38 °C em 12 municípios de São Paulo",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/sp/calor-deve-levar-maximas-a-38-c-em-12-municipios-de-sao-paulo/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T12:09:23Z"
+  },
+  {
    "title": "Mercado do arroz desacelera e projeção para a safra brasileira recua",
    "url": "https://www.canalrural.com.br/agricultura/arroz/mercado-do-arroz-desacelera-e-projecao-para-a-safra-brasileira-recua/",
    "source": "Canal Rural",
    "time": "2026-12-22T11:37:20Z"
   },
   {
-   "title": "Senadores cobram reação do governo a restrições da União Europeia ao agro",
-   "url": "https://www.canalrural.com.br/politica/senadores-cobram-reacao-do-governo-a-restricoes-da-uniao-europeia-ao-agro/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T11:29:36Z"
-  },
-  {
-   "title": "Produção de trigo cai 36,7% e Brasil deve ampliar importações, aponta Cepea",
-   "url": "https://www.canalrural.com.br/agricultura/trigo/producao-de-trigo-cai-367-e-brasil-deve-ampliar-importacoes-aponta-cepea/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T11:20:39Z"
-  },
-  {
-   "title": "MBRF mapeia 2,5 mil oportunidades de eficiência com IA e automação",
-   "url": "https://www.canalrural.com.br/economia/mbrf-mapeia-25-mil-oportunidades-de-eficiencia-com-ia-e-automacao/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T11:07:58Z"
-  },
-  {
-   "title": "Natal terá calorão, temporais e risco de granizo; veja a previsão do tempo",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/natal-tera-calorao-temporais-e-risco-de-granizo-veja-a-previsao-do-tempo/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T10:59:15Z"
-  },
-  {
-   "title": "Lei da Mata Atlântica completa 20 anos com queda do desmatamento e avanço da regeneração",
-   "url": "https://www.canalrural.com.br/politica/lei-da-mata-atlantica-completa-20-anos-com-queda-do-desmatamento-e-avanco-da-regeneracao/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T10:37:54Z"
-  },
-  {
    "title": "Após recuo em 2026, Bauer busca irrigar crescimento no Brasil com tecnologia e crédito",
    "url": "https://agfeed.com.br/negocios/apos-recuo-em-2026-bauer-busca-irrigar-crescimento-no-brasil-com-tecnologia-e-credito",
    "source": "AgFeed",
    "time": "2026-12-22T10:28:59Z"
-  },
-  {
-   "title": "Fermentação do trigo com fungo juba-de-leão aumenta teores de proteínas e lipídios",
-   "url": "https://www.canalrural.com.br/agricultura/fermentacao-do-trigo-com-fungo-juba-de-leao-aumenta-teores-de-proteinas-e-lipidios/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T06:31:00Z"
-  },
-  {
-   "title": "Bahia deve ter máximas de até 40 °C por três dias seguidos",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-40-c-por-tres-dias-seguidos/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T03:11:24Z"
   },
   {
    "title": "Café forte em 2027: indústria está mais rentável, mas produtores não têm pressa para vender",
@@ -218,22 +218,64 @@
  ],
  "mundo": [
   {
+   "title": "UK living standards stagnated in third quarter of year – ONS",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
+   "source": "The Guardian",
+   "time": "2026-12-22T12:26:31Z"
+  },
+  {
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T12:25:25Z"
+  },
+  {
+   "title": "Burnham: allowing children to have mobile phones is like giving them cigarettes",
+   "url": "https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes",
+   "source": "The Guardian",
+   "time": "2026-12-22T12:21:49Z"
+  },
+  {
+   "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+   "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+   "source": "NPR",
+   "time": "2026-12-22T12:16:06Z"
+  },
+  {
+   "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+   "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T12:12:37Z"
+  },
+  {
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T12:11:00Z"
+  },
+  {
    "title": "Gold poised for worst year since 2013 and first annual fall in four years",
    "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
    "source": "The Guardian",
    "time": "2026-12-22T12:00:04Z"
   },
   {
-   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "title": "As super El Niño peaks, impact will last through 2027",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+   "source": "UN News",
+   "time": "2026-12-22T12:00:00Z"
+  },
+  {
+   "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
    "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T11:56:42Z"
   },
   {
-   "title": "UK borrows less than expected in November as debt interest rates fall",
-   "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
-   "source": "The Guardian",
-   "time": "2026-12-22T11:53:39Z"
+   "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+   "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T11:52:13Z"
   },
   {
    "title": "China decries US disruption of its Latin America ties after visas revoked",
@@ -242,52 +284,10 @@
    "time": "2026-12-22T11:45:55Z"
   },
   {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T11:42:30Z"
-  },
-  {
-   "title": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
-   "source": "The Guardian",
-   "time": "2026-12-22T11:41:12Z"
-  },
-  {
-   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T11:40:09Z"
-  },
-  {
    "title": "US House approves chip export controls",
    "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
    "source": "France 24",
    "time": "2026-12-22T11:27:20Z"
-  },
-  {
-   "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-   "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T10:54:11Z"
-  },
-  {
-   "title": "Iran vows revenge over 'assassinations' in Iraq",
-   "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T10:48:00Z"
-  },
-  {
-   "title": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties",
-   "url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties",
-   "source": "France 24",
-   "time": "2026-12-22T10:43:10Z"
-  },
-  {
-   "title": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
-   "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T10:37:37Z"
   }
  ],
  "brasil_no_mundo": [
