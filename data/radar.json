@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T09:07:30Z",
+ "updated": "2026-12-22T09:22:40Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T09:07:30Z",
-   "seconds": 1.8
+   "at": "2026-12-22T09:22:40Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T09:07:30Z",
-   "seconds": 0.6
+   "at": "2026-12-22T09:22:40Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T09:07:30Z",
-   "seconds": 5.5
+   "at": "2026-12-22T09:22:40Z",
+   "seconds": 2.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T09:07:30Z",
-   "seconds": 1.2
+   "at": "2026-12-22T09:22:40Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,36 @@
  ],
  "mundo": [
   {
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T09:12:49Z"
+  },
+  {
+   "title": "AI advances heighten cybersecurity risks for digital banking",
+   "url": "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T09:04:00Z"
+  },
+  {
+   "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+   "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+   "source": "The Guardian",
+   "time": "2026-12-22T09:00:03Z"
+  },
+  {
+   "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+   "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+   "source": "The Guardian",
+   "time": "2026-12-22T09:00:02Z"
+  },
+  {
+   "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
+   "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
+   "source": "The Guardian",
+   "time": "2026-12-22T09:00:01Z"
+  },
+  {
    "title": "UK government borrows less than expected in November",
    "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -228,12 +258,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
    "source": "The New York Times",
    "time": "2026-12-22T08:46:11Z"
-  },
-  {
-   "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-   "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-   "source": "The Guardian",
-   "time": "2026-12-22T08:35:26Z"
   },
   {
    "title": "The German government risks losing the public on foreign policy",
@@ -254,34 +278,10 @@
    "time": "2026-12-22T08:12:00Z"
   },
   {
-   "title": "UK borrows less than expected in November as debt interest rates fall",
-   "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
-   "source": "The Guardian",
-   "time": "2026-12-22T08:05:14Z"
-  },
-  {
-   "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-   "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
-   "source": "The Guardian",
-   "time": "2026-12-22T08:00:03Z"
-  },
-  {
    "title": "MERS cases confirmed in China: Here’s what you need to know",
    "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T07:55:59Z"
-  },
-  {
-   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T07:54:31Z"
-  },
-  {
-   "title": "India bans foreigners from joining anti-government protests",
-   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T07:46:08Z"
   }
  ],
  "brasil_no_mundo": [
