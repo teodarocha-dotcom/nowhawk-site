@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T12:01:15Z",
+ "updated": "2026-12-22T12:02:42Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T12:01:15Z",
-   "seconds": 1.8
+   "at": "2026-12-22T12:02:42Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T12:01:15Z",
-   "seconds": 0.7
+   "at": "2026-12-22T12:02:42Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T12:01:15Z",
-   "seconds": 2.0
+   "at": "2026-12-22T12:02:42Z",
+   "seconds": 1.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T12:01:15Z",
-   "seconds": 1.9
+   "at": "2026-12-22T12:02:42Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -150,12 +150,6 @@
    "time": "2026-12-22T10:37:54Z"
   },
   {
-   "title": "Após recuo em 2026, Bauer busca irrigar crescimento no Brasil com tecnologia e crédito",
-   "url": "https://agfeed.com.br/negocios/apos-recuo-em-2026-bauer-busca-irrigar-crescimento-no-brasil-com-tecnologia-e-credito",
-   "source": "AgFeed",
-   "time": "2026-12-22T10:28:59Z"
-  },
-  {
    "title": "Fermentação do trigo com fungo juba-de-leão aumenta teores de proteínas e lipídios",
    "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/fermentacao-do-trigo-com-fungo-juba-de-leao-aumenta-teores-de-proteinas-e-lipidios/",
    "source": "Canal Rural",
@@ -172,56 +166,26 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/climatempo-preve-maximas-de-ate-40-c-por-tres-dias-em-minas-gerais/",
    "source": "Canal Rural",
    "time": "2026-12-22T03:09:33Z"
-  },
-  {
-   "title": "Café forte em 2027: indústria está mais rentável, mas produtores não têm pressa para vender",
-   "url": "https://agfeed.com.br/economia/cafe-forte-em-2027-industria-esta-mais-rentavel-mas-produtores-nao-tem-pressa-para-vender",
-   "source": "AgFeed",
-   "time": "2026-12-21T22:30:45Z"
-  },
-  {
-   "title": "Com dívida milionária e cheques voadores, Frigorífico 3 Irmãos fecha e deixa produtores sem respostas",
-   "url": "https://agfeed.com.br/negocios/com-divida-milionaria-e-cheques-voadores-frigorifico-3-irmaos-fecha-e-deixa-produtores-sem-respostas",
-   "source": "AgFeed",
-   "time": "2026-12-21T20:32:42Z"
-  },
-  {
-   "title": "Setor de máquinas agrícolas encolhe à metade em quatro anos e já vê demanda represada de R$ 40 bi",
-   "url": "https://agfeed.com.br/economia/setor-de-maquinas-agricolas-encolhe-a-metade-em-quatro-anos-e-ja-ve-demanda-represada-de-r-40-bi",
-   "source": "AgFeed",
-   "time": "2026-12-21T15:06:13Z"
-  },
-  {
-   "title": "ARTIGO – Paradoxo do agro nacional é um desafio para o próximo governo",
-   "url": "https://agfeed.com.br/campo-das-ideias/paradoxo-do-agro-nacional-e-um-desafio-para-o-proximo-governo",
-   "source": "AgFeed",
-   "time": "2026-12-21T13:09:59Z"
-  },
-  {
-   "title": "A “crise de crédito” e os sinais para 2027 na visão de André Pessôa",
-   "url": "https://agfeed.com.br/economia/a-crise-de-credito-e-os-sinais-para-2027-na-visao-de-andre-pessoa",
-   "source": "AgFeed",
-   "time": "2026-12-21T10:24:10Z"
-  },
-  {
-   "title": "Dr Eliseu: alguém que teve muito a ensinar",
-   "url": "https://agfeed.com.br/campo-das-ideias/dr-eliseu-alguem-que-teve-muito-a-ensinar",
-   "source": "AgFeed",
-   "time": "2026-12-20T17:13:53Z"
-  },
-  {
-   "title": "A lucrativa pecuária de Roraima – que já tem até “terroir” com carne premium",
-   "url": "https://agfeed.com.br/caminhos-do-agro/a-lucrativa-pecuaria-de-roraima-que-ja-tem-ate-terroir-com-carne-premium",
-   "source": "AgFeed",
-   "time": "2026-12-19T11:39:10Z"
   }
  ],
  "mundo": [
+  {
+   "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "source": "The Guardian",
+   "time": "2026-12-22T12:00:04Z"
+  },
   {
    "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
    "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T11:56:42Z"
+  },
+  {
+   "title": "UK borrows less than expected in November as debt interest rates fall",
+   "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+   "source": "The Guardian",
+   "time": "2026-12-22T11:53:39Z"
   },
   {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -246,12 +210,6 @@
    "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
    "source": "France 24",
    "time": "2026-12-22T11:27:20Z"
-  },
-  {
-   "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
-   "url": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
-   "source": "The Guardian",
-   "time": "2026-12-22T10:56:13Z"
   },
   {
    "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
@@ -282,12 +240,6 @@
    "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T10:24:45Z"
-  },
-  {
-   "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "source": "The Guardian",
-   "time": "2026-12-22T10:19:12Z"
   }
  ],
  "brasil_no_mundo": [
@@ -299,19 +251,19 @@
   }
  ],
  "indicadores": {
+  "dolar": {
+   "label": "Dólar",
+   "value": 5.6755,
+   "prev": null,
+   "unit": "R$",
+   "date": "21/12/2026",
+   "source": "Banco Central Europeu, via Frankfurter"
+  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
    "date": "22/12/2026",
-   "source": "Banco Central do Brasil"
-  },
-  "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6759,
-   "prev": 5.6807,
-   "unit": "R$",
-   "date": "21/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
