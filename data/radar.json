@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T02:10:18Z",
+ "updated": "2026-12-22T02:25:12Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T02:10:18Z",
-   "seconds": 1.6
+   "at": "2026-12-22T02:25:12Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T02:10:18Z",
-   "seconds": 0.4
+   "at": "2026-12-22T02:25:12Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T02:10:18Z",
-   "seconds": 3.4
+   "at": "2026-12-22T02:25:12Z",
+   "seconds": 3.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T02:10:18Z",
-   "seconds": 11.9
+   "at": "2026-12-22T02:25:12Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,24 @@
  ],
  "mundo": [
   {
+   "title": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+   "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+   "source": "France 24",
+   "time": "2026-12-22T02:16:08Z"
+  },
+  {
+   "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+   "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+   "source": "France 24",
+   "time": "2026-12-22T02:05:19Z"
+  },
+  {
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T01:59:48Z"
+  },
+  {
    "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
    "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
    "source": "The Guardian",
@@ -264,24 +282,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T23:06:49Z"
-  },
-  {
-   "title": "Why Canada is asking citizens to keep cash on hand",
-   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T23:02:47Z"
-  },
-  {
-   "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-   "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-   "source": "The New York Times",
-   "time": "2026-12-21T22:51:03Z"
-  },
-  {
-   "title": "California sues DraftKings for allegedly running illegal sports betting platform",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
-   "source": "The Guardian",
-   "time": "2026-12-21T22:34:24Z"
   }
  ],
  "brasil_no_mundo": [
@@ -301,12 +301,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6755,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6759,
+   "prev": 5.6807,
    "unit": "R$",
    "date": "21/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
