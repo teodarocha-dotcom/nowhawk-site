@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-22T15:49:00Z",
+ "updated": "2026-12-22T16:03:54Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T15:49:00Z",
-   "seconds": 4.3
+   "at": "2026-12-22T16:03:54Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T15:49:00Z",
-   "seconds": 2.5
+   "at": "2026-12-22T16:03:54Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T15:49:00Z",
+   "at": "2026-12-22T16:03:54Z",
    "seconds": 2.2
   },
   "brasil_no_mundo": {
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T15:49:00Z",
-   "seconds": 2.3
+   "at": "2026-12-22T16:03:54Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -62,7 +62,7 @@
    "tag": "Justiça"
   },
   {
-   "title": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+   "title": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
    "source": "Agência Brasil",
    "time": "2026-12-22T11:06:00Z",
@@ -119,6 +119,12 @@
   }
  ],
  "agro": [
+  {
+   "title": "Sob pressão financeira, FMC suspende dividendos trimestrais para preservar caixa",
+   "url": "https://agfeed.com.br/negocios/sob-pressao-financeira-fmc-suspende-dividendos-trimestrais-para-preservar-caixa",
+   "source": "AgFeed",
+   "time": "2026-12-22T15:50:03Z"
+  },
   {
    "title": "Embrapa e Fundecitrus lançam zoneamento para manejo do psilídeo do greening",
    "url": "https://www.canalrural.com.br/agricultura/embrapa-e-fundecitrus-lancam-zoneamento-para-manejo-do-psilideo-do-greening/",
@@ -208,15 +214,15 @@
    "url": "https://agfeed.com.br/economia/a-crise-de-credito-e-os-sinais-para-2027-na-visao-de-andre-pessoa",
    "source": "AgFeed",
    "time": "2026-12-21T10:24:10Z"
-  },
-  {
-   "title": "Dr Eliseu: alguém que teve muito a ensinar",
-   "url": "https://agfeed.com.br/campo-das-ideias/dr-eliseu-alguem-que-teve-muito-a-ensinar",
-   "source": "AgFeed",
-   "time": "2026-12-20T17:13:53Z"
   }
  ],
  "mundo": [
+  {
+   "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T15:48:40Z"
+  },
   {
    "title": "Red Cross executives to meet with Trump officials after reports of headquarters sale",
    "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T14:38:28Z"
-  },
-  {
-   "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
-   "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T14:37:56Z"
   }
  ],
  "brasil_no_mundo": [
@@ -299,19 +299,19 @@
   }
  ],
  "indicadores": {
-  "dolar": {
-   "label": "Dólar",
-   "value": 5.6769,
-   "prev": null,
-   "unit": "R$",
-   "date": "22/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
-  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
    "date": "22/12/2026",
+   "source": "Banco Central do Brasil"
+  },
+  "dolar": {
+   "label": "Dólar comercial",
+   "value": 5.6759,
+   "prev": 5.6807,
+   "unit": "R$",
+   "date": "21/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
