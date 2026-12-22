@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T09:22:40Z",
+ "updated": "2026-12-22T09:37:32Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T09:22:40Z",
-   "seconds": 2.1
+   "at": "2026-12-22T09:37:32Z",
+   "seconds": 2.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T09:22:40Z",
-   "seconds": 0.4
+   "at": "2026-12-22T09:37:32Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T09:22:40Z",
-   "seconds": 2.8
+   "at": "2026-12-22T09:37:32Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T09:22:40Z",
-   "seconds": 2.1
+   "at": "2026-12-22T09:37:32Z",
+   "seconds": 3.0
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
    "time": "2026-12-22T09:12:49Z"
   },
   {
+   "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+   "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T09:07:35Z"
+  },
+  {
    "title": "AI advances heighten cybersecurity risks for digital banking",
    "url": "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -276,12 +282,6 @@
    "url": "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T08:12:00Z"
-  },
-  {
-   "title": "MERS cases confirmed in China: Here’s what you need to know",
-   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T07:55:59Z"
   }
  ],
  "brasil_no_mundo": [
@@ -293,20 +293,13 @@
   }
  ],
  "indicadores": {
-  "selic": {
-   "label": "Selic meta",
-   "value": 13.75,
-   "unit": "% a.a.",
-   "date": "22/12/2026",
-   "source": "Banco Central do Brasil"
-  },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6759,
-   "prev": 5.6807,
+   "label": "Dólar",
+   "value": 5.6755,
+   "prev": null,
    "unit": "R$",
    "date": "21/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
@@ -314,6 +307,13 @@
    "unit": "%",
    "date": "01/11/2026",
    "source": "IBGE"
+  },
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "22/12/2026",
+   "source": "Banco Central do Brasil"
   }
  },
  "expectativas": {
