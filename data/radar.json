@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T03:24:55Z",
+ "updated": "2026-12-22T03:39:42Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T03:24:55Z",
-   "seconds": 1.9
+   "at": "2026-12-22T03:39:42Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T03:24:55Z",
-   "seconds": 0.8
+   "at": "2026-12-22T03:39:42Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T03:24:55Z",
-   "seconds": 2.4
+   "at": "2026-12-22T03:39:42Z",
+   "seconds": 3.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T03:24:55Z",
-   "seconds": 2.3
+   "at": "2026-12-22T03:39:42Z",
+   "seconds": 7.5
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,30 @@
  ],
  "agro": [
   {
+   "title": "Bahia deve ter máximas de até 40 °C por três dias seguidos",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-40-c-por-tres-dias-seguidos/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T03:11:24Z"
+  },
+  {
+   "title": "Climatempo prevê máximas de até 40 °C por três dias em Minas Gerais",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/climatempo-preve-maximas-de-ate-40-c-por-tres-dias-em-minas-gerais/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T03:09:33Z"
+  },
+  {
+   "title": "Calor deve levar máximas a 39°C em cidades do Piauí na quinta-feira (24)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/calor-deve-levar-maximas-a-39c-em-cidades-do-piaui-na-quinta-feira-24/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T03:06:33Z"
+  },
+  {
+   "title": "Previsão de onda de calor deve levar máximas de até 37°C ao Rio Grande do Sul",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/previsao-de-onda-de-calor-deve-levar-maximas-de-ate-37c-ao-rio-grande-do-sul/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T03:04:54Z"
+  },
+  {
    "title": "Selo verde mostra que 96% dos produtores de café de MG estão aptos a exportar para a UE",
    "url": "https://www.canalrural.com.br/agricultura/selo-verde-mostra-que-96-dos-produtores-de-cafe-de-mg-estao-aptos-a-exportar-para-a-ue/",
    "source": "Canal Rural",
@@ -150,34 +174,10 @@
    "time": "2026-12-21T21:50:15Z"
   },
   {
-   "title": "Juros futuros fecham estáveis em sessão de liquidez reduzida",
-   "url": "https://www.canalrural.com.br/economia/juros-futuros-fecham-estaveis-em-sessao-de-liquidez-reduzida/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T21:38:13Z"
-  },
-  {
-   "title": "Portaria define diretrizes para seguros em concessões de aeroportos, portos e hidrovias",
-   "url": "https://www.canalrural.com.br/politica/portaria-define-diretrizes-para-seguros-em-concessoes-de-aeroportos-portos-e-hidrovias/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T21:01:57Z"
-  },
-  {
-   "title": "Preços do milho em Chicago fecham o dia em alta com decisão dos EUA sobre o etanol",
-   "url": "https://www.canalrural.com.br/agricultura/precos-do-milho-em-chicago-fecham-o-dia-em-alta-com-decisao-dos-eua-sobre-o-etanol/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T20:39:00Z"
-  },
-  {
    "title": "Com dívida milionária e cheques voadores, Frigorífico 3 Irmãos fecha e deixa produtores sem respostas",
    "url": "https://agfeed.com.br/negocios/com-divida-milionaria-e-cheques-voadores-frigorifico-3-irmaos-fecha-e-deixa-produtores-sem-respostas",
    "source": "AgFeed",
    "time": "2026-12-21T20:32:42Z"
-  },
-  {
-   "title": "ANP abre consulta pública sobre acordo para entidade administradora do mercado de gás",
-   "url": "https://www.canalrural.com.br/economia/anp-abre-consulta-publica-sobre-acordo-para-entidade-administradora-do-mercado-de-gas/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T20:27:34Z"
   },
   {
    "title": "Setor de máquinas agrícolas encolhe à metade em quatro anos e já vê demanda represada de R$ 40 bi",
@@ -212,6 +212,30 @@
  ],
  "mundo": [
   {
+   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T03:33:19Z"
+  },
+  {
+   "title": "Drone Strike in Iraq Kills Several Iranians",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T03:32:58Z"
+  },
+  {
+   "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+   "url": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+   "source": "France 24",
+   "time": "2026-12-22T03:29:42Z"
+  },
+  {
+   "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in SA amid catastrophic bushfire conditions",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+   "source": "The Guardian",
+   "time": "2026-12-22T03:29:38Z"
+  },
+  {
    "title": "UN Security Council recommends Catherine Pollard as interim chief",
    "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
    "source": "Al Jazeera",
@@ -236,12 +260,6 @@
    "time": "2026-12-22T02:28:12Z"
   },
   {
-   "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
-   "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T02:27:12Z"
-  },
-  {
    "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
    "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
    "source": "Al Jazeera",
@@ -264,24 +282,6 @@
    "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
    "source": "The Guardian",
    "time": "2026-12-22T01:52:46Z"
-  },
-  {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T01:35:15Z"
-  },
-  {
-   "title": "Poland detains four suspected of Russia-linked arson plots",
-   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T01:12:23Z"
-  },
-  {
-   "title": "US lawmakers pass bill tightening AI chip exports to China",
-   "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-   "source": "France 24",
-   "time": "2026-12-22T00:22:19Z"
   }
  ],
  "brasil_no_mundo": [
