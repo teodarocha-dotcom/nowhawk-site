@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T01:55:24Z",
+ "updated": "2026-12-22T02:10:18Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T01:55:24Z",
-   "seconds": 3.5
+   "at": "2026-12-22T02:10:18Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T01:55:24Z",
-   "seconds": 0.5
+   "at": "2026-12-22T02:10:18Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T01:55:24Z",
-   "seconds": 1.6
+   "at": "2026-12-22T02:10:18Z",
+   "seconds": 3.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T01:55:24Z",
-   "seconds": 2.6
+   "at": "2026-12-22T02:10:18Z",
+   "seconds": 11.9
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+   "source": "The Guardian",
+   "time": "2026-12-22T01:52:46Z"
+  },
+  {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -276,12 +282,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
    "source": "The Guardian",
    "time": "2026-12-21T22:34:24Z"
-  },
-  {
-   "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-   "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-   "source": "The Guardian",
-   "time": "2026-12-21T21:56:46Z"
   }
  ],
  "brasil_no_mundo": [
@@ -301,12 +301,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6759,
-   "prev": 5.6807,
+   "label": "Dólar",
+   "value": 5.6755,
+   "prev": null,
    "unit": "R$",
    "date": "21/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
