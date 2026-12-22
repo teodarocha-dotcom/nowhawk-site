@@ -145,6 +145,10 @@ def f(rec, key, lang):
 
 
 # ---------------------------------------------------------------- page frame
+# Daily pages built by the robots stay on the site but out of search results: a young domain should be known by its main pages.
+FORA_DA_BUSCA = 'noindex, follow'
+
+
 def head(lang, title, desc, url, alt_url, ld, icon_tag, kind='website', extra_css='', robots='index, follow, max-image-preview:large, max-snippet:-1'):
     T = TXT[lang]
     ld_txt = json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')
@@ -286,7 +290,7 @@ def build_conj_day(days, idx, lang, out_dir, icon_tag):
     dl = day_long(d, lang)
     crumbs = (f'<nav class="crumbs" aria-label="{"Você está em" if lang == "pt" else "You are here"}"><a href="{T["home"]}">'
               f'{"Início" if lang == "pt" else "Home"}</a> / <a href="{conj_url(lang)}">{T["crumb"]}</a> / {esc(ds)}</nav>')
-    page = head(lang, title, desc, url, alt, ld, icon_tag, 'article') + f'''<main class="w">
+    page = head(lang, title, desc, url, None, ld, icon_tag, 'article', **({'robots': FORA_DA_BUSCA} if lang == 'en' else {})) + f'''<main class="w">
 {crumbs}
 <h1>{esc(T['day_h1'].format(d=ds))}</h1>
 <p class="lead">{T['day_lead']}</p>
@@ -371,7 +375,8 @@ def build_edition(slug, recs, idx, out_dir, icon_tag, mark):
     if idx > 0:
         nav.append(f'<a href="{ed_url(slug, recs[idx - 1]["date"])}" rel="next">{esc(day_short(date.fromisoformat(recs[idx - 1]["date"]), "pt"))} →</a>')
     page = setores.head(title, desc, url, ld, icon_tag, f'Morning Brief de {name}, {ds}').replace(
-        '<meta property="og:type" content="website">', '<meta property="og:type" content="article">') + f'''<main class="w">
+        '<meta property="og:type" content="website">', '<meta property="og:type" content="article">').replace(
+        'content="index, follow, max-image-preview:large, max-snippet:-1"', f'content="{FORA_DA_BUSCA}"') + f'''<main class="w">
 <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / <a href="/setores/">Setores</a> / <a href="/setores/{slug}/">{esc(name)}</a> / {esc(ds)}</nav>
 <h1>Morning Brief de {esc(name)}, {esc(dl)}.</h1>
 <p class="lead">A edição que chegou antes das 7h a quem assina {esc(name)}: os sinais do dia, o motivo de cada um e a fonte. Ela fica pública no dia seguinte; a de hoje vai só para os assinantes.</p>
@@ -464,17 +469,15 @@ def build_all(out_dir, home_html, data):
             rows.append((u, 'hourly', '0.9', lm, (conj_url('pt'), conj_url('en'))))
             for i in range(len(days)):
                 u, lm = build_conj_day(days, i, lang, out_dir, icon_tag)
-                rows.append((u, 'hourly' if i == 0 else 'yearly', '0.7' if i == 0 else '0.5', lm,
-                             (conj_url('pt', days[i][0]), conj_url('en', days[i][0]))))
+                if lang == 'en':
+                    continue
+                rows.append((u, 'hourly' if i == 0 else 'yearly', '0.7' if i == 0 else '0.5', lm, None))
                 if i < 2:
                     fresh.append(u)
             fresh.append(conj_url(lang))
     pub = public_editions(setores.editions(), today)
     for slug, recs in pub.items():
         for i in range(len(recs)):
-            u, lm = build_edition(slug, recs, i, out_dir, icon_tag, mark)
-            rows.append((u, 'yearly', '0.5', lm, None))
-            if now - visible_since(recs[i]) < timedelta(days=2):
-                fresh.append(u)
+            build_edition(slug, recs, i, out_dir, icon_tag, mark)
     llms_full(out_dir, data, days, pub)
     return rows, fresh, pub

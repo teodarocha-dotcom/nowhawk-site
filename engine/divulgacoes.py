@@ -413,6 +413,15 @@ def build_ipca_hub(months, out_dir, icon_tag):
 
 
 # ---------------------------------------------------------------- Copom
+def calendario_link(today):
+    """Link to the calendar of the year, only when that page exists."""
+    import calendario
+    y = calendario.ano_do(today)
+    if not any(e[3] == 'IBGE' for e in calendario.eventos(y)):
+        return ''
+    return f' As datas do ano estão no <a href="/calendario-economico/">calendário econômico de {y}</a>.'
+
+
 def build_copom(out_dir, icon_tag, today, focus_last, data):
     sel = load(os.path.join(DATA, 'selic.json'), {})
     ch = sel.get('mudancas') or []
@@ -482,7 +491,7 @@ def build_copom(out_dir, icon_tag, today, focus_last, data):
 {hist}
 <section class="sec qa" aria-labelledby="qa-t"><h2 id="qa-t">Perguntas</h2>
 {''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq)}</section>
-<p class="note">Veja também <a href="/boletim-focus/">o Boletim Focus semana a semana</a>, <a href="/ipca/">o IPCA mês a mês</a> e a <a href="/agenda/">agenda econômica da semana</a>.</p>
+<p class="note">Veja também <a href="/boletim-focus/">o Boletim Focus semana a semana</a>, <a href="/ipca/">o IPCA mês a mês</a> e a <a href="/agenda/">agenda econômica da semana</a>.{calendario_link(today)}</p>
 '''
     setores.write(out_dir, 'copom', page(title, desc, url, ld, icon_tag, html))
     return url
@@ -560,7 +569,7 @@ def build_agenda(out_dir, icon_tag, today):
 {h1}
 {h2}
 <p class="src2">IBGE: calendário oficial de divulgações. Banco Central: o Boletim Focus sai às segundas de manhã; a decisão do Copom, no fim da tarde do segundo dia de reunião; a ata, na terça-feira seguinte. As datas podem mudar; confira sempre a fonte.</p>
-<p class="note">Veja também o <a href="/copom/">calendário do Copom</a>, o <a href="/boletim-focus/">Boletim Focus semana a semana</a> e o <a href="/ipca/">IPCA mês a mês</a>.</p>
+<p class="note">Veja também o <a href="/copom/">calendário do Copom</a>, o <a href="/boletim-focus/">Boletim Focus semana a semana</a> e o <a href="/ipca/">IPCA mês a mês</a>.{calendario_link(today)}</p>
 '''
     setores.write(out_dir, 'agenda', page(title, desc, url, ld, icon_tag, html))
     return url
