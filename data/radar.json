@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T06:09:56Z",
+ "updated": "2026-12-22T06:24:53Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T06:09:56Z",
-   "seconds": 1.8
+   "at": "2026-12-22T06:24:53Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T06:09:56Z",
-   "seconds": 0.8
+   "at": "2026-12-22T06:24:53Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T06:09:56Z",
-   "seconds": 3.3
+   "at": "2026-12-22T06:24:53Z",
+   "seconds": 4.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T06:09:56Z",
-   "seconds": 7.4
+   "at": "2026-12-22T06:24:53Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -212,16 +212,28 @@
  ],
  "mundo": [
   {
+   "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+   "source": "The Guardian",
+   "time": "2026-12-22T06:10:55Z"
+  },
+  {
+   "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+   "source": "The Guardian",
+   "time": "2026-12-22T06:07:11Z"
+  },
+  {
+   "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
+   "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+   "source": "The Guardian",
+   "time": "2026-12-22T06:00:58Z"
+  },
+  {
    "title": "America’s New Grip on Cuba",
    "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
    "source": "The New York Times",
    "time": "2026-12-22T05:52:41Z"
-  },
-  {
-   "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-   "source": "The Guardian",
-   "time": "2026-12-22T05:35:15Z"
   },
   {
    "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
@@ -236,28 +248,22 @@
    "time": "2026-12-22T05:06:16Z"
   },
   {
-   "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-   "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-   "source": "The Guardian",
-   "time": "2026-12-22T05:00:56Z"
-  },
-  {
    "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
    "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T05:00:41Z"
   },
   {
-   "title": "One Nation tells members of $16m war chest ahead of next federal election",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
-   "source": "The Guardian",
-   "time": "2026-12-22T04:54:35Z"
-  },
-  {
    "title": "Australia says 'offshore' cybercriminals are behind series of hacks",
    "url": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T04:51:00Z"
+  },
+  {
+   "title": "Live: Macron to meet with Lebanese president in Beirut",
+   "url": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
+   "source": "France 24",
+   "time": "2026-12-22T04:33:21Z"
   },
   {
    "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
@@ -276,12 +282,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
    "source": "The New York Times",
    "time": "2026-12-22T03:33:19Z"
-  },
-  {
-   "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
-   "url": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
-   "source": "France 24",
-   "time": "2026-12-22T03:29:42Z"
   }
  ],
  "brasil_no_mundo": [
