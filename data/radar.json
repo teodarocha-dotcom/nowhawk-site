@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T15:33:20Z",
+ "updated": "2026-12-22T15:49:00Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T15:33:20Z",
-   "seconds": 3.5
+   "at": "2026-12-22T15:49:00Z",
+   "seconds": 4.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T15:33:20Z",
-   "seconds": 0.4
+   "at": "2026-12-22T15:49:00Z",
+   "seconds": 2.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T15:33:20Z",
-   "seconds": 4.3
+   "at": "2026-12-22T15:49:00Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T15:33:20Z",
-   "seconds": 1.3
+   "at": "2026-12-22T15:49:00Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Ministro defende frente ampla com lealdade a Lula no Congresso",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
+   "source": "Agência Brasil",
+   "time": "2026-12-22T15:43:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
@@ -109,16 +116,21 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T23:18:00Z",
    "tag": "Política"
-  },
-  {
-   "title": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T23:02:00Z",
-   "tag": "Justiça"
   }
  ],
  "agro": [
+  {
+   "title": "Embrapa e Fundecitrus lançam zoneamento para manejo do psilídeo do greening",
+   "url": "https://www.canalrural.com.br/agricultura/embrapa-e-fundecitrus-lancam-zoneamento-para-manejo-do-psilideo-do-greening/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T15:11:59Z"
+  },
+  {
+   "title": "Dino suspende julgamento sobre acordo que adiou reforma tributária",
+   "url": "https://www.canalrural.com.br/politica/dino-suspende-julgamento-sobre-acordo-que-adiou-reforma-tributaria/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T15:07:25Z"
+  },
   {
    "title": "Zucco anuncia ex-prefeito como secretário-adjunto do Agronegócio do RS",
    "url": "https://www.canalrural.com.br/agricultura/zucco-anuncia-ex-prefeito-como-secretario-adjunto-do-agronegocio-do-rs/",
@@ -160,18 +172,6 @@
    "url": "https://www.canalrural.com.br/agricultura/plantio-da-soja-2026-27-alcanca-954-da-area-no-brasil-diz-conab/",
    "source": "Canal Rural",
    "time": "2026-12-22T13:43:14Z"
-  },
-  {
-   "title": "Defesa Civil alerta para temporais em áreas de São Paulo nesta terça-feira",
-   "url": "https://www.canalrural.com.br/diversos/defesa-civil-alerta-para-temporais-em-areas-de-sao-paulo-nesta-terca-feira/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T12:43:24Z"
-  },
-  {
-   "title": "Boi gordo registra leve alta em São Paulo, mas mercado segue lento, aponta Cepea",
-   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-leve-alta-em-sao-paulo-mas-mercado-segue-lento-aponta-cepea/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T12:18:53Z"
   },
   {
    "title": "Após recuo em 2026, Bauer busca irrigar crescimento no Brasil com tecnologia e crédito",
@@ -218,7 +218,13 @@
  ],
  "mundo": [
   {
-   "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
+   "title": "Red Cross executives to meet with Trump officials after reports of headquarters sale",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+   "source": "The Guardian",
+   "time": "2026-12-22T15:42:23Z"
+  },
+  {
+   "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
    "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
    "source": "The New York Times",
    "time": "2026-12-22T15:28:27Z"
@@ -228,6 +234,12 @@
    "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
    "source": "The Guardian",
    "time": "2026-12-22T15:19:34Z"
+  },
+  {
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T15:18:27Z"
   },
   {
    "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
@@ -246,12 +258,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T15:02:11Z"
-  },
-  {
-   "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-   "source": "The Guardian",
-   "time": "2026-12-22T15:00:06Z"
   },
   {
    "title": "As famine looms, the people of the world's youngest nation are losing hope",
@@ -282,12 +288,6 @@
    "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T14:37:56Z"
-  },
-  {
-   "title": "What to Know About the Mysterious New MERS Cases in China",
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T14:28:54Z"
   }
  ],
  "brasil_no_mundo": [
@@ -299,19 +299,19 @@
   }
  ],
  "indicadores": {
+  "dolar": {
+   "label": "Dólar",
+   "value": 5.6769,
+   "prev": null,
+   "unit": "R$",
+   "date": "22/12/2026",
+   "source": "Banco Central Europeu, via Frankfurter"
+  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
    "date": "22/12/2026",
-   "source": "Banco Central do Brasil"
-  },
-  "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6759,
-   "prev": 5.6807,
-   "unit": "R$",
-   "date": "21/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
