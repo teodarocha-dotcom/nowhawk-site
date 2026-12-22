@@ -9,9 +9,70 @@ import setores
 from divulgacoes import page, crumbs, esc, SITE
 
 FILME = {'url': 'https://youtu.be/4le7NWBUR2M', 'id': '4le7NWBUR2M', 'thumb': SITE + 'assets/filme-nowhawk.jpg',
-         'name': 'Tomada de decisão na era do excesso de informação | NowHawk', 'duration': '2:50'}
+         'name': 'Tomada de decisão na era do excesso de informação | NowHawk', 'duration': '2:50', 'img': 'filme-nowhawk.jpg',
+         'alt': 'Informação demais. Peso de menos. Filme do NowHawk no YouTube', 'legenda': 'Assista ao filme no YouTube'}
+
+DOC = {'url': 'https://youtu.be/LjzhA3D0P4c', 'id': 'LjzhA3D0P4c', 'thumb': SITE + 'assets/documentario-2026.jpg', 'img': 'documentario-2026.jpg',
+       'name': 'Guerras, IA e terras raras: o que 2026 deixa para os negócios em 2027', 'duration': '9:39',
+       'alt': '3 objetos explicam 2026. Documentário do NowHawk no YouTube', 'legenda': 'Assista ao documentário no YouTube'}
 
 ARTIGOS = [{
+    'slug': 'guerras-ia-e-terras-raras-2026',
+    'title': 'Guerras, IA e terras raras: o que 2026 deixa para os negócios em 2027',
+    'desc': ('Três objetos explicam 2026: um navio, um chip e um ímã. Os três gargalos do ano, o que cada um muda em 9 setores e as datas de 2027 '
+             'que merecem atenção.'),
+    'published': '2026-12-22', 'modified': '2026-12-22', 'filme': DOC,
+    'about': ['Estreito de Ormuz', 'terras raras', 'inteligência artificial', 'chips', 'economia brasileira em 2027'],
+    'cites': [('Documentário no YouTube', 'https://youtu.be/LjzhA3D0P4c')],
+    'body': """%FILME%
+<p>Três objetos explicam 2026 e ajudam a ler o que vem em 2027: um navio, na boca de um estreito, um chip, menor que uma unha, um ímã, feito de metais que pouca gente sabe pronunciar.</p>
+<p>Cada um é um gargalo. E quem controla um gargalo dita o ritmo de todo o resto.</p>
+<section class="sec" aria-labelledby="d1"><h2 id="d1">O estreito</h2>
+<p>Comece pelo mar. Pelo Estreito de Ormuz passam cerca de 20 milhões de barris de petróleo por dia. É um em cada quatro barris que o mundo transporta por navio.</p>
+<p>No fim de fevereiro de 2026, a guerra entre Estados Unidos, Israel e Irã transformou essa passagem num corredor de risco. O tráfego parou, voltou aos poucos e não voltou ao normal. A Agência Internacional de Energia chamou o choque de a maior interrupção de oferta da história do mercado de petróleo.</p>
+<p>No pico, em abril, o barril chegou a custar mais de 60% acima do nível de antes da guerra. Em dezembro, os ataques voltaram a crescer. Só no dia 16, até oito petroleiros foram alvo.</p>
+<p>Ormuz não está sozinho. No Mar Vermelho, armadores desviam rotas pelo sul da África. No Mar Negro, a guerra na Ucrânia chegou aos navios comerciais.</p>
+<p>O efeito se repete: viagem mais longa, seguro mais caro, prazo incerto. Em março, o seguro de guerra para entrar no Golfo chegou a 1% do valor do navio, renovado a cada sete dias.</p>
+<p>E o Brasil, que produz petróleo, ainda depende de diesel importado. No começo de 2026, quase 30% do diesel ofertado no país vinha de fora.</p></section>
+<section class="sec" aria-labelledby="d2"><h2 id="d2">O chip</h2>
+<p>O segundo gargalo cabe na ponta do dedo. A inteligência artificial virou a maior obra de infraestrutura do planeta. Amazon, Alphabet, Microsoft e Meta indicam investir mais de 720 bilhões de dólares em 2026, cerca de 75% a mais que no ano anterior. A maior parte vai para data centers e chips.</p>
+<p>Pela projeção da Agência Internacional de Energia, o consumo de eletricidade dos data centers quase dobra até 2030 e passa do que o Japão inteiro consome hoje.</p>
+<p>E o chip mais avançado virou assunto de Estado. Em Washington, um pacote de regras para apertar a venda de chips e de máquinas de fabricação para a China entrou no projeto de defesa. Em dezembro, a Câmara rejeitou o texto, e a discussão ficou para 2027. Pequim já avisou que vai retaliar se as regras passarem.</p>
+<p>O Brasil entra na disputa pela porta da energia e da regra. O país fechou o primeiro semestre com 706 megawatts em data centers e criou o Redata, um regime tributário para atrair os próximos.</p></section>
+<section class="sec" aria-labelledby="d3"><h2 id="d3">O ímã</h2>
+<p>O terceiro gargalo vem da terra. Terras raras são 17 elementos químicos. Viram ímãs potentes, que estão em carros elétricos, turbinas eólicas, celulares e sistemas militares.</p>
+<p>A dificuldade não é achar a rocha, é refiná-la. Em 2024, a China respondeu por 60% da mineração das terras raras usadas em ímãs, 91% do refino e 94% da produção de ímãs.</p>
+<p>Desde abril de 2025, sete desses elementos só saem da China com licença. Algumas montadoras tiveram de reduzir a produção. Regras ainda mais amplas, anunciadas em outubro de 2025, estão suspensas até 10 de janeiro de 2027. Em dezembro, China e Estados Unidos disseram que vão prorrogar a trégua, sem dizer até quando.</p>
+<p>O Brasil tem a segunda maior reserva do mundo, cerca de 21 milhões de toneladas, mas tem uma única mina em produção comercial, a Serra Verde, em Goiás, e nenhuma refinaria. Em 2026, a mina se uniu à americana USA Rare Earth, num negócio de 2,8 bilhões de dólares. E o país criou uma política nacional para processar esses minerais aqui.</p>
+<p>Ter a rocha não basta. Conta quem domina o caminho até o ímã.</p></section>
+<section class="sec" aria-labelledby="d4"><h2 id="d4">Os 9 setores</h2>
+<p>Três gargalos. Agora, o que cada um muda.</p>
+<p>No <a href="/setores/varejo/">varejo</a>, o gargalo chega pela etiqueta. O frete da Ásia ficou mais caro e, pior, imprevisível. A Selic está em 13,75% e o crédito segue caro. Em 2027, de olho na inflação: o mercado projeta 5,32%, ainda acima da meta.</p>
+<p>Nos <a href="/setores/financas/">bancos</a>, a guerra aparece no juro e a inteligência artificial aparece no orçamento. O Copom manteve a Selic em 13,75% na última reunião do ano. Os bancos previram investir 50,4 bilhões em tecnologia em 2026, cerca de 3 bilhões em inteligência artificial e dados, e prometem ser mais agressivos em 2027.</p>
+<p>Na <a href="/setores/tecnologia/">tecnologia</a>, a disputa é por chip e por energia. O preço dos chips subiu e já pesa no orçamento das gigantes. O Brasil deve fechar 2026 com cerca de 840 megawatts em data centers. Em 2027, de olho em Washington: as novas regras para chips voltam à mesa.</p>
+<p>Em <a href="/setores/energia/">energia</a>, dois movimentos ao mesmo tempo. O petróleo ficou refém de Ormuz e o governo paga R$ 2,12 por litro para segurar o preço do diesel. E os data centers devem dobrar o consumo de eletricidade até 2030. Em 2027, de olho em Ormuz e no custo de segurar o diesel.</p>
+<p>Na <a href="/setores/saude/">saúde</a>, o gargalo é invisível na farmácia. O Brasil fabrica a maior parte dos remédios que vende, mas importa cerca de 95% dos princípios ativos, sobretudo da China e da Índia. Em 2027, de olho nas rotas e nos estoques.</p>
+<p>Na <a href="/setores/midia/">mídia</a>, a pergunta é quem paga pelo conteúdo que treina a inteligência artificial. O texto do marco legal em discussão na Câmara prevê remunerar autores e permitir que eles proíbam o uso das próprias obras. Em 2027, de olho em fevereiro: é quando a votação deve acontecer.</p>
+<p>Na <a href="/setores/industria/">indústria</a>, o ímã e o navio chegam juntos. Motores e equipamentos dependem de ímãs que, em 94% dos casos, saem da China. E cada desvio pelo sul da África acrescenta dias e seguro ao custo. Em 2027, de olho na nova data da trégua com a China.</p>
+<p>No <a href="/setores/agro/">agro</a>, Ormuz está dentro do saco de adubo. O Brasil importa cerca de 85% dos fertilizantes que usa. Com o Estreito fechado, a ureia nos portos brasileiros passou de cerca de 480 para mais de 700 dólares por tonelada. Em 2027, de olho no porto: é ali que começa o custo da próxima safra.</p>
+<p>No <a href="/setores/publico/">setor público</a>, 2026 foi o ano de escrever regras. Uma política para minerais críticos, com até 7 bilhões em incentivos. Um regime para data centers. E segurar o diesel custa entre 8 e 10 bilhões de reais por mês. Em 2027, de olho em como essas regras saem do papel.</p></section>
+<section class="sec" aria-labelledby="d5"><h2 id="d5">As datas de 2027</h2>
+<p>Um navio, um chip, um ímã. Os três atravessam a virada do ano.</p>
+<p>Em 2027, três prazos pedem atenção. A trégua com a China. A pausa nas regras chinesas sobre terras raras e a trégua comercial com os Estados Unidos venceriam em 10 de janeiro. Em dezembro, os dois lados disseram que vão prorrogar, sem dizer até quando. A nova data é a primeira a acompanhar.</p>
+<p>Fevereiro. A Câmara deve votar o marco legal da inteligência artificial.</p>
+<p>E ao longo do ano, Washington volta a discutir as regras para chips.</p></section>
+<section class="sec" aria-labelledby="d6"><h2 id="d6">Fontes</h2>
+<ul class="chg">
+<li><b>O estreito:</b> Agência Internacional de Energia, EIA, Seatrade Maritime, Times Brasil e CNBC, InvestNews, CQCS com Poder360, ANP.</li>
+<li><b>O chip:</b> Yahoo Finance, Statista, Agência Internacional de Energia, Roll Call, The Defense Post, Lets Data Science com Axios, Global Times, Digg com resumo do POLITICO, Exame com dados da JLL, Agência Câmara.</li>
+<li><b>O ímã:</b> Agência Internacional de Energia, S&amp;P Global, China Briefing, Câmara dos Deputados, Logcomex, CGEE com dados do USGS, Brasil Mineral, Planalto, SBT News.</li>
+<li><b>Os setores:</b> Banco Central, Suno, A Crítica com o boletim Focus de 14 de dezembro, B3 Bora Investir, InfoMoney, Deloitte e Febraban, Eixos, Folha de Pernambuco, Futuro da Saúde com a Abiquifi, SpaceMoney, TozziniFreire, Agora São Paulo, Setcesp com a Xeneta, Notícias Agrícolas com o MDIC, CNN Brasil com a Argus, BrasilAgro.</li>
+<li><b>Datas de 2027:</b> China Briefing, Al Jazeera, Agora São Paulo, Digg com resumo do POLITICO.</li>
+</ul>
+<p class="src2">Fontes verificadas em 21 de dezembro de 2026.</p></section>
+<p class="note">Veja também o <a href="/calendario-economico/">calendário econômico de 2027</a>.</p>
+<p class="src2"><i>Informação e análise, não recomendação de investimento.</i></p>""",
+}, {
     'slug': 'tomada-de-decisao-na-era-do-excesso-de-informacao',
     'title': 'Tomada de decisão na era do excesso de informação',
     'desc': ('Em 1971, Herbert Simon escreveu que a riqueza de informação cria uma pobreza de atenção. '
@@ -80,15 +141,15 @@ def data_longa(iso):
     return f'{d.day} de {MESES[d.month - 1]} de {d.year}'
 
 
-def filme_html():
-    return (f'<figure class="vid"><a href="{FILME["url"]}" rel="noopener">'
-            f'<img src="/assets/filme-nowhawk.jpg" width="1280" height="720" loading="lazy" '
-            f'alt="Informação demais. Peso de menos. Filme do NowHawk no YouTube"></a>'
-            f'<figcaption>Assista ao filme no YouTube ({FILME["duration"]})</figcaption></figure>')
+def filme_html(f):
+    return (f'<figure class="vid"><a href="{f["url"]}" rel="noopener">'
+            f'<img src="/assets/{f["img"]}" width="1280" height="720" loading="lazy" alt="{esc(f["alt"])}"></a>'
+            f'<figcaption>{esc(f["legenda"])} ({f["duration"]})</figcaption></figure>')
 
 
 def build_artigo(a, out_dir, icon_tag):
     url = f'{SITE}artigos/{a["slug"]}/'
+    filme = a.get('filme') or FILME
     title = a['title'] + ' | NowHawk'
     trail = [('Início', SITE), ('Artigos', SITE + 'artigos/'), (a['title'], url)]
     cites = [{'@type': 'CreativeWork', 'name': n, **({'url': u} if u else {})} for n, u in a['cites']]
@@ -96,17 +157,18 @@ def build_artigo(a, out_dir, icon_tag):
         {'@type': 'Article', '@id': url + '#article', 'url': url, 'mainEntityOfPage': url, 'headline': a['title'],
          'description': a['desc'], 'inLanguage': 'pt-BR', 'datePublished': a['published'], 'dateModified': a['modified'],
          'author': arquivo.ORG, 'publisher': arquivo.ORG, 'isPartOf': {'@id': SITE + '#website'},
-         'image': FILME['thumb'], 'isAccessibleForFree': True,
+         'image': filme['thumb'], 'isAccessibleForFree': True,
          'about': [{'@type': 'Thing', 'name': t} for t in a['about']], 'keywords': ', '.join(a['about']),
-         'citation': cites, 'sameAs': [a['linkedin']],
+         'citation': cites, **({'sameAs': [a['linkedin']]} if a.get('linkedin') else {}),
          'breadcrumb': {'@id': url + '#crumbs'}},
         setores.crumbs_ld(url, trail)]}
     body = (f'{crumbs(trail)}\n<h1>{esc(a["title"])}</h1>\n'
-            f'<p class="by">NowHawk · {data_longa(a["published"])} · também no <a href="{a["linkedin"]}" rel="noopener">LinkedIn</a></p>\n'
-            + a['body'].replace('%FILME%', filme_html()))
+            f'<p class="by">NowHawk · {data_longa(a["published"])}'
+            + (f' · também no <a href="{a["linkedin"]}" rel="noopener">LinkedIn</a>' if a.get('linkedin') else '') + '</p>\n'
+            + a['body'].replace('%FILME%', filme_html(filme)))
     h = page(title, a['desc'], url, ld, icon_tag, body, kind='article')
     h = h.replace('<style>', '<style>' + CSS, 1)
-    h = h.replace(f'{SITE}assets/og-pt-3.png', FILME['thumb']).replace(
+    h = h.replace(f'{SITE}assets/og-pt-3.png', filme['thumb']).replace(
         '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">',
         '<meta property="og:image:width" content="1280">\n<meta property="og:image:height" content="720">')
     setores.write(out_dir, f'artigos/{a["slug"]}', h)
