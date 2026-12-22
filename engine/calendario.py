@@ -115,6 +115,7 @@ def build(out_dir, icon_tag, today):
     ult = max(e[0].month for e in ev if e[3] == 'IBGE')
     aviso = ('' if ult == 12 else f'<p class="src2">O IBGE já confirmou parte das datas até {dv.MESES[ult - 1]}. '
              'As outras entram aqui sozinhas quando ele publicar.</p>')
+    reforma = ' Para as datas dos impostos, veja a <a href="/reforma-tributaria-2027/">reforma tributária em 2027</a>.' if year == 2027 else ''
     title = f'Calendário econômico {year}: IPCA, Copom, PIB e desemprego | NowHawk'
     desc = (f'As datas confirmadas de {year}: ' + (f'IPCA{" de " + ip[2] if ip[2] else ""} em {dd(ip[0])}, ' if ip else '') + (f'Copom em {dd(co[0])}, ' if co else '')
             + (f'PIB em {dd(pib[0])}. ' if pib else '') + 'Mês a mês, com a fonte oficial e um arquivo para a sua agenda.')
@@ -135,7 +136,7 @@ def build(out_dir, icon_tag, today):
 <p class="src2">IBGE: calendário oficial de divulgações. Banco Central: calendário das reuniões do Copom; a ata sai na terça-feira seguinte à decisão{ata_exc}. As datas podem mudar; confira sempre a fonte.</p>
 <section class="sec qa" aria-labelledby="qa-t"><h2 id="qa-t">Perguntas</h2>
 {''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq)}</section>
-<p class="note">Veja também a <a href="/agenda/">agenda econômica da semana</a>, o <a href="/copom/">Copom</a>, o <a href="/ipca/">IPCA mês a mês</a> e o <a href="/boletim-focus/">Boletim Focus semana a semana</a>.</p>
+<p class="note">Veja também a <a href="/agenda/">agenda econômica da semana</a>, o <a href="/copom/">Copom</a>, o <a href="/ipca/">IPCA mês a mês</a> e o <a href="/boletim-focus/">Boletim Focus semana a semana</a>.{reforma}</p>
 '''
     setores.write(out_dir, 'calendario-economico', dv.page(title, desc, URL, ld, icon_tag, html))
     with open(os.path.join(out_dir, 'calendario-economico.ics'), 'w', encoding='utf-8', newline='') as f:

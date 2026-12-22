@@ -1021,6 +1021,14 @@ def build_all(out_dir, home_html, data):
             rows.append((u, 'weekly', '0.9', z(datetime(today.year, today.month, today.day, 3, tzinfo=timezone.utc)), None))
     except Exception as e:  # never stop the site build
         print(f'calendario: {e}')
+    try:
+        import reforma
+        u = reforma.build(out_dir, icon_tag, today)
+        rows.append((u, 'weekly', '0.9', reforma.ATUALIZADO, None))
+        if (today - date.fromisoformat(reforma.ATUALIZADO)).days <= 2:
+            fresh.append(u)
+    except Exception as e:  # never stop the site build
+        print(f'reforma: {e}')
     build_quadro(out_dir, data)
     u = build_seu_site(out_dir, icon_tag, data)
     rows.append((u, 'monthly', '0.6', '2026-12-20', None))
