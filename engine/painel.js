@@ -331,9 +331,9 @@ function render(D) {
   const c7 = card(g4, `${int(S.paginas)} páginas publicadas`, 'As que estão no mapa do site, para o Google e o Bing');
   hbars(c7, S.por_tipo || [], int);
   const c8 = card(g4, 'Buscas e visitas');
-  c8.append(el('p', 'empty', 'Quantas vezes o site aparece e é clicado no Google e no Bing está nos painéis deles. Visitas ao site ainda não são medidas: isso pede um contador sem cookies.'));
+  c8.append(el('p', 'empty', 'Quantas vezes o site aparece e é clicado no Google e no Bing está nos painéis deles. As visitas ao site, a origem delas e o funil da assinatura estão no Umami, um contador sem cookies.'));
   const lk = el('div', 'lks');
-  [['Google Search Console', 'https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Anowhawk.com'],
+  [['Umami (visitas)', 'https://cloud.umami.is/analytics/eu/websites/e9d4a90c-9717-4183-8d10-47822b18810d'], ['Google Search Console', 'https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Anowhawk.com'],
    ['Bing Webmaster Tools', 'https://www.bing.com/webmasters/home?siteUrl=https://nowhawk.com/'],
    ['Asaas', 'https://www.asaas.com/'], ['Resend', 'https://resend.com/broadcasts']].forEach(([n, h]) => {
     const a = el('a', 'lk', n); a.href = h; a.target = '_blank'; a.rel = 'noopener'; lk.append(a);
