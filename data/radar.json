@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T17:17:41Z",
+ "updated": "2026-12-22T17:33:13Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T17:17:41Z",
-   "seconds": 1.8
+   "at": "2026-12-22T17:33:13Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T17:17:41Z",
-   "seconds": 0.3
+   "at": "2026-12-22T17:33:13Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T17:17:41Z",
-   "seconds": 2.6
+   "at": "2026-12-22T17:33:13Z",
+   "seconds": 4.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T17:17:41Z",
-   "seconds": 1.4
+   "at": "2026-12-22T17:33:13Z",
+   "seconds": 2.4
   },
   "expectativas": {
    "ok": true,
@@ -224,10 +224,28 @@
    "time": "2026-12-22T17:17:06Z"
   },
   {
+   "title": "Houthis and Yemen government trade blame after strike kills 17",
+   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T17:11:51Z"
+  },
+  {
+   "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+   "source": "The Guardian",
+   "time": "2026-12-22T17:11:27Z"
+  },
+  {
    "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
    "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T17:11:00Z"
+  },
+  {
+   "title": "Reform UK Christmas advert filmed in village church despite diocese warning against it",
+   "url": "https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
+   "source": "The Guardian",
+   "time": "2026-12-22T17:00:08Z"
   },
   {
    "title": "US plan to tackle deadly measles outbreak fails to prioritize vaccination",
@@ -270,24 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
    "source": "The New York Times",
    "time": "2026-12-22T15:48:40Z"
-  },
-  {
-   "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-   "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-   "source": "France 24",
-   "time": "2026-12-22T15:48:05Z"
-  },
-  {
-   "title": "French families brace for heated holiday debates as election looms",
-   "url": "https://www.france24.com/en/france/20261222-french-families-brace-for-holiday-debates-as-election-looms",
-   "source": "France 24",
-   "time": "2026-12-22T15:33:33Z"
-  },
-  {
-   "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-   "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T15:28:27Z"
   }
  ],
  "brasil_no_mundo": [
