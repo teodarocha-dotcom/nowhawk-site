@@ -219,6 +219,7 @@ section{position:relative}
 .radar{padding:clamp(72px,9vw,120px) 0;background:var(--wh)}
 .rd-h{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
 .rd-h .lead{margin:0;max-width:48ch}
+.rd-pauta{margin:28px 0 0}.rd-pauta a{display:inline-block;padding:10px 0;font:400 clamp(22px,2.4vw,28px)/1.2 var(--serif);color:var(--co);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 .rd-meta{display:flex;gap:10px 28px;flex-wrap:wrap;margin-top:28px;padding:14px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);font-size:15px;color:var(--mute)}
 .rd-meta b{color:var(--ink);font-weight:600}
 .rd-live{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:600}
@@ -252,6 +253,7 @@ section{position:relative}
 </style>
 <section class="radar" id="radar" aria-labelledby="radar-t"><div class="w">
 <div class="rd-h"><h2 class="big" id="radar-t">Radar ao vivo.</h2><p class="lead">O Brasil e o mundo como o falcão enxerga agora: as últimas manchetes, os números do Banco Central e o que o mercado espera. Cada linha leva à sua fonte.</p></div>
+<p class="rd-pauta"><a href="/reforma-tributaria-2027/">Reforma tributária em 2027: veja o que muda no seu setor.</a></p>
 <div class="rd-meta"><span class="rd-live"><i></i>Atualizado às <b id="rd-time">--:--</b></span><span>A cada 15 minutos, de fontes abertas</span><span class="rd-read" id="rd-read" tabindex="-1" aria-live="polite"></span></div>
 <div class="rd-g">
 <div class="rd-col"><h3>Brasil</h3><p>Agência Brasil, a agência pública de notícias</p><ol class="rd-list" id="rd-br"></ol></div>
@@ -664,7 +666,7 @@ section{position:relative}
 .foot-b{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap;margin-top:56px;padding-top:20px;border-top:1px solid #232B4D;font-size:14px}
 .foot-b .flang a{padding:10px 0}
 .foot h4{font:500 13px var(--sans);color:#7F88AA;margin:0 0 10px}
-.foot .addr{margin:28px 0 0;font:400 17px/1.55 var(--sans);color:#fff}.foot .addr b{display:block;font:500 13px var(--sans);color:#8E97BA;margin:0 0 6px}
+.foot .addr{margin:30px 0 0;padding:22px 0 0;border-top:1px solid #232B4D;max-width:420px;font:400 16px/1.6 var(--sans);color:#C9CEE2}.foot .addr b{display:block;font:500 13px/1.3 var(--sans);color:#8E97BA}.foot .addr strong{display:block;font:600 clamp(17px,5vw,20px)/1.3 var(--sans);letter-spacing:-.015em;color:#fff;margin:8px 0 6px}.foot .addr span{display:block}@media(min-width:901px) and (max-width:1200px){.foot .addr strong{font-size:17px}}@media(max-width:900px){.foot .addr{max-width:none;padding-bottom:24px;border-bottom:1px solid #232B4D}}
 .legal-id{margin:8px 0 0;font-size:12px;line-height:1.5;color:#737C9E}
 .credit{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;margin:18px 0 0;font-size:13px;line-height:1.5;color:#7F88AA}.credit-n{display:inline-flex;align-items:center;gap:6px;color:#AEB4CC}.credit img{height:16px;width:auto;display:block}
 @media(max-width:900px){.foot-g{grid-template-columns:1fr 1fr}.foot-g>div:first-child{grid-column:1/-1}.foot a{padding:11px 0}.foot h4{margin-bottom:2px}}
@@ -679,7 +681,7 @@ section{position:relative}
 
 <footer class="foot"><div class="w">
 <div class="foot-g">
-<div><div style="display:flex;align-items:center;gap:12px;color:#fff;font:700 22px var(--sans);letter-spacing:-.02em"><svg class="mk " width="41.6" height="18" viewBox="0 0 1000.0 432.6" aria-hidden="true"><use href="#nh-hawk" fill="#FFFFFF"></use><use href="#nh-eye" fill="#FFFFFF"></use><use href="#nh-eye" fill="#FF5B3A"></use></svg>NowHawk</div><p style="margin:16px 0 0;font:italic 400 22px var(--serif);color:#fff">Saiba antes da reunião.</p><address class="addr"><b>Endereço comercial</b>Avenida Brigadeiro Faria Lima,&nbsp;1811, ESC&nbsp;1119<br>Jardim Paulistano, São Paulo&nbsp;(SP)<br>CEP&nbsp;01452-001</address></div>
+<div><div style="display:flex;align-items:center;gap:12px;color:#fff;font:700 22px var(--sans);letter-spacing:-.02em"><svg class="mk " width="41.6" height="18" viewBox="0 0 1000.0 432.6" aria-hidden="true"><use href="#nh-hawk" fill="#FFFFFF"></use><use href="#nh-eye" fill="#FFFFFF"></use><use href="#nh-eye" fill="#FF5B3A"></use></svg>NowHawk</div><p style="margin:16px 0 0;font:italic 400 22px var(--serif);color:#fff">Saiba antes da reunião.</p><address class="addr"><b>Endereço comercial</b><strong>Avenida Brigadeiro Faria Lima,&nbsp;1811</strong><span>ESC&nbsp;1119, Jardim Paulistano</span><span>São Paulo&nbsp;(SP), CEP&nbsp;01452-001</span></address></div>
 <nav aria-label="Produto"><h4 aria-level="3">Produto</h4><a href="#radar">Radar ao vivo</a><a href="/conjuntura/">Resumo da conjuntura</a><a href="/indicadores/">Indicadores do Brasil</a><a href="/expectativas/">Projeções do mercado</a><a href="/copom/">Copom</a><a href="/agenda/">Agenda econômica</a><a href="/termometro/">Termômetro NowHawk</a><a href="#pricing">Morning Brief</a><a href="/exemplo/">Brief de exemplo</a><a href="/setores/">Setores</a><a href="#start">Assinar</a><a href="#teams">Para equipes</a></nav>
 <nav aria-label="Empresa"><h4 aria-level="3">Empresa</h4><a href="#flight">Como funciona</a><a href="/metodo/">Nossos padrões</a><a href="/quem-faz/">Quem faz</a><a href="mailto:contato@nowhawk.com">Contato</a><a href="/radar-executivo/">Radar executivo</a><a href="/artigos/">Artigos</a><a href="https://www.youtube.com/@nowhawk" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/company/nowhawk/" rel="me noopener">LinkedIn</a><a href="https://www.instagram.com/nowhawkintelligence/" rel="me noopener">Instagram</a></nav>
 <nav aria-label="Jurídico"><h4 aria-level="3">Jurídico</h4><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/privacidade/#cookies">Cookies</a></nav>

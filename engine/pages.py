@@ -17,9 +17,11 @@ ENDERECO_1 = 'Avenida Brigadeiro Faria Lima, 1811, ESC 1119'
 ENDERECO_2 = 'Jardim Paulistano, São Paulo (SP), CEP 01452-001'
 ENDERECO = f'{ENDERECO_1}, {ENDERECO_2}'
 ENDERECO_LD = {'@type': 'PostalAddress', 'streetAddress': 'Avenida Brigadeiro Faria Lima, 1811, ESC 1119', 'addressLocality': 'São Paulo', 'addressRegion': 'SP', 'postalCode': '01452-001', 'addressCountry': 'BR'}
-_l1, _l2 = ENDERECO_1.replace('Lima, 1811', 'Lima,&nbsp;1811').replace('ESC ', 'ESC&nbsp;'), ENDERECO_2.replace('CEP ', 'CEP&nbsp;').replace('Paulo (SP)', 'Paulo&nbsp;(SP)')
-ENDERECO_RODAPE = f'<address class="addr"><b>Endereço comercial</b>{_l1}<br>{_l2}</address>'
-ENDERECO_CARTAO = f'<address class="addr-c"><b>Endereço comercial</b><strong>{_l1}</strong>{_l2}</address>'
+# three lines that each read whole on a phone: street, office and district, city and postcode
+_LINHAS = ('<b>Endereço comercial</b><strong>Avenida Brigadeiro Faria Lima,&nbsp;1811</strong>'
+           '<span>ESC&nbsp;1119, Jardim Paulistano</span><span>São Paulo&nbsp;(SP), CEP&nbsp;01452-001</span>')
+ENDERECO_RODAPE = f'<address class="addr">{_LINHAS}</address>'
+ENDERECO_CARTAO = f'<address class="addr-c">{_LINHAS}</address>'
 
 SITE = 'https://nowhawk.com/'
 # Full organization node: Google reads each page alone, so a bare {'@id'} has no name there.
@@ -127,8 +129,8 @@ h1{font:400 clamp(48px,8vw,84px)/.96 var(--serif);letter-spacing:-.01em;margin:6
 .box h2{font:400 clamp(30px,4vw,40px)/1.08 var(--serif);margin:0}.box p{color:var(--pale);margin:12px 0 22px;max-width:52ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;background:#fff;color:var(--co);font-weight:600;text-decoration:none}
 .foot{background:var(--ink);color:#AEB4CC;font-size:14px;padding:36px 0}.foot .w{max-width:1180px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-.foot .addr{width:100%;font:400 17px/1.5 var(--sans);color:#fff;padding-bottom:22px;border-bottom:1px solid #232B4D}.foot .addr b,.addr-c b{display:block;font-weight:500;font-size:14px;color:#8E97BA}
-.addr-c{font:400 17px/1.5 var(--sans);background:#fff;border-radius:18px;padding:22px 24px;margin:18px 0 0;max-width:560px}.addr-c b{color:var(--mute)}.addr-c strong{display:block;font:400 clamp(23px,3vw,28px)/1.2 var(--serif);color:var(--co);margin:4px 0 2px}
+.foot .addr{width:100%;font:400 16px/1.6 var(--sans);color:#C9CEE2;padding-bottom:26px;margin-bottom:6px;border-bottom:1px solid #232B4D}.foot .addr b,.addr-c b{display:block;font-weight:500;font-size:14px;line-height:1.3;color:#8E97BA}.foot .addr strong,.addr-c strong{display:block;font:600 clamp(16.5px,4.6vw,20px)/1.3 var(--sans);letter-spacing:-.015em;color:#fff;margin:8px 0 6px}.addr span,.addr-c span{display:block}
+.addr-c{font:400 17px/1.55 var(--sans);background:#fff;border-radius:18px;padding:22px 24px;margin:18px 0 0;max-width:560px}.addr-c b{color:var(--mute)}.addr-c strong{color:var(--co)}
 .foot nav{display:flex;flex-wrap:wrap;gap:0 22px}.foot a{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}.foot a:hover{color:#fff}.foot .cr{color:#7F88AA;font-size:13px;width:100%}
 @keyframes nh-blink{0%,41%,44%,86%,89%,92.5%,95.5%,100%{transform:scaleY(1)}42.5%,87.5%,94%{transform:scaleY(.08)}}
 .top .brand .eye{transform-box:view-box;transform-origin:773px 108px;animation:nh-blink 8s ease-in-out infinite}
