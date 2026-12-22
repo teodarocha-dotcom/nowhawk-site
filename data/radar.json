@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T21:28:49Z",
+ "updated": "2026-12-22T21:44:21Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T21:28:49Z",
-   "seconds": 1.5
+   "at": "2026-12-22T21:44:21Z",
+   "seconds": 2.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T21:28:49Z",
-   "seconds": 0.3
+   "at": "2026-12-22T21:44:21Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T21:28:49Z",
-   "seconds": 2.2
+   "at": "2026-12-22T21:44:21Z",
+   "seconds": 5.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T21:28:49Z",
-   "seconds": 2.3
+   "at": "2026-12-22T21:44:21Z",
+   "seconds": 0.8
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,24 @@
  ],
  "agro": [
   {
+   "title": "Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-queda-em-chicago-pressiona-precos-no-brasil-e-negocios-devem-ser-retomados-apenas-em-janeiro/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T21:14:33Z"
+  },
+  {
+   "title": "Portaria redefine critérios de seguros em concessões de portos, aeroportos e hidrovias",
+   "url": "https://www.canalrural.com.br/politica/portaria-redefine-criterios-de-seguros-em-concessoes-de-portos-aeroportos-e-hidrovias/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T21:13:26Z"
+  },
+  {
+   "title": "Eldorado Brasil conquista dois prêmios por inovação industrial no Congresso Internacional da ABTCP",
+   "url": "https://www.canalrural.com.br/agricultura/investimento-em-pesquisa-rende-a-eldorado-brasil-dois-premios-por-inovacao-industrial-no-congresso-internacional-da-abtcp/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T21:06:07Z"
+  },
+  {
    "title": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
    "url": "https://agfeed.com.br/negocios/com-dividas-de-r-452-milhoes-grupo-santa-fe-entra-com-pedido-de-recuperacao-judicial",
    "source": "AgFeed",
@@ -154,24 +172,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/tempestade-com-ventos-de-ate-100-km-h-no-sul-deve-se-estender-para-mais-areas/",
    "source": "Canal Rural",
    "time": "2026-12-22T19:40:38Z"
-  },
-  {
-   "title": "Soja: consultoria vê cenário de ajustes nos preços e oportunidades de valorização em 2027",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-consultoria-ve-cenario-de-ajustes-nos-precos-e-oportunidades-de-valorizacao-em-2027/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T18:55:28Z"
-  },
-  {
-   "title": "Inteligência artificial ajuda o agricultor em uma das escolhas mais difíceis da safra: quais cultivares plantar e qual o melhor posicionamento?",
-   "url": "https://www.canalrural.com.br/projetos/conteudo-patrocinado/inteligencia-artificial-ajuda-o-agricultor-em-uma-das-escolhas-mais-dificeis-da-safra-quais-cultivares-plantar-e-qual-o-melhor-posicionamento/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T18:55:19Z"
-  },
-  {
-   "title": "Escala 5×2 pode reduzir oferta de frango e suíno e elevar preços em 2027, diz consultoria",
-   "url": "https://www.canalrural.com.br/aves-e-suinos/escala-5x2-pode-reduzir-oferta-de-frango-e-suino-e-elevar-precos-em-2027-diz-consultoria/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T18:33:29Z"
   },
   {
    "title": "FS dá start nas operações de nova usina em Mato Grosso com investimento de R$ 2 bi",
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Share Energy set to increase electricity prices by 21%",
+   "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T21:37:36Z"
+  },
+  {
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T21:32:03Z"
+  },
+  {
    "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
    "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -227,7 +239,13 @@
    "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
    "source": "The New York Times",
-   "time": "2026-12-22T21:23:32Z"
+   "time": "2026-12-22T21:23:33Z"
+  },
+  {
+   "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+   "source": "The Guardian",
+   "time": "2026-12-22T21:15:51Z"
   },
   {
    "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
@@ -270,24 +288,6 @@
    "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T20:41:00Z"
-  },
-  {
-   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-   "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T20:38:00Z"
-  },
-  {
-   "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
-   "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
-   "source": "France 24",
-   "time": "2026-12-22T20:17:52Z"
-  },
-  {
-   "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
-   "source": "The Guardian",
-   "time": "2026-12-22T20:09:51Z"
   }
  ],
  "brasil_no_mundo": [
