@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T20:59:06Z",
+ "updated": "2026-12-22T21:13:55Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T20:59:06Z",
-   "seconds": 1.8
+   "at": "2026-12-22T21:13:55Z",
+   "seconds": 3.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T20:59:06Z",
+   "at": "2026-12-22T21:13:55Z",
    "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T20:59:06Z",
-   "seconds": 2.6
+   "at": "2026-12-22T21:13:55Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T20:59:06Z",
-   "seconds": 1.3
+   "at": "2026-12-22T21:13:55Z",
+   "seconds": 1.1
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,20 @@
   }
  },
  "brasil": [
+  {
+   "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+   "source": "Agência Brasil",
+   "time": "2026-12-22T21:01:00Z",
+   "tag": "Economia"
+  },
+  {
+   "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+   "source": "Agência Brasil",
+   "time": "2026-12-22T21:00:00Z",
+   "tag": "Saúde"
+  },
   {
    "title": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
@@ -102,23 +116,21 @@
    "source": "Agência Brasil",
    "time": "2026-12-22T09:54:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Motta diz que inquérito no caso Master comprovará correção de conduta",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T01:10:00Z",
-   "tag": "Política"
-  },
-  {
-   "title": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T00:41:00Z",
-   "tag": "Justiça"
   }
  ],
  "agro": [
+  {
+   "title": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
+   "url": "https://agfeed.com.br/negocios/com-dividas-de-r-452-milhoes-grupo-santa-fe-entra-com-pedido-de-recuperacao-judicial",
+   "source": "AgFeed",
+   "time": "2026-12-22T21:00:06Z"
+  },
+  {
+   "title": "Moagem de cana recua no Norte e Nordeste, mas safra deve crescer 6,4%",
+   "url": "https://www.canalrural.com.br/agricultura/cana/moagem-de-cana-recua-no-norte-e-nordeste-mas-safra-deve-crescer-64/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T21:00:00Z"
+  },
   {
    "title": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
    "url": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/",
@@ -162,12 +174,6 @@
    "time": "2026-12-22T18:33:29Z"
   },
   {
-   "title": "FS inicia operação de quarta usina de etanol de milho em Mato Grosso",
-   "url": "https://www.canalrural.com.br/economia/fs-inicia-operacao-de-quarta-usina-de-etanol-de-milho-em-mato-grosso/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T18:23:19Z"
-  },
-  {
    "title": "FS dá start nas operações de nova usina em Mato Grosso com investimento de R$ 2 bi",
    "url": "https://agfeed.com.br/negocios/fs-da-start-nas-operacoes-de-nova-usina-em-mato-grosso-com-investimento-de-r-2-bi",
    "source": "AgFeed",
@@ -208,15 +214,21 @@
    "url": "https://agfeed.com.br/economia/setor-de-maquinas-agricolas-encolhe-a-metade-em-quatro-anos-e-ja-ve-demanda-represada-de-r-40-bi",
    "source": "AgFeed",
    "time": "2026-12-21T15:06:13Z"
-  },
-  {
-   "title": "ARTIGO – Paradoxo do agro nacional é um desafio para o próximo governo",
-   "url": "https://agfeed.com.br/campo-das-ideias/paradoxo-do-agro-nacional-e-um-desafio-para-o-proximo-governo",
-   "source": "AgFeed",
-   "time": "2026-12-21T13:09:59Z"
   }
  ],
  "mundo": [
+  {
+   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T21:08:21Z"
+  },
+  {
+   "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+   "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T21:00:05Z"
+  },
   {
    "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
@@ -228,12 +240,6 @@
    "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
    "source": "The New York Times",
    "time": "2026-12-22T20:41:41Z"
-  },
-  {
-   "title": "What to Know About the Anti-Government Protests in Israel",
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T20:41:36Z"
   },
   {
    "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
@@ -270,12 +276,6 @@
    "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T19:58:00Z"
-  },
-  {
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T19:51:49Z"
   },
   {
    "title": "UK grid operator says it may need more cash as balancing costs rise",
