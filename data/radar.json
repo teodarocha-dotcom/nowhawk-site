@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T07:39:07Z",
+ "updated": "2026-12-22T07:54:05Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T07:39:07Z",
-   "seconds": 1.1
+   "at": "2026-12-22T07:54:05Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T07:39:07Z",
-   "seconds": 0.7
+   "at": "2026-12-22T07:54:05Z",
+   "seconds": 1.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T07:39:07Z",
-   "seconds": 2.5
+   "at": "2026-12-22T07:54:05Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T07:39:07Z",
-   "seconds": 1.6
+   "at": "2026-12-22T07:54:05Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "Government borrows less than expected in November",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T07:38:43Z"
+  },
+  {
    "title": "UK borrows less than expected in November as debt interest rates fall",
    "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
    "source": "The Guardian",
@@ -222,6 +228,12 @@
    "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
    "source": "The Guardian",
    "time": "2026-12-22T07:26:22Z"
+  },
+  {
+   "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+   "source": "The Guardian",
+   "time": "2026-12-22T07:12:12Z"
   },
   {
    "title": "India news: New orders bar foreigners from joining protests",
@@ -240,12 +252,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T07:02:18Z"
-  },
-  {
-   "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
-   "url": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
-   "source": "The Guardian",
-   "time": "2026-12-22T07:00:59Z"
   },
   {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -276,12 +282,6 @@
    "url": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T04:51:00Z"
-  },
-  {
-   "title": "Live: Macron to meet with Lebanese president in Beirut",
-   "url": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
-   "source": "France 24",
-   "time": "2026-12-22T04:33:21Z"
   }
  ],
  "brasil_no_mundo": [
