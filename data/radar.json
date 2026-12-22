@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T19:59:46Z",
+ "updated": "2026-12-22T20:14:30Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T19:59:46Z",
-   "seconds": 2.5
+   "at": "2026-12-22T20:14:30Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T19:59:46Z",
+   "at": "2026-12-22T20:14:30Z",
    "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T19:59:46Z",
-   "seconds": 5.3
+   "at": "2026-12-22T20:14:30Z",
+   "seconds": 4.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T19:59:46Z",
-   "seconds": 1.4
+   "at": "2026-12-22T20:14:30Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,18 @@
  ],
  "agro": [
   {
+   "title": "Calor vai dar trégua? Previsão aponta até 40°C, temporais e muita chuva no dia 1º de janeiro; saiba onde",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calor-vai-dar-tregua-previsao-aponta-ate-40c-temporais-e-muita-chuva-no-dia-1o-de-janeiro-saiba-onde/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T19:50:54Z"
+  },
+  {
+   "title": "Tempestade com ventos de até 100 km/h no Sul deve se estender para mais áreas",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/tempestade-com-ventos-de-ate-100-km-h-no-sul-deve-se-estender-para-mais-areas/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T19:40:38Z"
+  },
+  {
    "title": "Soja: consultoria vê cenário de ajustes nos preços e oportunidades de valorização em 2027",
    "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-consultoria-ve-cenario-de-ajustes-nos-precos-e-oportunidades-de-valorizacao-em-2027/",
    "source": "Canal Rural",
@@ -154,18 +166,6 @@
    "url": "https://www.canalrural.com.br/economia/vbp-agropecuario-do-parana-deve-atingir-r-2167-bilhoes-em-2026/",
    "source": "Canal Rural",
    "time": "2026-12-22T18:14:00Z"
-  },
-  {
-   "title": "Adulteração de fertilizantes causa prejuízo de R$ 35 milhões entre 2021 e 2025, aponta Anda",
-   "url": "https://www.canalrural.com.br/agricultura/agronegocio/adulteracao-de-fertilizantes-causa-prejuizo-de-r-35-milhoes-entre-2021-e-2025-aponta-anda/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T17:52:09Z"
-  },
-  {
-   "title": "Seapi mantém sobreaviso para notificações no Natal e no Ano Novo",
-   "url": "https://www.canalrural.com.br/politica/seapi-mantem-sobreaviso-para-notificacoes-no-natal-e-no-ano-novo/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T17:34:11Z"
   },
   {
    "title": "FS dá start nas operações de nova usina em Mato Grosso com investimento de R$ 2 bi",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Ukraine claims first successful use of its own ballistic missile",
+   "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T19:58:00Z"
+  },
   {
    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
    "source": "The Guardian",
    "time": "2026-12-22T18:28:49Z"
-  },
-  {
-   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T18:05:19Z"
   }
  ],
  "brasil_no_mundo": [
