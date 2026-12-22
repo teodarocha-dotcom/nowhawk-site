@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T08:23:47Z",
+ "updated": "2026-12-22T08:38:17Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T08:23:47Z",
-   "seconds": 2.0
+   "at": "2026-12-22T08:38:17Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T08:23:47Z",
-   "seconds": 0.3
+   "at": "2026-12-22T08:38:17Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T08:23:47Z",
-   "seconds": 2.5
+   "at": "2026-12-22T08:38:17Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T08:23:47Z",
-   "seconds": 1.5
+   "at": "2026-12-22T08:38:17Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -218,7 +218,7 @@
    "time": "2026-12-22T08:18:29Z"
   },
   {
-   "title": "Iran’s IRGC says it hits US Patriot missile site at Kuwait military base",
+   "title": "Iran’s IRGC says it hit US Patriot missile site at Kuwait military base",
    "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T08:14:20Z"
