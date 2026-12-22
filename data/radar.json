@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T22:13:38Z",
+ "updated": "2026-12-22T22:28:18Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T22:13:38Z",
-   "seconds": 4.7
+   "at": "2026-12-22T22:28:18Z",
+   "seconds": 3.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T22:13:38Z",
-   "seconds": 0.3
+   "at": "2026-12-22T22:28:18Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T22:13:38Z",
-   "seconds": 3.5
+   "at": "2026-12-22T22:28:18Z",
+   "seconds": 3.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T22:13:38Z",
-   "seconds": 1.4
+   "at": "2026-12-22T22:28:18Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "US: Trump meets new Israeli PM Eisenkot for first time",
+   "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T22:22:00Z"
+  },
+  {
+   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T22:17:03Z"
+  },
+  {
+   "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+   "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T22:06:12Z"
+  },
+  {
    "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
    "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -270,24 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T21:09:30Z"
-  },
-  {
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T21:08:21Z"
-  },
-  {
-   "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-   "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T21:00:05Z"
-  },
-  {
-   "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-   "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T20:57:23Z"
   }
  ],
  "brasil_no_mundo": [
