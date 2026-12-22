@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T01:25:57Z",
+ "updated": "2026-12-22T01:40:45Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T01:25:57Z",
-   "seconds": 4.4
+   "at": "2026-12-22T01:40:45Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T01:25:57Z",
-   "seconds": 0.2
+   "at": "2026-12-22T01:40:45Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T01:25:57Z",
-   "seconds": 1.8
+   "at": "2026-12-22T01:40:45Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T01:25:57Z",
-   "seconds": 2.5
+   "at": "2026-12-22T01:40:45Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,18 @@
  ],
  "mundo": [
   {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T01:35:15Z"
+  },
+  {
+   "title": "Poland detains four suspected of Russia-linked arson plots",
+   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T01:12:23Z"
+  },
+  {
    "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
    "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
    "source": "The New York Times",
@@ -242,12 +254,6 @@
    "time": "2026-12-21T23:43:42Z"
   },
   {
-   "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T23:42:12Z"
-  },
-  {
    "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
    "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -258,12 +264,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T23:02:47Z"
-  },
-  {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T22:52:24Z"
   },
   {
    "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
@@ -293,19 +293,19 @@
   }
  ],
  "indicadores": {
-  "dolar": {
-   "label": "Dólar",
-   "value": 5.6755,
-   "prev": null,
-   "unit": "R$",
-   "date": "21/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
-  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
    "date": "22/12/2026",
+   "source": "Banco Central do Brasil"
+  },
+  "dolar": {
+   "label": "Dólar comercial",
+   "value": 5.6759,
+   "prev": 5.6807,
+   "unit": "R$",
+   "date": "21/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
