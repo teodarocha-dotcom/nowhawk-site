@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T17:48:09Z",
+ "updated": "2026-12-22T18:03:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T17:48:09Z",
-   "seconds": 3.6
+   "at": "2026-12-22T18:03:08Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T17:48:09Z",
-   "seconds": 0.7
+   "at": "2026-12-22T18:03:08Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T17:48:09Z",
-   "seconds": 4.4
+   "at": "2026-12-22T18:03:08Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T17:48:09Z",
-   "seconds": 4.4
+   "at": "2026-12-22T18:03:08Z",
+   "seconds": 3.3
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Adulteração de fertilizantes causa prejuízo de R$ 35 milhões entre 2021 e 2025, aponta Anda",
+   "url": "https://www.canalrural.com.br/agricultura/agronegocio/adulteracao-de-fertilizantes-causa-prejuizo-de-r-35-milhoes-entre-2021-e-2025-aponta-anda/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T17:52:09Z"
+  },
+  {
    "title": "Seapi mantém sobreaviso para notificações no Natal e no Ano Novo",
    "url": "https://www.canalrural.com.br/politica/seapi-mantem-sobreaviso-para-notificacoes-no-natal-e-no-ano-novo/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-22T16:05:04Z"
   },
   {
-   "title": "Portaria define critérios de importação do acordo Mercosul-EFTA para 2027",
-   "url": "https://www.canalrural.com.br/economia/portaria-define-criterios-de-importacao-do-acordo-mercosul-efta-para-2027/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T15:52:24Z"
-  },
-  {
    "title": "Sob pressão financeira, FMC suspende dividendos trimestrais para preservar caixa",
    "url": "https://agfeed.com.br/negocios/sob-pressao-financeira-fmc-suspende-dividendos-trimestrais-para-preservar-caixa",
    "source": "AgFeed",
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Trump announces deal to sell Red Cross building to his library foundation",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T17:49:16Z"
+  },
+  {
    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
    "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -228,18 +234,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T17:24:24Z"
-  },
-  {
-   "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T17:17:06Z"
-  },
-  {
-   "title": "Lebanon: French president has vowed to support government",
-   "url": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
-   "source": "France 24",
-   "time": "2026-12-22T17:12:37Z"
   },
   {
    "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
@@ -284,10 +278,16 @@
    "time": "2026-12-22T16:16:00Z"
   },
   {
-   "title": "Knesset to probe claims of Iran strike",
-   "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-   "source": "France 24",
-   "time": "2026-12-22T16:10:32Z"
+   "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T15:48:40Z"
+  },
+  {
+   "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+   "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T15:28:27Z"
   }
  ],
  "brasil_no_mundo": [
