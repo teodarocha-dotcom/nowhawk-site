@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T16:33:26Z",
+ "updated": "2026-12-22T16:48:15Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T16:33:26Z",
-   "seconds": 1.9
+   "at": "2026-12-22T16:48:15Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T16:33:26Z",
-   "seconds": 0.5
+   "at": "2026-12-22T16:48:15Z",
+   "seconds": 0.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T16:33:26Z",
-   "seconds": 2.8
+   "at": "2026-12-22T16:48:15Z",
+   "seconds": 1.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T16:33:26Z",
-   "seconds": 1.9
+   "at": "2026-12-22T16:48:15Z",
+   "seconds": 0.7
   },
   "expectativas": {
    "ok": true,
@@ -218,34 +218,40 @@
  ],
  "mundo": [
   {
+   "title": "US plan to tackle deadly measles outbreak fails to prioritize vaccination",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
+   "source": "The Guardian",
+   "time": "2026-12-22T16:44:05Z"
+  },
+  {
+   "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+   "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T16:42:00Z"
+  },
+  {
+   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T16:35:18Z"
+  },
+  {
+   "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T16:34:13Z"
+  },
+  {
    "title": "UN appoints first interim secretary-general in 65 years",
    "url": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T16:16:00Z"
   },
   {
-   "title": "Knesset to probe claims of Iran strike",
-   "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-   "source": "France 24",
-   "time": "2026-12-22T16:10:32Z"
-  },
-  {
-   "title": "US plan to tackle deadly measles outbreak fails to prioritize vaccination",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
-   "source": "The Guardian",
-   "time": "2026-12-22T16:05:22Z"
-  },
-  {
    "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
    "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
    "source": "The New York Times",
    "time": "2026-12-22T15:48:40Z"
-  },
-  {
-   "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-   "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-   "source": "France 24",
-   "time": "2026-12-22T15:48:05Z"
   },
   {
    "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T15:02:11Z"
-  },
-  {
-   "title": "As famine looms, the people of the world's youngest nation are losing hope",
-   "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-   "source": "NPR",
-   "time": "2026-12-22T14:43:21Z"
   }
  ],
  "brasil_no_mundo": [
