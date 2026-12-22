@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-22",
+ "kind": "edicao",
+ "sector": "financas",
+ "name": "Serviços financeiros",
+ "subject": "Finanças: 5 sinais para esta terça",
+ "abertura": "A reforma tributária ficou para março no STF, as projeções de mercado para 2027 mudaram, e o BCE e o Pix mostram que pagamentos digitais e risco cibernético andam juntos.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "por_que": "Prazo de adaptação de sistemas, preços e contratos muda. Acompanhar se o plenário do STF mantém o adiamento e quais regras de transição valem até março.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "hora": "2026-12-21T17:46:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+   "por_que": "Mexe com custo de captação, preço de crédito e prazos de operações. Acompanhar se a revisão se repete nos próximos boletins Focus.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+   "hora": "2026-12-21T13:45:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+   "por_que": "Pode reduzir o risco de gasto novo sem fonte de receita em União, estados e municípios. Acompanhar o texto final e como será aplicada.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+   "hora": "2026-12-21T22:34:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "BCE alerta pessoas a guardar dinheiro de emergência em casa com aumento de ciberataques",
+   "por_que": "Reguladores já tratam ataque cibernético como risco à continuidade de serviços financeiros. Vale rever planos de contingência de pagamentos e atendimento.",
+   "fonte": "France 24",
+   "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
+   "hora": "2026-12-21T17:50:09Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
+   "por_que": "Mostra pressão sobre a capacidade das instituições em dias de pico. Acompanhar estabilidade de sistemas e o efeito sobre meios de pagamento concorrentes.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+   "hora": "2026-12-21T16:41:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 22/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "21/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

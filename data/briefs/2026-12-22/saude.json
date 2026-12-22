@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-22",
+ "kind": "edicao",
+ "sector": "saude",
+ "name": "Saúde e farma",
+ "subject": "Saúde: 4 sinais para esta terça",
+ "abertura": "Hoje há poucos fatos de saúde com efeito direto: a Anvisa barrou um produto sem registro e surgem alertas sobre casos de coronavírus na China e calor extremo no Brasil.",
+ "sinais": [
+  {
+   "peso": 3,
+   "titulo": "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
+   "por_que": "Reforça a fiscalização sobre produtos sem registro. Empresas de saneantes e de produtos de saúde devem conferir se seus registros e a rotulagem estão em dia.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario",
+   "hora": "2026-12-21T20:35:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Casos de MERS confirmados na China: o que você precisa saber",
+   "por_que": "Acompanhar se surgem casos fora da China e se autoridades brasileiras emitem alertas de vigilância ou orientações para viajantes.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+   "hora": "2026-12-22T07:55:59Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "China em alerta após retorno de um coronavírus visto pela última vez em 2015",
+   "por_que": "Acompanhar se o alerta chinês leva a medidas sanitárias em viagens e comércio, o que afetaria cadeias de insumos e equipes em deslocamento.",
+   "fonte": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+   "hora": "2026-12-22T04:31:34Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+   "por_que": "Calor e chuva forte tendem a pressionar pronto-atendimentos e redes de saúde. Vale revisar escalas e logística de distribuição de medicamentos.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+   "hora": "2026-12-21T11:02:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 22/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "21/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

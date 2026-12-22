@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-22",
+ "kind": "edicao",
+ "sector": "energia",
+ "name": "Energia e clima",
+ "subject": "Energia: 5 sinais para esta terça",
+ "abertura": "A guerra com o Irã chegou ao Kuwait, o calor e as chuvas extremas do El Niño avançam no Brasil e a ANP abriu consultas sobre o mercado de gás e os combustíveis.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Kuwait condena ataques do Irã após Guarda Revolucionária dizer que atingiu base de mísseis Patriot dos EUA",
+   "por_que": "Ataques a um produtor do Golfo elevam o risco para o petróleo e o frete. Acompanhe o preço do petróleo e seu efeito nos combustíveis no Brasil.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+   "hora": "2026-12-22T08:14:20Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+   "por_que": "Calor forte tende a pressionar a demanda de eletricidade, e chuvas extremas ameaçam redes e operações. Acompanhe o planejamento de carga e a manutenção.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+   "hora": "2026-12-21T11:02:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "ANP abre consulta pública sobre fim da formulação de gasolina e diesel",
+   "por_que": "Distribuidoras e refinarias podem ter de rever contratos e processos. A consulta está aberta: vale checar o prazo e enviar contribuições.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/politica/anp-abre-consulta-publica-sobre-fim-da-formulacao-de-gasolina-e-diesel-2/",
+   "hora": "2026-12-21T20:17:36Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "ANP abre consulta pública sobre acordo para entidade administradora do mercado de gás",
+   "por_que": "A definição de quem administra o mercado de gás afeta regras de acesso e negociação. Vale acompanhar o prazo da consulta.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/economia/anp-abre-consulta-publica-sobre-acordo-para-entidade-administradora-do-mercado-de-gas/",
+   "hora": "2026-12-21T20:27:34Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
+   "por_que": "Operações costeiras e turismo no Nordeste acompanham a limpeza. Fique atento a novas manchas e a possíveis exigências de monitoramento.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
+   "hora": "2026-12-21T21:39:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 22/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "21/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

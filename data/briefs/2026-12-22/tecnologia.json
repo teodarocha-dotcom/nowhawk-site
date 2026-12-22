@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-22",
+ "kind": "edicao",
+ "sector": "tecnologia",
+ "name": "Tecnologia",
+ "subject": "Tecnologia: 5 sinais para esta terça",
+ "abertura": "Os EUA aprovaram restrições à exportação de chips de IA e a China promete reagir; no Brasil, a regulação da IA fica para fevereiro.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Congresso dos EUA aprova restrições à exportação de chips de IA após escândalo da Nvidia",
+   "por_que": "Pode afetar preço e prazo de entrega de chips de IA para empresas brasileiras. Acompanhe as regras de aplicação e a resposta de fornecedores e da China.",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "hora": "2026-12-22T06:54:51Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "China promete medidas contra leis dos EUA que restringem exportação de chips de IA",
+   "por_que": "Uma retaliação chinesa pode afetar a cadeia de suprimentos de tecnologia. Acompanhe quais medidas Pequim anunciará e se atingem componentes usados no Brasil.",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "hora": "2026-12-21T15:54:41Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
+   "por_que": "Empresas que desenvolvem ou usam IA seguem sem regras definidas até lá. Acompanhe o texto em fevereiro antes de fechar contratos e projetos de longo prazo.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
+   "hora": "2026-12-21T17:35:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "BCE alerta população a manter dinheiro de emergência em casa com alta de ciberataques",
+   "por_que": "Mostra o risco de ataques a sistemas de pagamento. Bancos e empresas com operações digitais no Brasil devem rever planos de contingência.",
+   "fonte": "France 24",
+   "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
+   "hora": "2026-12-21T17:50:09Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Avanços em IA aumentam riscos de cibersegurança no setor bancário digital",
+   "por_que": "Fraudes mais sofisticadas pressionam áreas de segurança de bancos e fintechs. Vale acompanhar se isso muda exigências sobre controles antifraude.",
+   "fonte": "DW",
+   "url": "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
+   "hora": "2026-12-22T09:04:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 22/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "21/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

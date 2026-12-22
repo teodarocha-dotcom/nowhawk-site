@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-22",
+ "kind": "edicao",
+ "sector": "publico",
+ "name": "Setor público",
+ "subject": "Setor público: 4 sinais para esta terça",
+ "abertura": "O STF decidiu adiar a reforma tributária por dois meses e discute limites às decisões monocráticas; a súmula contra pautas-bomba mexe nas contas de todas as esferas.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "por_que": "Muda o calendário de adaptação de empresas e governos aos novos tributos. Acompanhar a decisão do plenário do STF, que ainda avalia o adiamento para março.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "hora": "2026-12-21T17:46:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+   "por_que": "Cria limite a medidas que elevam despesas públicas sem previsão. Acompanhar o texto final e como União, estados e municípios passam a aplicá-lo.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+   "hora": "2026-12-21T22:34:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
+   "por_que": "O resultado pode mudar o peso de decisões individuais de ministros, que afetam regras e contratos com o governo. Acompanhar o placar e a tese final.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+   "hora": "2026-12-21T14:07:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "STF aprova acordo de R$ 1 bilhão entre União e Rondônia",
+   "por_que": "Mostra o STF como mediador de disputas financeiras entre União e estados. Acompanhar se outros estados buscam acordos semelhantes.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia",
+   "hora": "2026-12-21T18:54:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 22/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "21/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

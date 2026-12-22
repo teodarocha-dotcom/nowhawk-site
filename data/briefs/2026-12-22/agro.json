@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-22",
+ "kind": "edicao",
+ "sector": "agro",
+ "name": "Agronegócio",
+ "subject": "Agro: 5 sinais para esta terça",
+ "abertura": "Calor extremo e El Niño pressionam o campo, enquanto a quebra de frigorífico, o café e a alta da soja em Chicago movimentam os mercados do setor.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Com dívida milionária e cheques voadores, Frigorífico 3 Irmãos fecha e deixa produtores sem respostas",
+   "por_que": "Pecuaristas com animais ou pagamentos pendentes ficam expostos a perdas. Frigoríficos e fornecedores devem rever prazos, garantias e exposição a compradores com dívida alta.",
+   "fonte": "AgFeed",
+   "url": "https://agfeed.com.br/negocios/com-divida-milionaria-e-cheques-voadores-frigorifico-3-irmaos-fecha-e-deixa-produtores-sem-respostas",
+   "hora": "2026-12-21T20:32:42Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Soja fecha em forte alta em Chicago, com suporte do clima no Brasil e da demanda norte-americana",
+   "por_que": "Preço melhor em Chicago afeta decisões de venda e de contratos de soja. Acompanhar o clima nas lavouras brasileiras nas próximas semanas.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-fecha-em-forte-alta-em-chicago-com-suporte-do-clima-no-brasil-e-da-demanda-norte-americana/",
+   "hora": "2026-12-21T21:52:09Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+   "por_que": "Calor e chuva forte podem afetar lavouras, colheita e escoamento. Acompanhar a previsão regional para plantio, estradas e armazenagem.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+   "hora": "2026-12-21T11:02:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Selo verde mostra que 96% dos produtores de café de MG estão aptos a exportar para a UE",
+   "por_que": "A maior parte dos cafeicultores mineiros atende ao critério para o mercado europeu. Exportadoras devem confirmar a documentação de rastreabilidade dos lotes.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/agricultura/selo-verde-mostra-que-96-dos-produtores-de-cafe-de-mg-estao-aptos-a-exportar-para-a-ue/",
+   "hora": "2026-12-21T22:54:19Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio",
+   "por_que": "Menor volume com preço médio mais alto muda a receita dos exportadores. Acompanhar se o ritmo de embarques se mantém até o fim do mês.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/pecuaria/brasil-exportou-menos-carne-bovina-em-dezembro-mas-avancou-216-no-preco-medio/",
+   "hora": "2026-12-21T21:50:15Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 22/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "21/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-22",
+ "kind": "edicao",
+ "sector": "industria",
+ "name": "Indústria e logística",
+ "subject": "Indústria: 4 sinais para esta terça",
+ "abertura": "A reforma tributária ficou para março por acordo no STF, enquanto o Congresso americano restringe exportações de chips de IA e o Brasil define regras de seguro para concessões de portos.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "por_que": "Empresas ganham prazo para adaptar sistemas e contratos, mas seguem sem regra definitiva. Acompanhe o plenário do STF e o calendário de março.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "hora": "2026-12-21T17:46:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Congresso dos EUA aprova restrições à exportação de chips de IA após escândalo da Nvidia",
+   "por_que": "Afeta o comércio exterior de tecnologia. Quem importa equipamentos com chips avançados deve acompanhar as regras de aplicação e eventual retaliação chinesa.",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "hora": "2026-12-22T06:54:51Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Portaria define diretrizes para seguros em concessões de aeroportos, portos e hidrovias",
+   "por_que": "Muda exigências de seguro para operadores e usuários de infraestrutura logística. Vale checar os custos e as cláusulas em contratos de concessão.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/politica/portaria-define-diretrizes-para-seguros-em-concessoes-de-aeroportos-portos-e-hidrovias/",
+   "hora": "2026-12-21T21:01:57Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "ANP abre consulta pública sobre fim da formulação de gasolina e diesel",
+   "por_que": "Pode mudar a regulação de combustíveis, insumo central do frete. Acompanhe o prazo da consulta para enviar contribuições.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/politica/anp-abre-consulta-publica-sobre-fim-da-formulacao-de-gasolina-e-diesel-2/",
+   "hora": "2026-12-21T20:17:36Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 22/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "21/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

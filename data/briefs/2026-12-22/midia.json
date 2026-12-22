@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-22",
+ "kind": "edicao",
+ "sector": "midia",
+ "name": "Mídia e entretenimento",
+ "subject": "Mídia: 4 sinais para esta terça",
+ "abertura": "A regulação da inteligência artificial no Brasil ficou para fevereiro, enquanto os EUA aprovam limites à exportação de chips de IA e a Anthropic atualiza regras de uso do Claude.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
+   "por_que": "Empresas de mídia que usam IA ganham mais tempo sem regra definida. Acompanhe o texto que voltará à pauta em fevereiro, sobretudo direitos autorais e transparência.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
+   "hora": "2026-12-21T17:35:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Congresso dos EUA aprova restrições à exportação de chips de IA após escândalo da Nvidia",
+   "por_que": "Limites a chips de IA podem afetar a oferta de infraestrutura para ferramentas usadas por mídia e streaming. Acompanhe a reação da China e o efeito nos fornecedores.",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "hora": "2026-12-22T06:54:51Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Chefe da Microsoft critica o 'imposto crescente' criado pelos novos modelos de IA",
+   "por_que": "Se o custo de operar modelos de IA sobe, isso pesa em produção de conteúdo e publicidade. Acompanhe os preços de contratos de IA em 2027.",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "hora": "2026-12-21T20:46:23Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Anthropic atualiza a 'constituição' do Claude para conter o mau uso da IA",
+   "por_que": "Fornecedores de IA ajustam regras de uso. Acompanhe se redações e agências precisarão rever políticas internas sobre conteúdo gerado por IA.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+   "hora": "2026-12-22T03:24:09Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 22/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,68",
+   "21/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}
