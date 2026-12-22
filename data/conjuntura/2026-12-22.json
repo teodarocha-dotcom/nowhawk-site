@@ -248,5 +248,55 @@
     "hora": "2026-12-22T12:47:13Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-22T14:14:02Z",
+  "abertura": "Restrições dos EUA a chips de IA e tensão entre Irã e EUA dominam o noticiário, enquanto o STF e o clima mexem com o ambiente de negócios no Brasil.",
+  "abertura_en": "US limits on AI chips and Iran-US tensions dominate the news, while the Supreme Court and weather shape the business environment in Brazil.",
+  "abertura_es": "Las restricciones de EE.UU. a chips de IA y la tensión entre Irán y EE.UU. dominan las noticias, mientras el Supremo y el clima influyen en el entorno de negocios en Brasil.",
+  "itens": [
+   {
+    "titulo": "China e UE criticam medida dos EUA para restringir exportações de chips de IA",
+    "titulo_en": "China and EU criticise US move to restrict AI chip exports",
+    "titulo_es": "China y la UE critican medida de EE.UU. para restringir exportaciones de chips de IA",
+    "por_que": "Chips de IA são base de data centers e softwares. Restrições e retaliações podem encarecer ou atrasar equipamentos e serviços de tecnologia usados por empresas brasileiras.",
+    "por_que_en": "AI chips underpin data centers and software. Restrictions and retaliation could raise costs or delay tech equipment and services used by Brazilian companies.",
+    "por_que_es": "Los chips de IA son la base de centros de datos y software. Restricciones y represalias pueden encarecer o retrasar equipos y servicios tecnológicos usados por empresas brasileñas.",
+    "acompanhar": "Quais contramedidas a China adotará e se os EUA sancionarão as regras.",
+    "acompanhar_en": "Which countermeasures China adopts and whether the US enacts the rules.",
+    "acompanhar_es": "Qué contramedidas adoptará China y si EE.UU. promulgará las reglas.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-22T14:04:29Z"
+   },
+   {
+    "titulo": "Teerã promete 'vingança dolorosa' após ataque dos EUA matar três iranianos no Iraque",
+    "titulo_en": "Tehran vows 'painful revenge' after US strike kills three Iranians inside Iraq",
+    "titulo_es": "Teherán promete 'venganza dolorosa' tras ataque de EE.UU. que mató a tres iraníes en Irak",
+    "por_que": "Escalada entre Irã e EUA pressiona o preço do petróleo e do frete, afetando combustíveis, logística e custos de empresas no Brasil.",
+    "por_que_en": "Escalation between Iran and the US pressures oil and freight prices, affecting fuel, logistics and costs for companies in Brazil.",
+    "por_que_es": "La escalada entre Irán y EE.UU. presiona el precio del petróleo y del flete, afectando combustibles, logística y costos de empresas en Brasil.",
+    "acompanhar": "Resposta do Irã, cotação do petróleo e reunião de Eisenkot com Trump.",
+    "acompanhar_en": "Iran's response, oil prices and Eisenkot's meeting with Trump.",
+    "acompanhar_es": "Respuesta de Irán, cotización del petróleo y reunión de Eisenkot con Trump.",
+    "fonte": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+    "hora": "2026-12-22T13:27:25Z"
+   },
+   {
+    "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
+    "titulo_en": "André Mendonça suspends judgment on single-judge decisions",
+    "titulo_es": "André Mendonça suspende el juicio sobre decisiones monocráticas",
+    "por_que": "O tema define o peso de decisões individuais de ministros do STF, que costumam afetar regras e disputas de empresas.",
+    "por_que_en": "The issue defines the weight of individual Supreme Court rulings, which often affect rules and disputes involving companies.",
+    "por_que_es": "El tema define el peso de las decisiones individuales de ministros del STF, que suelen afectar reglas y disputas de empresas.",
+    "acompanhar": "Data de retomada do julgamento e o placar até aqui.",
+    "acompanhar_en": "When the judgment resumes and the vote count so far.",
+    "acompanhar_es": "Fecha de reanudación del juicio y el marcador hasta ahora.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
+    "hora": "2026-12-22T13:17:00Z"
+   }
+  ]
  }
 ]
