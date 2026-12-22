@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T22:57:59Z",
+ "updated": "2026-12-22T23:12:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T22:57:59Z",
-   "seconds": 2.9
+   "at": "2026-12-22T23:12:38Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T22:57:59Z",
-   "seconds": 0.9
+   "at": "2026-12-22T23:12:38Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T22:57:59Z",
-   "seconds": 1.8
+   "at": "2026-12-22T23:12:38Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T22:57:59Z",
-   "seconds": 1.3
+   "at": "2026-12-22T23:12:38Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Arroba do boi gordo segue em leve queda à espera de novas altas em janeiro",
+   "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-segue-em-leve-queda-a-espera-de-novas-altas-em-janeiro/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T22:40:46Z"
+  },
+  {
    "title": "Monitoramento não identifica novas manchas de óleo no mar do Nordeste",
    "url": "https://www.canalrural.com.br/diversos/monitoramento-nao-identifica-novas-manchas-de-oleo-no-mar-do-nordeste/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-22T20:16:51Z"
   },
   {
-   "title": "Chuvas em MS deixam 43 trechos de rodovias interditados; veja quais",
-   "url": "https://www.canalrural.com.br/economia/logistica/chuvas-em-ms-deixam-43-trechos-de-rodovias-interditados-veja-quais/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T20:14:29Z"
-  },
-  {
    "title": "FS dá start nas operações de nova usina em Mato Grosso com investimento de R$ 2 bi",
    "url": "https://agfeed.com.br/negocios/fs-da-start-nas-operacoes-de-nova-usina-em-mato-grosso-com-investimento-de-r-2-bi",
    "source": "AgFeed",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+   "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+   "source": "The Guardian",
+   "time": "2026-12-22T22:55:51Z"
+  },
   {
    "title": "US: Trump meets new Israeli PM Eisenkot for first time",
    "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
    "source": "The Guardian",
    "time": "2026-12-22T21:15:51Z"
-  },
-  {
-   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-   "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T21:09:30Z"
   }
  ],
  "brasil_no_mundo": [
