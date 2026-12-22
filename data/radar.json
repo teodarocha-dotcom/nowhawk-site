@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T08:52:49Z",
+ "updated": "2026-12-22T09:07:30Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T08:52:49Z",
+   "at": "2026-12-22T09:07:30Z",
    "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T08:52:49Z",
-   "seconds": 0.7
+   "at": "2026-12-22T09:07:30Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T08:52:49Z",
-   "seconds": 3.3
+   "at": "2026-12-22T09:07:30Z",
+   "seconds": 5.5
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T08:52:49Z",
-   "seconds": 2.4
+   "at": "2026-12-22T09:07:30Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "UK government borrows less than expected in November",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T08:59:14Z"
+  },
+  {
    "title": "What We Know About Iran’s Military Budget",
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
    "source": "The New York Times",
@@ -236,16 +242,10 @@
    "time": "2026-12-22T08:18:29Z"
   },
   {
-   "title": "Iran’s IRGC says it hit US Patriot missile site at Kuwait military base",
+   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
    "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T08:14:20Z"
-  },
-  {
-   "title": "Government borrows less than expected in November",
-   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T08:12:50Z"
   },
   {
    "title": "Germany news: Merz rejects joint working group on AfD ban",
@@ -272,16 +272,16 @@
    "time": "2026-12-22T07:55:59Z"
   },
   {
-   "title": "India news: New orders bar foreigners from joining protests",
-   "url": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T07:08:00Z"
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T07:54:31Z"
   },
   {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "title": "India bans foreigners from joining anti-government protests",
+   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "time": "2026-12-22T06:54:51Z"
+   "time": "2026-12-22T07:46:08Z"
   }
  ],
  "brasil_no_mundo": [
