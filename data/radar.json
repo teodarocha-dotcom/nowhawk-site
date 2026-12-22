@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T06:54:26Z",
+ "updated": "2026-12-22T07:09:21Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T06:54:26Z",
-   "seconds": 2.6
+   "at": "2026-12-22T07:09:21Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T06:54:26Z",
-   "seconds": 1.0
+   "at": "2026-12-22T07:09:21Z",
+   "seconds": 1.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T06:54:26Z",
-   "seconds": 5.0
+   "at": "2026-12-22T07:09:21Z",
+   "seconds": 3.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,12 +23,12 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T06:54:26Z",
-   "seconds": 1.9
+   "at": "2026-12-22T07:09:21Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-22T03:54:28Z",
+   "at": "2026-12-22T07:09:21Z",
    "seconds": 2.0
   }
  },
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Fermentação do trigo com fungo juba-de-leão aumenta teores de proteínas e lipídios",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/fermentacao-do-trigo-com-fungo-juba-de-leao-aumenta-teores-de-proteinas-e-lipidios/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T06:31:00Z"
+  },
+  {
    "title": "Bahia deve ter máximas de até 40 °C por três dias seguidos",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-40-c-por-tres-dias-seguidos/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-21T21:52:09Z"
   },
   {
-   "title": "Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio",
-   "url": "https://www.canalrural.com.br/pecuaria/brasil-exportou-menos-carne-bovina-em-dezembro-mas-avancou-216-no-preco-medio/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T21:50:15Z"
-  },
-  {
    "title": "Com dívida milionária e cheques voadores, Frigorífico 3 Irmãos fecha e deixa produtores sem respostas",
    "url": "https://agfeed.com.br/negocios/com-divida-milionaria-e-cheques-voadores-frigorifico-3-irmaos-fecha-e-deixa-produtores-sem-respostas",
    "source": "AgFeed",
@@ -212,16 +212,22 @@
  ],
  "mundo": [
   {
-   "title": "US Congress approves restrictions on chip exports",
-   "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T06:45:00Z"
+   "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+   "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T07:02:18Z"
   },
   {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "time": "2026-12-22T06:38:41Z"
+   "time": "2026-12-22T06:54:51Z"
+  },
+  {
+   "title": "US Congress approves restrictions on chip exports",
+   "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T06:45:00Z"
   },
   {
    "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
@@ -258,12 +264,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T05:06:16Z"
-  },
-  {
-   "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-   "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T05:00:41Z"
   },
   {
    "title": "Australia says 'offshore' cybercriminals are behind series of hacks",
