@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T17:33:13Z",
+ "updated": "2026-12-22T17:48:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T17:33:13Z",
-   "seconds": 2.7
+   "at": "2026-12-22T17:48:09Z",
+   "seconds": 3.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T17:33:13Z",
-   "seconds": 1.0
+   "at": "2026-12-22T17:48:09Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T17:33:13Z",
-   "seconds": 4.2
+   "at": "2026-12-22T17:48:09Z",
+   "seconds": 4.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T17:33:13Z",
-   "seconds": 2.4
+   "at": "2026-12-22T17:48:09Z",
+   "seconds": 4.4
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Com 3.379 casos de Mpox em 2026, Brasil reforça vacinação",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--Mpox-em-2026-brasil-reforca-vacinacao",
+   "source": "Agência Brasil",
+   "time": "2026-12-22T17:33:00Z",
+   "tag": "Saúde"
+  },
   {
    "title": "Ministro defende frente ampla com lealdade a Lula no Congresso",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
@@ -109,16 +116,27 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T23:32:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T23:18:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
+  {
+   "title": "Seapi mantém sobreaviso para notificações no Natal e no Ano Novo",
+   "url": "https://www.canalrural.com.br/politica/seapi-mantem-sobreaviso-para-notificacoes-no-natal-e-no-ano-novo/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T17:34:11Z"
+  },
+  {
+   "title": "Brasil terá onda de calor no Natal e no Réveillon; veja quais regiões serão afetadas",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/brasil-tera-onda-de-calor-no-natal-e-no-reveillon-veja-quais-regioes-serao-afetadas/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T17:33:15Z"
+  },
+  {
+   "title": "USDA registra venda de 204 mil toneladas de soja dos EUA para a China",
+   "url": "https://www.canalrural.com.br/economia/usda-registra-venda-de-204-mil-toneladas-de-soja-dos-eua-para-a-china/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T17:07:51Z"
+  },
   {
    "title": "Adiamento de CBS, IBS e Imposto Seletivo dá mais prazo à cadeia do café, diz Cecafé",
    "url": "https://www.canalrural.com.br/economia/adiamento-de-cbs-ibs-e-imposto-seletivo-da-mais-prazo-a-cadeia-do-cafe-diz-cecafe/",
@@ -162,24 +180,6 @@
    "time": "2026-12-22T15:50:03Z"
   },
   {
-   "title": "Dino suspende julgamento sobre acordo que adiou reforma tributária",
-   "url": "https://www.canalrural.com.br/politica/dino-suspende-julgamento-sobre-acordo-que-adiou-reforma-tributaria/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T15:07:25Z"
-  },
-  {
-   "title": "Zucco anuncia ex-prefeito como secretário-adjunto do Agronegócio do RS",
-   "url": "https://www.canalrural.com.br/agricultura/zucco-anuncia-ex-prefeito-como-secretario-adjunto-do-agronegocio-do-rs/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T14:35:30Z"
-  },
-  {
-   "title": "Edital prevê nova etapa de obras na unidade da Conab em Ponta Grossa",
-   "url": "https://www.canalrural.com.br/agricultura/edital-preve-nova-etapa-de-obras-na-unidade-da-conab-em-ponta-grossa/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T14:25:48Z"
-  },
-  {
    "title": "ARTIGO – Recuperação judicial não pode ser o primeiro remédio do produtor rural endividado",
    "url": "https://agfeed.com.br/campo-das-ideias/artigo-recuperacao-judicial-nao-pode-ser-o-primeiro-remedio-do-produtor-rural-endividado",
    "source": "AgFeed",
@@ -218,16 +218,28 @@
  ],
  "mundo": [
   {
+   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T17:38:10Z"
+  },
+  {
+   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T17:24:24Z"
+  },
+  {
    "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T17:17:06Z"
   },
   {
-   "title": "Houthis and Yemen government trade blame after strike kills 17",
-   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T17:11:51Z"
+   "title": "Lebanon: French president has vowed to support government",
+   "url": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
+   "source": "France 24",
+   "time": "2026-12-22T17:12:37Z"
   },
   {
    "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
@@ -260,20 +272,14 @@
    "time": "2026-12-22T16:42:00Z"
   },
   {
-   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-   "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T16:41:08Z"
-  },
-  {
    "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
    "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T16:35:18Z"
   },
   {
-   "title": "UN appoints first interim secretary-general in 65 years",
-   "url": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+   "title": "UN Security Council taps first interim secretary-general in 65 years",
+   "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T16:16:00Z"
   },
@@ -282,12 +288,6 @@
    "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
    "source": "France 24",
    "time": "2026-12-22T16:10:32Z"
-  },
-  {
-   "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T15:48:40Z"
   }
  ],
  "brasil_no_mundo": [
