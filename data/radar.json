@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T05:40:31Z",
+ "updated": "2026-12-22T05:55:17Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T05:40:31Z",
-   "seconds": 3.9
+   "at": "2026-12-22T05:55:17Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T05:40:31Z",
-   "seconds": 0.8
+   "at": "2026-12-22T05:55:17Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T05:40:31Z",
-   "seconds": 3.4
+   "at": "2026-12-22T05:55:17Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T05:40:31Z",
-   "seconds": 2.0
+   "at": "2026-12-22T05:55:17Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+   "source": "The Guardian",
+   "time": "2026-12-22T05:35:15Z"
+  },
+  {
    "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
    "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
    "source": "Al Jazeera",
@@ -252,12 +258,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
    "source": "The New York Times",
    "time": "2026-12-22T04:31:34Z"
-  },
-  {
-   "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
-   "source": "The Guardian",
-   "time": "2026-12-22T04:20:53Z"
   },
   {
    "title": "UN Security Council backs interim secretary-general",
