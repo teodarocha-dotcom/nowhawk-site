@@ -98,5 +98,55 @@
     "hora": "2026-12-22T08:14:20Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-22T11:07:28Z",
+  "abertura": "Reforma tributária volta ao plenário do STF, os EUA aprovam restrições a chips de IA e o conflito envolvendo o Irã se amplia no Oriente Médio.",
+  "abertura_en": "Tax reform returns to the Supreme Court plenary, the US approves AI chip restrictions and the conflict involving Iran widens in the Middle East.",
+  "abertura_es": "La reforma tributaria vuelve al pleno del Supremo, EE. UU. aprueba restricciones a chips de IA y el conflicto con Irán se amplía en Medio Oriente.",
+  "itens": [
+   {
+    "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+    "titulo_en": "Dino requests highlight, and Supreme Court will take tax reform to the in-person plenary",
+    "titulo_es": "Dino pide destaque, y el STF llevará la reforma tributaria al pleno físico",
+    "por_que": "A reforma tributária muda os impostos que as empresas pagam. Uma decisão do plenário pode afetar planejamento, preços e contratos.",
+    "por_que_en": "Tax reform changes the taxes companies pay. A plenary decision could affect planning, pricing and contracts.",
+    "por_que_es": "La reforma tributaria cambia los impuestos que pagan las empresas. Una decisión del pleno puede afectar planificación, precios y contratos.",
+    "acompanhar": "A data do julgamento no plenário e os pontos da reforma em discussão.",
+    "acompanhar_en": "The date of the plenary judgment and the points of the reform under discussion.",
+    "acompanhar_es": "La fecha del juicio en el pleno y los puntos de la reforma en discusión.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+    "hora": "2026-12-22T00:41:00Z"
+   },
+   {
+    "titulo": "Congresso dos EUA aprova restrições à exportação de chips de IA após escândalo da Nvidia",
+    "titulo_en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "titulo_es": "El Congreso de EE. UU. aprueba restricciones a la exportación de chips de IA tras el escándalo de Nvidia",
+    "por_que": "Chips de IA são base de data centers e softwares. Regras americanas mais duras podem mexer em oferta e custo de tecnologia usada por empresas brasileiras.",
+    "por_que_en": "AI chips underpin data centers and software. Tighter US rules may affect supply and cost of technology used by Brazilian companies.",
+    "por_que_es": "Los chips de IA son la base de centros de datos y software. Reglas estadounidenses más duras pueden afectar oferta y costo de tecnología usada por empresas brasileñas.",
+    "acompanhar": "A reação da China, que promete contramedidas, e o alcance das regras.",
+    "acompanhar_en": "China's reaction, as it vows countermeasures, and the scope of the rules.",
+    "acompanhar_es": "La reacción de China, que promete contramedidas, y el alcance de las reglas.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-22T06:54:51Z"
+   },
+   {
+    "titulo": "Irã promete vingança por 'assassinatos' no Iraque",
+    "titulo_en": "Iran vows revenge over 'assassinations' in Iraq",
+    "titulo_es": "Irán promete venganza por 'asesinatos' en Irak",
+    "por_que": "Escalada no Oriente Médio pode pressionar petróleo, fretes e câmbio, com efeito sobre custos de empresas que importam, exportam ou dependem de combustível.",
+    "por_que_en": "Escalation in the Middle East may pressure oil, freight and exchange rates, affecting costs for companies that import, export or rely on fuel.",
+    "por_que_es": "La escalada en Medio Oriente puede presionar petróleo, fletes y tipo de cambio, con efecto en costos de empresas que importan, exportan o dependen de combustible.",
+    "acompanhar": "Novos ataques na região e a reação dos preços do petróleo.",
+    "acompanhar_en": "New attacks in the region and the reaction of oil prices.",
+    "acompanhar_es": "Nuevos ataques en la región y la reacción de los precios del petróleo.",
+    "fonte": "DW",
+    "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+    "hora": "2026-12-22T10:48:00Z"
+   }
+  ]
  }
 ]
