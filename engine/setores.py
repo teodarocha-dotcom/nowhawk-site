@@ -179,7 +179,7 @@ def card(rec, mark):
             f'<p class="ln"><a href="{u}" target="_blank" rel="noopener">Ler na fonte</a></p></li>')
     nums = ''
     if rec.get('numeros'):
-        nums = ('<section class="mail-sec" aria-label="Números do dia"><h3>Números do dia.</h3><p class="sub">Banco Central do Brasil e IBGE</p>'
+        nums = ('<section class="mail-sec" aria-label="Números do dia"><h3 aria-level="2">Números do dia.</h3><p class="sub">Banco Central do Brasil e IBGE</p>'
                 '<ul class="rows">' + ''.join(f'<li><span>{esc(a)}<small>{esc(c)}</small></span><b>{esc(b)}</b></li>'
                                               for a, b, c in rec['numeros']) + '</ul></section>')
     fx = rec.get('focus') or {}

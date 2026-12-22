@@ -33,6 +33,15 @@ COPOM = [
     ('2027-06-15', '2027-06-16', 'R4/2027'), ('2027-08-03', '2027-08-04', 'R5/2027'), ('2027-09-21', '2027-09-22', 'R6/2027'),
     ('2027-10-26', '2027-10-27', 'R7/2027'), ('2027-12-07', '2027-12-08', 'R8/2027'),
 ]
+# The minutes come out on the Tuesday after the meeting, except when the Banco Central says otherwise (02/11/2027 is a holiday).
+ATA_FORA_DA_TERCA = {'2027-10-27': '2027-11-03'}
+
+
+def ata_do(decisao):
+    x = ATA_FORA_DA_TERCA.get(decisao.isoformat())
+    return date.fromisoformat(x) if x else decisao + timedelta(days=(1 - decisao.weekday()) % 7 or 7)
+
+
 FOCUS_ROWS = [('IPCA', 'IPCA (inflação)', 'pct'), ('Selic', 'Selic no fim do ano', 'pct'), ('Câmbio', 'Dólar no fim do ano', 'brl'),
               ('PIB Total', 'PIB (crescimento)', 'pct')]
 FOCUS_SHORT = {'IPCA': 'o IPCA', 'Selic': 'a Selic do fim do ano', 'Câmbio': 'o dólar do fim do ano', 'PIB Total': 'o PIB'}
@@ -499,7 +508,7 @@ def agenda_events(start, end):
             ev.append((a, '', 'Copom: primeiro dia da reunião', 'Banco Central', SITE + 'copom/'))
         if start <= b <= end:
             ev.append((b, 'fim da tarde', 'Copom: decisão sobre a Selic', 'Banco Central', SITE + 'copom/'))
-        ata = b + timedelta(days=(1 - b.weekday()) % 7 or 7)
+        ata = ata_do(b)
         if start <= ata <= end:
             ev.append((ata, '08:00', 'Ata do Copom: os motivos da decisão', 'Banco Central', SITE + 'copom/'))
     order = lambda h: {'manhã': '08:00', 'fim da tarde': '18:30'}.get(h, h or '99')
