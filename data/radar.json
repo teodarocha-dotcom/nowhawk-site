@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T03:09:54Z",
+ "updated": "2026-12-22T03:24:55Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T03:09:54Z",
-   "seconds": 2.3
+   "at": "2026-12-22T03:24:55Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T03:09:54Z",
-   "seconds": 0.7
+   "at": "2026-12-22T03:24:55Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T03:09:54Z",
-   "seconds": 2.6
+   "at": "2026-12-22T03:24:55Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T03:09:54Z",
-   "seconds": 1.6
+   "at": "2026-12-22T03:24:55Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "UN Security Council recommends Catherine Pollard as interim chief",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T03:03:14Z"
+  },
+  {
    "title": "US passes bill to ban prediction market bets on death and war",
    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -276,12 +282,6 @@
    "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
    "source": "France 24",
    "time": "2026-12-22T00:22:19Z"
-  },
-  {
-   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T00:00:00Z"
   }
  ],
  "brasil_no_mundo": [
