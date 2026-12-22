@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T02:25:12Z",
+ "updated": "2026-12-22T02:39:55Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T02:25:12Z",
-   "seconds": 2.0
+   "at": "2026-12-22T02:39:55Z",
+   "seconds": 3.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T02:25:12Z",
-   "seconds": 0.5
+   "at": "2026-12-22T02:39:55Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T02:25:12Z",
-   "seconds": 3.1
+   "at": "2026-12-22T02:39:55Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T02:25:12Z",
-   "seconds": 1.9
+   "at": "2026-12-22T02:39:55Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,24 @@
  ],
  "mundo": [
   {
+   "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T02:28:12Z"
+  },
+  {
+   "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+   "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T02:27:12Z"
+  },
+  {
+   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+   "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T02:17:27Z"
+  },
+  {
    "title": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
    "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
    "source": "France 24",
@@ -248,12 +266,6 @@
    "time": "2026-12-22T01:12:23Z"
   },
   {
-   "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
-   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T00:32:50Z"
-  },
-  {
    "title": "US lawmakers pass bill tightening AI chip exports to China",
    "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
    "source": "France 24",
@@ -270,18 +282,6 @@
    "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T23:49:00Z"
-  },
-  {
-   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T23:43:42Z"
-  },
-  {
-   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-21T23:06:49Z"
   }
  ],
  "brasil_no_mundo": [
