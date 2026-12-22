@@ -698,5 +698,55 @@
     "hora": "2026-12-22T21:01:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-22T23:28:00Z",
+  "abertura": "Dados do Pix expostos, ajuste na Petrobras e petróleo acima de US$ 90 marcam o dia, com restrições dos EUA a chips de IA no radar externo.",
+  "abertura_en": "Exposed Pix data, a Petrobras review and oil above US$ 90 mark the day, with US restrictions on AI chips on the external radar.",
+  "abertura_es": "Datos de Pix expuestos, una revisión en Petrobras y el petróleo sobre US$ 90 marcan el día, con las restricciones de EE. UU. a chips de IA en el radar externo.",
+  "itens": [
+   {
+    "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+    "titulo_en": "Central Bank reports exposure of data from 471,000 Pix keys",
+    "titulo_es": "El Banco Central comunica la exposición de datos de 471 mil claves Pix",
+    "por_que": "Empresas que recebem pagamentos por Pix e seus clientes podem ficar mais expostos a tentativas de golpe e fraude. Vale reforçar a checagem de cobranças.",
+    "por_que_en": "Companies receiving Pix payments and their customers may face more exposure to scams and fraud attempts. Double-checking charges is worthwhile.",
+    "por_que_es": "Las empresas que reciben pagos por Pix y sus clientes pueden quedar más expuestos a intentos de estafa y fraude. Conviene reforzar la verificación de cobros.",
+    "acompanhar": "Novas orientações do Banco Central e se as chaves de sua empresa foram afetadas.",
+    "acompanhar_en": "New Central Bank guidance and whether your company's keys were affected.",
+    "acompanhar_es": "Nuevas orientaciones del Banco Central y si las claves de su empresa fueron afectadas.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+    "hora": "2026-12-22T22:49:00Z"
+   },
+   {
+    "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
+    "titulo_en": "Oil rises for fourth session and Brent tops US$ 90 again",
+    "titulo_es": "El petróleo sube por cuarta sesión y el Brent vuelve a superar US$ 90",
+    "por_que": "Petróleo mais caro tende a pressionar custos de combustíveis e frete, o que afeta empresas de transporte, indústria e comércio no Brasil.",
+    "por_que_en": "More expensive oil tends to pressure fuel and freight costs, affecting transport, industry and retail companies in Brazil.",
+    "por_que_es": "Un petróleo más caro tiende a presionar los costos de combustibles y flete, lo que afecta a empresas de transporte, industria y comercio en Brasil.",
+    "acompanhar": "O preço do Brent nas próximas sessões e a política de preços da Petrobras.",
+    "acompanhar_en": "Brent prices in the coming sessions and Petrobras' pricing policy.",
+    "acompanhar_es": "El precio del Brent en las próximas sesiones y la política de precios de Petrobras.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/",
+    "hora": "2026-12-22T20:16:51Z"
+   },
+   {
+    "titulo": "Petrobras estende apuração da estratégia comercial de diesel e gasolina",
+    "titulo_en": "Petrobras extends review of its diesel and gasoline commercial strategy",
+    "titulo_es": "Petrobras extiende la revisión de su estrategia comercial de diésel y gasolina",
+    "por_que": "A definição da estratégia comercial da Petrobras pode influenciar o preço do diesel e da gasolina, importantes para os custos de logística das empresas.",
+    "por_que_en": "Petrobras' commercial strategy decision may influence diesel and gasoline prices, which matter for companies' logistics costs.",
+    "por_que_es": "La definición de la estrategia comercial de Petrobras puede influir en el precio del diésel y la gasolina, relevantes para los costos logísticos de las empresas.",
+    "acompanhar": "O resultado da apuração e eventuais mudanças nos preços dos combustíveis.",
+    "acompanhar_en": "The outcome of the review and any changes in fuel prices.",
+    "acompanhar_es": "El resultado de la revisión y posibles cambios en los precios de los combustibles.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina/",
+    "hora": "2026-12-22T21:45:23Z"
+   }
+  ]
  }
 ]
