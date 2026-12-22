@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T14:12:25Z",
+ "updated": "2026-12-22T14:15:01Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T14:12:25Z",
-   "seconds": 2.8
+   "at": "2026-12-22T14:15:01Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T14:12:25Z",
-   "seconds": 0.7
+   "at": "2026-12-22T14:15:01Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T14:12:25Z",
-   "seconds": 2.1
+   "at": "2026-12-22T14:15:01Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T14:12:25Z",
-   "seconds": 2.1
+   "at": "2026-12-22T14:15:01Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -120,12 +120,6 @@
  ],
  "agro": [
   {
-   "title": "ABPA lança campanha de Natal para promover frango, carne suína e ovos",
-   "url": "https://www.canalrural.com.br/aves-e-suinos/abpa-lanca-campanha-de-natal-para-promover-frango-carne-suina-e-ovos/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T14:02:38Z"
-  },
-  {
    "title": "Usuários de portos pedem envio das diretrizes do Tecon-10 à Antaq ainda em dezembro",
    "url": "https://www.canalrural.com.br/politica/usuarios-de-portos-pedem-envio-das-diretrizes-do-tecon-10-a-antaq-ainda-em-dezembro/",
    "source": "Canal Rural",
@@ -172,6 +166,12 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/mato-grosso-deve-ter-maximas-de-ate-40-c-entre-quinta-feira-24-e-sabado-26/",
    "source": "Canal Rural",
    "time": "2026-12-22T12:14:38Z"
+  },
+  {
+   "title": "Calor deve levar máximas a 34 °C em seis municípios do Paraná",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/calor-deve-levar-maximas-a-34-c-em-seis-municipios-do-parana/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T12:13:41Z"
   },
   {
    "title": "Após recuo em 2026, Bauer busca irrigar crescimento no Brasil com tecnologia e crédito",
@@ -236,6 +236,18 @@
    "time": "2026-12-22T13:58:00Z"
   },
   {
+   "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T13:45:41Z"
+  },
+  {
+   "title": "Israeli drone strike kills three in central Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T13:36:01Z"
+  },
+  {
    "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
    "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
    "source": "Al Jazeera",
@@ -272,22 +284,10 @@
    "time": "2026-12-22T13:10:33Z"
   },
   {
-   "title": "China warns the US over threats to Cuba. What can it do?",
-   "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T13:05:01Z"
-  },
-  {
    "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
    "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
    "source": "The New York Times",
    "time": "2026-12-22T13:04:17Z"
-  },
-  {
-   "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
-   "url": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
-   "source": "The Guardian",
-   "time": "2026-12-22T13:02:28Z"
   }
  ],
  "brasil_no_mundo": [
