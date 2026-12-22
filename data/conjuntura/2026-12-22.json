@@ -148,5 +148,55 @@
     "hora": "2026-12-22T10:48:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-22T12:03:17Z",
+  "abertura": "Restrições dos EUA à exportação de chips de IA, pressão sobre o agro com a União Europeia e a reforma tributária no STF marcam o dia.",
+  "abertura_en": "US limits on AI chip exports, pressure on agribusiness over EU restrictions and the tax reform at the Supreme Court mark the day.",
+  "abertura_es": "Las restricciones de EE. UU. a la exportación de chips de IA, la presión sobre el agro por las restricciones de la UE y la reforma tributaria en el STF marcan el día.",
+  "itens": [
+   {
+    "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+    "titulo_en": "Dino requests highlight, and Supreme Court will take tax reform to the in-person plenary",
+    "titulo_es": "Dino pide destaque, y el STF llevará la reforma tributaria al pleno presencial",
+    "por_que": "A reforma tributária muda os impostos que as empresas pagam. Uma discussão no plenário do STF pode alterar prazos e a segurança das regras.",
+    "por_que_en": "The tax reform changes the taxes companies pay. A debate in the Supreme Court plenary may affect timelines and the certainty of the rules.",
+    "por_que_es": "La reforma tributaria cambia los impuestos que pagan las empresas. Un debate en el pleno del STF puede afectar plazos y la seguridad de las reglas.",
+    "acompanhar": "A data da sessão no plenário e o tema que será julgado.",
+    "acompanhar_en": "The date of the plenary session and the issue to be judged.",
+    "acompanhar_es": "La fecha de la sesión en el pleno y el tema que será juzgado.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+    "hora": "2026-12-22T00:41:00Z"
+   },
+   {
+    "titulo": "Senadores cobram reação do governo a restrições da União Europeia ao agro",
+    "titulo_en": "Senators demand government response to European Union restrictions on agribusiness",
+    "titulo_es": "Senadores exigen reacción del gobierno a restricciones de la Unión Europea al agro",
+    "por_que": "A União Europeia é mercado relevante para produtos agrícolas brasileiros. Novas restrições podem afetar exportadores e toda a cadeia que os abastece.",
+    "por_que_en": "The European Union is a relevant market for Brazilian farm products. New restrictions may affect exporters and the supply chain behind them.",
+    "por_que_es": "La Unión Europea es un mercado relevante para productos agrícolas brasileños. Nuevas restricciones pueden afectar a exportadores y a su cadena de suministro.",
+    "acompanhar": "A resposta do governo e eventuais negociações com a União Europeia.",
+    "acompanhar_en": "The government's response and any negotiations with the European Union.",
+    "acompanhar_es": "La respuesta del gobierno y posibles negociaciones con la Unión Europea.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/politica/senadores-cobram-reacao-do-governo-a-restricoes-da-uniao-europeia-ao-agro/",
+    "hora": "2026-12-22T11:29:36Z"
+   },
+   {
+    "titulo": "Congresso dos EUA aprova restrições à exportação de chips de IA após escândalo da Nvidia",
+    "titulo_en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "titulo_es": "El Congreso de EE. UU. aprueba restricciones a la exportación de chips de IA tras el escándalo de Nvidia",
+    "por_que": "Chips de IA sustentam serviços digitais e automação. Regras mais duras nos EUA e a reação da China podem afetar oferta e custo de tecnologia.",
+    "por_que_en": "AI chips underpin digital services and automation. Tighter US rules and China's reaction may affect technology supply and costs.",
+    "por_que_es": "Los chips de IA sustentan servicios digitales y automatización. Reglas más duras en EE. UU. y la reacción de China pueden afectar oferta y costos de tecnología.",
+    "acompanhar": "As contramedidas da China e a aplicação das regras.",
+    "acompanhar_en": "China's countermeasures and how the rules are enforced.",
+    "acompanhar_es": "Las contramedidas de China y la aplicación de las reglas.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-22T11:42:30Z"
+   }
+  ]
  }
 ]
