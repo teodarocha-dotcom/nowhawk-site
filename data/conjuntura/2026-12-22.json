@@ -498,5 +498,55 @@
     "hora": "2026-12-22T16:52:33Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-22T19:30:15Z",
+  "abertura": "Dia de decisões no STF e no comércio exterior: Brasil entra em recesso parlamentar, enquanto EUA e China disputam regras de chips e a reforma tributária segue em debate.",
+  "abertura_en": "A day of court decisions and trade tensions: Brazil's Congress enters recess, while the US and China clash over chip rules and the tax reform remains under debate.",
+  "abertura_es": "Día de decisiones judiciales y tensiones comerciales: el Congreso de Brasil entra en receso, EE. UU. y China disputan reglas sobre chips y la reforma tributaria sigue en debate.",
+  "itens": [
+   {
+    "titulo": "Dino suspende julgamento sobre acordo que adiou reforma tributária",
+    "titulo_en": "Dino suspends judgment on the agreement that postponed the tax reform",
+    "titulo_es": "Dino suspende el juicio sobre el acuerdo que aplazó la reforma tributaria",
+    "por_que": "O adiamento de CBS, IBS e Imposto Seletivo define o prazo para empresas ajustarem sistemas e preços. A suspensão deixa esse calendário em aberto.",
+    "por_que_en": "The postponement of CBS, IBS and the Selective Tax sets the deadline for companies to adjust systems and prices. The suspension leaves that timeline open.",
+    "por_que_es": "El aplazamiento de CBS, IBS y el Impuesto Selectivo define el plazo para que las empresas ajusten sistemas y precios. La suspensión deja ese calendario abierto.",
+    "acompanhar": "Quando o julgamento será retomado e se o calendário de transição muda.",
+    "acompanhar_en": "When the judgment resumes and whether the transition calendar changes.",
+    "acompanhar_es": "Cuándo se retoma el juicio y si cambia el calendario de transición.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/politica/dino-suspende-julgamento-sobre-acordo-que-adiou-reforma-tributaria/",
+    "hora": "2026-12-22T15:07:25Z"
+   },
+   {
+    "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
+    "titulo_en": "André Mendonça suspends judgment on single-judge decisions",
+    "titulo_es": "André Mendonça suspende el juicio sobre decisiones monocráticas",
+    "por_que": "As regras sobre decisões individuais de ministros do STF afetam a previsibilidade de empresas com disputas judiciais sobre tributos, contratos e regulação.",
+    "por_que_en": "Rules on individual decisions by Supreme Court justices affect predictability for companies with legal disputes over taxes, contracts and regulation.",
+    "por_que_es": "Las reglas sobre decisiones individuales de ministros del STF afectan la previsibilidad de empresas con disputas judiciales sobre impuestos, contratos y regulación.",
+    "acompanhar": "A data de retomada do julgamento no STF.",
+    "acompanhar_en": "The date the Supreme Court resumes the judgment.",
+    "acompanhar_es": "La fecha en que el STF retoma el juicio.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
+    "hora": "2026-12-22T13:17:00Z"
+   },
+   {
+    "titulo": "China e UE criticam medida dos EUA para restringir exportação de chips de IA",
+    "titulo_en": "China and EU criticise US move to restrict AI chip exports",
+    "titulo_es": "China y la UE critican medida de EE. UU. para restringir la exportación de chips de IA",
+    "por_que": "Restrições a chips de IA podem afetar o acesso a tecnologia e o custo de equipamentos para empresas brasileiras. China já fala em retaliação.",
+    "por_que_en": "AI chip restrictions may affect access to technology and equipment costs for Brazilian companies. China already speaks of retaliation.",
+    "por_que_es": "Las restricciones a chips de IA pueden afectar el acceso a tecnología y el costo de equipos para empresas brasileñas. China ya habla de represalias.",
+    "acompanhar": "Se a China aplicar contramedidas e como isso atinge o comércio global.",
+    "acompanhar_en": "Whether China applies countermeasures and how this hits global trade.",
+    "acompanhar_es": "Si China aplica contramedidas y cómo afecta al comercio global.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-22T14:38:28Z"
+   }
+  ]
  }
 ]
