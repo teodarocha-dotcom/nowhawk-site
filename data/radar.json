@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T09:37:32Z",
+ "updated": "2026-12-22T09:52:21Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T09:37:32Z",
-   "seconds": 2.4
+   "at": "2026-12-22T09:52:21Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T09:37:32Z",
-   "seconds": 0.9
+   "at": "2026-12-22T09:52:21Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T09:37:32Z",
-   "seconds": 1.8
+   "at": "2026-12-22T09:52:21Z",
+   "seconds": 5.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T09:37:32Z",
-   "seconds": 3.0
+   "at": "2026-12-22T09:52:21Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,36 @@
  ],
  "mundo": [
   {
+   "title": "UN Security Council picks interim chief",
+   "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+   "source": "France 24",
+   "time": "2026-12-22T09:29:05Z"
+  },
+  {
+   "title": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
+   "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+   "source": "France 24",
+   "time": "2026-12-22T09:27:49Z"
+  },
+  {
+   "title": "Gadi Eisenkot to meet with Trump in Florida",
+   "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
+   "source": "France 24",
+   "time": "2026-12-22T09:27:48Z"
+  },
+  {
+   "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+   "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T09:25:20Z"
+  },
+  {
+   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T09:13:47Z"
+  },
+  {
    "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
    "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -252,36 +282,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T08:59:14Z"
-  },
-  {
-   "title": "What We Know About Iran’s Military Budget",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T08:46:47Z"
-  },
-  {
-   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T08:46:11Z"
-  },
-  {
-   "title": "The German government risks losing the public on foreign policy",
-   "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T08:18:29Z"
-  },
-  {
-   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T08:14:20Z"
-  },
-  {
-   "title": "Germany news: Merz rejects joint working group on AfD ban",
-   "url": "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T08:12:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -293,13 +293,20 @@
   }
  ],
  "indicadores": {
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "22/12/2026",
+   "source": "Banco Central do Brasil"
+  },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6755,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6759,
+   "prev": 5.6807,
    "unit": "R$",
    "date": "21/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
@@ -307,13 +314,6 @@
    "unit": "%",
    "date": "01/11/2026",
    "source": "IBGE"
-  },
-  "selic": {
-   "label": "Selic meta",
-   "value": 13.75,
-   "unit": "% a.a.",
-   "date": "22/12/2026",
-   "source": "Banco Central do Brasil"
   }
  },
  "expectativas": {
