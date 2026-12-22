@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T22:28:18Z",
+ "updated": "2026-12-22T22:43:21Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T22:28:18Z",
-   "seconds": 3.7
+   "at": "2026-12-22T22:43:21Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T22:28:18Z",
+   "at": "2026-12-22T22:43:21Z",
    "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T22:28:18Z",
-   "seconds": 3.8
+   "at": "2026-12-22T22:43:21Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T22:28:18Z",
-   "seconds": 1.3
+   "at": "2026-12-22T22:43:21Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Monitoramento não identifica novas manchas de óleo no mar do Nordeste",
+   "url": "https://www.canalrural.com.br/diversos/monitoramento-nao-identifica-novas-manchas-de-oleo-no-mar-do-nordeste/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T22:13:15Z"
+  },
+  {
    "title": "Petrobras estende apuração da estratégia comercial de diesel e gasolina",
    "url": "https://www.canalrural.com.br/economia/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina/",
    "source": "Canal Rural",
@@ -166,12 +172,6 @@
    "url": "https://www.canalrural.com.br/economia/logistica/chuvas-em-ms-deixam-43-trechos-de-rodovias-interditados-veja-quais/",
    "source": "Canal Rural",
    "time": "2026-12-22T20:14:29Z"
-  },
-  {
-   "title": "Calor vai dar trégua? Previsão aponta até 40°C, temporais e muita chuva no dia 1º de janeiro; saiba onde",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calor-vai-dar-tregua-previsao-aponta-ate-40c-temporais-e-muita-chuva-no-dia-1o-de-janeiro-saiba-onde/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T19:50:54Z"
   },
   {
    "title": "FS dá start nas operações de nova usina em Mato Grosso com investimento de R$ 2 bi",
