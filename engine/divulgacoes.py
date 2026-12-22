@@ -820,7 +820,7 @@ def build_termometro(out_dir, icon_tag):
                                       'quantos tiveram peso 4 ou 5 e a soma dos pesos de 1 a 5.'),
                       'inLanguage': 'pt-BR', 'creator': arquivo.ORG, 'publisher': arquivo.ORG, 'isAccessibleForFree': True,
                       'license': 'https://creativecommons.org/licenses/by/4.0/', 'temporalCoverage': f'{days[0]}/{days[-1]}',
-                      'spatialCoverage': {'@type': 'Country', 'name': 'Brasil'}, 'dateModified': days[-1],
+                      'spatialCoverage': 'Brasil', 'dateModified': days[-1],
                       'keywords': ['termômetro setorial', 'noticiário econômico', 'setores da economia', 'Brasil'],
                       'variableMeasured': ['sinais', 'sinais_fortes', 'peso_total', 'peso_maximo'],
                       'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': SITE + 'data/termometro.csv'},

@@ -93,6 +93,16 @@ jobs:
         with:
           path: _site
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      # GitHub sometimes cannot find the artifact it has just received ("Fetching artifact metadata failed").
+      # One more try after a short wait, so the site and the steps below do not wait for the next run.
+      - name: Wait before trying the publication again
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: deploy2
+        name: Publish again when the first try failed
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
       - name: Tell search engines the pages changed (IndexNow)
         continue-on-error: true
