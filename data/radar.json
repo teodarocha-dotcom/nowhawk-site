@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T21:13:55Z",
+ "updated": "2026-12-22T21:28:49Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T21:13:55Z",
-   "seconds": 3.1
+   "at": "2026-12-22T21:28:49Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T21:13:55Z",
-   "seconds": 0.7
+   "at": "2026-12-22T21:28:49Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T21:13:55Z",
-   "seconds": 2.0
+   "at": "2026-12-22T21:28:49Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T21:13:55Z",
-   "seconds": 1.1
+   "at": "2026-12-22T21:28:49Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+   "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T21:25:00Z"
+  },
+  {
+   "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T21:23:32Z"
+  },
+  {
+   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T21:09:30Z"
+  },
+  {
    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -230,10 +248,16 @@
    "time": "2026-12-22T21:00:05Z"
   },
   {
-   "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T20:44:52Z"
+   "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T20:57:23Z"
+  },
+  {
+   "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+   "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T20:57:10Z"
   },
   {
    "title": "A.I. vs. a Killer Disease",
@@ -264,30 +288,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
    "source": "The Guardian",
    "time": "2026-12-22T20:09:51Z"
-  },
-  {
-   "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T20:01:27Z"
-  },
-  {
-   "title": "Ukraine claims first successful use of its own ballistic missile",
-   "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T19:58:00Z"
-  },
-  {
-   "title": "UK grid operator says it may need more cash as balancing costs rise",
-   "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
-   "source": "The Guardian",
-   "time": "2026-12-22T19:32:42Z"
-  },
-  {
-   "title": "How the Nvidia scandal rattled the US in the AI race with China",
-   "url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
-   "source": "France 24",
-   "time": "2026-12-22T19:25:05Z"
   }
  ],
  "brasil_no_mundo": [
