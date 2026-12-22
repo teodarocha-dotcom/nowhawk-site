@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T03:39:42Z",
+ "updated": "2026-12-22T03:54:28Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T03:39:42Z",
-   "seconds": 2.5
+   "at": "2026-12-22T03:54:28Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T03:39:42Z",
-   "seconds": 0.4
+   "at": "2026-12-22T03:54:28Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T03:39:42Z",
-   "seconds": 3.3
+   "at": "2026-12-22T03:54:28Z",
+   "seconds": 2.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,13 +23,13 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T03:39:42Z",
-   "seconds": 7.5
+   "at": "2026-12-22T03:54:28Z",
+   "seconds": 12.7
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-22T00:41:28Z",
-   "seconds": 1.5
+   "at": "2026-12-22T03:54:28Z",
+   "seconds": 2.0
   }
  },
  "brasil": [
@@ -230,10 +230,16 @@
    "time": "2026-12-22T03:29:42Z"
   },
   {
-   "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in SA amid catastrophic bushfire conditions",
+   "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
    "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
    "source": "The Guardian",
    "time": "2026-12-22T03:29:38Z"
+  },
+  {
+   "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T03:24:09Z"
   },
   {
    "title": "UN Security Council recommends Catherine Pollard as interim chief",
@@ -276,12 +282,6 @@
    "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
    "source": "France 24",
    "time": "2026-12-22T02:05:19Z"
-  },
-  {
-   "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-   "source": "The Guardian",
-   "time": "2026-12-22T01:52:46Z"
   }
  ],
  "brasil_no_mundo": [
@@ -301,12 +301,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6759,
-   "prev": 5.6807,
+   "label": "Dólar",
+   "value": 5.6755,
+   "prev": null,
    "unit": "R$",
    "date": "21/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
