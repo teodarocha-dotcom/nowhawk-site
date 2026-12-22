@@ -398,5 +398,55 @@
     "hora": "2026-12-22T15:52:24Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-22T17:18:19Z",
+  "abertura": "Brasil ajusta prazos da reforma tributária e vê o STF em disputa sobre o tema, enquanto EUA e China endurecem o controle de chips e o Irã eleva a tensão.",
+  "abertura_en": "Brazil adjusts tax reform deadlines and sees a Supreme Court dispute over it, while the US and China harden over chip controls and Iran raises tensions.",
+  "abertura_es": "Brasil ajusta los plazos de la reforma tributaria y ve una disputa en el Supremo sobre el tema, mientras EE. UU. y China se endurecen por los chips e Irán eleva la tensión.",
+  "itens": [
+   {
+    "titulo": "Dino suspende julgamento sobre acordo que adiou reforma tributária",
+    "titulo_en": "Dino suspends judgment on the agreement that postponed tax reform",
+    "titulo_es": "Dino suspende el juicio sobre el acuerdo que aplazó la reforma tributaria",
+    "por_que": "O calendário da reforma tributária segue sem definição final no Supremo, o que afeta o planejamento de preços, sistemas e custos das empresas.",
+    "por_que_en": "The tax reform calendar still lacks a final Supreme Court decision, which affects companies' planning of prices, systems and costs.",
+    "por_que_es": "El calendario de la reforma tributaria sigue sin definición final en el Supremo, lo que afecta la planificación de precios, sistemas y costos de las empresas.",
+    "acompanhar": "Quando o julgamento será retomado e se o adiamento de CBS, IBS e Imposto Seletivo se mantém.",
+    "acompanhar_en": "When the judgment resumes and whether the postponement of CBS, IBS and the Selective Tax stands.",
+    "acompanhar_es": "Cuándo se retomará el juicio y si se mantiene el aplazamiento de CBS, IBS e Impuesto Selectivo.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/politica/dino-suspende-julgamento-sobre-acordo-que-adiou-reforma-tributaria/",
+    "hora": "2026-12-22T15:07:25Z"
+   },
+   {
+    "titulo": "Câmara dos EUA aprova controles à exportação de chips",
+    "titulo_en": "US House approves chip export controls",
+    "titulo_es": "La Cámara de EE. UU. aprueba controles a la exportación de chips",
+    "por_que": "China ameaça retaliar e a União Europeia lamenta as restrições. Importadores brasileiros de tecnologia podem sentir efeitos em preços e oferta.",
+    "por_que_en": "China threatens retaliation and the European Union regrets the restrictions. Brazilian technology importers may feel effects on prices and supply.",
+    "por_que_es": "China amenaza con represalias y la Unión Europea lamenta las restricciones. Los importadores brasileños de tecnología podrían sentir efectos en precios y oferta.",
+    "acompanhar": "Se a lei for sancionada e quais medidas de resposta a China anunciará.",
+    "acompanhar_en": "Whether the law is enacted and what response measures China announces.",
+    "acompanhar_es": "Si la ley es promulgada y qué medidas de respuesta anunciará China.",
+    "fonte": "France 24",
+    "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+    "hora": "2026-12-22T11:27:20Z"
+   },
+   {
+    "titulo": "Teerã promete 'vingança dolorosa' após ataque dos EUA que matou três iranianos no Iraque",
+    "titulo_en": "Tehran vows 'painful revenge' after US strike kills three Iranians inside Iraq",
+    "titulo_es": "Teherán promete 'venganza dolorosa' tras ataque de EE. UU. que mató a tres iraníes en Irak",
+    "por_que": "Nova escalada entre Irã e EUA pode pressionar petróleo, frete e câmbio, com reflexo nos custos de empresas brasileiras.",
+    "por_que_en": "A new escalation between Iran and the US could pressure oil, freight and exchange rates, affecting Brazilian companies' costs.",
+    "por_que_es": "Una nueva escalada entre Irán y EE. UU. podría presionar petróleo, fletes y tipo de cambio, con efecto en los costos de empresas brasileñas.",
+    "acompanhar": "Resposta iraniana e reação dos preços de petróleo e frete nos próximos dias.",
+    "acompanhar_en": "Iran's response and the reaction of oil and freight prices in the coming days.",
+    "acompanhar_es": "La respuesta iraní y la reacción de los precios del petróleo y los fletes en los próximos días.",
+    "fonte": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+    "hora": "2026-12-22T13:27:25Z"
+   }
+  ]
  }
 ]
