@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T14:42:12Z",
+ "updated": "2026-12-22T14:55:17Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T14:42:12Z",
-   "seconds": 1.7
+   "at": "2026-12-22T14:55:17Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T14:42:12Z",
-   "seconds": 0.4
+   "at": "2026-12-22T14:55:17Z",
+   "seconds": 2.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T14:42:12Z",
-   "seconds": 3.6
+   "at": "2026-12-22T14:55:17Z",
+   "seconds": 3.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,7 +23,7 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T14:42:12Z",
+   "at": "2026-12-22T14:55:17Z",
    "seconds": 1.2
   },
   "expectativas": {
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Recesso parlamentar começa nesta quarta-feira",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
+   "source": "Agência Brasil",
+   "time": "2026-12-22T14:39:00Z",
+   "tag": "Política"
+  },
   {
    "title": "André Mendonça suspende julgamento de decisões monocráticas",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T22:34:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T21:39:00Z",
-   "tag": "Meio Ambiente"
   }
  ],
  "agro": [
@@ -218,10 +218,34 @@
  ],
  "mundo": [
   {
+   "title": "As famine looms, the people of the world's youngest nation are losing hope",
+   "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+   "source": "NPR",
+   "time": "2026-12-22T14:43:21Z"
+  },
+  {
+   "title": "Can West fend off North Korea's cryptocurrency hackers?",
+   "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T14:39:00Z"
+  },
+  {
+   "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+   "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T14:39:00Z"
+  },
+  {
    "title": "China and EU criticise US move to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T14:38:28Z"
+  },
+  {
+   "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+   "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T14:37:56Z"
   },
   {
    "title": "What to Know About the Mysterious New MERS Cases in China",
@@ -264,30 +288,6 @@
    "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T13:58:00Z"
-  },
-  {
-   "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
-   "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T13:45:41Z"
-  },
-  {
-   "title": "Israeli drone strike kills three in central Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T13:36:01Z"
-  },
-  {
-   "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-   "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T13:31:45Z"
-  },
-  {
-   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-   "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-   "source": "NPR",
-   "time": "2026-12-22T13:19:50Z"
   }
  ],
  "brasil_no_mundo": [
