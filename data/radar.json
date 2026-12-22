@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T18:18:07Z",
+ "updated": "2026-12-22T18:33:02Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T18:18:07Z",
-   "seconds": 1.8
+   "at": "2026-12-22T18:33:02Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T18:18:07Z",
-   "seconds": 0.3
+   "at": "2026-12-22T18:33:02Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T18:18:07Z",
-   "seconds": 3.2
+   "at": "2026-12-22T18:33:02Z",
+   "seconds": 4.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T18:18:07Z",
-   "seconds": 1.1
+   "at": "2026-12-22T18:33:02Z",
+   "seconds": 9.5
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,24 @@
  ],
  "agro": [
   {
+   "title": "FS inicia operação de quarta usina de etanol de milho em Mato Grosso",
+   "url": "https://www.canalrural.com.br/economia/fs-inicia-operacao-de-quarta-usina-de-etanol-de-milho-em-mato-grosso/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T18:23:19Z"
+  },
+  {
+   "title": "Emenda que exige prestação de contas de 25% do superávit do Funcafé segue para sanção de Lula",
+   "url": "https://www.canalrural.com.br/economia/emenda-que-exige-prestacao-de-contas-de-25-do-superavit-do-funcafe-segue-para-sancao-de-lula/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T18:17:25Z"
+  },
+  {
+   "title": "VBP agropecuário do Paraná deve atingir R$ 216,7 bilhões em 2026",
+   "url": "https://www.canalrural.com.br/economia/vbp-agropecuario-do-parana-deve-atingir-r-2167-bilhoes-em-2026/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T18:14:00Z"
+  },
+  {
    "title": "Adulteração de fertilizantes causa prejuízo de R$ 35 milhões entre 2021 e 2025, aponta Anda",
    "url": "https://www.canalrural.com.br/agricultura/agronegocio/adulteracao-de-fertilizantes-causa-prejuizo-de-r-35-milhoes-entre-2021-e-2025-aponta-anda/",
    "source": "Canal Rural",
@@ -148,24 +166,6 @@
    "url": "https://www.canalrural.com.br/economia/adiamento-de-cbs-ibs-e-imposto-seletivo-da-mais-prazo-a-cadeia-do-cafe-diz-cecafe/",
    "source": "Canal Rural",
    "time": "2026-12-22T16:52:33Z"
-  },
-  {
-   "title": "AmpliAR inclui Barreiras e dois municípios de Goiás em nova rodada",
-   "url": "https://www.canalrural.com.br/economia/ampliar-inclui-barreiras-e-dois-municipios-de-goias-em-nova-rodada/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T16:38:20Z"
-  },
-  {
-   "title": "ANP publica plano de gestão para 2027 com metas para combustíveis e transição energética",
-   "url": "https://www.canalrural.com.br/politica/anp-publica-plano-de-gestao-para-2027-com-metas-para-combustiveis-e-transicao-energetica/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T16:34:29Z"
-  },
-  {
-   "title": "Frigorífico 3 Irmãos encerra atividades em Santa Catarina",
-   "url": "https://www.canalrural.com.br/aves-e-suinos/frigorifico-3-irmaos-encerra-atividades-em-santa-catarina/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T16:33:09Z"
   },
   {
    "title": "FS dá start nas operações de nova usina em Mato Grosso com investimento de R$ 2 bi",
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "Red Cross executives to meet with Trump officials after learning of headquarters’ sale",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+   "source": "The Guardian",
+   "time": "2026-12-22T18:28:49Z"
+  },
+  {
+   "title": "What to Know About the Anti-Government Protests in Israel",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T18:24:40Z"
+  },
+  {
+   "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T18:18:15Z"
+  },
+  {
    "title": "Trump announces deal to sell Red Cross building to his library foundation",
    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -260,12 +278,6 @@
    "time": "2026-12-22T17:12:37Z"
   },
   {
-   "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
-   "source": "The Guardian",
-   "time": "2026-12-22T17:11:27Z"
-  },
-  {
    "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
    "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -276,18 +288,6 @@
    "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T16:42:00Z"
-  },
-  {
-   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-   "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T16:35:18Z"
-  },
-  {
-   "title": "UN Security Council taps first interim secretary-general in 65 years",
-   "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T16:16:00Z"
   }
  ],
  "brasil_no_mundo": [
