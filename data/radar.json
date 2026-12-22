@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T04:25:15Z",
+ "updated": "2026-12-22T04:40:20Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T04:25:15Z",
-   "seconds": 2.8
+   "at": "2026-12-22T04:40:20Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T04:25:15Z",
-   "seconds": 1.1
+   "at": "2026-12-22T04:40:20Z",
+   "seconds": 1.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T04:25:15Z",
-   "seconds": 4.2
+   "at": "2026-12-22T04:40:20Z",
+   "seconds": 5.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T04:25:15Z",
-   "seconds": 2.5
+   "at": "2026-12-22T04:40:20Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,24 @@
  ],
  "mundo": [
   {
+   "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T04:31:34Z"
+  },
+  {
+   "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+   "source": "The Guardian",
+   "time": "2026-12-22T04:20:53Z"
+  },
+  {
+   "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+   "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T04:15:33Z"
+  },
+  {
    "title": "UN Security Council backs interim secretary-general",
    "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
    "source": "NPR",
@@ -264,24 +282,6 @@
    "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
    "source": "CNBC",
    "time": "2026-12-22T02:48:32Z"
-  },
-  {
-   "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
-   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T02:28:12Z"
-  },
-  {
-   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-   "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T02:17:27Z"
-  },
-  {
-   "title": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
-   "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
-   "source": "France 24",
-   "time": "2026-12-22T02:16:08Z"
   }
  ],
  "brasil_no_mundo": [
