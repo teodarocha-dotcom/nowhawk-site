@@ -17,7 +17,7 @@ from datetime import date, datetime, timedelta, timezone
 
 import brief
 import setores
-from pages import BRT, CSS, SITE, esc
+from pages import BRT, CSS, ENDERECO_LD, ENDERECO_RODAPE, SITE, esc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DAYS = os.path.join(ROOT, 'data', 'conjuntura')
@@ -79,7 +79,7 @@ TXT = {
     },
 }
 
-FOOT_EN = ('<footer class="foot"><div class="w"><span>© 2026 NowHawk. All rights reserved.</span>'
+FOOT_EN = ('<footer class="foot"><div class="w">' + ENDERECO_RODAPE.replace('Endereço comercial', 'Business address').replace('CEP&nbsp;01452-001', '01452-001, Brazil') + '<span>© 2026 NowHawk. All rights reserved.</span>'
            '<nav aria-label="Footer"><a href="/en/">Home</a><a href="/en/#radar">Live radar</a><a href="/en/big-picture/">Big picture</a>'
            '<a href="/exemplo/">Sample brief</a><a href="/setores/">Sectors</a><a href="/indicadores/">Indicators</a><a href="/copom/">Copom</a>'
            '<a href="/en/#start">Subscribe</a><a href="/termos/">Terms</a><a href="/privacidade/">Privacy</a><a href="/">Português</a><a href="https://www.youtube.com/@nowhawk" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/company/nowhawk/" rel="me noopener">LinkedIn</a><a href="https://www.instagram.com/nowhawkintelligence/" rel="me noopener">Instagram</a></nav>'
@@ -203,7 +203,7 @@ def tail(lang, extra=''):
             f'{setores.FOOT if lang == "pt" else FOOT_EN}\n</body>\n</html>\n')
 
 
-ORG = {'@type': 'Organization', '@id': SITE + '#org', 'name': 'NowHawk', 'url': SITE,
+ORG = {'@type': 'Organization', '@id': SITE + '#org', 'name': 'NowHawk', 'url': SITE, 'address': ENDERECO_LD,
        'sameAs': ['https://www.instagram.com/nowhawkintelligence/', 'https://www.linkedin.com/company/nowhawk/', 'https://www.youtube.com/@nowhawk'],
        'founder': {'@type': 'Person', 'name': 'Tenório Rocha', 'url': SITE + 'quem-faz/'}}
 

@@ -11,7 +11,7 @@ import re
 from datetime import date, datetime, timedelta
 
 import brief
-from pages import BRT, CSS, ORG_REF, SITE, brand, esc
+from pages import BRT, CSS, ENDERECO_RODAPE, ORG_REF, SITE, brand, esc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARCHIVE = os.path.join(ROOT, 'data', 'briefs')
@@ -97,7 +97,7 @@ EXTRA_CSS = """
 .mail-f{padding:18px 20px 22px}.mail-h{padding:12px 20px}.buy .btn{width:100%}.rows b{font-size:24px}}
 """
 
-FOOT = ('<footer class="foot"><div class="w"><span>© 2026 NowHawk. Todos os direitos reservados.</span>'
+FOOT = ('<footer class="foot"><div class="w">' + ENDERECO_RODAPE + '<span>© 2026 NowHawk. Todos os direitos reservados.</span>'
         '<nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/conjuntura/">Resumo da conjuntura</a><a href="/exemplo/">Brief de exemplo</a>'
         '<a href="/setores/">Setores</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/copom/">Copom</a><a href="/agenda/">Agenda econômica</a>'
         '<a href="/termometro/">Termômetro</a><a href="/metodo/">Nossos padrões</a><a href="/quem-faz/">Quem faz</a><a href="/imprensa/">Imprensa</a><a href="/radar-executivo/">Radar executivo</a><a href="/artigos/">Artigos</a>'
