@@ -348,5 +348,55 @@
     "hora": "2026-12-22T11:29:36Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-22T16:19:27Z",
+  "abertura": "Brasil entra no recesso com disputas no Supremo sobre a reforma tributária, enquanto o comércio global sofre com restrições dos EUA a chips e a tensão com o Irã segue.",
+  "abertura_en": "Brazil heads into recess with Supreme Court disputes over tax reform, while global trade faces US chip restrictions and tensions with Iran continue.",
+  "abertura_es": "Brasil entra en receso con disputas en el Supremo por la reforma tributaria, mientras el comercio global enfrenta restricciones de EE. UU. a los chips y continúa la tensión con Irán.",
+  "itens": [
+   {
+    "titulo": "Dino suspende julgamento sobre acordo que adiou reforma tributária",
+    "titulo_en": "Dino suspends judgment on agreement that postponed tax reform",
+    "titulo_es": "Dino suspende el juicio sobre el acuerdo que aplazó la reforma tributaria",
+    "por_que": "A reforma tributária afeta custos e planejamento de todas as empresas. A suspensão mantém em aberto a validade do acordo que adiou etapas.",
+    "por_que_en": "Tax reform affects the costs and planning of every company. The suspension leaves open the validity of the agreement that postponed stages.",
+    "por_que_es": "La reforma tributaria afecta los costos y la planificación de todas las empresas. La suspensión deja abierta la validez del acuerdo que aplazó etapas.",
+    "acompanhar": "Quando o julgamento volta à pauta do Supremo e qual será o resultado.",
+    "acompanhar_en": "When the judgment returns to the Supreme Court agenda and what the outcome will be.",
+    "acompanhar_es": "Cuándo el juicio vuelve a la agenda del Supremo y cuál será el resultado.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/politica/dino-suspende-julgamento-sobre-acordo-que-adiou-reforma-tributaria/",
+    "hora": "2026-12-22T15:07:25Z"
+   },
+   {
+    "titulo": "China e UE criticam medida dos EUA para restringir exportação de chips de IA",
+    "titulo_en": "China and EU criticise US move to restrict AI chip exports",
+    "titulo_es": "China y la UE critican medida de EE. UU. para restringir la exportación de chips de IA",
+    "por_que": "Restrições a chips podem alterar preços e oferta de equipamentos e tecnologia. Empresas brasileiras que importam eletrônicos ou usam computação avançada podem sentir os efeitos.",
+    "por_que_en": "Chip restrictions can change prices and supply of equipment and technology. Brazilian companies that import electronics or use advanced computing may feel the effects.",
+    "por_que_es": "Las restricciones a los chips pueden alterar precios y oferta de equipos y tecnología. Empresas brasileñas que importan electrónicos o usan computación avanzada pueden sentir los efectos.",
+    "acompanhar": "Se a China aplicar as contramedidas anunciadas e como a UE reage.",
+    "acompanhar_en": "Whether China applies the announced countermeasures and how the EU responds.",
+    "acompanhar_es": "Si China aplica las contramedidas anunciadas y cómo reacciona la UE.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-22T14:38:28Z"
+   },
+   {
+    "titulo": "Portaria define critérios de importação do acordo Mercosul-EFTA para 2027",
+    "titulo_en": "Ordinance sets import criteria for the Mercosur-EFTA agreement for 2027",
+    "titulo_es": "Ordenanza define criterios de importación del acuerdo Mercosur-EFTA para 2027",
+    "por_que": "As regras definem como produtos do bloco europeu entram no país em 2027. Importadores e produtores locais precisam conhecer os critérios para planejar.",
+    "por_que_en": "The rules define how products from the European bloc enter the country in 2027. Importers and local producers need to know the criteria to plan.",
+    "por_que_es": "Las reglas definen cómo ingresan al país productos del bloque europeo en 2027. Importadores y productores locales deben conocer los criterios para planificar.",
+    "acompanhar": "Os detalhes da portaria e o calendário de aplicação das regras.",
+    "acompanhar_en": "The details of the ordinance and the timeline for applying the rules.",
+    "acompanhar_es": "Los detalles de la ordenanza y el calendario de aplicación de las reglas.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/portaria-define-criterios-de-importacao-do-acordo-mercosul-efta-para-2027/",
+    "hora": "2026-12-22T15:52:24Z"
+   }
+  ]
  }
 ]
