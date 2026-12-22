@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T14:55:17Z",
+ "updated": "2026-12-22T15:00:33Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T14:55:17Z",
-   "seconds": 2.2
+   "at": "2026-12-22T15:00:33Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T14:55:17Z",
-   "seconds": 2.0
+   "at": "2026-12-22T15:00:33Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T14:55:17Z",
-   "seconds": 3.3
+   "at": "2026-12-22T15:00:33Z",
+   "seconds": 4.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T14:55:17Z",
-   "seconds": 1.2
+   "at": "2026-12-22T15:00:33Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Zucco anuncia ex-prefeito como secretário-adjunto do Agronegócio do RS",
+   "url": "https://www.canalrural.com.br/agricultura/zucco-anuncia-ex-prefeito-como-secretario-adjunto-do-agronegocio-do-rs/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T14:35:30Z"
+  },
+  {
    "title": "Edital prevê nova etapa de obras na unidade da Conab em Ponta Grossa",
    "url": "https://www.canalrural.com.br/agricultura/edital-preve-nova-etapa-de-obras-na-unidade-da-conab-em-ponta-grossa/",
    "source": "Canal Rural",
@@ -166,12 +172,6 @@
    "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-leve-alta-em-sao-paulo-mas-mercado-segue-lento-aponta-cepea/",
    "source": "Canal Rural",
    "time": "2026-12-22T12:18:53Z"
-  },
-  {
-   "title": "Safra de cana 2026/27 deve alcançar 694,2 milhões de toneladas, diz Conab",
-   "url": "https://www.canalrural.com.br/agricultura/safra-de-cana-2026-27-deve-alcancar-6942-milhoes-de-toneladas-diz-conab/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T12:16:28Z"
   },
   {
    "title": "Após recuo em 2026, Bauer busca irrigar crescimento no Brasil com tecnologia e crédito",
