@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T00:26:45Z",
+ "updated": "2026-12-22T00:41:28Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T00:26:45Z",
-   "seconds": 1.6
+   "at": "2026-12-22T00:41:28Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T00:26:45Z",
-   "seconds": 3.9
+   "at": "2026-12-22T00:41:28Z",
+   "seconds": 1.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T00:26:45Z",
-   "seconds": 2.9
+   "at": "2026-12-22T00:41:28Z",
+   "seconds": 1.5
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,13 +23,13 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T00:26:45Z",
-   "seconds": 1.2
+   "at": "2026-12-22T00:41:28Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-21T21:31:33Z",
-   "seconds": 1.6
+   "at": "2026-12-22T00:41:28Z",
+   "seconds": 1.5
   }
  },
  "brasil": [
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T00:32:50Z"
+  },
+  {
    "title": "US lawmakers pass bill tightening AI chip exports to China",
    "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
    "source": "France 24",
@@ -276,12 +282,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
    "source": "The Guardian",
    "time": "2026-12-21T21:56:46Z"
-  },
-  {
-   "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-   "source": "The Guardian",
-   "time": "2026-12-21T21:56:24Z"
   }
  ],
  "brasil_no_mundo": [
