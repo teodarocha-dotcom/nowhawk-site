@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T04:09:21Z",
+ "updated": "2026-12-22T04:24:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T04:09:21Z",
-   "seconds": 1.6
+   "at": "2026-12-22T04:24:09Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T04:09:21Z",
-   "seconds": 0.7
+   "at": "2026-12-22T04:24:09Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T04:09:21Z",
-   "seconds": 3.5
+   "at": "2026-12-22T04:24:09Z",
+   "seconds": 3.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T04:09:21Z",
-   "seconds": 1.8
+   "at": "2026-12-22T04:24:09Z",
+   "seconds": 2.5
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "UN Security Council backs interim secretary-general",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+   "source": "NPR",
+   "time": "2026-12-22T04:12:42Z"
+  },
+  {
    "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
    "source": "The New York Times",
@@ -276,12 +282,6 @@
    "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
    "source": "France 24",
    "time": "2026-12-22T02:16:08Z"
-  },
-  {
-   "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-   "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
-   "source": "France 24",
-   "time": "2026-12-22T02:05:19Z"
   }
  ],
  "brasil_no_mundo": [
