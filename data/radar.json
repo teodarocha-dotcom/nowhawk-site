@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T06:24:53Z",
+ "updated": "2026-12-22T06:39:37Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T06:24:53Z",
-   "seconds": 1.9
+   "at": "2026-12-22T06:39:37Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T06:24:53Z",
-   "seconds": 0.4
+   "at": "2026-12-22T06:39:37Z",
+   "seconds": 1.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T06:24:53Z",
-   "seconds": 4.3
+   "at": "2026-12-22T06:39:37Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T06:24:53Z",
-   "seconds": 2.1
+   "at": "2026-12-22T06:39:37Z",
+   "seconds": 8.7
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T06:38:41Z"
+  },
+  {
    "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
    "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
    "source": "The Guardian",
@@ -276,12 +282,6 @@
    "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
    "source": "NPR",
    "time": "2026-12-22T04:12:42Z"
-  },
-  {
-   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T03:33:19Z"
   }
  ],
  "brasil_no_mundo": [
