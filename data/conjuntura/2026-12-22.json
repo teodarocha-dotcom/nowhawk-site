@@ -198,5 +198,55 @@
     "hora": "2026-12-22T11:42:30Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-22T13:13:09Z",
+  "abertura": "Restrições dos EUA a chips e carros chineses, tensão entre Irã e EUA e pressão europeia sobre o agro brasileiro marcam o dia.",
+  "abertura_en": "US limits on chips and Chinese cars, Iran-US tension and European pressure on Brazilian agribusiness mark the day.",
+  "abertura_es": "Las restricciones de EE. UU. a chips y autos chinos, la tensión entre Irán y EE. UU. y la presión europea sobre el agro brasileño marcan el día.",
+  "itens": [
+   {
+    "titulo": "Congresso dos EUA aprova restrições à exportação de chips de IA após escândalo da Nvidia",
+    "titulo_en": "US Congress passes AI chip export restrictions after Nvidia scandal",
+    "titulo_es": "El Congreso de EE. UU. aprueba restricciones a la exportación de chips de IA tras el escándalo de Nvidia",
+    "por_que": "Chips são base de servidores, automação e IA. Empresas brasileiras que compram ou usam esses equipamentos podem enfrentar mudanças em oferta e preços.",
+    "por_que_en": "Chips underpin servers, automation and AI. Brazilian companies that buy or use this equipment may face changes in supply and prices.",
+    "por_que_es": "Los chips son la base de servidores, automatización e IA. Las empresas brasileñas que compran o usan estos equipos pueden enfrentar cambios en oferta y precios.",
+    "acompanhar": "Quais países e produtos entram na regra, e as reações de China e União Europeia.",
+    "acompanhar_en": "Which countries and products fall under the rule, and the reactions from China and the European Union.",
+    "acompanhar_es": "Qué países y productos entran en la regla, y las reacciones de China y la Unión Europea.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-22T12:47:12Z"
+   },
+   {
+    "titulo": "Senadores cobram reação do governo a restrições da União Europeia ao agro",
+    "titulo_en": "Senators demand government response to European Union restrictions on agribusiness",
+    "titulo_es": "Senadores exigen respuesta del gobierno a las restricciones de la Unión Europea al agro",
+    "por_que": "A União Europeia é mercado importante para o agro brasileiro. Novas restrições podem afetar exportadores, produtores e toda a cadeia de fornecedores.",
+    "por_que_en": "The European Union is an important market for Brazilian agribusiness. New restrictions may affect exporters, producers and the whole supplier chain.",
+    "por_que_es": "La Unión Europea es un mercado importante para el agro brasileño. Nuevas restricciones pueden afectar a exportadores, productores y a toda la cadena de proveedores.",
+    "acompanhar": "Resposta do governo e detalhes das exigências europeias para produtos brasileiros.",
+    "acompanhar_en": "The government's response and details of European requirements for Brazilian products.",
+    "acompanhar_es": "La respuesta del gobierno y los detalles de las exigencias europeas para productos brasileños.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/politica/senadores-cobram-reacao-do-governo-a-restricoes-da-uniao-europeia-ao-agro/",
+    "hora": "2026-12-22T11:29:36Z"
+   },
+   {
+    "titulo": "Irã culpa EUA por ataque de drone mortal no Iraque",
+    "titulo_en": "Iran blames US for deadly drone strike in Iraq",
+    "titulo_es": "Irán culpa a EE. UU. por un ataque mortal con drones en Irak",
+    "por_que": "Escalada entre Irã e EUA no Oriente Médio pode mexer com petróleo, frete e câmbio, o que muda custos de empresas no Brasil.",
+    "por_que_en": "Escalation between Iran and the US in the Middle East may move oil, freight and exchange rates, changing costs for companies in Brazil.",
+    "por_que_es": "La escalada entre Irán y EE. UU. en Medio Oriente puede mover el petróleo, el flete y el tipo de cambio, lo que cambia costos de empresas en Brasil.",
+    "acompanhar": "Retaliação iraniana prometida e efeitos sobre preço do petróleo e rotas de transporte.",
+    "acompanhar_en": "The Iranian retaliation vowed and effects on oil prices and shipping routes.",
+    "acompanhar_es": "La represalia iraní prometida y los efectos sobre el precio del petróleo y las rutas de transporte.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-22T12:47:13Z"
+   }
+  ]
  }
 ]
