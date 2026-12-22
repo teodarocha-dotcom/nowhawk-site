@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T00:41:28Z",
+ "updated": "2026-12-22T00:56:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T00:41:28Z",
-   "seconds": 2.1
+   "at": "2026-12-22T00:56:09Z",
+   "seconds": 4.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T00:41:28Z",
-   "seconds": 1.5
+   "at": "2026-12-22T00:56:09Z",
+   "seconds": 1.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T00:41:28Z",
-   "seconds": 1.5
+   "at": "2026-12-22T00:56:09Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T00:41:28Z",
-   "seconds": 1.5
+   "at": "2026-12-22T00:56:09Z",
+   "seconds": 2.5
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+   "source": "Agência Brasil",
+   "time": "2026-12-22T00:41:00Z",
+   "tag": "Justiça"
+  },
   {
    "title": "TSE vai apurar redução na frota de ônibus em Salvador durante eleição",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T18:54:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "Ação humana responde por 51,1% das mortes por calor entre pobres",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T18:30:00Z",
-   "tag": "Meio Ambiente"
   }
  ],
  "agro": [
