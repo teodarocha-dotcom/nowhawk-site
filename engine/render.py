@@ -235,3 +235,9 @@ try:
 except OSError:
     pass
 print('sitemap', day)
+# feed, icon files and the head links; the pages are already complete, so an error here never stops the site
+try:
+    import feed
+    feed.build(OUT)
+except Exception as e:  # pragma: no cover
+    print('feed: ' + str(e)[:300], file=sys.stderr)

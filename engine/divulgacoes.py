@@ -617,7 +617,7 @@ def build_quadro(out_dir, data):
 
 EMBED = ('<iframe src="https://nowhawk.com/quadro/" title="Selic, dólar e IPCA hoje" width="100%" height="160" '
          'style="border:0;max-width:560px" loading="lazy"></iframe>\n'
-         '<p style="font:13px sans-serif;margin:4px 0 0">Indicadores: <a href="https://nowhawk.com/indicadores/">NowHawk</a></p>')
+         '<p style="font:13px sans-serif;margin:4px 0 0">Indicadores: <a href="https://nowhawk.com/indicadores/" rel="nofollow">NowHawk</a></p>')
 
 
 def build_seu_site(out_dir, icon_tag, data):
