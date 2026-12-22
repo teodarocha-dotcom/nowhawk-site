@@ -1,21 +1,19 @@
 {
  "focus": {
   "ok": true,
-  "at": "2026-12-22T05:10:18Z"
+  "at": "2026-12-22T06:10:10Z"
  },
  "ipca": {
-  "ok": false,
-  "at": "2026-12-22T04:09:28Z",
-  "error": "HTTP Error 403: Forbidden"
+  "ok": true,
+  "at": "2026-12-22T06:10:10Z"
  },
  "selic": {
   "ok": true,
-  "at": "2026-12-22T05:10:18Z"
+  "at": "2026-12-22T06:10:10Z"
  },
  "agenda": {
-  "ok": false,
-  "at": "2026-12-22T04:09:28Z",
-  "error": "HTTP Error 403: Forbidden"
+  "ok": true,
+  "at": "2026-12-22T06:10:10Z"
  },
- "at": "2026-12-22T05:10:18Z"
+ "at": "2026-12-22T06:10:10Z"
 }

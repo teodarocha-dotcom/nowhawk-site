@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T05:55:17Z",
+ "updated": "2026-12-22T06:09:56Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T05:55:17Z",
+   "at": "2026-12-22T06:09:56Z",
    "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T05:55:17Z",
-   "seconds": 0.5
+   "at": "2026-12-22T06:09:56Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T05:55:17Z",
-   "seconds": 1.8
+   "at": "2026-12-22T06:09:56Z",
+   "seconds": 3.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T05:55:17Z",
-   "seconds": 1.4
+   "at": "2026-12-22T06:09:56Z",
+   "seconds": 7.4
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "America’s New Grip on Cuba",
+   "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T05:52:41Z"
+  },
+  {
    "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
    "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
    "source": "The Guardian",
@@ -270,12 +276,6 @@
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
    "source": "The New York Times",
    "time": "2026-12-22T03:33:19Z"
-  },
-  {
-   "title": "Drone Strike in Iraq Kills Several Iranians",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T03:32:58Z"
   },
   {
    "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
