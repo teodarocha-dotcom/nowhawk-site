@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T07:09:21Z",
+ "updated": "2026-12-22T07:24:16Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T07:09:21Z",
-   "seconds": 1.9
+   "at": "2026-12-22T07:24:16Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T07:09:21Z",
-   "seconds": 1.2
+   "at": "2026-12-22T07:24:16Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T07:09:21Z",
-   "seconds": 3.3
+   "at": "2026-12-22T07:24:16Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T07:09:21Z",
-   "seconds": 1.3
+   "at": "2026-12-22T07:24:16Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -212,10 +212,22 @@
  ],
  "mundo": [
   {
-   "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-   "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T07:02:18Z"
+   "title": "India news: New orders bar foreigners from joining protests",
+   "url": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T07:08:00Z"
+  },
+  {
+   "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
+   "url": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+   "source": "The Guardian",
+   "time": "2026-12-22T07:00:59Z"
+  },
+  {
+   "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+   "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+   "source": "The Guardian",
+   "time": "2026-12-22T07:00:56Z"
   },
   {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -236,18 +248,6 @@
    "time": "2026-12-22T06:10:55Z"
   },
   {
-   "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "source": "The Guardian",
-   "time": "2026-12-22T06:07:11Z"
-  },
-  {
-   "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
-   "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
-   "source": "The Guardian",
-   "time": "2026-12-22T06:00:58Z"
-  },
-  {
    "title": "America’s New Grip on Cuba",
    "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
    "source": "The New York Times",
@@ -266,6 +266,12 @@
    "time": "2026-12-22T05:06:16Z"
   },
   {
+   "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+   "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T05:00:41Z"
+  },
+  {
    "title": "Australia says 'offshore' cybercriminals are behind series of hacks",
    "url": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -276,12 +282,6 @@
    "url": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
    "source": "France 24",
    "time": "2026-12-22T04:33:21Z"
-  },
-  {
-   "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
-   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T04:31:34Z"
   }
  ],
  "brasil_no_mundo": [
