@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T16:48:15Z",
+ "updated": "2026-12-22T17:02:55Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T16:48:15Z",
-   "seconds": 1.8
+   "at": "2026-12-22T17:02:55Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T16:48:15Z",
-   "seconds": 0.2
+   "at": "2026-12-22T17:02:55Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T16:48:15Z",
-   "seconds": 1.7
+   "at": "2026-12-22T17:02:55Z",
+   "seconds": 4.5
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T16:48:15Z",
-   "seconds": 0.7
+   "at": "2026-12-22T17:02:55Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,30 @@
  ],
  "agro": [
   {
+   "title": "Adiamento de CBS, IBS e Imposto Seletivo dá mais prazo à cadeia do café, diz Cecafé",
+   "url": "https://www.canalrural.com.br/economia/adiamento-de-cbs-ibs-e-imposto-seletivo-da-mais-prazo-a-cadeia-do-cafe-diz-cecafe/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T16:52:33Z"
+  },
+  {
+   "title": "AmpliAR inclui Barreiras e dois municípios de Goiás em nova rodada",
+   "url": "https://www.canalrural.com.br/economia/ampliar-inclui-barreiras-e-dois-municipios-de-goias-em-nova-rodada/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T16:38:20Z"
+  },
+  {
+   "title": "ANP publica plano de gestão para 2027 com metas para combustíveis e transição energética",
+   "url": "https://www.canalrural.com.br/politica/anp-publica-plano-de-gestao-para-2027-com-metas-para-combustiveis-e-transicao-energetica/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T16:34:29Z"
+  },
+  {
+   "title": "Frigorífico 3 Irmãos encerra atividades em Santa Catarina",
+   "url": "https://www.canalrural.com.br/aves-e-suinos/frigorifico-3-irmaos-encerra-atividades-em-santa-catarina/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T16:33:09Z"
+  },
+  {
    "title": "FS dá start nas operações de nova usina em Mato Grosso com investimento de R$ 2 bi",
    "url": "https://agfeed.com.br/negocios/fs-da-start-nas-operacoes-de-nova-usina-em-mato-grosso-com-investimento-de-r-2-bi",
    "source": "AgFeed",
@@ -156,34 +180,10 @@
    "time": "2026-12-22T14:25:48Z"
   },
   {
-   "title": "ABPA lança campanha de Natal para promover frango, carne suína e ovos",
-   "url": "https://www.canalrural.com.br/aves-e-suinos/abpa-lanca-campanha-de-natal-para-promover-frango-carne-suina-e-ovos/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T14:02:38Z"
-  },
-  {
-   "title": "Usuários de portos pedem envio das diretrizes do Tecon-10 à Antaq ainda em dezembro",
-   "url": "https://www.canalrural.com.br/politica/usuarios-de-portos-pedem-envio-das-diretrizes-do-tecon-10-a-antaq-ainda-em-dezembro/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T13:57:14Z"
-  },
-  {
    "title": "ARTIGO – Recuperação judicial não pode ser o primeiro remédio do produtor rural endividado",
    "url": "https://agfeed.com.br/campo-das-ideias/artigo-recuperacao-judicial-nao-pode-ser-o-primeiro-remedio-do-produtor-rural-endividado",
    "source": "AgFeed",
    "time": "2026-12-22T13:47:31Z"
-  },
-  {
-   "title": "Seis estados já atingiram 100% do plantio de soja, mas semeadura apresenta atraso no Brasil",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/seis-estados-ja-atingiram-100-do-plantio-de-soja-mas-semeadura-apresenta-atraso-no-brasil/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T13:45:26Z"
-  },
-  {
-   "title": "Plantio da soja 2026/27 alcança 95,4% da área no Brasil, diz Conab",
-   "url": "https://www.canalrural.com.br/agricultura/plantio-da-soja-2026-27-alcanca-954-da-area-no-brasil-diz-conab/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T13:43:14Z"
   },
   {
    "title": "Após recuo em 2026, Bauer busca irrigar crescimento no Brasil com tecnologia e crédito",
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T16:56:57Z"
+  },
+  {
    "title": "US plan to tackle deadly measles outbreak fails to prioritize vaccination",
    "url": "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
    "source": "The Guardian",
@@ -230,16 +236,16 @@
    "time": "2026-12-22T16:42:00Z"
   },
   {
+   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+   "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T16:41:08Z"
+  },
+  {
    "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
    "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T16:35:18Z"
-  },
-  {
-   "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T16:34:13Z"
   },
   {
    "title": "UN appoints first interim secretary-general in 65 years",
@@ -248,10 +254,22 @@
    "time": "2026-12-22T16:16:00Z"
   },
   {
+   "title": "Knesset to probe claims of Iran strike",
+   "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+   "source": "France 24",
+   "time": "2026-12-22T16:10:32Z"
+  },
+  {
    "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
    "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
    "source": "The New York Times",
    "time": "2026-12-22T15:48:40Z"
+  },
+  {
+   "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
+   "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
+   "source": "France 24",
+   "time": "2026-12-22T15:48:05Z"
   },
   {
    "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
@@ -270,24 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T15:18:27Z"
-  },
-  {
-   "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
-   "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
-   "source": "The Guardian",
-   "time": "2026-12-22T15:12:44Z"
-  },
-  {
-   "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T15:06:08Z"
-  },
-  {
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T15:02:11Z"
   }
  ],
  "brasil_no_mundo": [
