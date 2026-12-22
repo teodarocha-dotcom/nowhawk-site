@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T23:56:54Z",
+ "updated": "2026-12-22T00:11:45Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-21T23:56:54Z",
-   "seconds": 1.7
+   "at": "2026-12-22T00:11:45Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-21T23:56:54Z",
-   "seconds": 0.8
+   "at": "2026-12-22T00:11:45Z",
+   "seconds": 4.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-21T23:56:54Z",
-   "seconds": 2.7
+   "at": "2026-12-22T00:11:45Z",
+   "seconds": 3.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-21T23:56:54Z",
-   "seconds": 1.4
+   "at": "2026-12-22T00:11:45Z",
+   "seconds": 12.1
   },
   "expectativas": {
    "ok": true,
@@ -212,10 +212,28 @@
  ],
  "mundo": [
   {
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T00:00:00Z"
+  },
+  {
    "title": "US: House approves restrictions on chip exports",
    "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-21T23:49:00Z"
+  },
+  {
+   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T23:43:42Z"
+  },
+  {
+   "title": "Who is Saddam Haftar, the new military commander of east Libya?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T23:42:12Z"
   },
   {
    "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
@@ -234,12 +252,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-21T22:52:24Z"
-  },
-  {
-   "title": "Israel's new government is facing massive protests and violence",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
-   "source": "NPR",
-   "time": "2026-12-21T22:51:28Z"
   },
   {
    "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
@@ -266,22 +278,10 @@
    "time": "2026-12-21T21:56:24Z"
   },
   {
-   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T21:55:59Z"
-  },
-  {
    "title": "French hard left, far right protest at being kept in the dark about alleged terror plot",
    "url": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
    "source": "France 24",
    "time": "2026-12-21T21:46:20Z"
-  },
-  {
-   "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
-   "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-21T21:39:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -297,16 +297,16 @@
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
-   "date": "21/12/2026",
+   "date": "22/12/2026",
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6759,
-   "prev": 5.6807,
+   "label": "Dólar",
+   "value": 5.6755,
+   "prev": null,
    "unit": "R$",
    "date": "21/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
