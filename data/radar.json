@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T19:44:11Z",
+ "updated": "2026-12-22T19:59:46Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T19:44:11Z",
-   "seconds": 1.8
+   "at": "2026-12-22T19:59:46Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T19:44:11Z",
-   "seconds": 0.4
+   "at": "2026-12-22T19:59:46Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T19:44:11Z",
-   "seconds": 2.0
+   "at": "2026-12-22T19:59:46Z",
+   "seconds": 5.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T19:44:11Z",
-   "seconds": 3.1
+   "at": "2026-12-22T19:59:46Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T19:51:49Z"
+  },
+  {
    "title": "EU pushes back against new US export controls on AI chips",
    "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T19:35:00Z"
+  },
+  {
+   "title": "UK grid operator says it may need more cash as balancing costs rise",
+   "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+   "source": "The Guardian",
+   "time": "2026-12-22T19:32:42Z"
   },
   {
    "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
@@ -246,12 +258,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T19:15:10Z"
-  },
-  {
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T18:59:35Z"
   },
   {
    "title": "What to Know About the Anti-Government Protests in Israel",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T18:05:19Z"
-  },
-  {
-   "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
-   "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-   "source": "The Guardian",
-   "time": "2026-12-22T18:01:51Z"
   }
  ],
  "brasil_no_mundo": [
