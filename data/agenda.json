@@ -1,7 +1,7 @@
 {
  "fonte": "IBGE, calendário de divulgações",
- "de": "2026-12-07",
- "ate": "2027-01-11",
+ "de": "2026-12-08",
+ "ate": "2027-01-12",
  "ibge": [
   {
    "data": "2026-12-08",
@@ -53,6 +53,15 @@
    "hora": "",
    "nome": "Produção da indústria",
    "produto": "Pesquisa Industrial Mensal: Produção Física - Brasil",
+   "ref": "",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2027-01-12",
+   "hora": "",
+   "nome": "IPCA, a inflação oficial",
+   "produto": "Índice Nacional de Preços ao Consumidor Amplo",
    "ref": "",
    "fonte": "IBGE",
    "url": ""

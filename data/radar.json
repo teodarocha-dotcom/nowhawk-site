@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T02:54:34Z",
+ "updated": "2026-12-22T03:09:54Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T02:54:34Z",
-   "seconds": 3.3
+   "at": "2026-12-22T03:09:54Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T02:54:34Z",
-   "seconds": 1.0
+   "at": "2026-12-22T03:09:54Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T02:54:34Z",
-   "seconds": 12.1
+   "at": "2026-12-22T03:09:54Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T02:54:34Z",
-   "seconds": 13.1
+   "at": "2026-12-22T03:09:54Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,18 @@
  ],
  "mundo": [
   {
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T02:55:57Z"
+  },
+  {
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "source": "CNBC",
+   "time": "2026-12-22T02:48:32Z"
+  },
+  {
    "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
    "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
    "source": "The New York Times",
@@ -242,12 +254,6 @@
    "time": "2026-12-22T02:05:19Z"
   },
   {
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T01:59:48Z"
-  },
-  {
    "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
    "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
    "source": "The Guardian",
@@ -276,12 +282,6 @@
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T00:00:00Z"
-  },
-  {
-   "title": "US: House approves restrictions on chip exports",
-   "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-21T23:49:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -301,12 +301,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6755,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6759,
+   "prev": 5.6807,
    "unit": "R$",
    "date": "21/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
