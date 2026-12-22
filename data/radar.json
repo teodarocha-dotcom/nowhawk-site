@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T08:08:50Z",
+ "updated": "2026-12-22T08:23:47Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T08:08:50Z",
-   "seconds": 2.2
+   "at": "2026-12-22T08:23:47Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T08:08:50Z",
-   "seconds": 0.6
+   "at": "2026-12-22T08:23:47Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T08:08:50Z",
-   "seconds": 4.7
+   "at": "2026-12-22T08:23:47Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T08:08:50Z",
-   "seconds": 1.7
+   "at": "2026-12-22T08:23:47Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,36 @@
  ],
  "mundo": [
   {
+   "title": "The German government risks losing the public on foreign policy",
+   "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T08:18:29Z"
+  },
+  {
+   "title": "Iran’s IRGC says it hits US Patriot missile site at Kuwait military base",
+   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T08:14:20Z"
+  },
+  {
+   "title": "Government borrows less than expected in November",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T08:12:50Z"
+  },
+  {
+   "title": "Germany news: Merz rejects joint working group on AfD ban",
+   "url": "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T08:12:00Z"
+  },
+  {
+   "title": "UK borrows less than expected in November as debt interest rates fall",
+   "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+   "source": "The Guardian",
+   "time": "2026-12-22T08:05:14Z"
+  },
+  {
    "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
    "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
    "source": "The Guardian",
@@ -224,40 +254,16 @@
    "time": "2026-12-22T08:00:02Z"
   },
   {
-   "title": "Government borrows less than expected in November",
-   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T07:59:00Z"
-  },
-  {
-   "title": "Famine to hit several areas of South Sudan imminently, experts warn",
-   "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+   "title": "MERS cases confirmed in China: Here’s what you need to know",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "2026-12-22T07:43:20Z"
-  },
-  {
-   "title": "UK borrows less than expected in November as debt interest rates fall",
-   "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
-   "source": "The Guardian",
-   "time": "2026-12-22T07:29:05Z"
+   "time": "2026-12-22T07:55:59Z"
   },
   {
    "title": "India news: New orders bar foreigners from joining protests",
    "url": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T07:08:00Z"
-  },
-  {
-   "title": "As the AfD enters power, some in eastern Germany organise to resist",
-   "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T07:05:48Z"
-  },
-  {
-   "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-   "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T07:02:18Z"
   },
   {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -276,12 +282,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T06:00:17Z"
-  },
-  {
-   "title": "America’s New Grip on Cuba",
-   "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T05:52:42Z"
   }
  ],
  "brasil_no_mundo": [
