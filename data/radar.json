@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T12:38:04Z",
+ "updated": "2026-12-22T12:50:35Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T12:38:04Z",
-   "seconds": 2.2
+   "at": "2026-12-22T12:50:35Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T12:38:04Z",
-   "seconds": 0.4
+   "at": "2026-12-22T12:50:35Z",
+   "seconds": 0.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T12:38:04Z",
-   "seconds": 3.2
+   "at": "2026-12-22T12:50:35Z",
+   "seconds": 1.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T12:38:04Z",
-   "seconds": 2.1
+   "at": "2026-12-22T12:50:35Z",
+   "seconds": 3.0
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-22T12:47:12Z"
+  },
+  {
    "title": "UK living standards stagnated in third quarter of year – ONS",
    "url": "https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
    "source": "The Guardian",
@@ -264,12 +270,6 @@
    "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
    "source": "UN News",
    "time": "2026-12-22T12:00:00Z"
-  },
-  {
-   "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T11:56:42Z"
   },
   {
    "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
