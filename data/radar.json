@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T11:21:42Z",
+ "updated": "2026-12-22T11:36:28Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T11:21:42Z",
-   "seconds": 3.3
+   "at": "2026-12-22T11:36:28Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T11:21:42Z",
-   "seconds": 0.4
+   "at": "2026-12-22T11:36:28Z",
+   "seconds": 2.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T11:21:42Z",
-   "seconds": 1.4
+   "at": "2026-12-22T11:36:28Z",
+   "seconds": 2.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T11:21:42Z",
-   "seconds": 1.4
+   "at": "2026-12-22T11:36:28Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,24 @@
  ],
  "agro": [
   {
+   "title": "Senadores cobram reação do governo a restrições da União Europeia ao agro",
+   "url": "https://www.canalrural.com.br/politica/senadores-cobram-reacao-do-governo-a-restricoes-da-uniao-europeia-ao-agro/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T11:29:36Z"
+  },
+  {
+   "title": "Produção de trigo cai 36,7% e Brasil deve ampliar importações, aponta Cepea",
+   "url": "https://www.canalrural.com.br/agricultura/trigo/producao-de-trigo-cai-367-e-brasil-deve-ampliar-importacoes-aponta-cepea/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T11:20:39Z"
+  },
+  {
+   "title": "MBRF mapeia 2,5 mil oportunidades de eficiência com IA e automação",
+   "url": "https://www.canalrural.com.br/economia/mbrf-mapeia-25-mil-oportunidades-de-eficiencia-com-ia-e-automacao/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T11:07:58Z"
+  },
+  {
    "title": "Natal terá calorão, temporais e risco de granizo; veja a previsão do tempo",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/natal-tera-calorao-temporais-e-risco-de-granizo-veja-a-previsao-do-tempo/",
    "source": "Canal Rural",
@@ -154,24 +172,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/climatempo-preve-maximas-de-ate-40-c-por-tres-dias-em-minas-gerais/",
    "source": "Canal Rural",
    "time": "2026-12-22T03:09:33Z"
-  },
-  {
-   "title": "Calor deve levar máximas a 39°C em cidades do Piauí na quinta-feira (24)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/calor-deve-levar-maximas-a-39c-em-cidades-do-piaui-na-quinta-feira-24/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T03:06:33Z"
-  },
-  {
-   "title": "Previsão de onda de calor deve levar máximas de até 37°C ao Rio Grande do Sul",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/previsao-de-onda-de-calor-deve-levar-maximas-de-ate-37c-ao-rio-grande-do-sul/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T03:04:54Z"
-  },
-  {
-   "title": "Selo verde mostra que 96% dos produtores de café de MG estão aptos a exportar para a UE",
-   "url": "https://www.canalrural.com.br/agricultura/selo-verde-mostra-que-96-dos-produtores-de-cafe-de-mg-estao-aptos-a-exportar-para-a-ue/",
-   "source": "Canal Rural",
-   "time": "2026-12-21T22:54:19Z"
   },
   {
    "title": "Café forte em 2027: indústria está mais rentável, mas produtores não têm pressa para vender",
