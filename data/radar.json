@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T21:44:21Z",
+ "updated": "2026-12-22T21:59:02Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T21:44:21Z",
-   "seconds": 2.9
+   "at": "2026-12-22T21:59:02Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T21:44:21Z",
-   "seconds": 0.5
+   "at": "2026-12-22T21:59:02Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T21:44:21Z",
-   "seconds": 5.7
+   "at": "2026-12-22T21:59:02Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T21:44:21Z",
-   "seconds": 0.8
+   "at": "2026-12-22T21:59:02Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+   "source": "Agência Brasil",
+   "time": "2026-12-22T21:47:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-22T10:21:00Z",
    "tag": "Meio Ambiente"
-  },
-  {
-   "title": "Receita abre consulta a lote da malha fina do Imposto de renda",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T09:54:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "Nigeria partially shuts Niger border over refugee influx",
+   "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+   "source": "France 24",
+   "time": "2026-12-22T21:45:24Z"
+  },
+  {
    "title": "Share Energy set to increase electricity prices by 21%",
    "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T21:37:36Z"
+  },
+  {
+   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "source": "The Guardian",
+   "time": "2026-12-22T21:33:45Z"
   },
   {
    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
@@ -276,18 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T20:57:10Z"
-  },
-  {
-   "title": "A.I. vs. a Killer Disease",
-   "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T20:41:41Z"
-  },
-  {
-   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-   "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T20:41:00Z"
   }
  ],
  "brasil_no_mundo": [
