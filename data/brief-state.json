@@ -1,15 +1,15 @@
 {
  "date": "2026-12-22",
  "sent": {
-  "varejo": "c57bbcb0-c966-43ed-82a6-ca23f9f1236c",
-  "financas": "sem leitores",
-  "tecnologia": "sem leitores",
-  "energia": "2931088f-c682-4402-8133-d951345ed998",
-  "saude": "sem leitores",
-  "midia": "sem leitores",
-  "industria": "sem leitores",
-  "agro": "a3bfa03b-4f90-4e70-b465-bb00a41ab874",
-  "publico": "214c30bf-bbb4-4849-84b2-3cd9920a8d69"
+  "varejo": "ok",
+  "financas": "ok",
+  "tecnologia": "ok",
+  "energia": "ok",
+  "saude": "ok",
+  "midia": "ok",
+  "industria": "ok",
+  "agro": "ok",
+  "publico": "ok"
  },
  "complete": true,
  "tries": 1,

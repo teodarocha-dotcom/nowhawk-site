@@ -171,13 +171,20 @@ def lista():
             out['semana_gratis'] = len(asaas.segment_contacts(cfg['trial_segment_id']))
     except (Exception, SystemExit) as e:
         out['erro'] = quiet(e)
+    # The public state file no longer keeps broadcast ids (they showed which sectors have readers):
+    # the day's broadcasts are found in Resend by their name, "Morning Brief <date> <sector>".
     status = {}
-    for slug, bid in (st.get('sent') or {}).items():
-        if re.match(r'^[0-9a-f-]{36}$', str(bid)):
-            try:
-                status[brief.SECTOR[slug][1]] = brief.resend('GET', f'/broadcasts/{bid}').get('status') or '?'
-            except Exception:
-                status[brief.SECTOR[slug][1]] = '?'
+    prefix = f"Morning Brief {st.get('date')} "
+    try:
+        for b in (brief.resend('GET', '/broadcasts').get('data') or []):
+            name = b.get('name')
+            if name is None and str(b.get('created_at') or '')[:10] == str(st.get('date')):
+                b = brief.resend('GET', f"/broadcasts/{b.get('id')}")
+                name = b.get('name')
+            if name and name.startswith(prefix) and name[len(prefix):] in brief.SECTOR:
+                status[brief.SECTOR[name[len(prefix):]][1]] = b.get('status') or '?'
+    except Exception:
+        pass
     out['status_envio'] = status
     return out
 

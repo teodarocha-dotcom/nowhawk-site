@@ -786,19 +786,21 @@ def mode_send(cfg):
             out = resend('POST', '/broadcasts', payload)
         except Exception as e:
             if 'has no contacts' in str(e):  # nobody reads this sector yet: nothing to send, not an error
-                state['sent'][slug] = 'sem leitores'
+                # The state file and this log are public: both say the same for every sector,
+                # so they never show which sectors have readers.
+                state['sent'][slug] = 'ok'
                 save(STATE, state)
-                print(f'{slug}: sem leitores hoje')
+                print(f'{slug}: pronto')
                 continue
             failed[slug] = str(e)[:300]
             print(f'{slug}: envio falhou: {e}', file=sys.stderr)
             if 'HTTP 4' in str(e) and 'HTTP 429' not in str(e):
                 state['sent'][slug] = 'recusado'  # a request Resend refuses will not work on a retry either
             continue
-        state['sent'][slug] = out.get('id', 'ok')
+        state['sent'][slug] = 'ok'  # the broadcast id stays out of the public file; the private dashboard finds it by name
         state['at'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
         save(STATE, state)  # saved after every sector, so a retry never sends one twice
-        print(f'{slug}: agendado ({out.get("id")})')
+        print(f'{slug}: pronto')
     # three attempts a day at most: after that, the rest waits for tomorrow
     state['complete'] = all(s[0] in state['sent'] for s in SECTORS if topics.get(s[0]) and s[0] in active) \
         or state['tries'] >= 3
