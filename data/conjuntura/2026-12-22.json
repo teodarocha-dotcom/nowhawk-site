@@ -48,5 +48,55 @@
     "hora": "2026-12-22T08:14:20Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-22T10:07:55Z",
+  "abertura": "O STF discute o calendário da reforma tributária, os EUA endurecem a exportação de chips de IA e a guerra envolvendo o Irã segue ativa no Golfo.",
+  "abertura_en": "The Supreme Court debates the tax reform timetable, the US tightens AI chip exports and the war involving Iran continues in the Gulf.",
+  "abertura_es": "El STF debate el calendario de la reforma tributaria, EE. UU. endurece la exportación de chips de IA y la guerra con Irán continúa en el Golfo.",
+  "itens": [
+   {
+    "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+    "titulo_en": "Fux follows Toffoli, and Supreme Court has 2 votes to postpone tax reform",
+    "titulo_es": "Fux acompaña a Toffoli, y el STF tiene 2 votos para aplazar la reforma tributaria",
+    "por_que": "Um adiamento muda o prazo de adaptação de sistemas, contratos e preços das empresas à nova tributação.",
+    "por_que_en": "A postponement changes the time companies have to adapt systems, contracts and pricing to the new taxation.",
+    "por_que_es": "Un aplazamiento cambia el plazo de adaptación de sistemas, contratos y precios de las empresas a la nueva tributación.",
+    "acompanhar": "O resultado no plenário físico e o novo calendário, se houver.",
+    "acompanhar_en": "The outcome in the in-person plenary and the new timetable, if any.",
+    "acompanhar_es": "El resultado en el plenario presencial y el nuevo calendario, si lo hay.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
+    "hora": "2026-12-21T23:02:00Z"
+   },
+   {
+    "titulo": "UE lamenta novas restrições dos EUA à exportação de chips, e China promete contramedidas",
+    "titulo_en": "EU 'regrets' new US chip export restrictions as China vows 'countermeasures'",
+    "titulo_es": "La UE lamenta las nuevas restricciones de EE. UU. a la exportación de chips y China promete contramedidas",
+    "por_que": "A disputa tecnológica entre EUA e China pode afetar o acesso e o custo de equipamentos eletrônicos usados por empresas brasileiras.",
+    "por_que_en": "The US-China tech dispute may affect access to and cost of electronic equipment used by Brazilian companies.",
+    "por_que_es": "La disputa tecnológica entre EE. UU. y China puede afectar el acceso y el costo de equipos electrónicos usados por empresas brasileñas.",
+    "acompanhar": "Quais serão as contramedidas chinesas e se haverá efeito sobre fornecedores.",
+    "acompanhar_en": "What the Chinese countermeasures will be and whether suppliers are affected.",
+    "acompanhar_es": "Cuáles serán las contramedidas chinas y si habrá efecto sobre los proveedores.",
+    "fonte": "France 24",
+    "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+    "hora": "2026-12-22T09:27:49Z"
+   },
+   {
+    "titulo": "Kuwait condena ataques do Irã após Guarda Revolucionária dizer que atingiu base de mísseis dos EUA",
+    "titulo_en": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+    "titulo_es": "Kuwait condena ataques de Irán tras decir la Guardia Revolucionaria que alcanzó una base de misiles de EE. UU.",
+    "por_que": "O conflito no Golfo mantém incerteza sobre petróleo, frete e câmbio, que pesam nos custos de empresas no Brasil.",
+    "por_que_en": "The Gulf conflict keeps oil, freight and exchange rates uncertain, weighing on costs for companies in Brazil.",
+    "por_que_es": "El conflicto en el Golfo mantiene la incertidumbre sobre petróleo, flete y tipo de cambio, que pesan en los costos de las empresas en Brasil.",
+    "acompanhar": "Novos ataques na região e a reação dos preços do petróleo.",
+    "acompanhar_en": "New attacks in the region and the reaction of oil prices.",
+    "acompanhar_es": "Nuevos ataques en la región y la reacción de los precios del petróleo.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+    "hora": "2026-12-22T08:14:20Z"
+   }
+  ]
  }
 ]
