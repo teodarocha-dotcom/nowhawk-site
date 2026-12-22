@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T10:37:09Z",
+ "updated": "2026-12-22T10:52:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T10:37:09Z",
-   "seconds": 2.9
+   "at": "2026-12-22T10:52:08Z",
+   "seconds": 1.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T10:37:09Z",
-   "seconds": 0.7
+   "at": "2026-12-22T10:52:08Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T10:37:09Z",
-   "seconds": 1.4
+   "at": "2026-12-22T10:52:08Z",
+   "seconds": 1.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T10:37:09Z",
-   "seconds": 1.9
+   "at": "2026-12-22T10:52:08Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -218,16 +218,34 @@
  ],
  "mundo": [
   {
+   "title": "Iran vows revenge over 'assassinations' in Iraq",
+   "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T10:48:00Z"
+  },
+  {
+   "title": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties",
+   "url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties",
+   "source": "France 24",
+   "time": "2026-12-22T10:43:10Z"
+  },
+  {
+   "title": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T10:37:37Z"
+  },
+  {
    "title": "UK government borrows less than expected in November",
    "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T10:32:49Z"
   },
   {
-   "title": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
-   "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T10:23:16Z"
+   "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T10:24:45Z"
   },
   {
    "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
@@ -257,7 +275,7 @@
    "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
    "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
    "source": "The New York Times",
-   "time": "2026-12-22T10:01:23Z"
+   "time": "2026-12-22T10:01:24Z"
   },
   {
    "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
@@ -270,24 +288,6 @@
    "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
    "source": "France 24",
    "time": "2026-12-22T09:29:05Z"
-  },
-  {
-   "title": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
-   "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
-   "source": "France 24",
-   "time": "2026-12-22T09:27:49Z"
-  },
-  {
-   "title": "Gadi Eisenkot to meet with Trump in Florida",
-   "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
-   "source": "France 24",
-   "time": "2026-12-22T09:27:48Z"
-  },
-  {
-   "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-   "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T09:25:20Z"
   }
  ],
  "brasil_no_mundo": [
@@ -299,19 +299,19 @@
   }
  ],
  "indicadores": {
+  "dolar": {
+   "label": "Dólar",
+   "value": 5.6755,
+   "prev": null,
+   "unit": "R$",
+   "date": "21/12/2026",
+   "source": "Banco Central Europeu, via Frankfurter"
+  },
   "selic": {
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
    "date": "22/12/2026",
-   "source": "Banco Central do Brasil"
-  },
-  "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6759,
-   "prev": 5.6807,
-   "unit": "R$",
-   "date": "21/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
