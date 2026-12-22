@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T20:29:16Z",
+ "updated": "2026-12-22T20:44:00Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T20:29:16Z",
-   "seconds": 2.6
+   "at": "2026-12-22T20:44:00Z",
+   "seconds": 4.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T20:29:16Z",
-   "seconds": 0.7
+   "at": "2026-12-22T20:44:00Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T20:29:16Z",
-   "seconds": 3.3
+   "at": "2026-12-22T20:44:00Z",
+   "seconds": 3.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T20:29:16Z",
-   "seconds": 1.3
+   "at": "2026-12-22T20:44:00Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,18 @@
  ],
  "agro": [
   {
+   "title": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
+   "url": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T20:16:51Z"
+  },
+  {
+   "title": "Chuvas em MS deixam 43 trechos de rodovias interditados; veja quais",
+   "url": "https://www.canalrural.com.br/economia/logistica/chuvas-em-ms-deixam-43-trechos-de-rodovias-interditados-veja-quais/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T20:14:29Z"
+  },
+  {
    "title": "Calor vai dar trégua? Previsão aponta até 40°C, temporais e muita chuva no dia 1º de janeiro; saiba onde",
    "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calor-vai-dar-tregua-previsao-aponta-ate-40c-temporais-e-muita-chuva-no-dia-1o-de-janeiro-saiba-onde/",
    "source": "Canal Rural",
@@ -154,18 +166,6 @@
    "url": "https://www.canalrural.com.br/economia/fs-inicia-operacao-de-quarta-usina-de-etanol-de-milho-em-mato-grosso/",
    "source": "Canal Rural",
    "time": "2026-12-22T18:23:19Z"
-  },
-  {
-   "title": "Emenda que exige prestação de contas de 25% do superávit do Funcafé segue para sanção de Lula",
-   "url": "https://www.canalrural.com.br/economia/emenda-que-exige-prestacao-de-contas-de-25-do-superavit-do-funcafe-segue-para-sancao-de-lula/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T18:17:25Z"
-  },
-  {
-   "title": "VBP agropecuário do Paraná deve atingir R$ 216,7 bilhões em 2026",
-   "url": "https://www.canalrural.com.br/economia/vbp-agropecuario-do-parana-deve-atingir-r-2167-bilhoes-em-2026/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T18:14:00Z"
   },
   {
    "title": "FS dá start nas operações de nova usina em Mato Grosso com investimento de R$ 2 bi",
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T20:41:00Z"
+  },
+  {
+   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T20:38:00Z"
+  },
+  {
+   "title": "A.I. vs. a Killer Disease",
+   "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T20:38:00Z"
+  },
+  {
    "title": "What to Know About the Anti-Government Protests in Israel",
    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
    "source": "The New York Times",
@@ -230,7 +248,7 @@
    "time": "2026-12-22T20:17:52Z"
   },
   {
-   "title": "Trump confirms cut-price deal to sell American Red Cross HQ for his library",
+   "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
    "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
    "source": "The Guardian",
    "time": "2026-12-22T20:09:51Z"
@@ -254,12 +272,6 @@
    "time": "2026-12-22T19:51:49Z"
   },
   {
-   "title": "EU pushes back against new US export controls on AI chips",
-   "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T19:35:00Z"
-  },
-  {
    "title": "UK grid operator says it may need more cash as balancing costs rise",
    "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
    "source": "The Guardian",
@@ -272,22 +284,10 @@
    "time": "2026-12-22T19:28:12Z"
   },
   {
-   "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-   "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T19:28:04Z"
-  },
-  {
    "title": "How the Nvidia scandal rattled the US in the AI race with China",
    "url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
    "source": "France 24",
    "time": "2026-12-22T19:25:05Z"
-  },
-  {
-   "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T19:15:10Z"
   }
  ],
  "brasil_no_mundo": [
