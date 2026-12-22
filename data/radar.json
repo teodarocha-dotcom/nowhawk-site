@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T04:40:20Z",
+ "updated": "2026-12-22T04:55:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T04:40:20Z",
-   "seconds": 2.3
+   "at": "2026-12-22T04:55:08Z",
+   "seconds": 2.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T04:40:20Z",
-   "seconds": 1.2
+   "at": "2026-12-22T04:55:08Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T04:40:20Z",
-   "seconds": 5.1
+   "at": "2026-12-22T04:55:08Z",
+   "seconds": 3.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T04:40:20Z",
-   "seconds": 2.3
+   "at": "2026-12-22T04:55:08Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "Australia says 'offshore', 'opportunistic' criminals behind hacks",
+   "url": "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T04:51:00Z"
+  },
+  {
    "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
    "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
    "source": "The New York Times",
@@ -276,12 +282,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-22T02:55:57Z"
-  },
-  {
-   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "source": "CNBC",
-   "time": "2026-12-22T02:48:32Z"
   }
  ],
  "brasil_no_mundo": [
