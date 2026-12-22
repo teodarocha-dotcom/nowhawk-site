@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T19:27:49Z",
+ "updated": "2026-12-22T19:44:11Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T19:27:49Z",
-   "seconds": 2.1
+   "at": "2026-12-22T19:44:11Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T19:27:49Z",
-   "seconds": 0.5
+   "at": "2026-12-22T19:44:11Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T19:27:49Z",
-   "seconds": 3.8
+   "at": "2026-12-22T19:44:11Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,13 +23,13 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T19:27:49Z",
-   "seconds": 41.9
+   "at": "2026-12-22T19:44:11Z",
+   "seconds": 3.1
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-22T16:33:26Z",
-   "seconds": 2.2
+   "at": "2026-12-22T19:44:11Z",
+   "seconds": 1.1
   }
  },
  "brasil": [
@@ -218,10 +218,34 @@
  ],
  "mundo": [
   {
+   "title": "EU pushes back against new US export controls on AI chips",
+   "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-22T19:35:00Z"
+  },
+  {
+   "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+   "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T19:28:12Z"
+  },
+  {
+   "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T19:28:04Z"
+  },
+  {
    "title": "How the Nvidia scandal rattled the US in the AI race with China",
    "url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
    "source": "France 24",
    "time": "2026-12-22T19:25:05Z"
+  },
+  {
+   "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T19:15:10Z"
   },
   {
    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
@@ -236,12 +260,6 @@
    "time": "2026-12-22T18:47:04Z"
   },
   {
-   "title": "Small Solar Hits a Big Roadblock",
-   "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T18:46:37Z"
-  },
-  {
    "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
    "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
    "source": "Al Jazeera",
@@ -254,22 +272,10 @@
    "time": "2026-12-22T18:34:17Z"
   },
   {
-   "title": "France’s Macron proposes new multinational force in Lebanon",
-   "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T18:29:48Z"
-  },
-  {
    "title": "Red Cross executives to meet with Trump officials after learning of HQ sale",
    "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
    "source": "The Guardian",
    "time": "2026-12-22T18:28:49Z"
-  },
-  {
-   "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-   "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-   "source": "The New York Times",
-   "time": "2026-12-22T18:18:15Z"
   },
   {
    "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
    "source": "The Guardian",
    "time": "2026-12-22T18:01:51Z"
-  },
-  {
-   "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
-   "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
-   "source": "The Guardian",
-   "time": "2026-12-22T18:00:09Z"
   }
  ],
  "brasil_no_mundo": [
@@ -299,13 +299,20 @@
   }
  ],
  "indicadores": {
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "22/12/2026",
+   "source": "Banco Central do Brasil"
+  },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6769,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6635,
+   "prev": 5.6759,
    "unit": "R$",
    "date": "22/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
@@ -313,13 +320,6 @@
    "unit": "%",
    "date": "01/11/2026",
    "source": "IBGE"
-  },
-  "selic": {
-   "label": "Selic meta",
-   "value": 13.75,
-   "unit": "% a.a.",
-   "date": "22/12/2026",
-   "source": "Banco Central do Brasil"
   }
  },
  "expectativas": {
