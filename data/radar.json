@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T04:55:08Z",
+ "updated": "2026-12-22T05:10:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T04:55:08Z",
-   "seconds": 2.9
+   "at": "2026-12-22T05:10:10Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T04:55:08Z",
-   "seconds": 0.9
+   "at": "2026-12-22T05:10:10Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T04:55:08Z",
-   "seconds": 3.3
+   "at": "2026-12-22T05:10:10Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T04:55:08Z",
-   "seconds": 2.1
+   "at": "2026-12-22T05:10:10Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+   "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T05:00:41Z"
+  },
+  {
    "title": "Australia says 'offshore', 'opportunistic' criminals behind hacks",
    "url": "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -270,12 +276,6 @@
    "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-22T03:24:09Z"
-  },
-  {
-   "title": "UN Security Council recommends Catherine Pollard as interim chief",
-   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T03:03:14Z"
   },
   {
    "title": "US passes bill to ban prediction market bets on death and war",
