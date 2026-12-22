@@ -1,0 +1,77 @@
+{
+ "fonte": "IBGE, calendário de divulgações",
+ "ibge": [
+  {
+   "data": "2027-01-07",
+   "hora": "",
+   "nome": "Produção da indústria",
+   "ref": "11/2026",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2027-01-12",
+   "hora": "",
+   "nome": "IPCA, a inflação oficial",
+   "ref": "12/2026",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2027-01-13",
+   "hora": "",
+   "nome": "Volume de serviços",
+   "ref": "11/2026",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2027-01-15",
+   "hora": "",
+   "nome": "Vendas do varejo",
+   "ref": "11/2026",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2027-01-29",
+   "hora": "",
+   "nome": "PNAD Contínua: o desemprego",
+   "ref": "12/2026",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2027-02-03",
+   "hora": "",
+   "nome": "Produção da indústria",
+   "ref": "12/2026",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2027-02-16",
+   "hora": "",
+   "nome": "Volume de serviços",
+   "ref": "12/2026",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2027-02-17",
+   "hora": "",
+   "nome": "Vendas do varejo",
+   "ref": "12/2026",
+   "fonte": "IBGE",
+   "url": ""
+  },
+  {
+   "data": "2027-03-02",
+   "hora": "",
+   "nome": "PIB do trimestre",
+   "ref": "10/2026 a 12/2026",
+   "fonte": "IBGE",
+   "url": ""
+  }
+ ]
+}

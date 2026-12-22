@@ -1003,6 +1003,13 @@ def build_all(out_dir, home_html, data):
     rows.append((u, 'daily', '0.8', z(datetime(today.year, today.month, today.day, 3, tzinfo=timezone.utc)), None))
     if today.weekday() == 0:
         fresh.append(u)
+    try:
+        import calendario
+        u = calendario.build(out_dir, icon_tag, today)
+        if u:
+            rows.append((u, 'weekly', '0.9', z(datetime(today.year, today.month, today.day, 3, tzinfo=timezone.utc)), None))
+    except Exception as e:  # never stop the site build
+        print(f'calendario: {e}')
     build_quadro(out_dir, data)
     u = build_seu_site(out_dir, icon_tag, data)
     rows.append((u, 'monthly', '0.6', '2026-12-20', None))

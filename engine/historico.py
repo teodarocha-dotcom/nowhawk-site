@@ -151,8 +151,8 @@ def selic():
 
 
 # ---------------------------------------------------------------- official calendar
-def agenda():
-    a, b = TODAY - timedelta(days=14), TODAY + timedelta(days=21)
+def agenda(a=None, b=None, arq='agenda.json'):
+    a, b = a or TODAY - timedelta(days=14), b or TODAY + timedelta(days=21)
     raw = collect.get(f'https://servicodados.ibge.gov.br/api/v3/calendario/?de={a.strftime("%m-%d-%Y")}&ate={b.strftime("%m-%d-%Y")}&qtd=300',
                       accept='application/json', timeout=40)
     items = json.loads(raw).get('items') or []
@@ -176,9 +176,16 @@ def agenda():
         out.append({'data': when.strftime('%Y-%m-%d'), 'hora': '' if when.strftime('%H:%M') == '12:00' else when.strftime('%H:%M'), 'nome': label, 'produto': (it.get('titulo') or name).strip(),
                     'ref': ref, 'fonte': 'IBGE', 'url': it.get('link') or ''})
     out.sort(key=lambda x: (x['data'], x['hora'], x['nome']))
-    save(os.path.join(DATA, 'agenda.json'), {'fonte': 'IBGE, calendário de divulgações', 'de': a.isoformat(), 'ate': b.isoformat(),
+    if arq != 'agenda.json' and not out:
+        raise RuntimeError('empty calendar')
+    save(os.path.join(DATA, arq), {'fonte': 'IBGE, calendário de divulgações', 'de': a.isoformat(), 'ate': b.isoformat(),
                                              'ibge': out})
     return f'agenda: {len(out)} IBGE releases kept; others: ' + '; '.join(sorted(skipped))[:1500]
+
+
+def agenda_ano():
+    y = TODAY.year + 1 if TODAY.month == 12 else TODAY.year
+    return agenda(TODAY.replace(year=y, month=1, day=1), TODAY.replace(year=y, month=12, day=31), 'agenda-ano.json')
 
 
 def main():
@@ -193,7 +200,7 @@ def main():
         if age < 55 * 60 and not focus_wait:
             print('historico: ran less than an hour ago')
             return 0
-    for name, fn in (('focus', focus), ('ipca', ipca), ('selic', selic), ('agenda', agenda)):
+    for name, fn in (('focus', focus), ('ipca', ipca), ('selic', selic), ('agenda', agenda), ('agenda-ano', agenda_ano)):
         try:
             print(fn())
             state[name] = {'ok': True, 'at': collect.iso(NOW)}
