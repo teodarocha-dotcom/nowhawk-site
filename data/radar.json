@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T09:52:21Z",
+ "updated": "2026-12-22T10:07:05Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T09:52:21Z",
-   "seconds": 2.2
+   "at": "2026-12-22T10:07:05Z",
+   "seconds": 3.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T09:52:21Z",
-   "seconds": 0.8
+   "at": "2026-12-22T10:07:05Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T09:52:21Z",
-   "seconds": 5.6
+   "at": "2026-12-22T10:07:05Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T09:52:21Z",
-   "seconds": 1.9
+   "at": "2026-12-22T10:07:05Z",
+   "seconds": 3.1
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Receita abre consulta a lote da malha fina do Imposto de renda",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+   "source": "Agência Brasil",
+   "time": "2026-12-22T09:54:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Motta diz que inquérito no caso Master comprovará correção de conduta",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-21T19:32:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "Câmara aprova exigência de educador físico em academias; veja regras",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
-   "source": "Agência Brasil",
-   "time": "2026-12-21T19:20:00Z",
-   "tag": "Saúde"
   }
  ],
  "agro": [
@@ -212,6 +212,24 @@
  ],
  "mundo": [
   {
+   "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+   "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T10:01:37Z"
+  },
+  {
+   "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
+   "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T10:01:23Z"
+  },
+  {
+   "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
+   "url": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
+   "source": "The New York Times",
+   "time": "2026-12-22T10:00:39Z"
+  },
+  {
    "title": "UN Security Council picks interim chief",
    "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
    "source": "France 24",
@@ -264,24 +282,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
    "source": "The Guardian",
    "time": "2026-12-22T09:00:03Z"
-  },
-  {
-   "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-   "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-   "source": "The Guardian",
-   "time": "2026-12-22T09:00:02Z"
-  },
-  {
-   "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
-   "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
-   "source": "The Guardian",
-   "time": "2026-12-22T09:00:01Z"
-  },
-  {
-   "title": "UK government borrows less than expected in November",
-   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T08:59:14Z"
   }
  ],
  "brasil_no_mundo": [
