@@ -84,8 +84,8 @@ def build(out_dir, icon_tag, today):
     dd = lambda d: f'{d.day:02d}/{d.month:02d}'
     quando = lambda d: f'{dv.DIAS[d.weekday()]}, {dv.dmy(d)}'
     cards = ''.join(f'<div><b>{dd(e[0])}</b><span>{esc(t)}</span></div>' for e, t in (
-        (ip, f'próximo IPCA, de {ip[2]}' if ip else ''), (co, 'próxima decisão do Copom'),
-        (pib, f'próximo PIB, do {pib[2]}' if pib else '')) if e)
+        (ip, ('próximo IPCA' + (f', de {ip[2]}' if ip[2] else '')) if ip else ''), (co, 'próxima decisão do Copom'),
+        (pib, ('próximo PIB' + (f', do {pib[2]}' if pib[2] else '')) if pib else '')) if e)
     meses = ''
     for m in range(1, 13):
         items = [e for e in ev if e[0].month == m]
@@ -102,12 +102,12 @@ def build(out_dir, icon_tag, today):
     reun = [(date.fromisoformat(a), date.fromisoformat(b)) for a, b, _ in dv.COPOM if date.fromisoformat(b).year == year]
     reun_txt = '; '.join(dv.meeting_txt(a, b).replace(f' de {year}', '') for a, b in reun)
     faq = []
-    if ip:
+    if ip and ip[2]:
         faq.append((f'Quando sai o IPCA de {ip[2]}?', f'O IPCA de {ip[2]} sai na {quando(ip[0])}, pelo calendário do IBGE.'))
     faq.append((f'Quando são as reuniões do Copom em {year}?', f'São {len(reun)} reuniões: {reun_txt}. A decisão sai no fim da tarde do segundo dia.'))
-    if pib:
+    if pib and pib[2]:
         faq.append((f'Quando sai o PIB do {pib[2]}?', f'O PIB do {pib[2]} sai na {quando(pib[0])}, pelo calendário do IBGE.'))
-    if pn:
+    if pn and pn[2]:
         faq.append(('Quando sai a próxima taxa de desemprego?', f'A taxa do {pn[2]} sai na {quando(pn[0])}, pelo calendário do IBGE.'))
     faq.append(('Quando sai o Boletim Focus?', 'Toda segunda-feira de manhã, no site do Banco Central. Se a segunda for feriado, no dia útil seguinte.'))
     exc = [(date.fromisoformat(a), date.fromisoformat(b)) for a, b in dv.ATA_FORA_DA_TERCA.items() if a[:4] == str(year)]
@@ -116,7 +116,7 @@ def build(out_dir, icon_tag, today):
     aviso = ('' if ult == 12 else f'<p class="src2">O IBGE já confirmou parte das datas até {dv.MESES[ult - 1]}. '
              'As outras entram aqui sozinhas quando ele publicar.</p>')
     title = f'Calendário econômico {year}: IPCA, Copom, PIB e desemprego | NowHawk'
-    desc = (f'As datas confirmadas de {year}: ' + (f'IPCA de {ip[2]} em {dd(ip[0])}, ' if ip else '') + (f'Copom em {dd(co[0])}, ' if co else '')
+    desc = (f'As datas confirmadas de {year}: ' + (f'IPCA{" de " + ip[2] if ip[2] else ""} em {dd(ip[0])}, ' if ip else '') + (f'Copom em {dd(co[0])}, ' if co else '')
             + (f'PIB em {dd(pib[0])}. ' if pib else '') + 'Mês a mês, com a fonte oficial e um arquivo para a sua agenda.')
     trail = [('Início', SITE), ('Calendário econômico', URL)]
     ld = {'@context': 'https://schema.org', '@graph': [

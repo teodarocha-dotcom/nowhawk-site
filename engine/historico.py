@@ -172,6 +172,8 @@ def agenda(a=None, b=None, arq='agenda.json'):
         mi, yi, mf, yf = (it.get(k) for k in ('mes_referencia_inicio', 'ano_referencia_inicio', 'mes_referencia_fim', 'ano_referencia_fim'))
         if mf and yf:
             ref = f'{int(mf):02d}/{yf}' if (mi, yi) == (mf, yf) else f'{int(mi):02d}/{yi} a {int(mf):02d}/{yf}'
+        elif arq != 'agenda.json' and mi and yi:  # monthly releases only fill the start
+            ref = f'{int(mi):02d}/{yi}'
         # the calendar lists 12:00 for nearly every release, which is not the real time: keep the day only
         out.append({'data': when.strftime('%Y-%m-%d'), 'hora': '' if when.strftime('%H:%M') == '12:00' else when.strftime('%H:%M'), 'nome': label, 'produto': (it.get('titulo') or name).strip(),
                     'ref': ref, 'fonte': 'IBGE', 'url': it.get('link') or ''})

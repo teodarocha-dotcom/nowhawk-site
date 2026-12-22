@@ -8,7 +8,7 @@
    "hora": "",
    "nome": "Produção da indústria",
    "produto": "Pesquisa Industrial Mensal: Produção Física - Brasil",
-   "ref": "",
+   "ref": "11/2026",
    "fonte": "IBGE",
    "url": ""
   },
@@ -17,7 +17,7 @@
    "hora": "",
    "nome": "IPCA, a inflação oficial",
    "produto": "Índice Nacional de Preços ao Consumidor Amplo",
-   "ref": "",
+   "ref": "12/2026",
    "fonte": "IBGE",
    "url": ""
   },
@@ -26,7 +26,7 @@
    "hora": "",
    "nome": "Volume de serviços",
    "produto": "Pesquisa Mensal de Serviços",
-   "ref": "",
+   "ref": "11/2026",
    "fonte": "IBGE",
    "url": ""
   },
@@ -35,7 +35,7 @@
    "hora": "",
    "nome": "Vendas do varejo",
    "produto": "Pesquisa Mensal de Comércio",
-   "ref": "",
+   "ref": "11/2026",
    "fonte": "IBGE",
    "url": ""
   },
@@ -44,7 +44,7 @@
    "hora": "",
    "nome": "PNAD Contínua: o desemprego",
    "produto": "Pesquisa Nacional por Amostra de Domicílios Contínua Mensal",
-   "ref": "",
+   "ref": "12/2026",
    "fonte": "IBGE",
    "url": ""
   },
@@ -53,7 +53,7 @@
    "hora": "",
    "nome": "Produção da indústria",
    "produto": "Pesquisa Industrial Mensal: Produção Física - Brasil",
-   "ref": "",
+   "ref": "12/2026",
    "fonte": "IBGE",
    "url": ""
   },
@@ -62,7 +62,7 @@
    "hora": "",
    "nome": "Volume de serviços",
    "produto": "Pesquisa Mensal de Serviços",
-   "ref": "",
+   "ref": "12/2026",
    "fonte": "IBGE",
    "url": ""
   },
@@ -71,7 +71,7 @@
    "hora": "",
    "nome": "Vendas do varejo",
    "produto": "Pesquisa Mensal de Comércio",
-   "ref": "",
+   "ref": "12/2026",
    "fonte": "IBGE",
    "url": ""
   },
