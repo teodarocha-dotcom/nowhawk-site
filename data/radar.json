@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T05:07:27Z",
+ "updated": "2026-12-23T05:22:29Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T05:07:27Z",
-   "seconds": 2.2
+   "at": "2026-12-23T05:22:29Z",
+   "seconds": 3.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T05:07:27Z",
-   "seconds": 0.5
+   "at": "2026-12-23T05:22:29Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T05:07:27Z",
-   "seconds": 5.0
+   "at": "2026-12-23T05:22:29Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,13 +23,13 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T05:07:27Z",
-   "seconds": 5.2
+   "at": "2026-12-23T05:22:29Z",
+   "seconds": 2.7
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-23T02:08:57Z",
-   "seconds": 2.2
+   "at": "2026-12-23T05:22:29Z",
+   "seconds": 2.5
   }
  },
  "brasil": [
@@ -218,10 +218,16 @@
  ],
  "mundo": [
   {
-   "title": "US says all Somali refugees must leave by February 15 or face deportation",
-   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T04:54:18Z"
+   "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+   "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+   "source": "The Guardian",
+   "time": "2026-12-23T05:12:59Z"
+  },
+  {
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "source": "CNBC",
+   "time": "2026-12-23T05:07:39Z"
   },
   {
    "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
@@ -266,28 +272,22 @@
    "time": "2026-12-23T01:54:07Z"
   },
   {
+   "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T01:49:45Z"
+  },
+  {
    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T01:08:35Z"
   },
   {
-   "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-   "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-   "source": "The Guardian",
-   "time": "2026-12-23T00:57:38Z"
-  },
-  {
    "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
    "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
    "source": "France 24",
    "time": "2026-12-23T00:52:58Z"
-  },
-  {
-   "title": "Why TV prices are beating inflation",
-   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T00:01:37Z"
   }
  ],
  "brasil_no_mundo": [
