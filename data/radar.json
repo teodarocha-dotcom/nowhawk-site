@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T14:32:52Z",
+ "updated": "2026-12-23T14:47:30Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T14:32:52Z",
-   "seconds": 2.0
+   "at": "2026-12-23T14:47:30Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T14:32:52Z",
-   "seconds": 0.4
+   "at": "2026-12-23T14:47:30Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T14:32:52Z",
-   "seconds": 3.9
+   "at": "2026-12-23T14:47:30Z",
+   "seconds": 1.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T14:32:52Z",
+   "at": "2026-12-23T14:47:30Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T14:32:52Z",
-   "seconds": 1.4
+   "at": "2026-12-23T14:47:30Z",
+   "seconds": 0.9
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,20 @@
   }
  },
  "brasil": [
+  {
+   "title": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T14:40:00Z",
+   "tag": "Economia"
+  },
+  {
+   "title": "Prefeito do Rio sanciona taxa do turismo na cidade",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T14:34:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
@@ -102,20 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-22T20:16:00Z",
    "tag": "Saúde"
-  },
-  {
-   "title": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T17:33:00Z",
-   "tag": "Saúde"
-  },
-  {
-   "title": "Ministro defende frente ampla com lealdade a Lula no Congresso",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T15:43:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
@@ -218,10 +218,28 @@
  ],
  "mundo": [
   {
-   "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
    "source": "The New York Times",
-   "time": "2026-12-23T14:25:13Z"
+   "time": "2026-12-23T14:39:49Z"
+  },
+  {
+   "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+   "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T14:35:44Z"
+  },
+  {
+   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T14:32:58Z"
+  },
+  {
+   "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "source": "The Guardian",
+   "time": "2026-12-23T14:22:17Z"
   },
   {
    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
@@ -236,16 +254,10 @@
    "time": "2026-12-23T14:15:00Z"
   },
   {
-   "title": "Deadly blast puts spotlight on problematic Serbia-Russia relations",
-   "url": "https://www.france24.com/en/live-news/20261223-deadly-blast-puts-spotlight-on-problematic-serbia-russia-relations",
+   "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+   "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
    "source": "France 24",
    "time": "2026-12-23T14:13:34Z"
-  },
-  {
-   "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-   "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T14:09:37Z"
   },
   {
    "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
@@ -276,18 +288,6 @@
    "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T13:41:00Z"
-  },
-  {
-   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T13:40:05Z"
-  },
-  {
-   "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T13:37:26Z"
   }
  ],
  "brasil_no_mundo": [
