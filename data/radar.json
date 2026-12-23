@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T21:22:46Z",
+ "updated": "2026-12-23T21:37:43Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T21:22:46Z",
-   "seconds": 3.5
+   "at": "2026-12-23T21:37:43Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T21:22:46Z",
+   "at": "2026-12-23T21:37:43Z",
    "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T21:22:46Z",
-   "seconds": 3.2
+   "at": "2026-12-23T21:37:43Z",
+   "seconds": 3.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T21:22:46Z",
+   "at": "2026-12-23T21:37:43Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T21:22:46Z",
-   "seconds": 1.5
+   "at": "2026-12-23T21:37:43Z",
+   "seconds": 12.0
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,18 @@
  ],
  "agro": [
   {
+   "title": "Projeto prevê biodiesel a 20% até 2030 e pode aquecer mercado da soja",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-preve-biodiesel-a-20-ate-2030-e-pode-aquecer-mercado-da-soja/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:03:15Z"
+  },
+  {
+   "title": "BNDES divulga resultado do edital Restaura Rio Doce com apoio de até R$ 618,75 milhões",
+   "url": "https://www.canalrural.com.br/politica/bndes-divulga-resultado-do-edital-restaura-rio-doce-com-apoio-de-ate-r-61875-milhoes/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:01:50Z"
+  },
+  {
    "title": "Reforma tributária pode provocar nova onda de falências de frigoríficos, alerta Abrafrigo",
    "url": "https://www.canalrural.com.br/pecuaria/reforma-tributaria-pode-provocar-nova-onda-de-falencias-de-frigorificos-alerta-abrafrigo/",
    "source": "Canal Rural",
@@ -160,18 +172,6 @@
    "url": "https://www.canalrural.com.br/economia/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda/",
    "source": "Canal Rural",
    "time": "2026-12-23T18:48:40Z"
-  },
-  {
-   "title": "Crédito rural: falhas ambientais podem barrar produtores regulares, aponta FGV",
-   "url": "https://www.canalrural.com.br/agricultura/agronegocio/credito-rural-falhas-ambientais-podem-barrar-produtores-regulares-aponta-fgv/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T18:10:09Z"
-  },
-  {
-   "title": "Venda de sêmen de brangus dispara mais de 35% e deve superar 1 milhão de doses",
-   "url": "https://www.canalrural.com.br/pecuaria/venda-de-semen-de-brangus-dispara-mais-de-35-e-deve-superar-1-milhao-de-doses/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T17:54:41Z"
   },
   {
    "title": "ARTIGO – Agricultura digital: tecnologia a serviço de decisões mais assertivas",
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Democratic senators call on Eisenkot to lift ban on hospital treatment for ill Palestinians",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+   "source": "The Guardian",
+   "time": "2026-12-23T21:29:06Z"
+  },
+  {
+   "title": "Ukraine: Christmas holiday ceasefire goes into effect",
+   "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-23T21:24:00Z"
+  },
+  {
    "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
    "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
    "source": "France 24",
@@ -260,12 +272,6 @@
    "time": "2026-12-23T19:34:01Z"
   },
   {
-   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-   "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-   "source": "The Guardian",
-   "time": "2026-12-23T19:28:27Z"
-  },
-  {
    "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
    "url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -282,12 +288,6 @@
    "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
    "source": "France 24",
    "time": "2026-12-23T19:00:10Z"
-  },
-  {
-   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T18:59:06Z"
   }
  ],
  "brasil_no_mundo": [
