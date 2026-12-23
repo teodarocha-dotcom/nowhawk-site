@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T07:19:13Z",
+ "updated": "2026-12-23T07:33:58Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T07:19:13Z",
-   "seconds": 2.3
+   "at": "2026-12-23T07:33:58Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T07:19:13Z",
-   "seconds": 0.8
+   "at": "2026-12-23T07:33:58Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T07:19:13Z",
-   "seconds": 2.1
+   "at": "2026-12-23T07:33:58Z",
+   "seconds": 1.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T07:19:13Z",
-   "seconds": 2.4
+   "at": "2026-12-23T07:33:58Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T07:21:26Z"
+  },
+  {
    "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
    "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
    "source": "The Guardian",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T06:02:00Z"
-  },
-  {
-   "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
-   "url": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
-   "source": "The Guardian",
-   "time": "2026-12-23T06:00:25Z"
   }
  ],
  "brasil_no_mundo": [
