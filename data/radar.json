@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T04:08:28Z",
+ "updated": "2026-12-23T04:23:11Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T04:08:28Z",
-   "seconds": 1.8
+   "at": "2026-12-23T04:23:11Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T04:08:28Z",
-   "seconds": 0.8
+   "at": "2026-12-23T04:23:11Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T04:08:28Z",
-   "seconds": 2.4
+   "at": "2026-12-23T04:23:11Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T04:08:28Z",
-   "seconds": 7.2
+   "at": "2026-12-23T04:23:11Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -218,16 +218,16 @@
  ],
  "mundo": [
   {
+   "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+   "source": "The Guardian",
+   "time": "2026-12-23T04:05:09Z"
+  },
+  {
    "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
    "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T04:04:00Z"
-  },
-  {
-   "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-   "source": "The Guardian",
-   "time": "2026-12-23T03:48:04Z"
   },
   {
    "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
