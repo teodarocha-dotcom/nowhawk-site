@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026": false,
-"https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office": false,
-"https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured": true,
 "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats": true,
 "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html": true,
 "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine": false,
@@ -800,6 +797,9 @@
 "https://www.france24.com/en/live-news/20261223-bad-weather-threatens-havoc-on-us-holiday-travel": false,
 "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas": false,
 "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses": false,
-"https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel": false
+"https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel": false,
+"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio": false,
+"https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use": true,
+"https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf": true
 }
 }
