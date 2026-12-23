@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T00:09:40Z",
+ "updated": "2026-12-23T00:24:35Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T00:09:40Z",
-   "seconds": 1.2
+   "at": "2026-12-23T00:24:35Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T00:09:40Z",
-   "seconds": 0.4
+   "at": "2026-12-23T00:24:35Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T00:09:40Z",
-   "seconds": 2.4
+   "at": "2026-12-23T00:24:35Z",
+   "seconds": 3.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T00:09:40Z",
-   "seconds": 1.1
+   "at": "2026-12-23T00:24:35Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Burnham may temper plan to cut number of police forces in England and Wales, senior chiefs fear",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+   "source": "The Guardian",
+   "time": "2026-12-23T00:14:09Z"
+  },
+  {
    "title": "Why TV prices are beating inflation",
    "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -248,12 +254,6 @@
    "time": "2026-12-22T23:00:15Z"
   },
   {
-   "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
-   "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-   "source": "The Guardian",
-   "time": "2026-12-22T22:55:51Z"
-  },
-  {
    "title": "US: Trump meets new Israeli PM Eisenkot for first time",
    "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -278,16 +278,16 @@
    "time": "2026-12-22T21:59:00Z"
   },
   {
+   "title": "Nigeria partially shuts Niger border over refugee influx",
+   "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+   "source": "France 24",
+   "time": "2026-12-22T21:45:24Z"
+  },
+  {
    "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
    "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T21:25:00Z"
-  },
-  {
-   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-   "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T21:09:30Z"
   }
  ],
  "brasil_no_mundo": [
