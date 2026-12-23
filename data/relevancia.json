@@ -1,10 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv": true,
-"https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island": false,
-"https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss": true,
-"https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss": true,
 "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional": true,
 "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords": true,
 "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge": true,
@@ -800,6 +796,10 @@
 "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss": true,
 "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce": true,
 "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss": true,
-"https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire": false
+"https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire": false,
+"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia": true,
+"https://www.npr.org/2026/12/23/nx-s1-6089957/russia-unleashed-strikes-on-ukraine-ahead-of-a-christmas-ceasefire": true,
+"https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform": false,
+"https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss": false
 }
 }

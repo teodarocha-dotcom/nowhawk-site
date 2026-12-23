@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T22:23:24Z",
+ "updated": "2026-12-23T22:38:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T22:23:24Z",
-   "seconds": 2.7
+   "at": "2026-12-23T22:38:10Z",
+   "seconds": 3.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T22:23:24Z",
-   "seconds": 0.2
+   "at": "2026-12-23T22:38:10Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T22:23:24Z",
-   "seconds": 2.7
+   "at": "2026-12-23T22:38:10Z",
+   "seconds": 4.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T22:23:24Z",
+   "at": "2026-12-23T22:38:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T22:23:24Z",
-   "seconds": 2.1
+   "at": "2026-12-23T22:38:10Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T22:26:00Z",
+   "tag": "Meio Ambiente"
+  },
   {
    "title": "BNDES seleciona instituições para o Restaura Rio Doce",
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce",
@@ -109,16 +116,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-23T13:36:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T10:27:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
+  {
+   "title": "Onda de calor no Brasil impulsiona preços da soja em Chicago; veja cotações",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/onda-de-calor-no-brasil-impulsiona-precos-da-soja-em-chicago-veja-cotacoes/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T22:06:06Z"
+  },
   {
    "title": "Boi gordo perde força às vésperas do Natal; veja as cotações",
    "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/",
@@ -168,12 +174,6 @@
    "time": "2026-12-23T21:33:28Z"
   },
   {
-   "title": "Onda de calor deve levar máximas a 38°C no Rio Grande do Sul",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/onda-de-calor-deve-levar-maximas-a-38c-no-rio-grande-do-sul/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:32:19Z"
-  },
-  {
    "title": "As armas do setor de aves e suínos contra o protecionismo para seguir crescendo em 2027",
    "url": "https://agfeed.com.br/economia/as-armas-do-setor-de-aves-e-suinos-contra-o-protecionismo-para-seguir-crescendo-em-2027",
    "source": "AgFeed",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Russia unleashed strikes on Ukraine ahead of a Christmas ceasefire",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089957/russia-unleashed-strikes-on-ukraine-ahead-of-a-christmas-ceasefire",
+   "source": "NPR",
+   "time": "2026-12-23T22:28:37Z"
+  },
   {
    "title": "International force to deploy to Gaza by February: Board of Peace official",
    "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
    "source": "The New York Times",
    "time": "2026-12-23T19:17:55Z"
-  },
-  {
-   "title": "Spain's conservatives take control of new parliament with support from far right",
-   "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
-   "source": "France 24",
-   "time": "2026-12-23T19:00:10Z"
   }
  ],
  "brasil_no_mundo": [
