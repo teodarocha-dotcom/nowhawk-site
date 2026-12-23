@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T10:33:19Z",
+ "updated": "2026-12-23T10:48:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T10:33:19Z",
-   "seconds": 3.0
+   "at": "2026-12-23T10:48:09Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T10:33:19Z",
-   "seconds": 0.3
+   "at": "2026-12-23T10:48:09Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T10:33:19Z",
-   "seconds": 3.8
+   "at": "2026-12-23T10:48:09Z",
+   "seconds": 4.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T10:33:19Z",
+   "at": "2026-12-23T10:48:09Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T10:33:19Z",
-   "seconds": 12.0
+   "at": "2026-12-23T10:48:09Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Calor de 40°C e temporais: veja a previsão do tempo para o Brasil",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/calor-de-40c-e-temporais-veja-a-previsao-do-tempo-para-o-brasil/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T10:31:57Z"
+  },
+  {
    "title": "Mapfre mira retomada “conservadora” no seguro rural em 2027. E já pensa em La Niña",
    "url": "https://agfeed.com.br/negocios/mapfre-mira-retomada-conservadora-no-seguro-rural-em-2027-e-ja-pensa-em-la-nina",
    "source": "AgFeed",
@@ -168,12 +174,6 @@
    "time": "2026-12-22T22:13:15Z"
   },
   {
-   "title": "Petrobras estende apuração da estratégia comercial de diesel e gasolina",
-   "url": "https://www.canalrural.com.br/economia/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T21:45:23Z"
-  },
-  {
    "title": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
    "url": "https://agfeed.com.br/negocios/com-dividas-de-r-452-milhoes-grupo-santa-fe-entra-com-pedido-de-recuperacao-judicial",
    "source": "AgFeed",
@@ -218,16 +218,34 @@
  ],
  "mundo": [
   {
+   "title": "Israeli attacks kill at least four people in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T10:39:05Z"
+  },
+  {
+   "title": "Pet owners given more information on vet costs as reforms kick in",
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T10:39:00Z"
+  },
+  {
    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
    "source": "The New York Times",
    "time": "2026-12-23T10:27:36Z"
   },
   {
-   "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T10:19:19Z"
+   "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+   "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T10:26:58Z"
+  },
+  {
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "source": "The Guardian",
+   "time": "2026-12-23T10:23:24Z"
   },
   {
    "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
@@ -242,16 +260,16 @@
    "time": "2026-12-23T10:15:38Z"
   },
   {
+   "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T10:12:22Z"
+  },
+  {
    "title": "Are the US and Israel shifting strategy in the war on Iran?",
    "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T10:07:28Z"
-  },
-  {
-   "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-   "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T10:06:54Z"
   },
   {
    "title": "Lebanon: Hezbollah supporters block roads, light fires",
@@ -270,24 +288,6 @@
    "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
    "source": "France 24",
    "time": "2026-12-23T09:42:02Z"
-  },
-  {
-   "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
-   "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
-   "source": "The Guardian",
-   "time": "2026-12-23T09:41:01Z"
-  },
-  {
-   "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-   "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-   "source": "France 24",
-   "time": "2026-12-23T09:39:50Z"
-  },
-  {
-   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T09:34:19Z"
   }
  ],
  "brasil_no_mundo": [
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6769,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6635,
+   "prev": 5.6759,
    "unit": "R$",
    "date": "22/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
