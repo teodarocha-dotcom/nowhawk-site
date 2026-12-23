@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T23:54:23Z",
+ "updated": "2026-12-23T00:09:40Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-22T23:54:23Z",
-   "seconds": 3.5
+   "at": "2026-12-23T00:09:40Z",
+   "seconds": 1.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-22T23:54:23Z",
-   "seconds": 2.0
+   "at": "2026-12-23T00:09:40Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-22T23:54:23Z",
-   "seconds": 5.7
+   "at": "2026-12-23T00:09:40Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-22T23:54:23Z",
-   "seconds": 2.2
+   "at": "2026-12-23T00:09:40Z",
+   "seconds": 1.1
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "O papel do autocontrole na modernização da defesa agropecuária brasileira",
+   "url": "https://www.canalrural.com.br/opiniao-noticias/o-papel-do-autocontrole-na-modernizacao-da-defesa-agropecuaria-brasileira/",
+   "source": "Canal Rural",
+   "time": "2026-12-22T23:50:39Z"
+  },
+  {
    "title": "Com dívida de quase R$ 1 bilhão, Grupo Vega pede recuperação judicial",
    "url": "https://www.canalrural.com.br/economia/com-divida-de-quase-r-1-bilhao-grupo-vega-pede-recuperacao-judicial/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-22T21:00:06Z"
   },
   {
-   "title": "Moagem de cana recua no Norte e Nordeste, mas safra deve crescer 6,4%",
-   "url": "https://www.canalrural.com.br/agricultura/cana/moagem-de-cana-recua-no-norte-e-nordeste-mas-safra-deve-crescer-64/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T21:00:00Z"
-  },
-  {
    "title": "FS dá start nas operações de nova usina em Mato Grosso com investimento de R$ 2 bi",
    "url": "https://agfeed.com.br/negocios/fs-da-start-nas-operacoes-de-nova-usina-em-mato-grosso-com-investimento-de-r-2-bi",
    "source": "AgFeed",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Why TV prices are beating inflation",
+   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T00:01:37Z"
+  },
   {
    "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
    "url": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
@@ -272,22 +278,16 @@
    "time": "2026-12-22T21:59:00Z"
   },
   {
-   "title": "Nigeria partially shuts Niger border over refugee influx",
-   "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
-   "source": "France 24",
-   "time": "2026-12-22T21:45:24Z"
-  },
-  {
-   "title": "Share Energy set to increase electricity prices by 21%",
-   "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-22T21:37:36Z"
-  },
-  {
    "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
    "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-22T21:25:00Z"
+  },
+  {
+   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T21:09:30Z"
   }
  ],
  "brasil_no_mundo": [
@@ -303,7 +303,7 @@
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
-   "date": "22/12/2026",
+   "date": "23/12/2026",
    "source": "Banco Central do Brasil"
   },
   "dolar": {
