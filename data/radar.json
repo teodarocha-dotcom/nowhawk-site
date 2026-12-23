@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T15:32:31Z",
+ "updated": "2026-12-23T15:47:25Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T15:32:31Z",
-   "seconds": 2.0
+   "at": "2026-12-23T15:47:25Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T15:32:31Z",
-   "seconds": 0.3
+   "at": "2026-12-23T15:47:25Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T15:32:31Z",
-   "seconds": 3.6
+   "at": "2026-12-23T15:47:25Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T15:32:31Z",
+   "at": "2026-12-23T15:47:25Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T15:32:31Z",
-   "seconds": 1.6
+   "at": "2026-12-23T15:47:25Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Soja: Bahia amplia prazo de plantio após impactos do El Niño",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-bahia-amplia-prazo-de-plantio-apos-impactos-do-el-nino/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T15:17:18Z"
+  },
+  {
    "title": "ARTIGO – Agricultura digital: tecnologia a serviço de decisões mais assertivas",
    "url": "https://agfeed.com.br/campo-das-ideias/artigo-agricultura-digital-tecnologia-a-servico-de-decisoes-mais-assertivas",
    "source": "AgFeed",
@@ -174,12 +180,6 @@
    "time": "2026-12-23T12:36:36Z"
   },
   {
-   "title": "Bahia deve ter máximas de até 40 °C por três dias seguidos",
-   "url": "https://www.canalrural.com.br/diversos/bahia-deve-ter-maximas-de-ate-40-c-por-tres-dias-seguidos-2/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T12:31:52Z"
-  },
-  {
    "title": "Mapfre mira retomada “conservadora” no seguro rural em 2027. E já pensa em La Niña",
    "url": "https://agfeed.com.br/negocios/mapfre-mira-retomada-conservadora-no-seguro-rural-em-2027-e-ja-pensa-em-la-nina",
    "source": "AgFeed",
@@ -218,10 +218,28 @@
  ],
  "mundo": [
   {
+   "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T15:44:25Z"
+  },
+  {
+   "title": "Private equity sweeps up US fertility clinics – and may push unproven tests for profit",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+   "source": "The Guardian",
+   "time": "2026-12-23T15:27:40Z"
+  },
+  {
    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T15:26:37Z"
+  },
+  {
+   "title": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
+   "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+   "source": "France 24",
+   "time": "2026-12-23T15:26:18Z"
   },
   {
    "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
@@ -266,28 +284,10 @@
    "time": "2026-12-23T14:39:49Z"
   },
   {
-   "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-   "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T14:35:44Z"
-  },
-  {
-   "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
-   "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
-   "source": "The Guardian",
-   "time": "2026-12-23T14:33:16Z"
-  },
-  {
    "title": "Pakistan's mineral ambitions hampered by division, violence",
    "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T14:15:00Z"
-  },
-  {
-   "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
-   "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
-   "source": "France 24",
-   "time": "2026-12-23T14:13:34Z"
   }
  ],
  "brasil_no_mundo": [
