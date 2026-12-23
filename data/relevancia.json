@@ -1,11 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech": false,
-"https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees": true,
-"https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss": true,
-"https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss": true,
-"https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach": false,
 "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss": true,
 "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf": false,
 "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss": true,
@@ -800,6 +795,11 @@
 "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation": false,
 "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros": true,
 "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf": false,
-"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/presidente-lula-assina-decreto-de-indulto-de-natal": true
+"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/presidente-lula-assina-decreto-de-indulto-de-natal": true,
+"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-111-toneladas-de-produtos-irregulares-no-porto-do-rio": true,
+"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos": false,
+"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia": true,
+"https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine": false,
+"https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss": true
 }
 }
