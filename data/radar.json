@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T16:46:30Z",
+ "updated": "2026-12-23T17:01:16Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T16:46:30Z",
-   "seconds": 1.4
+   "at": "2026-12-23T17:01:16Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T16:46:30Z",
-   "seconds": 0.7
+   "at": "2026-12-23T17:01:16Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T16:46:30Z",
-   "seconds": 2.1
+   "at": "2026-12-23T17:01:16Z",
+   "seconds": 3.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T16:46:30Z",
+   "at": "2026-12-23T17:01:16Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T16:46:30Z",
-   "seconds": 1.8
+   "at": "2026-12-23T17:01:16Z",
+   "seconds": 0.8
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "BNDES abre consulta pública para projetos de restauração na Mata Atlântica",
+   "url": "https://www.canalrural.com.br/economia/bndes-abre-consulta-publica-para-projetos-de-restauracao-na-mata-atlantica/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T16:43:52Z"
+  },
+  {
    "title": "EUA vendem 458,8 mil toneladas de trigo da safra 2026/27 em uma semana",
    "url": "https://www.canalrural.com.br/economia/eua-vendem-4588-mil-toneladas-de-trigo-da-safra-2026-27-em-uma-semana/",
    "source": "Canal Rural",
@@ -174,12 +180,6 @@
    "time": "2026-12-23T13:43:32Z"
   },
   {
-   "title": "Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026",
-   "url": "https://www.canalrural.com.br/pecuaria/alta-genetics-supera-9-milhoes-de-doses-de-semen-vendidas-no-brasil-em-2026/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T13:09:25Z"
-  },
-  {
    "title": "Mapfre mira retomada “conservadora” no seguro rural em 2027. E já pensa em La Niña",
    "url": "https://agfeed.com.br/negocios/mapfre-mira-retomada-conservadora-no-seguro-rural-em-2027-e-ja-pensa-em-la-nina",
    "source": "AgFeed",
@@ -218,10 +218,28 @@
  ],
  "mundo": [
   {
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T16:56:28Z"
+  },
+  {
    "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
    "source": "The New York Times",
    "time": "2026-12-23T16:43:00Z"
+  },
+  {
+   "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+   "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T16:34:23Z"
+  },
+  {
+   "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
+   "url": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
+   "source": "The Guardian",
+   "time": "2026-12-23T16:32:16Z"
   },
   {
    "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
@@ -270,24 +288,6 @@
    "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T15:43:05Z"
-  },
-  {
-   "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "source": "The Guardian",
-   "time": "2026-12-23T15:37:13Z"
-  },
-  {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T15:26:37Z"
-  },
-  {
-   "title": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
-   "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-   "source": "France 24",
-   "time": "2026-12-23T15:26:18Z"
   }
  ],
  "brasil_no_mundo": [

@@ -1,10 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana": true,
-"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio": false,
-"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz": true,
-"https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss": true,
 "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says": true,
 "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html": true,
 "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html": false,
@@ -800,6 +796,10 @@
 "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert": false,
 "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html": false,
 "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote": true,
-"https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition": false
+"https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition": false,
+"https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html": false,
+"https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss": true,
+"https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention": true,
+"https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market": true
 }
 }
