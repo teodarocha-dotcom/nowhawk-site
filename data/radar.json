@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T07:48:35Z",
+ "updated": "2026-12-23T08:03:55Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T07:48:35Z",
-   "seconds": 2.2
+   "at": "2026-12-23T08:03:55Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T07:48:35Z",
-   "seconds": 0.9
+   "at": "2026-12-23T08:03:55Z",
+   "seconds": 2.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T07:48:35Z",
-   "seconds": 3.2
+   "at": "2026-12-23T08:03:55Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T07:48:35Z",
-   "seconds": 1.9
+   "at": "2026-12-23T08:03:55Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "source": "The Guardian",
+   "time": "2026-12-23T07:49:01Z"
+  },
+  {
    "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
    "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
    "source": "Al Jazeera",
@@ -234,12 +240,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T07:05:53Z"
-  },
-  {
-   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "source": "The Guardian",
-   "time": "2026-12-23T07:03:59Z"
   },
   {
    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
