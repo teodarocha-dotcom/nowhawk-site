@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T23:17:34Z",
+ "updated": "2026-12-23T23:32:17Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T23:17:34Z",
-   "seconds": 2.9
+   "at": "2026-12-23T23:32:17Z",
+   "seconds": 2.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T23:17:34Z",
-   "seconds": 0.3
+   "at": "2026-12-23T23:32:17Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T23:17:34Z",
-   "seconds": 4.2
+   "at": "2026-12-23T23:32:17Z",
+   "seconds": 3.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T23:17:34Z",
+   "at": "2026-12-23T23:32:17Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T23:17:34Z",
-   "seconds": 1.7
+   "at": "2026-12-23T23:32:17Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T23:26:00Z",
+   "tag": "Justiça"
+  },
   {
    "title": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-23T15:56:00Z",
    "tag": "Política"
-  },
-  {
-   "title": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T14:40:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T23:30:29Z"
+  },
+  {
    "title": "Steinmeier: German democracy 'stronger than some believe'",
    "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
    "source": "The New York Times",
    "time": "2026-12-23T20:25:24Z"
-  },
-  {
-   "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
-   "url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T19:18:00Z"
   }
  ],
  "brasil_no_mundo": [
