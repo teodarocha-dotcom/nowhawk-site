@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T11:03:06Z",
+ "updated": "2026-12-23T11:17:55Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T11:03:06Z",
-   "seconds": 1.6
+   "at": "2026-12-23T11:17:55Z",
+   "seconds": 1.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T11:03:06Z",
-   "seconds": 3.7
+   "at": "2026-12-23T11:17:55Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T11:03:06Z",
-   "seconds": 1.8
+   "at": "2026-12-23T11:17:55Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T11:03:06Z",
+   "at": "2026-12-23T11:17:55Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T11:03:06Z",
-   "seconds": 1.4
+   "at": "2026-12-23T11:17:55Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Você viu? Produtor de SC sai de um aviário e chega a 21 granjas; veja a história",
+   "url": "https://www.canalrural.com.br/aves-e-suinos/voce-viu-produtor-de-sc-sai-de-um-aviario-e-chega-a-21-granjas-veja-a-historia/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T11:01:00Z"
+  },
+  {
    "title": "Calor de 40°C e temporais: veja a previsão do tempo para o Brasil",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/calor-de-40c-e-temporais-veja-a-previsao-do-tempo-para-o-brasil/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-22T22:40:46Z"
   },
   {
-   "title": "Monitoramento não identifica novas manchas de óleo no mar do Nordeste",
-   "url": "https://www.canalrural.com.br/diversos/monitoramento-nao-identifica-novas-manchas-de-oleo-no-mar-do-nordeste/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T22:13:15Z"
-  },
-  {
    "title": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
    "url": "https://agfeed.com.br/negocios/com-dividas-de-r-452-milhoes-grupo-santa-fe-entra-com-pedido-de-recuperacao-judicial",
    "source": "AgFeed",
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T11:09:01Z"
+  },
+  {
    "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
    "source": "The New York Times",
@@ -236,22 +242,28 @@
    "time": "2026-12-23T10:54:54Z"
   },
   {
+   "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "source": "The Guardian",
+   "time": "2026-12-23T10:50:06Z"
+  },
+  {
    "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
    "source": "The New York Times",
    "time": "2026-12-23T10:50:00Z"
   },
   {
+   "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
+   "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
+   "source": "The Guardian",
+   "time": "2026-12-23T10:47:26Z"
+  },
+  {
    "title": "Israeli attacks kill at least four people in Gaza",
    "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T10:39:05Z"
-  },
-  {
-   "title": "Pet owners given more information on vet costs as reforms kick in",
-   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T10:39:00Z"
   },
   {
    "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
@@ -272,22 +284,10 @@
    "time": "2026-12-23T10:26:58Z"
   },
   {
-   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "source": "The Guardian",
-   "time": "2026-12-23T10:23:24Z"
-  },
-  {
    "title": "Are the US and Israel shifting strategy in the war on Iran?",
    "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T10:07:28Z"
-  },
-  {
-   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-   "source": "The Guardian",
-   "time": "2026-12-23T10:03:28Z"
   }
  ],
  "brasil_no_mundo": [
