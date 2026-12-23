@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss": false,
-"https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html": true,
 "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss": true,
 "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html": true,
 "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html": true,
@@ -800,6 +798,8 @@
 "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss": true,
 "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss": false,
 "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate": true,
-"https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban": false
+"https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban": false,
+"https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html": false,
+"https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf": false
 }
 }
