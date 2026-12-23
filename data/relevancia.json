@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional": true,
-"https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords": true,
-"https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge": true,
 "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally": true,
 "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html": false,
 "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html": true,
@@ -800,6 +797,9 @@
 "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia": true,
 "https://www.npr.org/2026/12/23/nx-s1-6089957/russia-unleashed-strikes-on-ukraine-ahead-of-a-christmas-ceasefire": true,
 "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform": false,
-"https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss": false
+"https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss": false,
+"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado": true,
+"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez": false,
+"https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss": true
 }
 }

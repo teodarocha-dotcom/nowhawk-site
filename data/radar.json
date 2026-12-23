@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T22:38:10Z",
+ "updated": "2026-12-23T22:52:54Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T22:38:10Z",
-   "seconds": 3.0
+   "at": "2026-12-23T22:52:54Z",
+   "seconds": 3.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T22:38:10Z",
-   "seconds": 0.4
+   "at": "2026-12-23T22:52:54Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T22:38:10Z",
-   "seconds": 4.2
+   "at": "2026-12-23T22:52:54Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T22:38:10Z",
+   "at": "2026-12-23T22:52:54Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T22:38:10Z",
-   "seconds": 1.9
+   "at": "2026-12-23T22:52:54Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Wellington Dias deixará ministério para ser líder do governo no Senado",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T22:44:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
@@ -108,13 +115,6 @@
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
    "source": "Agência Brasil",
    "time": "2026-12-23T14:34:00Z",
-   "tag": "Economia"
-  },
-  {
-   "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T13:36:00Z",
    "tag": "Economia"
   }
  ],
@@ -218,10 +218,10 @@
  ],
  "mundo": [
   {
-   "title": "Russia unleashed strikes on Ukraine ahead of a Christmas ceasefire",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089957/russia-unleashed-strikes-on-ukraine-ahead-of-a-christmas-ceasefire",
-   "source": "NPR",
-   "time": "2026-12-23T22:28:37Z"
+   "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T22:32:54Z"
   },
   {
    "title": "International force to deploy to Gaza by February: Board of Peace official",
@@ -234,12 +234,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T21:34:45Z"
-  },
-  {
-   "title": "Is Trump planning to invade Cuba? What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T21:33:27Z"
   },
   {
    "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
@@ -288,6 +282,12 @@
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
    "source": "The New York Times",
    "time": "2026-12-23T19:17:55Z"
+  },
+  {
+   "title": "Spain's conservatives take control of new parliament with support from far right",
+   "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+   "source": "France 24",
+   "time": "2026-12-23T19:00:10Z"
   }
  ],
  "brasil_no_mundo": [
