@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom": false,
 "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech": false,
 "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees": true,
 "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss": true,
@@ -800,6 +799,7 @@
 "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss": true,
 "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation": false,
 "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros": true,
-"https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf": false
+"https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf": false,
+"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/presidente-lula-assina-decreto-de-indulto-de-natal": true
 }
 }
