@@ -248,5 +248,55 @@
     "hora": "2026-12-23T10:23:24Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-23T14:03:13Z",
+  "abertura": "Inflação sobe no Brasil e juros futuros reagem; nos EUA, a inflação básica está no maior nível em três anos, e há tensão entre EUA e China.",
+  "abertura_en": "Inflation is rising in Brazil and futures rates are reacting; US core inflation is at a three-year high, and US-China tensions persist.",
+  "abertura_es": "La inflación sube en Brasil y las tasas futuras reaccionan; en EE. UU. la inflación subyacente está en su nivel más alto en tres años, y hay tensión entre EE. UU. y China.",
+  "itens": [
+   {
+    "titulo": "IBGE: prévia da inflação sobe 0,67% em dezembro",
+    "titulo_en": "IBGE: preview of inflation rises 0.67% in December",
+    "titulo_es": "IBGE: avance de la inflación sube 0,67% en diciembre",
+    "por_que": "Preços em alta pressionam custos das empresas e o poder de compra do consumidor, e podem influenciar as decisões sobre juros e reajustes.",
+    "por_que_en": "Rising prices pressure company costs and consumer purchasing power, and may influence decisions on interest rates and price adjustments.",
+    "por_que_es": "El alza de precios presiona los costos de las empresas y el poder de compra del consumidor, y puede influir en decisiones sobre tasas y reajustes.",
+    "acompanhar": "O IPCA de dezembro e os próximos sinais do Banco Central sobre juros.",
+    "acompanhar_en": "December's IPCA and the central bank's next signals on interest rates.",
+    "acompanhar_es": "El IPCA de diciembre y las próximas señales del Banco Central sobre las tasas.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+    "hora": "2026-12-23T13:36:00Z"
+   },
+   {
+    "titulo": "Juros futuros sobem após abertura do IPCA-15 e avanço dos Treasuries",
+    "titulo_en": "Futures rates rise after IPCA-15 release and advance in Treasury yields",
+    "titulo_es": "Tasas futuras suben tras el IPCA-15 y el avance de los Treasuries",
+    "por_que": "Juros futuros mais altos indicam crédito potencialmente mais caro para financiar investimento e capital de giro das empresas.",
+    "por_que_en": "Higher futures rates point to potentially more expensive credit for corporate investment and working capital.",
+    "por_que_es": "Tasas futuras más altas apuntan a crédito potencialmente más caro para inversión y capital de trabajo de las empresas.",
+    "acompanhar": "Se os juros futuros seguem em alta nos próximos dias.",
+    "acompanhar_en": "Whether futures rates keep rising in the coming days.",
+    "acompanhar_es": "Si las tasas futuras siguen subiendo en los próximos días.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/juros-futuros-sobem-apos-abertura-do-ipca-15-e-avanco-dos-treasuries/",
+    "hora": "2026-12-23T12:36:36Z"
+   },
+   {
+    "titulo": "Inflação básica sobe ao maior nível em três anos, mostra medida preferida do Fed",
+    "titulo_en": "Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+    "titulo_es": "La inflación subyacente sube a su nivel más alto en tres años, según la medida preferida de la Fed",
+    "por_que": "Inflação alta nos EUA pode manter os juros americanos elevados, o que afeta o dólar e o custo de financiamento no Brasil.",
+    "por_que_en": "High US inflation may keep American interest rates elevated, affecting the dollar and financing costs in Brazil.",
+    "por_que_es": "La inflación alta en EE. UU. puede mantener elevadas las tasas estadounidenses, lo que afecta al dólar y al costo de financiamiento en Brasil.",
+    "acompanhar": "A reação do dólar e dos juros americanos nos próximos dias.",
+    "acompanhar_en": "The reaction of the dollar and US interest rates in the coming days.",
+    "acompanhar_es": "La reacción del dólar y de las tasas estadounidenses en los próximos días.",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+    "hora": "2026-12-23T14:01:37Z"
+   }
+  ]
  }
 ]
