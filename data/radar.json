@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T12:47:53Z",
+ "updated": "2026-12-23T13:03:06Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T12:47:53Z",
-   "seconds": 2.3
+   "at": "2026-12-23T13:03:06Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T12:47:53Z",
-   "seconds": 0.4
+   "at": "2026-12-23T13:03:06Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T12:47:53Z",
-   "seconds": 2.8
+   "at": "2026-12-23T13:03:06Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T12:47:53Z",
+   "at": "2026-12-23T13:03:06Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T12:47:53Z",
-   "seconds": 2.2
+   "at": "2026-12-23T13:03:06Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,42 @@
  ],
  "agro": [
   {
+   "title": "Juros futuros sobem após abertura do IPCA-15 e avanço dos Treasuries",
+   "url": "https://www.canalrural.com.br/economia/juros-futuros-sobem-apos-abertura-do-ipca-15-e-avanco-dos-treasuries/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T12:36:36Z"
+  },
+  {
+   "title": "Bahia deve ter máximas de até 40 °C por três dias seguidos",
+   "url": "https://www.canalrural.com.br/diversos/bahia-deve-ter-maximas-de-ate-40-c-por-tres-dias-seguidos-2/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T12:31:52Z"
+  },
+  {
+   "title": "Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Triângulo Mineiro",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-estabilidade-antes-do-natal-mas-femeas-caem-no-triangulo-mineiro/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T12:31:25Z"
+  },
+  {
+   "title": "Calor deve levar máximas a 41°C em 10 municípios de Mato Grosso do Sul",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/calor-deve-levar-maximas-a-41c-em-10-municipios-de-mato-grosso-do-sul/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T12:30:34Z"
+  },
+  {
+   "title": "Calor de até 38°C deve atingir 14 municípios do RS",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/calor-de-ate-38c-deve-atingir-14-municipios-do-rs/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T12:27:52Z"
+  },
+  {
+   "title": "Calor deve levar máximas de até 40°C a 21 municípios de Santa Catarina",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/calor-deve-levar-maximas-de-ate-40c-a-21-municipios-de-santa-catarina/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T12:26:32Z"
+  },
+  {
    "title": "Colheita antecipada da soja em MT esbarra em falta de chuva e crédito caro",
    "url": "https://www.canalrural.com.br/agricultura/soja/colheita-antecipada-da-soja-em-mt-esbarra-em-falta-de-chuva-e-credito-caro/",
    "source": "Canal Rural",
@@ -132,46 +168,10 @@
    "time": "2026-12-23T11:50:46Z"
   },
   {
-   "title": "IPC-S sobe 0,82% na terceira quadrissemana de dezembro, diz FGV",
-   "url": "https://www.canalrural.com.br/economia/ipc-s-sobe-082-na-terceira-quadrissemana-de-dezembro-diz-fgv/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T11:42:50Z"
-  },
-  {
-   "title": "Você viu? Produtor de SC sai de um aviário e chega a 21 granjas; veja a história",
-   "url": "https://www.canalrural.com.br/aves-e-suinos/voce-viu-produtor-de-sc-sai-de-um-aviario-e-chega-a-21-granjas-veja-a-historia/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T11:01:00Z"
-  },
-  {
-   "title": "Calor de 40°C e temporais: veja a previsão do tempo para o Brasil",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/calor-de-40c-e-temporais-veja-a-previsao-do-tempo-para-o-brasil/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T10:31:57Z"
-  },
-  {
    "title": "Mapfre mira retomada “conservadora” no seguro rural em 2027. E já pensa em La Niña",
    "url": "https://agfeed.com.br/negocios/mapfre-mira-retomada-conservadora-no-seguro-rural-em-2027-e-ja-pensa-em-la-nina",
    "source": "AgFeed",
    "time": "2026-12-23T10:27:41Z"
-  },
-  {
-   "title": "Bahia deve ter máximas de até 39 °C entre sexta-feira (25) e sábado (26)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-39-c-entre-sexta-feira-25-e-sabado-26/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T03:22:07Z"
-  },
-  {
-   "title": "Previsão de onda de calor deve levar máximas a 38°C no Piauí",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/previsao-de-onda-de-calor-deve-levar-maximas-a-38c-no-piaui/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T03:18:35Z"
-  },
-  {
-   "title": "Previsão indica máximas de até 39°C em 18 municípios de Mato Grosso",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/previsao-indica-maximas-de-ate-39c-em-18-municipios-de-mato-grosso/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T00:16:58Z"
   },
   {
    "title": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
@@ -221,13 +221,31 @@
    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "time": "2026-12-23T12:40:43Z"
+   "time": "2026-12-23T13:01:38Z"
+  },
+  {
+   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T12:49:58Z"
+  },
+  {
+   "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T12:42:18Z"
   },
   {
    "title": "What to Know About the Anti-Government Protests in Israel",
    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
    "source": "The New York Times",
    "time": "2026-12-23T12:39:32Z"
+  },
+  {
+   "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "source": "The Guardian",
+   "time": "2026-12-23T12:33:43Z"
   },
   {
    "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
@@ -260,34 +278,16 @@
    "time": "2026-12-23T12:03:51Z"
   },
   {
-   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-   "source": "UN News",
-   "time": "2026-12-23T12:00:00Z"
-  },
-  {
    "title": "Serbia's Student List nominates economics professor as prime minister",
    "url": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T11:56:00Z"
   },
   {
-   "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-   "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-   "source": "The Guardian",
-   "time": "2026-12-23T11:55:29Z"
-  },
-  {
    "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
    "source": "The New York Times",
    "time": "2026-12-23T11:21:00Z"
-  },
-  {
-   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T11:09:01Z"
   }
  ],
  "brasil_no_mundo": [
