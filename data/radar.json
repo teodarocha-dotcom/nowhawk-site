@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T19:37:10Z",
+ "updated": "2026-12-23T19:52:44Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T19:37:10Z",
-   "seconds": 2.7
+   "at": "2026-12-23T19:52:44Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T19:37:10Z",
-   "seconds": 0.4
+   "at": "2026-12-23T19:52:44Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T19:37:10Z",
-   "seconds": 2.6
+   "at": "2026-12-23T19:52:44Z",
+   "seconds": 5.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T19:37:10Z",
+   "at": "2026-12-23T19:52:44Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T19:37:10Z",
-   "seconds": 1.4
+   "at": "2026-12-23T19:52:44Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -126,6 +126,12 @@
    "time": "2026-12-23T19:22:56Z"
   },
   {
+   "title": "Rui Costa é anunciado para o Ministério de Minas e Energia",
+   "url": "https://www.canalrural.com.br/politica/rui-costa-e-anunciado-para-o-ministerio-de-minas-e-energia/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T19:07:33Z"
+  },
+  {
    "title": "USDA mantém safra de soja do Brasil em 184 milhões de toneladas em 2026/27",
    "url": "https://www.canalrural.com.br/agricultura/usda-mantem-safra-de-soja-do-brasil-em-184-milhoes-de-toneladas-em-2026-27/",
    "source": "Canal Rural",
@@ -166,12 +172,6 @@
    "url": "https://www.canalrural.com.br/economia/bndes-abre-consulta-publica-para-projetos-de-restauracao-na-mata-atlantica/",
    "source": "Canal Rural",
    "time": "2026-12-23T16:43:52Z"
-  },
-  {
-   "title": "EUA vendem 458,8 mil toneladas de trigo da safra 2026/27 em uma semana",
-   "url": "https://www.canalrural.com.br/economia/eua-vendem-4588-mil-toneladas-de-trigo-da-safra-2026-27-em-uma-semana/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T15:36:45Z"
   },
   {
    "title": "ARTIGO – Agricultura digital: tecnologia a serviço de decisões mais assertivas",
@@ -217,6 +217,18 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+   "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T19:34:01Z"
+  },
+  {
+   "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+   "source": "The Guardian",
+   "time": "2026-12-23T19:33:50Z"
+  },
   {
    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
    "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
@@ -272,22 +284,10 @@
    "time": "2026-12-23T18:41:32Z"
   },
   {
-   "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-   "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T18:27:32Z"
-  },
-  {
    "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
    "url": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
    "source": "France 24",
    "time": "2026-12-23T17:55:11Z"
-  },
-  {
-   "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
-   "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
-   "source": "The Guardian",
-   "time": "2026-12-23T17:41:29Z"
   }
  ],
  "brasil_no_mundo": [

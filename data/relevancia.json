@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats": true,
-"https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html": true,
-"https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine": false,
 "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida": false,
 "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts": false,
 "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study": false,
@@ -800,6 +797,9 @@
 "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel": false,
 "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio": false,
 "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use": true,
-"https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf": true
+"https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf": true,
+"https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss": false,
+"https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss": true,
+"https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump": true
 }
 }
