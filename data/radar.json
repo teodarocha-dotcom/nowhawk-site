@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T21:37:43Z",
+ "updated": "2026-12-23T21:52:45Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T21:37:43Z",
-   "seconds": 1.8
+   "at": "2026-12-23T21:52:45Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T21:37:43Z",
-   "seconds": 0.6
+   "at": "2026-12-23T21:52:45Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T21:37:43Z",
-   "seconds": 3.1
+   "at": "2026-12-23T21:52:45Z",
+   "seconds": 5.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T21:37:43Z",
+   "at": "2026-12-23T21:52:45Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T21:37:43Z",
-   "seconds": 12.0
+   "at": "2026-12-23T21:52:45Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,42 @@
  ],
  "agro": [
   {
+   "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
+   "url": "https://agfeed.com.br/negocios/eldorado-brasil-celulose-tem-novo-ceo-e-avanca-na-reorganizacao-societaria-com-a-jf",
+   "source": "AgFeed",
+   "time": "2026-12-23T21:46:34Z"
+  },
+  {
+   "title": "Calor deve levar máximas de até 39°C a 19 municípios de Minas Gerais",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/calor-deve-levar-maximas-de-ate-39c-a-19-municipios-de-minas-gerais/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:36:30Z"
+  },
+  {
+   "title": "Pará deve ter máximas de 35 °C em cinco municípios entre sexta-feira (25) e sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pa/para-deve-ter-maximas-de-35-c-em-cinco-municipios-entre-sexta-feira-25-e-sabado-26/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:34:40Z"
+  },
+  {
+   "title": "Calor deve levar máximas a 38°C em três municípios do Piauí",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/calor-deve-levar-maximas-a-38c-em-tres-municipios-do-piaui-2/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:33:28Z"
+  },
+  {
+   "title": "Onda de calor deve levar máximas a 38°C no Rio Grande do Sul",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/onda-de-calor-deve-levar-maximas-a-38c-no-rio-grande-do-sul/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:32:19Z"
+  },
+  {
+   "title": "Calor deve levar máximas a 39°C em 18 municípios de São Paulo",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/sp/calor-deve-levar-maximas-a-39c-em-18-municipios-de-sao-paulo/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:31:15Z"
+  },
+  {
    "title": "Projeto prevê biodiesel a 20% até 2030 e pode aquecer mercado da soja",
    "url": "https://www.canalrural.com.br/agricultura/projeto-preve-biodiesel-a-20-ate-2030-e-pode-aquecer-mercado-da-soja/",
    "source": "Canal Rural",
@@ -138,40 +174,10 @@
    "time": "2026-12-23T20:29:34Z"
   },
   {
-   "title": "Soja na Argentina: 64% das lavouras estão em boas condições",
-   "url": "https://www.canalrural.com.br/internacional/soja-na-argentina-64-das-lavouras-estao-em-boas-condicoes/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T19:45:29Z"
-  },
-  {
    "title": "As armas do setor de aves e suínos contra o protecionismo para seguir crescendo em 2027",
    "url": "https://agfeed.com.br/economia/as-armas-do-setor-de-aves-e-suinos-contra-o-protecionismo-para-seguir-crescendo-em-2027",
    "source": "AgFeed",
    "time": "2026-12-23T19:22:56Z"
-  },
-  {
-   "title": "Rui Costa é anunciado para o Ministério de Minas e Energia",
-   "url": "https://www.canalrural.com.br/politica/rui-costa-e-anunciado-para-o-ministerio-de-minas-e-energia/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T19:07:33Z"
-  },
-  {
-   "title": "USDA mantém safra de soja do Brasil em 184 milhões de toneladas em 2026/27",
-   "url": "https://www.canalrural.com.br/agricultura/usda-mantem-safra-de-soja-do-brasil-em-184-milhoes-de-toneladas-em-2026-27/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T18:58:54Z"
-  },
-  {
-   "title": "Demanda por caminhões eleva fretes em estados produtores em novembro",
-   "url": "https://www.canalrural.com.br/economia/demanda-por-caminhoes-eleva-fretes-em-estados-produtores-em-novembro/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T18:55:03Z"
-  },
-  {
-   "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-   "url": "https://www.canalrural.com.br/economia/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T18:48:40Z"
   },
   {
    "title": "ARTIGO – Agricultura digital: tecnologia a serviço de decisões mais assertivas",
@@ -208,17 +214,29 @@
    "url": "https://agfeed.com.br/negocios/sob-pressao-financeira-fmc-suspende-dividendos-trimestrais-para-preservar-caixa",
    "source": "AgFeed",
    "time": "2026-12-22T15:50:03Z"
-  },
-  {
-   "title": "ARTIGO – Recuperação judicial não pode ser o primeiro remédio do produtor rural endividado",
-   "url": "https://agfeed.com.br/campo-das-ideias/artigo-recuperacao-judicial-nao-pode-ser-o-primeiro-remedio-do-produtor-rural-endividado",
-   "source": "AgFeed",
-   "time": "2026-12-22T13:47:31Z"
   }
  ],
  "mundo": [
   {
-   "title": "Democratic senators call on Eisenkot to lift ban on hospital treatment for ill Palestinians",
+   "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+   "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T21:34:45Z"
+  },
+  {
+   "title": "Is Trump planning to invade Cuba? What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T21:33:27Z"
+  },
+  {
+   "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+   "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T21:32:01Z"
+  },
+  {
+   "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
    "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
    "source": "The Guardian",
    "time": "2026-12-23T21:29:06Z"
@@ -242,12 +260,6 @@
    "time": "2026-12-23T20:55:41Z"
   },
   {
-   "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T20:42:49Z"
-  },
-  {
    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
    "source": "The New York Times",
@@ -258,18 +270,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
    "source": "The Guardian",
    "time": "2026-12-23T20:11:59Z"
-  },
-  {
-   "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T19:50:40Z"
-  },
-  {
-   "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-   "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T19:34:01Z"
   },
   {
    "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
