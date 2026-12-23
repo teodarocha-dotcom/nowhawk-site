@@ -648,5 +648,55 @@
     "hora": "2026-12-23T19:50:40Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-23T22:09:02Z",
+  "abertura": "Brasil forma o novo governo com ministros da Fazenda e de Minas e Energia, inflação fecha o ano em 5,08% e ataques a petroleiros no Iraque mexem com o petróleo.",
+  "abertura_en": "Brazil is shaping its new government with Finance and Mines and Energy picks, inflation closes the year at 5.08%, and tanker attacks in Iraq affect oil.",
+  "abertura_es": "Brasil conforma su nuevo gobierno con los equipos de Hacienda y de Minas y Energía, la inflación cierra el año en 5,08% y los ataques a petroleros en Irak afectan al petróleo.",
+  "itens": [
+   {
+    "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+    "titulo_en": "Trabuco announces economic team of the Finance Ministry",
+    "titulo_es": "Trabuco anuncia el equipo económico del Ministerio de Hacienda",
+    "por_que": "A equipe da Fazenda indica quem conduzirá juros, impostos e contas públicas, variáveis que afetam custos, crédito e planejamento das empresas.",
+    "por_que_en": "The Finance team shows who will handle taxes and public accounts, which affect companies' costs, credit and planning.",
+    "por_que_es": "El equipo de Hacienda indica quién conducirá impuestos y cuentas públicas, que afectan los costos, el crédito y la planificación de las empresas.",
+    "acompanhar": "Os primeiros anúncios de política fiscal e tributária da nova equipe.",
+    "acompanhar_en": "The new team's first fiscal and tax policy announcements.",
+    "acompanhar_es": "Los primeros anuncios de política fiscal y tributaria del nuevo equipo.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+    "hora": "2026-12-23T18:22:00Z"
+   },
+   {
+    "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+    "titulo_en": "Inflation preview accelerates in December, year closes at 5.08%",
+    "titulo_es": "El adelanto de la inflación se acelera en diciembre y el año cierra en 5,08%",
+    "por_que": "Inflação mais alta pressiona custos e preços das empresas e reduz o poder de compra dos consumidores.",
+    "por_que_en": "Higher inflation pressures companies' costs and prices and reduces consumers' purchasing power.",
+    "por_que_es": "Una inflación más alta presiona los costos y precios de las empresas y reduce el poder de compra de los consumidores.",
+    "acompanhar": "Os próximos dados de inflação e a reação do Banco Central.",
+    "acompanhar_en": "The next inflation data and the Central Bank's reaction.",
+    "acompanhar_es": "Los próximos datos de inflación y la reacción del Banco Central.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+    "hora": "2026-12-23T13:36:00Z"
+   },
+   {
+    "titulo": "Ataques de drones atingem três petroleiros perto de Basra, e Iraque suspende exportações de petróleo",
+    "titulo_en": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+    "titulo_es": "Ataques con drones golpean tres petroleros cerca de Basora e Irak suspende exportaciones de petróleo",
+    "por_que": "A suspensão das exportações iraquianas pode mexer no preço do petróleo, que influencia combustíveis, fretes e custos de transporte no Brasil.",
+    "por_que_en": "Halted Iraqi exports can move oil prices, which influence fuel, freight and transport costs in Brazil.",
+    "por_que_es": "La suspensión de las exportaciones iraquíes puede mover el precio del petróleo, que influye en combustibles, fletes y costos de transporte en Brasil.",
+    "acompanhar": "A cotação do petróleo e a duração da suspensão das exportações.",
+    "acompanhar_en": "Oil prices and how long the export halt lasts.",
+    "acompanhar_es": "La cotización del petróleo y la duración de la suspensión de exportaciones.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+    "hora": "2026-12-23T19:50:40Z"
+   }
+  ]
  }
 ]
