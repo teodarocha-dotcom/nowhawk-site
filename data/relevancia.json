@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html": true,
-"https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf": true,
-"https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss": true,
 "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026": false,
 "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office": false,
 "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured": true,
@@ -800,6 +797,9 @@
 "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss": true,
 "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss": true,
 "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset": false,
-"https://www.france24.com/en/live-news/20261223-bad-weather-threatens-havoc-on-us-holiday-travel": false
+"https://www.france24.com/en/live-news/20261223-bad-weather-threatens-havoc-on-us-holiday-travel": false,
+"https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas": false,
+"https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses": false,
+"https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel": false
 }
 }

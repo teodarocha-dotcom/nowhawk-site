@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T19:14:02Z",
+ "updated": "2026-12-23T19:22:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T19:14:02Z",
-   "seconds": 4.2
+   "at": "2026-12-23T19:22:10Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T19:14:02Z",
-   "seconds": 6.4
+   "at": "2026-12-23T19:22:10Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T19:14:02Z",
-   "seconds": 2.3
+   "at": "2026-12-23T19:22:10Z",
+   "seconds": 3.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T19:14:02Z",
+   "at": "2026-12-23T19:22:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T19:14:02Z",
-   "seconds": 1.7
+   "at": "2026-12-23T19:22:10Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "USDA mantém safra de soja do Brasil em 184 milhões de toneladas em 2026/27",
+   "url": "https://www.canalrural.com.br/agricultura/usda-mantem-safra-de-soja-do-brasil-em-184-milhoes-de-toneladas-em-2026-27/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T18:58:54Z"
+  },
+  {
    "title": "Demanda por caminhões eleva fretes em estados produtores em novembro",
    "url": "https://www.canalrural.com.br/economia/demanda-por-caminhoes-eleva-fretes-em-estados-produtores-em-novembro/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/economia/eua-vendem-4588-mil-toneladas-de-trigo-da-safra-2026-27-em-uma-semana/",
    "source": "Canal Rural",
    "time": "2026-12-23T15:36:45Z"
-  },
-  {
-   "title": "Agro precisa de empenho do Congresso para avançar em 2027, avalia economista",
-   "url": "https://www.canalrural.com.br/politica/agro-precisa-de-empenho-do-congresso-para-avancar-em-pautas-em-2027-avalia-economista/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T15:35:00Z"
   },
   {
    "title": "ARTIGO – Agricultura digital: tecnologia a serviço de decisões mais assertivas",
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T19:17:55Z"
+  },
+  {
    "title": "Spain's conservatives take control of new parliament with support from far right",
    "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
    "source": "France 24",
@@ -230,18 +236,6 @@
    "time": "2026-12-23T18:59:06Z"
   },
   {
-   "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
-   "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T18:55:34Z"
-  },
-  {
-   "title": "US new home sales hit four-year low amid mortgage rate spike",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T18:53:07Z"
-  },
-  {
    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -252,12 +246,6 @@
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
    "source": "The New York Times",
    "time": "2026-12-23T18:41:32Z"
-  },
-  {
-   "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-   "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T18:41:29Z"
   },
   {
    "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
@@ -278,6 +266,12 @@
    "time": "2026-12-23T17:41:29Z"
   },
   {
+   "title": "Argentina approves tax breaks to attract AI data centre investment",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T17:36:55Z"
+  },
+  {
    "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
    "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
    "source": "The Guardian",
@@ -288,6 +282,12 @@
    "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
    "source": "The Guardian",
    "time": "2026-12-23T17:14:53Z"
+  },
+  {
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T16:56:28Z"
   }
  ],
  "brasil_no_mundo": [
