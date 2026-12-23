@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T12:04:38Z",
+ "updated": "2026-12-23T12:20:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T12:04:38Z",
-   "seconds": 2.6
+   "at": "2026-12-23T12:20:09Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T12:04:38Z",
-   "seconds": 0.4
+   "at": "2026-12-23T12:20:09Z",
+   "seconds": 0.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T12:04:38Z",
-   "seconds": 2.3
+   "at": "2026-12-23T12:20:09Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T12:04:38Z",
+   "at": "2026-12-23T12:20:09Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T12:04:38Z",
-   "seconds": 1.4
+   "at": "2026-12-23T12:20:09Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,24 @@
  ],
  "agro": [
   {
+   "title": "Colheita antecipada da soja em MT esbarra em falta de chuva e crédito caro",
+   "url": "https://www.canalrural.com.br/agricultura/soja/colheita-antecipada-da-soja-em-mt-esbarra-em-falta-de-chuva-e-credito-caro/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T12:01:00Z"
+  },
+  {
+   "title": "Boi gordo bate recorde em 2026; veja o que puxou os preços",
+   "url": "https://www.canalrural.com.br/diversos/boi-gordo-bate-recorde-em-2026-veja-o-que-puxou-os-precos/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T11:50:46Z"
+  },
+  {
+   "title": "IPC-S sobe 0,82% na terceira quadrissemana de dezembro, diz FGV",
+   "url": "https://www.canalrural.com.br/economia/ipc-s-sobe-082-na-terceira-quadrissemana-de-dezembro-diz-fgv/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T11:42:50Z"
+  },
+  {
    "title": "Você viu? Produtor de SC sai de um aviário e chega a 21 granjas; veja a história",
    "url": "https://www.canalrural.com.br/aves-e-suinos/voce-viu-produtor-de-sc-sai-de-um-aviario-e-chega-a-21-granjas-veja-a-historia/",
    "source": "Canal Rural",
@@ -154,24 +172,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/previsao-indica-maximas-de-ate-39c-em-18-municipios-de-mato-grosso/",
    "source": "Canal Rural",
    "time": "2026-12-23T00:16:58Z"
-  },
-  {
-   "title": "O papel do autocontrole na modernização da defesa agropecuária brasileira",
-   "url": "https://www.canalrural.com.br/opiniao-noticias/o-papel-do-autocontrole-na-modernizacao-da-defesa-agropecuaria-brasileira/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T23:50:39Z"
-  },
-  {
-   "title": "Com dívida de quase R$ 1 bilhão, Grupo Vega pede recuperação judicial",
-   "url": "https://www.canalrural.com.br/economia/com-divida-de-quase-r-1-bilhao-grupo-vega-pede-recuperacao-judicial/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T23:18:09Z"
-  },
-  {
-   "title": "Arroba do boi gordo segue em leve queda à espera de novas altas em janeiro",
-   "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-segue-em-leve-queda-a-espera-de-novas-altas-em-janeiro/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T22:40:46Z"
   },
   {
    "title": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
@@ -217,6 +217,30 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "source": "NPR",
+   "time": "2026-12-23T12:14:37Z"
+  },
+  {
+   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T12:13:13Z"
+  },
+  {
+   "title": "Can US and China maintain their brittle truce in 2027?",
+   "url": "https://www.dw.com/en/can-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-23T12:09:00Z"
+  },
+  {
+   "title": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
+   "url": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
+   "source": "France 24",
+   "time": "2026-12-23T12:03:51Z"
+  },
   {
    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
    "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
@@ -264,30 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T10:59:03Z"
-  },
-  {
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T10:54:54Z"
-  },
-  {
-   "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "source": "The Guardian",
-   "time": "2026-12-23T10:50:06Z"
-  },
-  {
-   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T10:50:00Z"
-  },
-  {
-   "title": "Israeli attacks kill at least five people in Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T10:39:05Z"
   }
  ],
  "brasil_no_mundo": [
