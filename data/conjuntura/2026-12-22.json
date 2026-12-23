@@ -748,5 +748,55 @@
     "hora": "2026-12-22T21:45:23Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-23T00:25:16Z",
+  "abertura": "O STF caminha para limitar decisões individuais, o Banco Central comunica exposição de dados de chaves Pix e o petróleo volta a subir, com o Brent acima de US$ 90.",
+  "abertura_en": "The Supreme Court is moving to limit individual rulings, the Central Bank reports exposed Pix key data, and oil rises again, with Brent above US$ 90.",
+  "abertura_es": "El STF avanza para limitar decisiones individuales, el Banco Central informa la exposición de datos de claves Pix y el petróleo vuelve a subir, con el Brent por encima de US$ 90.",
+  "itens": [
+   {
+    "titulo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+    "titulo_en": "Zanin brings forward his vote, and the Supreme Court has 2-1 to limit individual decisions",
+    "titulo_es": "Zanin adelanta su voto, y el STF tiene 2 a 1 para limitar decisiones individuales",
+    "por_que": "Decisões individuais de ministros afetam empresas em temas como regulação e tributos. Limitá-las pode dar mais previsibilidade às regras.",
+    "por_que_en": "Individual rulings by justices affect companies on issues such as regulation and taxes. Limiting them may make the rules more predictable.",
+    "por_que_es": "Las decisiones individuales de los ministros afectan a las empresas en temas como regulación e impuestos. Limitarlas puede dar más previsibilidad a las reglas.",
+    "acompanhar": "A retomada do julgamento e o placar final no plenário do STF.",
+    "acompanhar_en": "The resumption of the trial and the final tally in the Supreme Court plenary.",
+    "acompanhar_es": "La reanudación del juicio y el resultado final en el pleno del STF.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+    "hora": "2026-12-22T23:39:00Z"
+   },
+   {
+    "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+    "titulo_en": "Central Bank reports exposure of data from 471,000 Pix keys",
+    "titulo_es": "El Banco Central comunica la exposición de datos de 471 mil claves Pix",
+    "por_que": "Empresas que recebem pagamentos por Pix precisam reforçar a atenção a fraudes e ao tratamento de dados de clientes.",
+    "por_que_en": "Companies that receive payments via Pix need to pay closer attention to fraud and to how customer data is handled.",
+    "por_que_es": "Las empresas que reciben pagos por Pix deben reforzar la atención a fraudes y al tratamiento de datos de clientes.",
+    "acompanhar": "Novas orientações do Banco Central e comunicados das instituições financeiras aos clientes.",
+    "acompanhar_en": "New guidance from the Central Bank and notices from financial institutions to customers.",
+    "acompanhar_es": "Nuevas orientaciones del Banco Central y comunicados de las instituciones financieras a los clientes.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+    "hora": "2026-12-22T22:49:00Z"
+   },
+   {
+    "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
+    "titulo_en": "Oil rises for fourth session and Brent again tops US$ 90",
+    "titulo_es": "El petróleo sube por cuarta sesión y el Brent vuelve a superar US$ 90",
+    "por_que": "Petróleo mais caro tende a pressionar custos de transporte e de insumos, e entra na conta de preços de combustíveis.",
+    "por_que_en": "More expensive oil tends to pressure transport and input costs, and feeds into fuel pricing.",
+    "por_que_es": "Un petróleo más caro tiende a presionar los costos de transporte e insumos, y entra en el cálculo de precios de combustibles.",
+    "acompanhar": "A cotação do Brent e a apuração da Petrobras sobre a estratégia comercial de diesel e gasolina.",
+    "acompanhar_en": "The Brent price and Petrobras' review of its diesel and gasoline commercial strategy.",
+    "acompanhar_es": "La cotización del Brent y la revisión de Petrobras sobre su estrategia comercial de diésel y gasolina.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/",
+    "hora": "2026-12-22T20:16:51Z"
+   }
+  ]
  }
 ]
