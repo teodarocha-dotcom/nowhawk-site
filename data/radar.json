@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T02:53:48Z",
+ "updated": "2026-12-23T03:08:31Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T02:53:48Z",
-   "seconds": 2.9
+   "at": "2026-12-23T03:08:31Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T02:53:48Z",
-   "seconds": 0.6
+   "at": "2026-12-23T03:08:31Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T02:53:48Z",
-   "seconds": 1.9
+   "at": "2026-12-23T03:08:31Z",
+   "seconds": 5.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T02:53:48Z",
-   "seconds": 2.1
+   "at": "2026-12-23T03:08:31Z",
+   "seconds": 2.5
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+   "source": "The Guardian",
+   "time": "2026-12-23T02:50:06Z"
+  },
+  {
    "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
    "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
    "source": "France 24",
@@ -252,12 +258,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
    "source": "The Guardian",
    "time": "2026-12-23T00:57:38Z"
-  },
-  {
-   "title": "US homeland security orders Somali refugees to leave country or be deported",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-   "source": "The Guardian",
-   "time": "2026-12-23T00:55:17Z"
   },
   {
    "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
