@@ -148,5 +148,55 @@
     "hora": "2026-12-23T10:59:03Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-23T12:03:47Z",
+  "abertura": "Tensão geopolítica e comercial domina o momento: China avalia limitar terras raras, Rússia ataca a Ucrânia antes de trégua e EUA descartam nova ação imediata no Irã.",
+  "abertura_en": "Geopolitical and trade tensions dominate: China weighs limiting rare earths, Russia strikes Ukraine before a truce, and the US rules out immediate new action on Iran.",
+  "abertura_es": "Las tensiones geopolíticas y comerciales dominan el momento: China evalúa limitar las tierras raras, Rusia ataca a Ucrania antes de una tregua y EE. UU. descarta una nueva acción inmediata en Irán.",
+  "itens": [
+   {
+    "titulo": "China avalia proibir exportação de terras raras após restrições dos EUA a chips de IA",
+    "titulo_en": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "titulo_es": "China evalúa prohibir la exportación de tierras raras tras las restricciones de EE. UU. a chips de IA",
+    "por_que": "Terras raras entram em eletrônicos e equipamentos. Uma proibição poderia encarecer ou atrasar insumos importados por empresas brasileiras, além de aumentar a tensão entre EUA e China.",
+    "por_que_en": "Rare earths go into electronics and equipment. A ban could raise costs or delay inputs imported by Brazilian companies, and deepen US-China tension.",
+    "por_que_es": "Las tierras raras se usan en electrónicos y equipos. Una prohibición podría encarecer o retrasar insumos importados por empresas brasileñas y profundizar la tensión entre EE. UU. y China.",
+    "acompanhar": "Decisão oficial de Pequim e eventual resposta dos EUA.",
+    "acompanhar_en": "Beijing's official decision and any US response.",
+    "acompanhar_es": "La decisión oficial de Pekín y una posible respuesta de EE. UU.",
+    "fonte": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+    "hora": "2026-12-23T10:23:24Z"
+   },
+   {
+    "titulo": "Trump diz que não há plano imediato de nova ação militar no Irã após reunião com Eisenkot",
+    "titulo_en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "titulo_es": "Trump dice que no hay plan inmediato de nueva acción militar en Irán tras reunirse con Eisenkot",
+    "por_que": "Conflitos no Oriente Médio costumam mexer com petróleo, fretes e câmbio. A sinalização reduz o risco imediato, mas o quadro segue instável.",
+    "por_que_en": "Middle East conflicts tend to move oil, freight and exchange rates. The signal lowers immediate risk, but the situation remains unstable.",
+    "por_que_es": "Los conflictos en Medio Oriente suelen mover petróleo, fletes y tipo de cambio. La señal reduce el riesgo inmediato, pero el panorama sigue inestable.",
+    "acompanhar": "Novos ataques na região e preço do petróleo.",
+    "acompanhar_en": "New attacks in the region and oil prices.",
+    "acompanhar_es": "Nuevos ataques en la región y el precio del petróleo.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-23T10:59:03Z"
+   },
+   {
+    "titulo": "Rússia ataca a Ucrânia antes da trégua de Natal",
+    "titulo_en": "Russia Attacks Ukraine Ahead of Christmas Truce",
+    "titulo_es": "Rusia ataca a Ucrania antes de la tregua de Navidad",
+    "por_que": "A guerra afeta preços de energia, fertilizantes e grãos. Empresas brasileiras com insumos importados ou exportações agrícolas sentem esses efeitos nos custos.",
+    "por_que_en": "The war affects energy, fertilizer and grain prices. Brazilian companies with imported inputs or farm exports feel the effect on costs.",
+    "por_que_es": "La guerra afecta los precios de energía, fertilizantes y granos. Las empresas brasileñas con insumos importados o exportaciones agrícolas sienten el efecto en sus costos.",
+    "acompanhar": "Se a trégua de Natal será respeitada ou ampliada.",
+    "acompanhar_en": "Whether the Christmas truce holds or is extended.",
+    "acompanhar_es": "Si la tregua de Navidad se respeta o se amplía.",
+    "fonte": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+    "hora": "2026-12-23T10:59:23Z"
+   }
+  ]
  }
 ]
