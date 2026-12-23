@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T16:02:09Z",
+ "updated": "2026-12-23T16:17:03Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T16:02:09Z",
-   "seconds": 3.6
+   "at": "2026-12-23T16:17:03Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T16:02:09Z",
+   "at": "2026-12-23T16:17:03Z",
    "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T16:02:09Z",
-   "seconds": 2.6
+   "at": "2026-12-23T16:17:03Z",
+   "seconds": 3.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T16:02:09Z",
+   "at": "2026-12-23T16:17:03Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T16:02:09Z",
-   "seconds": 1.9
+   "at": "2026-12-23T16:17:03Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T16:14:08Z"
+  },
+  {
+   "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+   "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T15:52:23Z"
+  },
+  {
    "title": "Myanmar military announces Christmas ceasefire",
    "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -276,18 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T15:14:00Z"
-  },
-  {
-   "title": "What to Know About the Mysterious New MERS Cases in China",
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T15:10:19Z"
-  },
-  {
-   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "source": "The Guardian",
-   "time": "2026-12-23T14:57:51Z"
   }
  ],
  "brasil_no_mundo": [
