@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T17:16:00Z",
+ "updated": "2026-12-23T17:30:44Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T17:16:00Z",
-   "seconds": 1.5
+   "at": "2026-12-23T17:30:44Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T17:16:00Z",
-   "seconds": 0.4
+   "at": "2026-12-23T17:30:44Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T17:16:00Z",
-   "seconds": 2.8
+   "at": "2026-12-23T17:30:44Z",
+   "seconds": 3.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T17:16:00Z",
+   "at": "2026-12-23T17:30:44Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T17:16:00Z",
-   "seconds": 1.3
+   "at": "2026-12-23T17:30:44Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,30 @@
  ],
  "mundo": [
   {
+   "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T17:25:34Z"
+  },
+  {
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "source": "The Guardian",
+   "time": "2026-12-23T17:14:53Z"
+  },
+  {
+   "title": "More than 80 peers attended under 10% of Lords sittings this year and eight none at all",
+   "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+   "source": "The Guardian",
+   "time": "2026-12-23T17:11:47Z"
+  },
+  {
+   "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "source": "The Guardian",
+   "time": "2026-12-23T17:06:09Z"
+  },
+  {
    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
    "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -242,12 +266,6 @@
    "time": "2026-12-23T16:34:23Z"
   },
   {
-   "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
-   "url": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
-   "source": "The Guardian",
-   "time": "2026-12-23T16:32:16Z"
-  },
-  {
    "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
    "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
    "source": "France 24",
@@ -260,18 +278,6 @@
    "time": "2026-12-23T16:14:08Z"
   },
   {
-   "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
-   "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
-   "source": "The Guardian",
-   "time": "2026-12-23T16:12:28Z"
-  },
-  {
-   "title": "Train prison officers in England and Wales to tag offenders on release, watchdog says",
-   "url": "https://www.theguardian.com/society/2026/dec/23/train-prison-officers-tag-offenders-on-release-watchdog-advises",
-   "source": "The Guardian",
-   "time": "2026-12-23T16:06:33Z"
-  },
-  {
    "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
    "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
    "source": "Al Jazeera",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T15:46:00Z"
-  },
-  {
-   "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T15:44:25Z"
   }
  ],
  "brasil_no_mundo": [
