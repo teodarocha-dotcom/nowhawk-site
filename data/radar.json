@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T09:48:47Z",
+ "updated": "2026-12-23T10:03:31Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T09:48:47Z",
-   "seconds": 1.5
+   "at": "2026-12-23T10:03:31Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T09:48:47Z",
-   "seconds": 0.3
+   "at": "2026-12-23T10:03:31Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T09:48:47Z",
-   "seconds": 1.0
+   "at": "2026-12-23T10:03:31Z",
+   "seconds": 6.3
   },
   "brasil_no_mundo": {
-   "ok": false,
-   "at": "2026-12-21T11:54:39Z",
-   "error": "empty result"
+   "ok": true,
+   "at": "2026-12-23T10:03:31Z",
+   "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T09:48:47Z",
-   "seconds": 1.4
+   "at": "2026-12-23T10:03:31Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,42 @@
  ],
  "mundo": [
   {
+   "title": "Lebanon: Hezbollah supporters block roads, light fires",
+   "url": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-23T10:02:00Z"
+  },
+  {
+   "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T10:00:32Z"
+  },
+  {
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T09:57:01Z"
+  },
+  {
+   "title": "What to Know About the Anti-Government Protests in Israel",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T09:50:53Z"
+  },
+  {
+   "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+   "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+   "source": "The Guardian",
+   "time": "2026-12-23T09:41:01Z"
+  },
+  {
+   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T09:34:19Z"
+  },
+  {
    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -252,50 +288,14 @@
    "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T08:42:43Z"
-  },
-  {
-   "title": "India-Bangladesh ties turn icy as ​Sheikh Hasina plans return",
-   "url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T08:25:00Z"
-  },
-  {
-   "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-   "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-   "source": "France 24",
-   "time": "2026-12-23T08:10:13Z"
-  },
-  {
-   "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T08:04:26Z"
-  },
-  {
-   "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T08:03:46Z"
-  },
-  {
-   "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "source": "The Guardian",
-   "time": "2026-12-23T07:49:01Z"
-  },
-  {
-   "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
-   "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T07:23:19Z"
   }
  ],
  "brasil_no_mundo": [
   {
-   "title": "Data centers are booming in Brazil. A climate fight is brewing",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-   "source": "NPR",
-   "time": "2026-12-18T10:00:00Z"
+   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T00:36:26Z"
   }
  ],
  "indicadores": {
