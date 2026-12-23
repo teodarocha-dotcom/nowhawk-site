@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T14:02:41Z",
+ "updated": "2026-12-23T14:17:28Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T14:02:41Z",
-   "seconds": 1.8
+   "at": "2026-12-23T14:17:28Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T14:02:41Z",
-   "seconds": 0.4
+   "at": "2026-12-23T14:17:28Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T14:02:41Z",
-   "seconds": 3.8
+   "at": "2026-12-23T14:17:28Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T14:02:41Z",
+   "at": "2026-12-23T14:17:28Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T14:02:41Z",
-   "seconds": 1.8
+   "at": "2026-12-23T14:17:28Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
@@ -34,7 +34,7 @@
  },
  "brasil": [
   {
-   "title": "IBGE: prévia da inflação sobe 0,67% em dezembro",
+   "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
    "source": "Agência Brasil",
    "time": "2026-12-23T13:36:00Z",
@@ -120,10 +120,28 @@
  ],
  "agro": [
   {
+   "title": "Calor e seca: veja como preparar o rebanho para o verão",
+   "url": "https://www.canalrural.com.br/pecuaria/calor-e-seca-veja-como-preparar-o-rebanho-para-o-verao/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T14:01:00Z"
+  },
+  {
+   "title": "Grupo Santa Fé pede recuperação judicial em Goiás",
+   "url": "https://www.canalrural.com.br/economia/grupo-santa-fe-pede-recuperacao-judicial-em-goias/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T13:52:11Z"
+  },
+  {
    "title": "Inpasa estreia em Goiás com usina de R$ 2,4 bi e avança em plano de expansão",
    "url": "https://agfeed.com.br/negocios/inpasa-estreia-em-goias-com-usina-de-r-24-bi-e-avanca-em-plano-de-expansao",
    "source": "AgFeed",
    "time": "2026-12-23T13:49:12Z"
+  },
+  {
+   "title": "Estudo em Machadinho relaciona qualidade biológica do solo à sanidade da erva-mate",
+   "url": "https://www.canalrural.com.br/agricultura/estudo-em-machadinho-relaciona-qualidade-biologica-do-solo-a-sanidade-da-erva-mate/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T13:43:32Z"
   },
   {
    "title": "Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026",
@@ -154,24 +172,6 @@
    "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-estabilidade-antes-do-natal-mas-femeas-caem-no-triangulo-mineiro/",
    "source": "Canal Rural",
    "time": "2026-12-23T12:31:25Z"
-  },
-  {
-   "title": "Calor deve levar máximas a 41°C em 10 municípios de Mato Grosso do Sul",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/calor-deve-levar-maximas-a-41c-em-10-municipios-de-mato-grosso-do-sul/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T12:30:34Z"
-  },
-  {
-   "title": "Calor de até 38°C deve atingir 14 municípios do RS",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/calor-de-ate-38c-deve-atingir-14-municipios-do-rs/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T12:27:52Z"
-  },
-  {
-   "title": "Calor deve levar máximas de até 40°C a 21 municípios de Santa Catarina",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/calor-deve-levar-maximas-de-ate-40c-a-21-municipios-de-santa-catarina/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T12:26:32Z"
   },
   {
    "title": "Mapfre mira retomada “conservadora” no seguro rural em 2027. E já pensa em La Niña",
@@ -221,19 +221,25 @@
    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "source": "CNBC",
-   "time": "2026-12-23T14:01:37Z"
+   "time": "2026-12-23T14:10:57Z"
+  },
+  {
+   "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+   "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T14:09:37Z"
+  },
+  {
+   "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+   "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T13:53:39Z"
   },
   {
    "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
    "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
    "source": "France 24",
    "time": "2026-12-23T13:44:43Z"
-  },
-  {
-   "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-   "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T13:43:24Z"
   },
   {
    "title": "DR Congo: Fighting threatens efforts to contain Ebola",
@@ -282,12 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T12:58:12Z"
-  },
-  {
-   "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-   "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T12:55:20Z"
   }
  ],
  "brasil_no_mundo": [
