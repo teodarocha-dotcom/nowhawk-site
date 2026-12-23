@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T04:52:45Z",
+ "updated": "2026-12-23T05:07:27Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T04:52:45Z",
-   "seconds": 3.2
+   "at": "2026-12-23T05:07:27Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T04:52:45Z",
-   "seconds": 0.4
+   "at": "2026-12-23T05:07:27Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T04:52:45Z",
-   "seconds": 0.9
+   "at": "2026-12-23T05:07:27Z",
+   "seconds": 5.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T04:52:45Z",
-   "seconds": 1.8
+   "at": "2026-12-23T05:07:27Z",
+   "seconds": 5.2
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "US says all Somali refugees must leave by February 15 or face deportation",
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T04:54:18Z"
+  },
+  {
    "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
    "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
    "source": "The Guardian",
@@ -258,12 +264,6 @@
    "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
    "source": "France 24",
    "time": "2026-12-23T01:54:07Z"
-  },
-  {
-   "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T01:49:45Z"
   },
   {
    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
