@@ -27,7 +27,7 @@ DIAS_EN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', '
 
 TXT = {
     'pt': {
-        'lang': 'pt-BR', 'locale': 'pt_BR', 'og': 'og-pt-3.png', 'base': 'conjuntura/', 'home': '/', 'buy': 'Assinar',
+        'lang': 'pt-BR', 'locale': 'pt_BR', 'og': 'og-pt-3.png', 'base': 'conjuntura/', 'home': '/', 'buy': 'Testar grátis',
         'hub_title': 'Resumo da conjuntura: o que importa agora no Brasil | NowHawk',
         'hub_h1': 'Resumo da conjuntura.',
         'hub_lead': 'Os três fatos das últimas horas que mais importam para quem dirige empresas no Brasil, cada um com o motivo, '
@@ -46,13 +46,13 @@ TXT = {
         'note': 'Informação e análise de notícias públicas, não recomendação de investimento.',
         'box_h': 'Quer isso para o seu setor?',
         'box_p': 'O Morning Brief traz, todo dia útil antes das 7h, os 3 a 5 sinais que mais importam para o seu setor, '
-                 'com o motivo e a fonte de cada um. R$&nbsp;19,90 por mês, ou 7 dias grátis para testar, sem cartão.',
+                 'com o motivo e a fonte de cada um. 7 dias grátis, sem cartão. Depois, R$&nbsp;19,90 por mês, só se você quiser.',
         'box_a': 'Assinar o Morning Brief', 'box_href': '/#start', 'try': 'Testar 7 dias grátis', 'try_href': '/#teste',
         'at': 'às', 'alt': 'English',
         'headline': 'Resumo da conjuntura de {d}', 'day_link': 'Ver todos os resumos do dia',
     },
     'en': {
-        'lang': 'en', 'locale': 'en_US', 'og': 'og-en-3.png', 'base': 'en/big-picture/', 'home': '/en/', 'buy': 'Subscribe',
+        'lang': 'en', 'locale': 'en_US', 'og': 'og-en-3.png', 'base': 'en/big-picture/', 'home': '/en/', 'buy': 'Try it free',
         'hub_title': "Brazil's big picture, hour by hour | NowHawk",
         'hub_h1': "Brazil's big picture.",
         'hub_lead': 'The three developments of the last hours that matter most to people who run businesses in Brazil, each with '
@@ -72,7 +72,7 @@ TXT = {
         'note': 'Information and analysis of public news, not investment advice.',
         'box_h': 'Want this for your sector?',
         'box_p': 'The Morning Brief brings the 3 to 5 signals that matter most to your sector, every weekday before 7:00 '
-                 'Brasília time, each with why it matters and its source. In Portuguese, R$&nbsp;19.90 a month, or 7 days free to try, no card.',
+                 'Brasília time, each with why it matters and its source. In Portuguese. 7 days free, no card. Then R$&nbsp;19.90 a month, only if you want it.',
         'box_a': 'Subscribe to the Morning Brief', 'box_href': '/en/#start', 'try': 'Try it free for 7 days', 'try_href': '/en/#teste',
         'at': 'at', 'alt': 'Português',
         'headline': "Brazil's big picture on {d}", 'day_link': "See all of the day's summaries",
@@ -192,14 +192,14 @@ def head(lang, title, desc, url, alt_url, ld, icon_tag, kind='website', extra_cs
 <script defer src="https://cloud.umami.is/script.js" data-website-id="e9d4a90c-9717-4183-8d10-47822b18810d" data-domains="nowhawk.com,www.nowhawk.com"></script>
 </head>
 <body>
-<header class="top"><div class="w"><a class="brand" href="{T['home']}">{setores.brand_mark[0]}NowHawk</a><a class="cta" href="{T['box_href']}">{T['buy']}</a></div></header>
+<header class="top"><div class="w"><a class="brand" href="{T['home']}">{setores.brand_mark[0]}NowHawk</a><a class="cta" href="{T['try_href']}">{T['buy']}</a></div></header>
 '''
 
 
 def tail(lang, extra=''):
     T = TXT[lang]
     return (f'<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">{T["box_h"]}</h2><p>{T["box_p"]}</p>'
-            f'<a class="btn" href="{T["box_href"]}">{T["box_a"]}</a><a class="try" href="{T["try_href"]}">{T["try"]}</a></aside>{extra}\n</main>\n'
+            f'<a class="btn" href="{T["try_href"]}">{T["try"]}</a><a class="try" href="{T["box_href"]}">{T["box_a"]}</a></aside>{extra}\n</main>\n'
             f'{setores.FOOT if lang == "pt" else FOOT_EN}\n</body>\n</html>\n')
 
 
@@ -379,11 +379,11 @@ def build_edition(slug, recs, idx, out_dir, icon_tag, mark):
         'content="index, follow, max-image-preview:large, max-snippet:-1"', f'content="{FORA_DA_BUSCA}"') + f'''<main class="w">
 <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / <a href="/setores/">Setores</a> / <a href="/setores/{slug}/">{esc(name)}</a> / {esc(ds)}</nav>
 <h1>Morning Brief de {esc(name)}, {esc(dl)}.</h1>
-<p class="lead">A edição que chegou antes das 7h a quem assina {esc(name)}: os sinais do dia, o motivo de cada um e a fonte. Ela fica pública no dia seguinte; a de hoje vai só para os assinantes.</p>
+<p class="lead">Os sinais do dia, o motivo de cada um e a fonte. Cada edição aparece aqui no dia útil seguinte.</p>
 {setores.card(rec, mark)}
 <p class="note">Informação e análise de notícias públicas, não recomendação de investimento.</p>
 <nav class="pn" aria-label="Outras edições">{''.join(nav)}</nav>
-<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba a de amanhã antes das 7h.</h2><p>{setores.PRICE}</p><a class="btn" href="/?setor={slug}#start">Assinar {esc(name)}</a><a class="try" href="/?setor={slug}#teste">Testar 7 dias grátis</a></aside>
+<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba a de amanhã antes das 7h.</h2><p>{setores.PRICE}</p><a class="btn" href="/?setor={slug}#teste">Testar 7 dias grátis</a><a class="try" href="/?setor={slug}#start">Assinar {esc(name)}</a></aside>
 </main>
 {setores.FOOT}
 </body>

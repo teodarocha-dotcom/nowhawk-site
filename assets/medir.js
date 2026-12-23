@@ -25,7 +25,12 @@
     new MutationObserver(function () { if (!el.hidden && !foi) { foi = true; t(nome, { setor: setor() }); } })
       .observe(el, { attributes: true, attributeFilter: ['hidden'] });
   }
-  visto('tr-ok', 'semana_gratis_pedida');      /* a mensagem "Olhe o seu e-mail" apareceu */
+  visto('h-ok', 'semana_gratis_pedida');       /* primeira tela: a mensagem "Olhe o seu e-mail" apareceu */
+  visto('tr-ok', 'semana_gratis_pedida');      /* o mesmo, no formulário da seção de planos */
+  (function () {                               /* o setor escolhido na primeira tela, uma vez por visita */
+    var s = document.getElementById('h-sec'), foi = false;
+    if (s) s.addEventListener('change', function () { if (s.value && !foi) { foi = true; t('setor_escolhido', { setor: s.value }); } });
+  })();
   visto('tm-done', 'demonstracao_pedida');     /* o pedido de demonstração para equipes foi enviado */
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a') : null; if (!a) return;
@@ -33,6 +38,7 @@
     if (/^https:\/\/(www\.)?asaas\.com\//.test(h)) {
       var p = document.querySelector('.sub-p[aria-pressed="true"]');
       t('clique_pagar', { plano: p ? (p.getAttribute('data-plan') || '') : '', setor: setor() });
-    } else if (h === '#start' && a.id !== 'sub-go') { t('clique_assinar'); }
+    } else if (h === '#teste') { t('clique_semana_gratis'); }
+    else if (h === '#start' && a.id !== 'sub-go') { t('clique_assinar'); }
   }, true);
 })();

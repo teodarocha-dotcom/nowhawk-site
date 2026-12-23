@@ -12,6 +12,8 @@ import re
 import sys
 from datetime import datetime, timedelta, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 SITE = 'https://nowhawk.com/'
 OUT = sys.argv[1] if len(sys.argv) > 1 else '_site'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -34,6 +36,35 @@ def load_cj():
 
 
 CJ, CJ_T = load_cj()
+
+
+def last_briefs():
+    """slug -> the latest Morning Brief that is already public (never today's), the same one /exemplo/ and /setores/ show."""
+    try:
+        import setores
+        eds, today = setores.editions(), datetime.now(BRT).date().isoformat()
+        out = {s[0]: setores.pick(eds.get(s[0]), today) for s in setores.sector_list()}
+        return {k: v for k, v in out.items() if v and len(v.get('sinais') or []) >= 3}
+    except Exception as e:  # the home still works with the headlines alone
+        print('sinais: ' + str(e)[:300], file=sys.stderr)
+        return {}
+
+
+BRIEFS = last_briefs()
+HERO_SECTOR = 'financas'  # the sector the home opens with, the same as /exemplo/
+SIGNAL_ORDER = ('tecnologia', 'energia', 'agro', 'industria', 'varejo', 'saude', 'midia', 'publico', 'financas')
+DAYS = {'pt': ('segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado', 'domingo'),
+        'en': ('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'),
+        'es': ('lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo')}
+MONTHS = {'pt': 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split(),
+          'en': 'January February March April May June July August September October November December'.split(),
+          'es': 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()}
+
+
+def day_month(iso, lang, weekday=False):
+    d = datetime.strptime(iso, '%Y-%m-%d')
+    txt = f'{d.day} {MONTHS[lang][d.month - 1]}' if lang == 'en' else f'{d.day} de {MONTHS[lang][d.month - 1]}'
+    return f'{DAYS[lang][d.weekday()]}, {txt}' if weekday else txt
 
 
 def esc(s):
@@ -69,6 +100,60 @@ def fill(h, pattern, inner):
     if not n:
         print('marker not found: ' + pattern, file=sys.stderr)
     return new
+
+
+RS = {
+    'pt': {'from': 'Do brief de {s}, {d}.', 'what': 'O que mudou', 'weight': 'Quanto pesa', 'why': 'Por que importa', 'src': 'A fonte', 'read': 'Ler na fonte',
+           'levels': {'5': 'Muda decisões desta semana.', '3': 'Merece a sua atenção.', '1': 'Contexto que vale saber.'}},
+    'en': {'from': 'From the {s} brief, {d}. Written in Portuguese.', 'what': 'What moved', 'weight': 'How much it weighs', 'why': 'Why it matters', 'src': 'The source',
+           'read': 'Read at the source',
+           'levels': {'5': 'Changes decisions this week.', '3': 'Deserves your attention.', '1': 'Context worth knowing.'}},
+    'es': {'from': 'Del brief de {s}, {d}. Escrito en portugués.', 'what': 'Qué cambió', 'weight': 'Cuánto pesa', 'why': 'Por qué importa', 'src': 'La fuente',
+           'read': 'Leer en la fuente',
+           'levels': {'5': 'Cambia decisiones esta semana.', '3': 'Merece tu atención.', '1': 'Contexto que vale la pena conocer.'}},
+}
+
+
+def bars(n):
+    return '<span class="pw" aria-hidden="true">' + ''.join('<i class="f"></i>' if i < n else '<i></i>' for i in range(5)) + '</span>'
+
+
+def slot(h, name, inner):
+    """Fills <!--name-->...<!--/name--> in a page."""
+    return fill(h, rf'(<!--{name}-->).*?(<!--/{name}-->)', inner)
+
+
+def signals(h, lang, T, tz, pt):
+    """First screen: the first three signals of the latest public brief. Below: one real signal, piece by piece."""
+    names = dict(re.findall(r"\['(\w+)','([^']+)'\]", re.search(r'const SECS = (\[.*?\]);', h).group(1)))
+    hero = HERO_SECTOR if HERO_SECTOR in BRIEFS else next(iter(BRIEFS))
+    rec = BRIEFS[hero]
+    lis = ''.join(
+        f'<li class="bi"><div class="m">{bars(int(s["peso"]))}{esc(T["w"].replace("{n}", str(s["peso"])))}, {esc(s["fonte"])}</div>'
+        f'<a class="h" lang="pt-BR" href="{esc(safe_url(s["url"]))}" target="_blank" rel="noopener">{esc(s["titulo"])}</a>'
+        f'<p class="pq" lang="pt-BR"><b lang="{lang}">{esc(T["why"])}</b> {esc(s["por_que"])}</p></li>' for s in rec['sinais'][:3])
+    h = slot(h, 'hb-d', day_month(rec['date'], lang))
+    h = slot(h, 'hb-n', esc(names[hero]))
+    h = slot(h, 'hb-l', lis)
+    h = h.replace('id="hb-a" href="/exemplo/"', f'id="hb-a" href="/setores/{hero}/#exemplo"', 1)
+    shown = {s['titulo'] for s in rec['sinais'][:3]}
+    best = None
+    for slug in SIGNAL_ORDER:
+        for s in (BRIEFS.get(slug) or {}).get('sinais') or []:
+            if slug != hero and s['titulo'] not in shown and (best is None or int(s['peso']) > int(best[1]['peso'])):
+                best = (slug, s)
+    if best:
+        slug, s = best
+        R = RS[lang]
+        n = str(s['peso'])
+        when = stamp(s.get('hora'), tz, pt)
+        inner = (f'<p class="rs-from">{esc(R["from"].replace("{s}", names[slug]).replace("{d}", day_month(BRIEFS[slug]["date"], lang, True)))}</p>'
+                 f'<dl><dt>{esc(R["what"])}</dt><dd class="t" lang="pt-BR">{esc(s["titulo"])}</dd>'
+                 f'<dt>{esc(R["weight"])}</dt><dd><span class="rs-w">{bars(int(n))}{esc(T["w"].replace("{n}", n))}{". " + esc(R["levels"][n]) if R["levels"].get(n) else "."}</span></dd>'
+                 f'<dt>{esc(R["why"])}</dt><dd class="v" lang="pt-BR">{esc(s["por_que"])}</dd>'
+                 f'<dt>{esc(R["src"])}</dt><dd>{esc(s["fonte"])}{", " + when if when else ""}.<br><a href="{esc(safe_url(s["url"]))}" target="_blank" rel="noopener">{esc(R["read"])}</a></dd></dl>')
+        h = slot(h, 'rs', inner)
+    return h
 
 
 def render(path, lang):
@@ -112,19 +197,8 @@ def render(path, lang):
 
     up = updated.astimezone(tz).strftime('%H:%M')
     h = fill(h, r'(<b id="rd-time">).*?(</b>)', up)
-    h = fill(h, r'(<span id="hr-upd">).*?(</span>)', f'{esc(T["at"])} {up}')
-    if lang == 'pt':  # the Portuguese home leads with Brazil: two Brazilian headlines, then the world
-        top = (br[:2] + wd[:1] + br[2:3] + wd[1:3])[:3]
-    else:
-        top = sorted(wd[:3] + br[:3], key=lambda x: str(x.get('time')), reverse=True)[:3]
-    dot = '<span class="new"></span>'
-    hero = ''.join(f'<div class="bi"><div class="m">{dot if i < 2 else ""}{esc(it.get("source"))}, '
-                   f'{stamp(it.get("time"), tz, pt)}</div>{link(it, "h")}</div>' for i, it in enumerate(top))
-    if hero:
-        h, n = re.subn(r'<div id="hero-radar"><div class="bi"><div class="h">[^<]*</div></div></div>',
-                       lambda _: '<div id="hero-radar">' + hero + '</div>', h, count=1)
-        if not n:
-            print('marker not found: hero-radar', file=sys.stderr)
+    if BRIEFS:
+        h = signals(h, lang, T, tz, pt)
     if CJ:
         loc, now_l = CJ_T.astimezone(tz), datetime.now(tz)
         same = loc.date() == now_l.date()
@@ -151,12 +225,15 @@ def render(path, lang):
     print('rendered', path)
 
 
+if BRIEFS:  # the signals of every sector, for the first screen when the reader picks one (public editions only)
+    json.dump({k: {'d': v['date'], 'i': [{'p': int(s['peso']), 't': s['titulo'], 'w': s['por_que'], 'f': s['fonte'], 'u': safe_url(s['url'])}
+                                         for s in v['sinais'][:3]]} for k, v in BRIEFS.items()},
+              open(os.path.join(OUT, 'data', 'sinais.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 render(os.path.join(OUT, 'index.html'), 'pt')
 render(os.path.join(OUT, 'en', 'index.html'), 'en')
 if os.path.exists(os.path.join(OUT, 'es', 'index.html')):
     render(os.path.join(OUT, 'es', 'index.html'), 'es')
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pages  # noqa: E402
 ind_url = pages.build_indicadores(data, OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
 exp_url = pages.build_expectativas(data, OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
@@ -182,6 +259,13 @@ try:  # articles published first on nowhawk.com (approved texts), linked to thei
     fresh += at_fresh
 except Exception as e:  # pragma: no cover
     print('artigos: ' + str(e)[:300], file=sys.stderr)
+try:  # /videos/: one page per video, with the source of every number
+    import videos  # noqa: E402
+    vd_rows, vd_fresh = videos.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
+    arq_rows += vd_rows
+    fresh += vd_fresh
+except Exception as e:  # pragma: no cover
+    print('videos: ' + str(e)[:300], file=sys.stderr)
 try:  # /radar-executivo/: what an executive news radar is (approved text)
     import radar_executivo  # noqa: E402
     rx_rows, rx_fresh = radar_executivo.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())

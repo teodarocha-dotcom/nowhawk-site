@@ -64,7 +64,7 @@ def build(out_dir, icon_tag):
     body = f"""{crumbs(trail)}
 <h1>Radar executivo: notícias filtradas por setor.</h1>
 <p class="lead">Um radar executivo lê as notícias por você e entrega só o que pode mudar uma decisão no seu setor. O NowHawk faz isso a cada 15 minutos, com fontes públicas do Brasil e do mundo, e manda o resultado por e-mail todo dia útil, antes das 7h.</p>
-<div class="cta2"><a class="btn btn-co" href="/#start">Testar 7 dias grátis</a><a class="try" href="/exemplo/">Ver um Morning Brief de verdade</a></div>
+<div class="cta2"><a class="btn btn-co" href="/#teste">Testar 7 dias grátis</a><a class="try" href="/exemplo/">Ver um Morning Brief de verdade</a></div>
 <section class="sec" aria-labelledby="r1"><h2 id="r1">Como o NowHawk filtra as notícias</h2>
 <ol class="steps">
 <li><b>Lê.</b> Fontes públicas do Brasil e do mundo, 96 vezes por dia: Agência Brasil, Canal Rural, AgFeed, BBC, Al Jazeera, DW, France 24, The Guardian, NPR, ONU News, CNBC e The New York Times, além do Banco Central e do IBGE.</li>
@@ -86,7 +86,7 @@ def build(out_dir, icon_tag):
 </tbody></table></div></section>
 <section class="sec" aria-labelledby="r5"><h2 id="r5">Quanto custa</h2>
 <p>O radar ao vivo do site é gratuito. O Morning Brief custa R$ 19,90 por mês ou R$ 199 por ano, com um setor por assinatura. Dá para testar por 7 dias sem cartão, e nada é cobrado no fim. Para equipes, montamos uma <a href="/#teams">proposta</a>.</p>
-<div class="cta2"><a class="btn btn-co" href="/#start">Testar 7 dias grátis</a></div></section>
+<div class="cta2"><a class="btn btn-co" href="/#teste">Testar 7 dias grátis</a></div></section>
 <section class="sec qa" aria-labelledby="r6"><h2 id="r6">Perguntas frequentes</h2>
 {qa}</section>
 <p class="src2"><i>Informação e análise, não recomendação de investimento.</i> Veja <a href="/metodo/">nossos padrões</a>.</p>

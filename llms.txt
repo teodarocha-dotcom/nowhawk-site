@@ -6,7 +6,7 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 
 ## Pages
 
-- [NowHawk, in Portuguese (main page)](https://nowhawk.com/): live radar, how it works, a sample signal, method, pricing, FAQ and subscription.
+- [NowHawk, in Portuguese (main page)](https://nowhawk.com/): free 7-day trial, three real signals from the latest public brief, how it works, live radar, pricing, FAQ and subscription.
 - [NowHawk, in English](https://nowhawk.com/en/): the same page in English.
 - [NowHawk, en español](https://nowhawk.com/es/): the same home page in Spanish.
 - [Selic, dólar e IPCA hoje](https://nowhawk.com/indicadores/): Brazil's Selic target rate, the commercial dollar and 12-month IPCA inflation, each with its official source and time. Rebuilt with every radar update.
@@ -29,6 +29,7 @@ Status as of December 2026: the live radar on nowhawk.com is open and free. The 
 - [Artigos do NowHawk](https://nowhawk.com/artigos/): long-form texts by NowHawk on decision making, information overload and the Brazilian economy, each number with its source.
 - [Guerras, IA e terras raras: o que 2026 deixa para os negócios em 2027](https://nowhawk.com/artigos/guerras-ia-e-terras-raras-2026/): full text of the NowHawk documentary (9:39, https://youtu.be/LjzhA3D0P4c). Three bottlenecks of 2026 (the Strait of Hormuz, AI chips, rare-earth magnets), what each one changes in nine sectors in Brazil, and the 2027 dates to watch, with the list of sources.
 - [Tomada de decisão na era do excesso de informação](https://nowhawk.com/artigos/tomada-de-decisao-na-era-do-excesso-de-informacao/): why decision makers lack weight, not information. Herbert Simon (1971) on the poverty of attention; Gloria Mark (UC Irvine) on screen attention falling from 2.5 minutes in 2004 to 47 seconds around 2020; Microsoft Work Trend Index 2023 (68% lack uninterrupted focus time); McKinsey 2019 (managers spend 37% of their time on decisions, 61% say most of it is used ineffectively); and a real case from 21 December 2026, when one Hormuz shipping attack got weight 5 for energy and industry, 3 for financial services and 2 for retail. Published 21 December 2026; also on LinkedIn.
+- [Vídeos do NowHawk](https://nowhawk.com/videos/): one page per YouTube video, with what it says and the source of every number. [Seu flex polui igual a um carro elétrico?](https://nowhawk.com/videos/carro-flex-ou-eletrico-qual-polui-mais/) (cost per 100 km and lifetime CO2 of flex and electric cars in Brazil) and [Por que tudo está tão caro no Brasil?](https://nowhawk.com/videos/por-que-tudo-esta-tao-caro-no-brasil/) (six forces behind the price of coffee and almost everything else).
 - [NowHawk para imprensa](https://nowhawk.com/imprensa/): today's numbers in ready-to-quote sentences (Selic, dollar, IPCA, Boletim Focus, next Copom meeting, Termômetro NowHawk), each with its source, how to cite NowHawk, open data and press contact (contato@nowhawk.com). Rebuilt with every update.
 - Past Morning Brief editions: each edition becomes a public page the day after it is sent, at https://nowhawk.com/setores/SECTOR/YYYY-MM-DD/ (sectors: varejo, financas, tecnologia, energia, saude, midia, industria, agro, publico).
 

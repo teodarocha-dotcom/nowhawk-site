@@ -107,7 +107,7 @@ ARTIGOS = [{
 <p>A inteligência artificial faz a parte em que é boa: ler tudo, rápido, sem cansar às seis da manhã. Escolher o que fazer com aquilo continua com quem responde pela decisão.</p></section>
 <section class="sec" aria-labelledby="a4"><h2 id="a4">Saiba antes da reunião</h2>
 <p>Simon escreveu aquela frase quando a informação ainda chegava em papel. Hoje ela chega no bolso, a cada minuto, e a atenção de quem decide ficou mais escassa.</p>
-<p>Dá para testar o Morning Brief por 7 dias, sem custo, em <a href="/#start">nowhawk.com</a>. O filme com essa ideia, em menos de três minutos, está no <a href="https://youtu.be/4le7NWBUR2M" rel="noopener">canal do NowHawk no YouTube</a>.</p>
+<p>Dá para testar o Morning Brief por 7 dias, sem custo, em <a href="/#teste">nowhawk.com</a>. O filme com essa ideia, em menos de três minutos, está no <a href="https://youtu.be/4le7NWBUR2M" rel="noopener">canal do NowHawk no YouTube</a>.</p>
 %FILME%</section>
 <section class="sec" aria-labelledby="a5"><h2 id="a5">Fontes</h2>
 <ul class="chg">
