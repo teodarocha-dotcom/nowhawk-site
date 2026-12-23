@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T08:03:55Z",
+ "updated": "2026-12-23T08:18:54Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T08:03:55Z",
-   "seconds": 2.1
+   "at": "2026-12-23T08:18:54Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T08:03:55Z",
-   "seconds": 2.9
+   "at": "2026-12-23T08:18:54Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T08:03:55Z",
-   "seconds": 2.1
+   "at": "2026-12-23T08:18:54Z",
+   "seconds": 2.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T08:03:55Z",
-   "seconds": 1.7
+   "at": "2026-12-23T08:18:54Z",
+   "seconds": 0.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,30 @@
  ],
  "mundo": [
   {
+   "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+   "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+   "source": "France 24",
+   "time": "2026-12-23T08:10:13Z"
+  },
+  {
+   "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T08:04:26Z"
+  },
+  {
+   "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T08:03:46Z"
+  },
+  {
+   "title": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
+   "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
+   "source": "The Guardian",
+   "time": "2026-12-23T08:00:26Z"
+  },
+  {
    "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
    "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
    "source": "The Guardian",
@@ -264,30 +288,6 @@
    "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T06:21:00Z"
-  },
-  {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T06:15:28Z"
-  },
-  {
-   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-   "source": "NPR",
-   "time": "2026-12-23T06:11:14Z"
-  },
-  {
-   "title": "Cost of living squeeze hitting foodbank donations",
-   "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T06:09:08Z"
-  },
-  {
-   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-   "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T06:02:00Z"
   }
  ],
  "brasil_no_mundo": [
