@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T08:33:55Z",
+ "updated": "2026-12-23T08:48:57Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T08:33:55Z",
-   "seconds": 2.5
+   "at": "2026-12-23T08:48:57Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T08:33:55Z",
-   "seconds": 0.4
+   "at": "2026-12-23T08:48:57Z",
+   "seconds": 0.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T08:33:55Z",
-   "seconds": 2.7
+   "at": "2026-12-23T08:48:57Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T08:33:55Z",
-   "seconds": 2.0
+   "at": "2026-12-23T08:48:57Z",
+   "seconds": 12.7
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Germany: AfD hires ex-criminal in state Justice Ministry — reports",
+   "url": "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-23T08:45:00Z"
+  },
+  {
    "title": "India-Bangladesh ties turn icy as ​Sheikh Hasina plans return",
    "url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -236,7 +242,7 @@
    "time": "2026-12-23T08:04:26Z"
   },
   {
-   "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+   "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
    "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T08:03:46Z"
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
    "source": "The New York Times",
    "time": "2026-12-23T06:44:23Z"
-  },
-  {
-   "title": "Kenya: Ebola outbreak over, says Health Ministry",
-   "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T06:32:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6635,
-   "prev": 5.6759,
+   "label": "Dólar",
+   "value": 5.6769,
+   "prev": null,
    "unit": "R$",
    "date": "22/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
