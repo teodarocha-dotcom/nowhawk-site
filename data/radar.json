@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T16:31:49Z",
+ "updated": "2026-12-23T16:46:30Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T16:31:49Z",
-   "seconds": 2.0
+   "at": "2026-12-23T16:46:30Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T16:31:49Z",
-   "seconds": 0.5
+   "at": "2026-12-23T16:46:30Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T16:31:49Z",
-   "seconds": 3.3
+   "at": "2026-12-23T16:46:30Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T16:31:49Z",
+   "at": "2026-12-23T16:46:30Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T16:31:49Z",
-   "seconds": 1.4
+   "at": "2026-12-23T16:46:30Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T16:43:00Z"
+  },
+  {
+   "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+   "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+   "source": "France 24",
+   "time": "2026-12-23T16:23:33Z"
+  },
+  {
    "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
    "source": "The New York Times",
@@ -276,18 +288,6 @@
    "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
    "source": "France 24",
    "time": "2026-12-23T15:26:18Z"
-  },
-  {
-   "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-   "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-   "source": "France 24",
-   "time": "2026-12-23T15:21:42Z"
-  },
-  {
-   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "CNBC",
-   "time": "2026-12-23T15:16:06Z"
   }
  ],
  "brasil_no_mundo": [

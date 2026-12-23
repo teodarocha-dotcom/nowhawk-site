@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox": true,
-"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas": true,
-"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets": true,
 "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana": true,
 "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio": false,
 "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz": true,
@@ -800,6 +797,9 @@
 "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss": false,
 "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza": true,
 "https://www.theguardian.com/society/2026/dec/23/train-prison-officers-tag-offenders-on-release-watchdog-advises": true,
-"https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert": false
+"https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert": false,
+"https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html": false,
+"https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote": true,
+"https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition": false
 }
 }
