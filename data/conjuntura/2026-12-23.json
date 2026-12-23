@@ -348,5 +348,55 @@
     "hora": "2026-12-23T10:23:24Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-23T16:02:41Z",
+  "abertura": "Inflação brasileira acelera e pressiona juros futuros, enquanto o petróleo recua com a calma entre EUA e Irã e a inflação de base americana sobe.",
+  "abertura_en": "Brazilian inflation is speeding up and pushing futures rates higher, while oil falls on calmer US-Iran signals and US core inflation rises.",
+  "abertura_es": "La inflación brasileña se acelera y presiona las tasas futuras, mientras el petróleo cae por la calma entre EE. UU. e Irán y sube la inflación subyacente estadounidense.",
+  "itens": [
+   {
+    "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+    "titulo_en": "Inflation preview speeds up in December, closing the year at 5.08%",
+    "titulo_es": "La preinflación se acelera en diciembre y el año cierra en 5,08%",
+    "por_que": "Inflação mais alta eleva custos de empresas e pode manter o crédito caro, o que pesa em preços, contratos e investimentos.",
+    "por_que_en": "Higher inflation raises business costs and may keep credit expensive, weighing on prices, contracts and investment.",
+    "por_que_es": "Una inflación más alta eleva los costos de las empresas y puede mantener el crédito caro, lo que pesa en precios, contratos e inversiones.",
+    "acompanhar": "Próximos dados de inflação e a reação dos juros futuros.",
+    "acompanhar_en": "Upcoming inflation data and how futures rates react.",
+    "acompanhar_es": "Próximos datos de inflación y la reacción de las tasas futuras.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+    "hora": "2026-12-23T13:36:00Z"
+   },
+   {
+    "titulo": "Juros futuros sobem após abertura do IPCA-15 e avanço dos Treasuries",
+    "titulo_en": "Futures rates rise after IPCA-15 release and rise in Treasury yields",
+    "titulo_es": "Las tasas futuras suben tras el IPCA-15 y el avance de los Treasuries",
+    "por_que": "Juros futuros em alta indicam mercado esperando juros altos por mais tempo, o que encarece financiamento e capital de giro.",
+    "por_que_en": "Rising futures rates signal the market expects high rates for longer, making financing and working capital costlier.",
+    "por_que_es": "Tasas futuras al alza indican que el mercado espera tasas altas por más tiempo, lo que encarece el financiamiento y el capital de trabajo.",
+    "acompanhar": "Sinais do Banco Central sobre juros e o movimento dos Treasuries.",
+    "acompanhar_en": "Central Bank signals on interest rates and the movement of Treasuries.",
+    "acompanhar_es": "Señales del Banco Central sobre tasas y el movimiento de los Treasuries.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/juros-futuros-sobem-apos-abertura-do-ipca-15-e-avanco-dos-treasuries/",
+    "hora": "2026-12-23T12:36:36Z"
+   },
+   {
+    "titulo": "Petróleo cai após Trump dizer que não há planos imediatos de ataques ao Irã",
+    "titulo_en": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+    "titulo_es": "El petróleo cae tras decir Trump que no hay planes inmediatos de ataques a Irán",
+    "por_que": "Petróleo mais barato alivia custos de combustível e frete. O risco no Oriente Médio, porém, segue aberto.",
+    "por_que_en": "Cheaper oil eases fuel and freight costs. The risk in the Middle East, however, remains open.",
+    "por_que_es": "Un petróleo más barato alivia los costos de combustible y flete. Sin embargo, el riesgo en Medio Oriente sigue abierto.",
+    "acompanhar": "Novas declarações dos EUA sobre o Irã e o preço do petróleo.",
+    "acompanhar_en": "New US statements on Iran and the oil price.",
+    "acompanhar_es": "Nuevas declaraciones de EE. UU. sobre Irán y el precio del petróleo.",
+    "fonte": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+    "hora": "2026-12-23T14:22:17Z"
+   }
+  ]
  }
 ]
