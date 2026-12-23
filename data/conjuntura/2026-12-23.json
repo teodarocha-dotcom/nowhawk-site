@@ -98,5 +98,55 @@
     "hora": "2026-12-23T09:57:01Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-23T11:03:58Z",
+  "abertura": "O STF caminha para limitar decisões individuais, a China avalia restringir terras raras e o conflito no Oriente Médio segue sem plano de nova ação militar dos EUA no Irã.",
+  "abertura_en": "The Supreme Court moves to limit individual rulings, China weighs restricting rare earths, and the US says it has no immediate plan for new military action in Iran.",
+  "abertura_es": "El Supremo de Brasil avanza hacia limitar decisiones individuales, China evalúa restringir tierras raras y EE. UU. dice no tener un plan inmediato de nueva acción militar en Irán.",
+  "itens": [
+   {
+    "titulo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+    "titulo_en": "Zanin brings forward his vote, and the Supreme Court has 2-1 to limit individual decisions",
+    "titulo_es": "Zanin adelanta su voto y el STF tiene 2 a 1 para limitar decisiones individuales",
+    "por_que": "Decisões individuais de ministros podem suspender leis e regras que afetam empresas. Limitá-las pode dar mais previsibilidade jurídica a quem planeja contratos e investimentos.",
+    "por_que_en": "Individual rulings by justices can suspend laws and rules that affect companies. Limiting them could give more legal predictability to those planning contracts and investments.",
+    "por_que_es": "Las decisiones individuales de ministros pueden suspender leyes y reglas que afectan a las empresas. Limitarlas puede dar más previsibilidad jurídica a quien planifica contratos e inversiones.",
+    "acompanhar": "Os votos dos demais ministros e o resultado final do julgamento.",
+    "acompanhar_en": "The votes of the other justices and the final outcome of the trial.",
+    "acompanhar_es": "Los votos de los demás ministros y el resultado final del juicio.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+    "hora": "2026-12-22T23:39:00Z"
+   },
+   {
+    "titulo": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "titulo_en": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "titulo_es": "China estaría considerando prohibir exportar tierras raras tras restricciones de EE. UU. a chips de IA",
+    "por_que": "Terras raras são insumo de eletrônicos, motores e equipamentos. Uma proibição pode encarecer ou atrasar importações de empresas brasileiras que dependem dessas cadeias.",
+    "por_que_en": "Rare earths are inputs for electronics, motors and equipment. A ban could raise costs or delay imports for Brazilian companies that depend on these supply chains.",
+    "por_que_es": "Las tierras raras son insumos de electrónicos, motores y equipos. Una prohibición puede encarecer o retrasar importaciones de empresas brasileñas que dependen de esas cadenas.",
+    "acompanhar": "Se Pequim confirma a medida e como Washington responde.",
+    "acompanhar_en": "Whether Beijing confirms the measure and how Washington responds.",
+    "acompanhar_es": "Si Pekín confirma la medida y cómo responde Washington.",
+    "fonte": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+    "hora": "2026-12-23T10:23:24Z"
+   },
+   {
+    "titulo": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "titulo_en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "titulo_es": "Trump dice que no hay plan inmediato de nueva acción militar en Irán tras reunirse con Eisenkot",
+    "por_que": "A guerra envolvendo o Irã afeta petróleo, frete e câmbio. Sem plano imediato de nova ação, o risco de escalada no curto prazo pode diminuir.",
+    "por_que_en": "The war involving Iran affects oil, freight and exchange rates. With no immediate plan for new action, the short-term risk of escalation may ease.",
+    "por_que_es": "La guerra que involucra a Irán afecta petróleo, fletes y tipo de cambio. Sin plan inmediato de nueva acción, el riesgo de escalada a corto plazo puede disminuir.",
+    "acompanhar": "Preço do petróleo e novos ataques na região nos próximos dias.",
+    "acompanhar_en": "Oil prices and new attacks in the region over the coming days.",
+    "acompanhar_es": "El precio del petróleo y nuevos ataques en la región en los próximos días.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-23T10:59:03Z"
+   }
+  ]
  }
 ]
