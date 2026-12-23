@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T15:47:25Z",
+ "updated": "2026-12-23T16:02:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T15:47:25Z",
-   "seconds": 2.7
+   "at": "2026-12-23T16:02:09Z",
+   "seconds": 3.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T15:47:25Z",
-   "seconds": 0.7
+   "at": "2026-12-23T16:02:09Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T15:47:25Z",
-   "seconds": 2.3
+   "at": "2026-12-23T16:02:09Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T15:47:25Z",
+   "at": "2026-12-23T16:02:09Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T15:47:25Z",
-   "seconds": 2.3
+   "at": "2026-12-23T16:02:09Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Planalto afirma que segurança para a posse de Lula está garantida",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T15:56:00Z",
+   "tag": "Política"
+  },
   {
    "title": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
@@ -109,16 +116,21 @@
    "source": "Agência Brasil",
    "time": "2026-12-22T21:00:00Z",
    "tag": "Saúde"
-  },
-  {
-   "title": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T20:16:00Z",
-   "tag": "Saúde"
   }
  ],
  "agro": [
+  {
+   "title": "EUA vendem 458,8 mil toneladas de trigo da safra 2026/27 em uma semana",
+   "url": "https://www.canalrural.com.br/economia/eua-vendem-4588-mil-toneladas-de-trigo-da-safra-2026-27-em-uma-semana/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T15:36:45Z"
+  },
+  {
+   "title": "Agro precisa de empenho do Congresso para avançar em 2027, avalia economista",
+   "url": "https://www.canalrural.com.br/politica/agro-precisa-de-empenho-do-congresso-para-avancar-em-pautas-em-2027-avalia-economista/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T15:35:00Z"
+  },
   {
    "title": "Soja: Bahia amplia prazo de plantio após impactos do El Niño",
    "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-bahia-amplia-prazo-de-plantio-apos-impactos-do-el-nino/",
@@ -168,18 +180,6 @@
    "time": "2026-12-23T13:09:25Z"
   },
   {
-   "title": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
-   "url": "https://www.canalrural.com.br/suino/suinos-precos-em-queda-e-custos-altos-derrubam-rentabilidade-em-2026/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T13:03:00Z"
-  },
-  {
-   "title": "Juros futuros sobem após abertura do IPCA-15 e avanço dos Treasuries",
-   "url": "https://www.canalrural.com.br/economia/juros-futuros-sobem-apos-abertura-do-ipca-15-e-avanco-dos-treasuries/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T12:36:36Z"
-  },
-  {
    "title": "Mapfre mira retomada “conservadora” no seguro rural em 2027. E já pensa em La Niña",
    "url": "https://agfeed.com.br/negocios/mapfre-mira-retomada-conservadora-no-seguro-rural-em-2027-e-ja-pensa-em-la-nina",
    "source": "AgFeed",
@@ -218,10 +218,28 @@
  ],
  "mundo": [
   {
+   "title": "Myanmar military announces Christmas ceasefire",
+   "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-23T15:46:00Z"
+  },
+  {
    "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
    "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
    "source": "The New York Times",
    "time": "2026-12-23T15:44:25Z"
+  },
+  {
+   "title": "Iran’s strategy for a wider war and building economic resilience",
+   "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T15:43:05Z"
+  },
+  {
+   "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "source": "The Guardian",
+   "time": "2026-12-23T15:37:13Z"
   },
   {
    "title": "Private equity sweeps up US fertility clinics – and may push unproven tests for profit",
@@ -270,24 +288,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
    "source": "The Guardian",
    "time": "2026-12-23T14:57:51Z"
-  },
-  {
-   "title": "Different type of mpox on the rise in US, warns CDC",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc",
-   "source": "The Guardian",
-   "time": "2026-12-23T14:43:13Z"
-  },
-  {
-   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T14:39:49Z"
-  },
-  {
-   "title": "Pakistan's mineral ambitions hampered by division, violence",
-   "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T14:15:00Z"
   }
  ],
  "brasil_no_mundo": [
