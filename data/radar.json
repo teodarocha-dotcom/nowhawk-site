@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T11:48:27Z",
+ "updated": "2026-12-23T12:03:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T11:48:27Z",
-   "seconds": 1.7
+   "at": "2026-12-23T12:03:10Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T11:48:27Z",
-   "seconds": 0.9
+   "at": "2026-12-23T12:03:10Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T11:48:27Z",
-   "seconds": 2.5
+   "at": "2026-12-23T12:03:10Z",
+   "seconds": 3.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T11:48:27Z",
+   "at": "2026-12-23T12:03:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T11:48:27Z",
-   "seconds": 1.4
+   "at": "2026-12-23T12:03:10Z",
+   "seconds": 1.1
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+   "source": "UN News",
+   "time": "2026-12-23T12:00:00Z"
+  },
+  {
+   "title": "Serbia's Student List nominates economics professor as prime minister",
+   "url": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-23T11:56:00Z"
+  },
+  {
    "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
    "source": "The New York Times",
@@ -276,18 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T10:39:05Z"
-  },
-  {
-   "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
-   "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T10:26:58Z"
-  },
-  {
-   "title": "Are the US and Israel shifting strategy in the war on Iran?",
-   "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T10:07:28Z"
   }
  ],
  "brasil_no_mundo": [
