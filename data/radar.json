@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-23T18:00:06Z",
+ "updated": "2026-12-23T18:14:49Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T18:00:06Z",
-   "seconds": 2.3
+   "at": "2026-12-23T18:14:49Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T18:00:06Z",
-   "seconds": 0.9
+   "at": "2026-12-23T18:14:49Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T18:00:06Z",
-   "seconds": 3.8
+   "at": "2026-12-23T18:14:49Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T18:00:06Z",
+   "at": "2026-12-23T18:14:49Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T18:00:06Z",
-   "seconds": 1.1
+   "at": "2026-12-23T18:14:49Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-23T15:02:08Z",
-   "seconds": 1.8
+   "at": "2026-12-23T18:14:49Z",
+   "seconds": 1.4
   }
  },
  "brasil": [
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Venda de sêmen de brangus dispara mais de 35% e deve superar 1 milhão de doses",
+   "url": "https://www.canalrural.com.br/pecuaria/venda-de-semen-de-brangus-dispara-mais-de-35-e-deve-superar-1-milhao-de-doses/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T17:54:41Z"
+  },
+  {
    "title": "Rio Grande do Sul inicia banco de queijos de leite cru para preservar microbiota nativa",
    "url": "https://www.canalrural.com.br/pecuaria/rio-grande-do-sul-inicia-banco-de-queijos-de-leite-cru-para-preservar-microbiota-nativa/",
    "source": "Canal Rural",
@@ -166,12 +172,6 @@
    "url": "https://www.canalrural.com.br/pecuaria/calor-e-seca-veja-como-preparar-o-rebanho-para-o-verao/",
    "source": "Canal Rural",
    "time": "2026-12-23T14:01:00Z"
-  },
-  {
-   "title": "Grupo Santa Fé pede recuperação judicial em Goiás",
-   "url": "https://www.canalrural.com.br/economia/grupo-santa-fe-pede-recuperacao-judicial-em-goias/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T13:52:11Z"
   },
   {
    "title": "Inpasa estreia em Goiás com usina de R$ 2,4 bi e avança em plano de expansão",
