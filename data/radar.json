@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T12:35:01Z",
+ "updated": "2026-12-23T12:47:53Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T12:35:01Z",
-   "seconds": 1.8
+   "at": "2026-12-23T12:47:53Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T12:35:01Z",
+   "at": "2026-12-23T12:47:53Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T12:35:01Z",
-   "seconds": 2.5
+   "at": "2026-12-23T12:47:53Z",
+   "seconds": 2.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T12:35:01Z",
+   "at": "2026-12-23T12:47:53Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T12:35:01Z",
-   "seconds": 1.9
+   "at": "2026-12-23T12:47:53Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T12:40:43Z"
+  },
+  {
+   "title": "What to Know About the Anti-Government Protests in Israel",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T12:39:32Z"
+  },
+  {
+   "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+   "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+   "source": "The Guardian",
+   "time": "2026-12-23T12:30:32Z"
+  },
+  {
    "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
    "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
    "source": "The Guardian",
@@ -230,14 +248,8 @@
    "time": "2026-12-23T12:14:37Z"
   },
   {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T12:13:13Z"
-  },
-  {
-   "title": "Can US and China maintain their brittle truce in 2027?",
-   "url": "https://www.dw.com/en/can-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
+   "title": "Can the US and China maintain their brittle truce in 2027?",
+   "url": "https://www.dw.com/en/can-the-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T12:09:00Z"
   },
@@ -276,18 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T11:09:01Z"
-  },
-  {
-   "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-   "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-   "source": "The Guardian",
-   "time": "2026-12-23T11:00:31Z"
-  },
-  {
-   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T10:59:23Z"
   }
  ],
  "brasil_no_mundo": [
