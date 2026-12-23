@@ -1,11 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html": false,
-"https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html": true,
-"https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf": false,
-"https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf": true,
-"https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss": true,
 "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe": true,
 "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed": true,
 "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more": true,
@@ -800,6 +795,11 @@
 "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado": true,
 "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez": false,
 "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss": true,
-"https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss": false
+"https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss": false,
+"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica": true,
+"https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf": true,
+"https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss": false,
+"https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss": true,
+"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce": true
 }
 }

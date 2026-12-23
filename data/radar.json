@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T23:02:31Z",
+ "updated": "2026-12-23T23:17:34Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T23:02:31Z",
-   "seconds": 3.1
+   "at": "2026-12-23T23:17:34Z",
+   "seconds": 2.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T23:02:31Z",
-   "seconds": 0.4
+   "at": "2026-12-23T23:17:34Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T23:02:31Z",
-   "seconds": 6.1
+   "at": "2026-12-23T23:17:34Z",
+   "seconds": 4.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T23:02:31Z",
+   "at": "2026-12-23T23:17:34Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T23:02:31Z",
-   "seconds": 2.2
+   "at": "2026-12-23T23:17:34Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T23:13:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Wellington Dias deixará ministério para ser líder do governo no Senado",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
@@ -109,16 +116,21 @@
    "source": "Agência Brasil",
    "time": "2026-12-23T14:40:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Prefeito do Rio sanciona taxa do turismo na cidade",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T14:34:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
+  {
+   "title": "Mapa registra primeiro bioherbicida do Brasil",
+   "url": "https://www.canalrural.com.br/agricultura/mapa-registra-primeiro-bioherbicida-do-brasil/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T23:03:23Z"
+  },
+  {
+   "title": "Queimadas no Pará elevam degradação florestal da Amazônia em novembro",
+   "url": "https://www.canalrural.com.br/diversos/queimadas-no-para-elevam-degradacao-florestal-da-amazonia-em-novembro/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T22:41:48Z"
+  },
   {
    "title": "Onda de calor no Brasil impulsiona preços da soja em Chicago; veja cotações",
    "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/onda-de-calor-no-brasil-impulsiona-precos-da-soja-em-chicago-veja-cotacoes/",
@@ -160,18 +172,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/calor-deve-levar-maximas-de-ate-39c-a-19-municipios-de-minas-gerais/",
    "source": "Canal Rural",
    "time": "2026-12-23T21:36:30Z"
-  },
-  {
-   "title": "Pará deve ter máximas de 35 °C em cinco municípios entre sexta-feira (25) e sábado (26)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pa/para-deve-ter-maximas-de-35-c-em-cinco-municipios-entre-sexta-feira-25-e-sabado-26/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:34:40Z"
-  },
-  {
-   "title": "Calor deve levar máximas a 38°C em três municípios do Piauí",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/calor-deve-levar-maximas-a-38c-em-tres-municipios-do-piaui-2/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:33:28Z"
   },
   {
    "title": "As armas do setor de aves e suínos contra o protecionismo para seguir crescendo em 2027",
@@ -218,6 +218,30 @@
  ],
  "mundo": [
   {
+   "title": "Steinmeier: German democracy 'stronger than some believe'",
+   "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-23T23:04:00Z"
+  },
+  {
+   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T23:00:48Z"
+  },
+  {
+   "title": "US and China agree to extend trade truce for another six months",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+   "source": "The Guardian",
+   "time": "2026-12-23T22:48:12Z"
+  },
+  {
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "source": "The Guardian",
+   "time": "2026-12-23T22:46:32Z"
+  },
+  {
    "title": "Chile shuts down major copper mine amid environmental contamination crisis",
    "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
    "source": "Al Jazeera",
@@ -254,40 +278,16 @@
    "time": "2026-12-23T21:05:23Z"
   },
   {
-   "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-   "source": "The Guardian",
-   "time": "2026-12-23T20:55:41Z"
-  },
-  {
    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
    "source": "The New York Times",
    "time": "2026-12-23T20:25:24Z"
   },
   {
-   "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
-   "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
-   "source": "The Guardian",
-   "time": "2026-12-23T20:11:59Z"
-  },
-  {
    "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
    "url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T19:18:00Z"
-  },
-  {
-   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T19:17:55Z"
-  },
-  {
-   "title": "Spain's conservatives take control of new parliament with support from far right",
-   "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
-   "source": "France 24",
-   "time": "2026-12-23T19:00:10Z"
   }
  ],
  "brasil_no_mundo": [
