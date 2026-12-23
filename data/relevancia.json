@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters": false,
 "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets": true,
 "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest": true,
 "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom": false,
@@ -800,6 +799,7 @@
 "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump": true,
 "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus": true,
 "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial": true,
-"https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss": true,
+"https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation": false
 }
 }
