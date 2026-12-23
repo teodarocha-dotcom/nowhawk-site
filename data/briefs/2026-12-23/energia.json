@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-23",
+ "kind": "edicao",
+ "sector": "energia",
+ "name": "Energia e clima",
+ "subject": "Energia: 5 sinais para esta quarta",
+ "abertura": "Brent volta a superar US$ 90, o El Niño forte segue até 2027 e calor e tempestades pressionam o país; a Petrobras amplia a apuração sobre diesel e gasolina.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
+   "por_que": "Petróleo mais caro tende a pesar nos custos de combustíveis e na política de preços da Petrobras. Acompanhar repasses a diesel e gasolina.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/",
+   "hora": "2026-12-22T20:16:51Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Petrobras estende apuração da estratégia comercial de diesel e gasolina",
+   "por_que": "Com o Brent acima de US$ 90, a revisão pode afetar a política de preços e a relação com distribuidores. Acompanhar o resultado da apuração.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/economia/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina/",
+   "hora": "2026-12-22T21:45:23Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Com o pico do super El Niño, o impacto vai durar até 2027",
+   "por_que": "Eventos extremos podem afetar geração hidrelétrica, demanda por energia e operações de mineração e infraestrutura. Acompanhar chuvas, calor e reservatórios nos próximos meses.",
+   "fonte": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+   "hora": "2026-12-22T12:00:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Chile acusa executivos da Anglo American por vazamento de mina de cobre em rio",
+   "por_que": "Responsabilização de executivos por dano ambiental eleva o risco regulatório para mineradoras. Vale rever controles de barragens e efluentes também no Brasil.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "hora": "2026-12-23T00:44:34Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Bahia deve ter máximas de até 39 °C entre sexta-feira (25) e sábado (26)",
+   "por_que": "Calor intenso eleva o consumo de eletricidade. Acompanhar a demanda no Nordeste e o uso de térmicas no fim do ano.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-39-c-entre-sexta-feira-25-e-sabado-26/",
+   "hora": "2026-12-23T03:22:07Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 23/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,66",
+   "22/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

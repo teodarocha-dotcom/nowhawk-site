@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-23",
+ "kind": "edicao",
+ "sector": "publico",
+ "name": "Setor público",
+ "subject": "Setor público: 4 sinais para esta quarta",
+ "abertura": "O STF caminha para limitar decisões individuais, o BC informa exposição de dados de chaves Pix e o governo mexe nas regras de seguros em concessões.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+   "por_que": "Limites a decisões monocráticas podem mudar a previsibilidade de liminares contra o governo e empresas. Acompanhar o placar e a retomada do julgamento.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+   "hora": "2026-12-22T23:39:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+   "por_que": "Instituições que operam com Pix devem acompanhar orientações do BC e checar a exposição de seus clientes e dados, além de eventuais exigências regulatórias.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "hora": "2026-12-22T22:49:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Portaria redefine critérios de seguros em concessões de portos, aeroportos e hidrovias",
+   "por_que": "Concessionárias e seguradoras precisam revisar contratos e apólices frente aos novos critérios. Acompanhar prazos de adaptação e o texto da portaria.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/politica/portaria-redefine-criterios-de-seguros-em-concessoes-de-portos-aeroportos-e-hidrovias/",
+   "hora": "2026-12-22T21:13:26Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Petrobras estende apuração da estratégia comercial de diesel e gasolina",
+   "por_que": "O resultado da apuração pode afetar a política de preços de combustíveis, com reflexo em custos e inflação. Acompanhar conclusões e eventuais mudanças.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/economia/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina/",
+   "hora": "2026-12-22T21:45:23Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 23/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,66",
+   "22/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

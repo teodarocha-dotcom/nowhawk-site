@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-23",
+ "kind": "edicao",
+ "sector": "saude",
+ "name": "Saúde e farma",
+ "subject": "Saúde: 5 sinais para esta quarta",
+ "abertura": "Mpox avança no Brasil, com a primeira morte em Goiás e 3.379 casos no ano, enquanto a Anvisa proíbe a venda de produtos e o Quênia declara fim do surto de ebola.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+   "por_que": "Eleva a pressão sobre vigilância e rede de atendimento. Acompanhar se os 26 casos em investigação são confirmados e se outros estados registram óbitos.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+   "hora": "2026-12-22T21:00:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+   "por_que": "O governo reforça a vacinação. Acompanhar a disponibilidade de doses e a demanda sobre serviços de saúde, públicos e privados, nas próximas semanas.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+   "hora": "2026-12-22T17:33:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
+   "por_que": "Mostra a vacina chegando à rede estadual. Acompanhar se o volume atende a demanda e se outros estados recebem remessas.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
+   "hora": "2026-12-22T11:06:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
+   "por_que": "Fabricantes e distribuidores de cosméticos e produtos médicos devem checar se algum item seu está na lista e se precisam recolher estoque.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
+   "hora": "2026-12-22T20:16:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Quênia: Ministério da Saúde declara fim do surto de ebola",
+   "por_que": "Contexto sobre risco sanitário externo. Acompanhar se a notícia muda alertas de viagem e protocolos de vigilância em saúde.",
+   "fonte": "DW",
+   "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+   "hora": "2026-12-23T06:32:00Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 23/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,66",
+   "22/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-23",
+ "kind": "edicao",
+ "sector": "varejo",
+ "name": "Varejo e consumo",
+ "subject": "Varejo: 5 sinais para esta quarta",
+ "abertura": "Pix, preço do petróleo, custo de frango e suíno e inadimplência de empresas pedem atenção do varejo, com efeitos em segurança de pagamentos, custos e crédito.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+   "por_que": "Pix é meio de pagamento central no varejo e no e-commerce. Acompanhar orientações do BC e risco de fraude e golpe contra clientes.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "hora": "2026-12-22T22:49:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Escala 5×2 pode reduzir oferta de frango e suíno e elevar preços em 2027, diz consultoria",
+   "por_que": "Se a oferta cair, carnes tendem a pesar mais na inflação de alimentos e na margem de supermercados. Acompanhar a tramitação da escala.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/aves-e-suinos/escala-5x2-pode-reduzir-oferta-de-frango-e-suino-e-elevar-precos-em-2027-diz-consultoria/",
+   "hora": "2026-12-22T18:33:29Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
+   "por_que": "Petróleo mais caro pressiona frete e combustíveis, com reflexo em custo logístico e preços. Acompanhar repasses nas bombas e nas tarifas de transporte.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/",
+   "hora": "2026-12-22T20:16:51Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Petrobras estende apuração da estratégia comercial de diesel e gasolina",
+   "por_que": "A política de preços de diesel afeta o frete rodoviário e o custo de abastecer lojas. Acompanhar o resultado da apuração e eventuais reajustes.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/economia/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina/",
+   "hora": "2026-12-22T21:45:23Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
+   "por_que": "Recuperações judiciais no agro sinalizam aperto de crédito no campo. Fornecedores e varejistas do interior devem revisar prazos e exposição a clientes.",
+   "fonte": "AgFeed",
+   "url": "https://agfeed.com.br/negocios/com-dividas-de-r-452-milhoes-grupo-santa-fe-entra-com-pedido-de-recuperacao-judicial",
+   "hora": "2026-12-22T21:00:06Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 23/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,66",
+   "22/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

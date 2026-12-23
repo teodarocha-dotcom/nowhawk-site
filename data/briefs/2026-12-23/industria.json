@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-23",
+ "kind": "edicao",
+ "sector": "industria",
+ "name": "Indústria e logística",
+ "subject": "Indústria: 4 sinais para esta quarta",
+ "abertura": "Petróleo volta a passar de US$ 90, o governo publica novas regras de seguro para concessões de infraestrutura e chuvas travam rodovias em Mato Grosso do Sul.",
+ "sinais": [
+  {
+   "peso": 5,
+   "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
+   "por_que": "Pressiona custo de diesel e frete. Vale rever reajustes de contratos de transporte e acompanhar a política de preços da Petrobras nas próximas semanas.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/",
+   "hora": "2026-12-22T20:16:51Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Portaria redefine critérios de seguros em concessões de portos, aeroportos e hidrovias",
+   "por_que": "Concessionárias e operadores logísticos precisam checar se as novas exigências de seguro alteram custos e contratos em portos, aeroportos e hidrovias.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/politica/portaria-redefine-criterios-de-seguros-em-concessoes-de-portos-aeroportos-e-hidrovias/",
+   "hora": "2026-12-22T21:13:26Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Chuvas em MS deixam 43 trechos de rodovias interditados; veja quais",
+   "por_que": "Interdições podem atrasar entregas e escoamento na região. Transportadoras devem revisar rotas e prazos, e acompanhar a liberação dos trechos.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/economia/logistica/chuvas-em-ms-deixam-43-trechos-de-rodovias-interditados-veja-quais/",
+   "hora": "2026-12-22T20:14:29Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Petrobras estende apuração da estratégia comercial de diesel e gasolina",
+   "por_que": "Acompanhar o desfecho: a estratégia comercial de diesel e gasolina define o custo de combustível de indústrias e transportadoras.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/economia/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina/",
+   "hora": "2026-12-22T21:45:23Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 23/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,66",
+   "22/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

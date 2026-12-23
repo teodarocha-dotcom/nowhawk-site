@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-23",
+ "kind": "edicao",
+ "sector": "midia",
+ "name": "Mídia e entretenimento",
+ "subject": "Mídia: 4 sinais para esta quarta",
+ "abertura": "Hoje o setor tem pouco fato novo: o STF avança para limitar decisões individuais, e a disputa sobre controle de chips de IA e a segurança de modelos seguem em pauta.",
+ "sinais": [
+  {
+   "peso": 3,
+   "titulo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+   "por_que": "Decisões individuais de ministros afetam plataformas e veículos de imprensa. Acompanhe se o julgamento avança e se muda o rito de ordens de remoção de conteúdo.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+   "hora": "2026-12-22T23:39:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "UE reage a novas restrições dos EUA à exportação de chips de IA",
+   "por_que": "Restrições a chips podem encarecer ou atrasar o acesso a ferramentas de IA usadas por produtoras, agências e plataformas. Acompanhe se alcançam fornecedores no Brasil.",
+   "fonte": "DW",
+   "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
+   "hora": "2026-12-22T19:35:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
+   "por_que": "A suspensão adia a definição sobre decisões individuais. Até lá, empresas de mídia e plataformas seguem sujeitas às regras atuais. Acompanhe quando o julgamento volta à pauta.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
+   "hora": "2026-12-22T13:17:00Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Controles de segurança da Anthropic não impedem IA descontrolada, conclui relatório",
+   "por_que": "Relatório sobre falhas de segurança em IA pode alimentar a pressão por regras. Empresas que usam IA generativa em conteúdo devem acompanhar exigências de governança.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+   "hora": "2026-12-23T02:55:23Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 23/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,66",
+   "22/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-23",
+ "kind": "edicao",
+ "sector": "tecnologia",
+ "name": "Tecnologia",
+ "subject": "Tecnologia: 4 sinais para esta quarta",
+ "abertura": "Controles dos EUA sobre exportação de chips de IA avançam na Câmara e provocam reação da China; no Brasil, o BC informa exposição de dados de chaves Pix.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "Câmara dos EUA aprova controles de exportação de chips",
+   "por_que": "Pode restringir o acesso de empresas brasileiras a chips de IA e encarecer projetos de infraestrutura. Acompanhar se o texto passa no Senado e quais países entram.",
+   "fonte": "France 24",
+   "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+   "hora": "2026-12-22T11:27:20Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "China avisa que haverá contramedidas se os EUA aprovarem controles de exportação de IA do Congresso",
+   "por_que": "Uma escalada pode afetar preços e prazos da cadeia de chips. Acompanhar quais contramedidas a China detalha e se atingem insumos usados por empresas no Brasil.",
+   "fonte": "NPR",
+   "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+   "hora": "2026-12-22T13:19:50Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+   "por_que": "Instituições e fintechs que operam no Pix devem revisar controles de acesso e o plano de comunicação a clientes. Acompanhar o que o BC exigirá.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "hora": "2026-12-22T22:49:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Chips dos EUA alimentaram drones iranianos que atacaram forças americanas",
+   "por_que": "Aumenta a pressão por rastreio de componentes. Fabricantes e distribuidores com chips americanos devem esperar mais exigências de conformidade; acompanhar novas regras.",
+   "fonte": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+   "hora": "2026-12-22T21:00:05Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 23/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,66",
+   "22/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-23",
+ "kind": "edicao",
+ "sector": "financas",
+ "name": "Serviços financeiros",
+ "subject": "Finanças: 4 sinais para esta quarta",
+ "abertura": "Vazamento de chaves Pix, plano de reestruturação do BRB e pedidos de recuperação judicial no campo marcam o dia para o crédito e a regulação.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+   "por_que": "Instituições de pagamento e bancos devem acompanhar orientações do BC sobre o caso e rever controles de segurança e comunicação com clientes.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "hora": "2026-12-22T22:49:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+   "por_que": "Credores e parceiros do BRB devem acompanhar a tramitação do projeto, que define como a reestruturação será executada.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+   "hora": "2026-12-22T21:01:00Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Com dívida de quase R$ 1 bilhão, Grupo Vega pede recuperação judicial",
+   "por_que": "Bancos e credores com exposição ao grupo precisam acompanhar a lista de credores e o andamento do processo, com risco de provisões.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/economia/com-divida-de-quase-r-1-bilhao-grupo-vega-pede-recuperacao-judicial/",
+   "hora": "2026-12-22T23:18:09Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
+   "por_que": "Segundo pedido de recuperação judicial no agro em um dia: vale acompanhar a exposição da carteira de crédito rural a esse segmento.",
+   "fonte": "AgFeed",
+   "url": "https://agfeed.com.br/negocios/com-dividas-de-r-452-milhoes-grupo-santa-fe-entra-com-pedido-de-recuperacao-judicial",
+   "hora": "2026-12-22T21:00:06Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 23/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,66",
+   "22/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}

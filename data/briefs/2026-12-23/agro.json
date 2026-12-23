@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-23",
+ "kind": "edicao",
+ "sector": "agro",
+ "name": "Agronegócio",
+ "subject": "Agro: 5 sinais para esta quarta",
+ "abertura": "El Niño forte até 2027, soja em queda e calor no campo pesam hoje, enquanto recuperações judiciais de grupos endividados somam pressão financeira ao setor.",
+ "sinais": [
+  {
+   "peso": 4,
+   "titulo": "As super El Niño peaks, impact will last through 2027",
+   "por_que": "Efeito prolongado pode mexer em safra, clima e preços. Acompanhe como o fenômeno atinge regiões produtoras brasileiras no planejamento de plantio e crédito.",
+   "fonte": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+   "hora": "2026-12-22T12:00:00Z"
+  },
+  {
+   "peso": 4,
+   "titulo": "Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro",
+   "por_que": "Preço menor e negócios parados até janeiro afetam a comercialização. Acompanhe a retomada das vendas no início do ano.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-queda-em-chicago-pressiona-precos-no-brasil-e-negocios-devem-ser-retomados-apenas-em-janeiro/",
+   "hora": "2026-12-22T21:14:33Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
+   "por_que": "Fornecedores e credores do grupo ficam expostos. Acompanhe o andamento do pedido e as condições de crédito para o setor.",
+   "fonte": "AgFeed",
+   "url": "https://agfeed.com.br/negocios/com-dividas-de-r-452-milhoes-grupo-santa-fe-entra-com-pedido-de-recuperacao-judicial",
+   "hora": "2026-12-22T21:00:06Z"
+  },
+  {
+   "peso": 3,
+   "titulo": "Escala 5×2 pode reduzir oferta de frango e suíno e elevar preços em 2027, diz consultoria",
+   "por_que": "Mudança na jornada pode afetar custos e oferta de proteínas. Acompanhe o debate e a avaliação de impacto nas plantas frigoríficas.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/aves-e-suinos/escala-5x2-pode-reduzir-oferta-de-frango-e-suino-e-elevar-precos-em-2027-diz-consultoria/",
+   "hora": "2026-12-22T18:33:29Z"
+  },
+  {
+   "peso": 2,
+   "titulo": "Previsão indica máximas de até 39°C em 18 municípios de Mato Grosso",
+   "por_que": "Calor intenso em área produtora pode afetar lavouras e operação no campo. Acompanhe a evolução da previsão e das chuvas.",
+   "fonte": "Canal Rural",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/previsao-indica-maximas-de-ate-39c-em-18-municipios-de-mato-grosso/",
+   "hora": "2026-12-23T00:16:58Z"
+  }
+ ],
+ "numeros": [
+  [
+   "Selic",
+   "13,75%",
+   "ao ano · 23/12, Banco Central"
+  ],
+  [
+   "Dólar",
+   "R$ 5,66",
+   "22/12, Banco Central"
+  ],
+  [
+   "IPCA em 12 meses",
+   "4,82%",
+   "novembro de 2026, IBGE"
+  ]
+ ],
+ "focus": {
+  "year": "2027",
+  "rows": [
+   [
+    "Selic no fim de 2027",
+    "12,75%",
+    "13,00%",
+    -1
+   ],
+   [
+    "IPCA de 2027",
+    "5,38%",
+    "5,12%",
+    1
+   ],
+   [
+    "Dólar no fim de 2027",
+    "R$ 5,55",
+    "R$ 5,50",
+    1
+   ],
+   [
+    "PIB de 2027",
+    "0,60%",
+    "1,00%",
+    -1
+   ]
+  ],
+  "date": "18/12",
+  "prev_date": "19/11"
+ }
+}
