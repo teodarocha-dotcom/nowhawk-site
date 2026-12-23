@@ -598,5 +598,55 @@
     "hora": "2026-12-23T19:50:40Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-23T21:08:23Z",
+  "abertura": "Brasil forma a equipe econômica do novo governo, a prévia da inflação acelera, e o petróleo reage a tensões no Oriente Médio e ao risco de ruptura entre EUA e China.",
+  "abertura_en": "Brazil is forming the new government's economic team, preview inflation is accelerating, and oil is reacting to Middle East tensions and the risk of a US-China rupture.",
+  "abertura_es": "Brasil conforma el equipo económico del nuevo gobierno, la inflación preliminar se acelera y el petróleo reacciona a las tensiones en Oriente Medio y al riesgo de ruptura entre EE. UU. y China.",
+  "itens": [
+   {
+    "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+    "titulo_en": "Trabuco announces the economic team of the Finance Ministry",
+    "titulo_es": "Trabuco anuncia el equipo económico del Ministerio de Hacienda",
+    "por_que": "A equipe da Fazenda comandará a política econômica do novo governo. Ela influencia impostos, crédito e regras que afetam o planejamento das empresas.",
+    "por_que_en": "The Finance team will run the new government's economic policy. It shapes taxes, credit and rules that affect business planning.",
+    "por_que_es": "El equipo de Hacienda dirigirá la política económica del nuevo gobierno. Influye en impuestos, crédito y reglas que afectan la planificación de las empresas.",
+    "acompanhar": "Primeiras medidas da Fazenda e os nomes que assumem áreas de impostos e orçamento.",
+    "acompanhar_en": "The Finance Ministry's first measures and who takes over the tax and budget areas.",
+    "acompanhar_es": "Las primeras medidas de Hacienda y quiénes asumen las áreas de impuestos y presupuesto.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+    "hora": "2026-12-23T18:22:00Z"
+   },
+   {
+    "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+    "titulo_en": "Preview inflation accelerates in December, bringing the year to 5.08%",
+    "titulo_es": "La inflación preliminar se acelera en diciembre y el año cierra en 5,08%",
+    "por_que": "Inflação alta pressiona custos de insumos, salários e reajustes de contratos. Também pesa nas decisões sobre juros e no poder de compra dos clientes.",
+    "por_que_en": "High inflation pressures input costs, wages and contract adjustments. It also weighs on interest rate decisions and customers' purchasing power.",
+    "por_que_es": "La inflación alta presiona los costos de insumos, los salarios y los reajustes de contratos. También pesa en las decisiones sobre tasas y en el poder de compra de los clientes.",
+    "acompanhar": "A inflação oficial de dezembro e os sinais do Banco Central sobre os juros.",
+    "acompanhar_en": "December's official inflation figure and signals from the Central Bank on interest rates.",
+    "acompanhar_es": "La inflación oficial de diciembre y las señales del Banco Central sobre las tasas de interés.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+    "hora": "2026-12-23T13:36:00Z"
+   },
+   {
+    "titulo": "Ataques de drones atingem três petroleiros perto de Basra; Iraque suspende exportações de petróleo",
+    "titulo_en": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+    "titulo_es": "Ataques con drones golpean tres petroleros cerca de Basora; Irak suspende sus exportaciones de petróleo",
+    "por_que": "Interrupção de oferta no Oriente Médio pode mexer no preço do petróleo, que afeta combustíveis, fretes e custos de empresas no Brasil.",
+    "por_que_en": "A supply disruption in the Middle East can move oil prices, which affect fuel, freight and costs for companies in Brazil.",
+    "por_que_es": "Una interrupción de la oferta en Oriente Medio puede mover el precio del petróleo, que afecta combustibles, fletes y costos de las empresas en Brasil.",
+    "acompanhar": "Cotação do petróleo e se o Iraque retoma as exportações.",
+    "acompanhar_en": "Oil prices and whether Iraq resumes exports.",
+    "acompanhar_es": "La cotización del petróleo y si Irak reanuda las exportaciones.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+    "hora": "2026-12-23T19:50:40Z"
+   }
+  ]
  }
 ]
