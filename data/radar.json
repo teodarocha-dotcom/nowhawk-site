@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T12:20:09Z",
+ "updated": "2026-12-23T12:35:01Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T12:20:09Z",
-   "seconds": 1.9
+   "at": "2026-12-23T12:35:01Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T12:20:09Z",
-   "seconds": 0.2
+   "at": "2026-12-23T12:35:01Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T12:20:09Z",
-   "seconds": 3.0
+   "at": "2026-12-23T12:35:01Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T12:20:09Z",
+   "at": "2026-12-23T12:35:01Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T12:20:09Z",
-   "seconds": 2.1
+   "at": "2026-12-23T12:35:01Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+   "source": "The Guardian",
+   "time": "2026-12-23T12:27:00Z"
+  },
+  {
    "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
    "source": "NPR",
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
    "source": "The New York Times",
    "time": "2026-12-23T10:59:23Z"
-  },
-  {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T10:59:03Z"
   }
  ],
  "brasil_no_mundo": [
