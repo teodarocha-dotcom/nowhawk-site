@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T02:08:57Z",
+ "updated": "2026-12-23T02:23:41Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T02:08:57Z",
-   "seconds": 3.1
+   "at": "2026-12-23T02:23:41Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T02:08:57Z",
-   "seconds": 2.2
+   "at": "2026-12-23T02:23:41Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T02:08:57Z",
-   "seconds": 2.9
+   "at": "2026-12-23T02:23:41Z",
+   "seconds": 3.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T02:08:57Z",
-   "seconds": 2.0
+   "at": "2026-12-23T02:23:41Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+   "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+   "source": "France 24",
+   "time": "2026-12-23T02:22:24Z"
+  },
+  {
+   "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+   "source": "The Guardian",
+   "time": "2026-12-23T02:12:44Z"
+  },
+  {
    "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
    "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
    "source": "France 24",
@@ -252,18 +264,6 @@
    "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
    "source": "France 24",
    "time": "2026-12-23T00:52:58Z"
-  },
-  {
-   "title": "Chile charges Anglo American executives over copper mine river spill",
-   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "source": "The Guardian",
-   "time": "2026-12-23T00:44:34Z"
-  },
-  {
-   "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-   "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-   "source": "France 24",
-   "time": "2026-12-23T00:39:40Z"
   },
   {
    "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
