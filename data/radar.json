@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T15:17:44Z",
+ "updated": "2026-12-23T15:32:31Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T15:17:44Z",
+   "at": "2026-12-23T15:32:31Z",
    "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T15:17:44Z",
-   "seconds": 0.5
+   "at": "2026-12-23T15:32:31Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T15:17:44Z",
-   "seconds": 4.4
+   "at": "2026-12-23T15:32:31Z",
+   "seconds": 3.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T15:17:44Z",
+   "at": "2026-12-23T15:32:31Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T15:17:44Z",
-   "seconds": 1.4
+   "at": "2026-12-23T15:32:31Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T15:26:37Z"
+  },
+  {
+   "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+   "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+   "source": "France 24",
+   "time": "2026-12-23T15:21:42Z"
+  },
+  {
    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "source": "CNBC",
@@ -276,18 +288,6 @@
    "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
    "source": "France 24",
    "time": "2026-12-23T14:13:34Z"
-  },
-  {
-   "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-   "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T13:53:39Z"
-  },
-  {
-   "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
-   "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
-   "source": "France 24",
-   "time": "2026-12-23T13:44:43Z"
   }
  ],
  "brasil_no_mundo": [
