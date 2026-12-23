@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T18:44:17Z",
+ "updated": "2026-12-23T18:59:07Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T18:44:17Z",
-   "seconds": 5.3
+   "at": "2026-12-23T18:59:07Z",
+   "seconds": 2.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T18:44:17Z",
+   "at": "2026-12-23T18:59:07Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T18:44:17Z",
-   "seconds": 2.1
+   "at": "2026-12-23T18:59:07Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T18:44:17Z",
+   "at": "2026-12-23T18:59:07Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T18:44:17Z",
-   "seconds": 2.3
+   "at": "2026-12-23T18:59:07Z",
+   "seconds": 3.6
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,18 @@
  ],
  "agro": [
   {
+   "title": "Demanda por caminhões eleva fretes em estados produtores em novembro",
+   "url": "https://www.canalrural.com.br/economia/demanda-por-caminhoes-eleva-fretes-em-estados-produtores-em-novembro/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T18:55:03Z"
+  },
+  {
+   "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+   "url": "https://www.canalrural.com.br/economia/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T18:48:40Z"
+  },
+  {
    "title": "Crédito rural: falhas ambientais podem barrar produtores regulares, aponta FGV",
    "url": "https://www.canalrural.com.br/agricultura/agronegocio/credito-rural-falhas-ambientais-podem-barrar-produtores-regulares-aponta-fgv/",
    "source": "Canal Rural",
@@ -156,22 +168,10 @@
    "time": "2026-12-23T15:35:00Z"
   },
   {
-   "title": "Soja: Bahia amplia prazo de plantio após impactos do El Niño",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-bahia-amplia-prazo-de-plantio-apos-impactos-do-el-nino/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T15:17:18Z"
-  },
-  {
    "title": "ARTIGO – Agricultura digital: tecnologia a serviço de decisões mais assertivas",
    "url": "https://agfeed.com.br/campo-das-ideias/artigo-agricultura-digital-tecnologia-a-servico-de-decisoes-mais-assertivas",
    "source": "AgFeed",
    "time": "2026-12-23T15:12:06Z"
-  },
-  {
-   "title": "Inpasa inicia operação de biorrefinaria de etanol de milho e sorgo em Goiás",
-   "url": "https://www.canalrural.com.br/economia/inpasa-inicia-operacao-de-biorrefinaria-de-etanol-de-milho-e-sorgo-em-goias/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T14:46:46Z"
   },
   {
    "title": "Inpasa estreia em Goiás com usina de R$ 2,4 bi e avança em plano de expansão",

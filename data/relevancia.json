@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss": true,
-"https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf": true,
-"https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed": false,
 "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left": true,
 "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk": false,
 "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role": false,
@@ -800,6 +797,9 @@
 "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia": true,
 "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas": false,
 "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html": true,
-"https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss": true,
+"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media": false,
+"https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse": false,
+"https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama": false
 }
 }
