@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T03:38:39Z",
+ "updated": "2026-12-23T03:53:52Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T03:38:39Z",
-   "seconds": 2.7
+   "at": "2026-12-23T03:53:52Z",
+   "seconds": 1.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T03:38:39Z",
-   "seconds": 0.8
+   "at": "2026-12-23T03:53:52Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T03:38:39Z",
-   "seconds": 3.2
+   "at": "2026-12-23T03:53:52Z",
+   "seconds": 0.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T03:38:39Z",
-   "seconds": 2.1
+   "at": "2026-12-23T03:53:52Z",
+   "seconds": 1.1
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,18 @@
  ],
  "agro": [
   {
+   "title": "Bahia deve ter máximas de até 39 °C entre sexta-feira (25) e sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-39-c-entre-sexta-feira-25-e-sabado-26/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T03:22:07Z"
+  },
+  {
+   "title": "Previsão de onda de calor deve levar máximas a 38°C no Piauí",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/previsao-de-onda-de-calor-deve-levar-maximas-a-38c-no-piaui/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T03:18:35Z"
+  },
+  {
    "title": "Previsão indica máximas de até 39°C em 18 municípios de Mato Grosso",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/previsao-indica-maximas-de-ate-39c-em-18-municipios-de-mato-grosso/",
    "source": "Canal Rural",
@@ -154,18 +166,6 @@
    "url": "https://www.canalrural.com.br/economia/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina/",
    "source": "Canal Rural",
    "time": "2026-12-22T21:45:23Z"
-  },
-  {
-   "title": "Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-queda-em-chicago-pressiona-precos-no-brasil-e-negocios-devem-ser-retomados-apenas-em-janeiro/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T21:14:33Z"
-  },
-  {
-   "title": "Portaria redefine critérios de seguros em concessões de portos, aeroportos e hidrovias",
-   "url": "https://www.canalrural.com.br/politica/portaria-redefine-criterios-de-seguros-em-concessoes-de-portos-aeroportos-e-hidrovias/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T21:13:26Z"
   },
   {
    "title": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
@@ -224,7 +224,7 @@
    "time": "2026-12-23T02:55:49Z"
   },
   {
-   "title": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
+   "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
    "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T02:55:23Z"
