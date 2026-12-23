@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T14:17:28Z",
+ "updated": "2026-12-23T14:32:52Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T14:17:28Z",
-   "seconds": 1.5
+   "at": "2026-12-23T14:32:52Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T14:17:28Z",
-   "seconds": 0.3
+   "at": "2026-12-23T14:32:52Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T14:17:28Z",
-   "seconds": 2.0
+   "at": "2026-12-23T14:32:52Z",
+   "seconds": 3.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T14:17:28Z",
+   "at": "2026-12-23T14:32:52Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T14:17:28Z",
-   "seconds": 1.3
+   "at": "2026-12-23T14:32:52Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -218,16 +218,46 @@
  ],
  "mundo": [
   {
+   "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T14:25:13Z"
+  },
+  {
    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "source": "CNBC",
-   "time": "2026-12-23T14:10:57Z"
+   "time": "2026-12-23T14:20:19Z"
+  },
+  {
+   "title": "Balochistan attack hits Pakistan's mineral ambitions",
+   "url": "https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-23T14:15:00Z"
+  },
+  {
+   "title": "Deadly blast puts spotlight on problematic Serbia-Russia relations",
+   "url": "https://www.france24.com/en/live-news/20261223-deadly-blast-puts-spotlight-on-problematic-serbia-russia-relations",
+   "source": "France 24",
+   "time": "2026-12-23T14:13:34Z"
   },
   {
    "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
    "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
    "source": "The New York Times",
    "time": "2026-12-23T14:09:37Z"
+  },
+  {
+   "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "source": "The Guardian",
+   "time": "2026-12-23T14:07:25Z"
+  },
+  {
+   "title": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
+   "source": "The Guardian",
+   "time": "2026-12-23T14:00:38Z"
   },
   {
    "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
@@ -258,36 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T13:37:26Z"
-  },
-  {
-   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-   "source": "The Guardian",
-   "time": "2026-12-23T13:35:13Z"
-  },
-  {
-   "title": "German cities turn to controversial tax to bolster budgets",
-   "url": "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T13:33:00Z"
-  },
-  {
-   "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
-   "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
-   "source": "The Guardian",
-   "time": "2026-12-23T13:32:58Z"
-  },
-  {
-   "title": "MacKenzie Scott gives $4.5m to Gullah Geechee organizations in South Carolina",
-   "url": "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina",
-   "source": "The Guardian",
-   "time": "2026-12-23T13:00:34Z"
-  },
-  {
-   "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-   "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T12:58:12Z"
   }
  ],
  "brasil_no_mundo": [
