@@ -1,12 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left": true,
-"https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk": false,
-"https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role": false,
-"https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss": true,
-"https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss": false,
-"https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions": true,
 "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html": true,
 "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf": true,
 "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss": true,
@@ -800,6 +794,12 @@
 "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss": true,
 "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media": false,
 "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse": false,
-"https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama": false
+"https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama": false,
+"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo": false,
+"https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right": true,
+"https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss": true,
+"https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss": true,
+"https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset": false,
+"https://www.france24.com/en/live-news/20261223-bad-weather-threatens-havoc-on-us-holiday-travel": false
 }
 }
