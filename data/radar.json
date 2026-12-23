@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T09:18:57Z",
+ "updated": "2026-12-23T09:33:48Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T09:18:57Z",
+   "at": "2026-12-23T09:33:48Z",
    "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T09:18:57Z",
-   "seconds": 0.6
+   "at": "2026-12-23T09:33:48Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T09:18:57Z",
-   "seconds": 2.9
+   "at": "2026-12-23T09:33:48Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T09:18:57Z",
-   "seconds": 1.8
+   "at": "2026-12-23T09:33:48Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T09:23:59Z"
+  },
+  {
+   "title": "Russia strikes Ukraine ahead of truce",
+   "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+   "source": "France 24",
+   "time": "2026-12-23T09:22:55Z"
+  },
+  {
    "title": "Plan to close a women’s prison in England shelved as recalls surge",
    "url": "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
    "source": "The Guardian",
@@ -276,18 +288,6 @@
    "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T07:23:19Z"
-  },
-  {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T07:21:26Z"
-  },
-  {
-   "title": "Pakistan launches deadly air raids on Afghanistan",
-   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T07:05:53Z"
   }
  ],
  "brasil_no_mundo": [
