@@ -97,6 +97,7 @@ DEFAULT_CONFIG = {
     'trial_segment_id': None,  # the free week (Semana grátis)
     'topics': {s[0]: None for s in SECTORS},
     'skip_dates': [],
+    'destaque': False,  # extra block at the top of the e-mail: off until it is approved
 }
 
 
@@ -330,6 +331,37 @@ def advises(text):
     return False
 
 
+# the optional block at the top of the e-mail: every text comes from outside, never from this repository
+FEATURED_MAX = {'rotulo': 40, 'nota': 140, 'aviso': 60, 'titulo': 120, 'fato': 340, 'leitura': 340, 'fonte': 90, 'url': 400}
+OF_SECTOR = {'varejo': 'do varejo', 'financas': 'de finanças', 'tecnologia': 'de tecnologia', 'energia': 'de energia',
+             'saude': 'de saúde', 'midia': 'de mídia', 'industria': 'da indústria', 'agro': 'do agro',
+             'publico': 'do setor público'}
+
+
+def featured(cfg, sector, today):
+    """Today's extra block for one sector, or None. A bad entry is dropped and the brief goes out as usual.
+
+    Needs both `destaque: true` in the settings and BRIEF_DESTAQUES (JSON: date -> sector -> texts) in the environment.
+    """
+    raw = os.environ.get('BRIEF_DESTAQUES', '').strip()
+    if cfg.get('destaque') is not True or not raw:
+        return None
+    try:
+        d = json.loads(raw)[today.isoformat()][sector[0]]
+        d = {k: ' '.join(d[k].split()) for k in FEATURED_MAX}
+    except KeyError:
+        return None  # nothing for this sector today
+    except (ValueError, TypeError, AttributeError):
+        print(f'{sector[0]}: destaque ilegível, fica de fora', file=sys.stderr)
+        return None
+    texts = ' '.join(d[k] for k in FEATURED_MAX if k != 'url')
+    if (any(not d[k] or len(d[k]) > n for k, n in FEATURED_MAX.items()) or not re.match(r'https://[^\s"<>]+$', d['url'])
+            or advises(texts) or re.search('[!\u2014\u2013]', texts)):
+        print(f'{sector[0]}: destaque fora das regras, fica de fora', file=sys.stderr)
+        return None
+    return d
+
+
 def prompt(sector, items, nums, fx, today):
     slug, name, _, watch = sector
     lines = [f'Setor: {name}', f'O setor acompanha: {watch}.', f'Data do brief: {long_date(today)}.', '']
@@ -467,7 +499,9 @@ def write_sector(cfg, sector, items, nums, fx, today, mock=None):
 
 
 # ---------------------------------------------------------------- the e-mail
-def subject(sector, n, today):
+def subject(sector, n, today, extra=None):
+    if extra:
+        return f'{extra["rotulo"]}: {extra["aviso"]}. E mais {n} sinais {OF_SECTOR[sector[0]]}'
     day = WEEKDAYS[today.weekday()].split('-')[0]
     return f'{sector[2]}: {n} sinais para {"esta" if today.weekday() < 5 else "este"} {day}'
 
@@ -488,12 +522,12 @@ def weight_dot(n):
     return SIG if n >= 4 else CO if n == 3 else '#9AA0B4'
 
 
-def render(sector, answer, items, nums, fx, today, unsubscribe='{{{RESEND_UNSUBSCRIBE_URL}}}'):
+def render(sector, answer, items, nums, fx, today, unsubscribe='{{{RESEND_UNSUBSCRIBE_URL}}}', extra=None):
     """The e-mail follows the site: cobalt opening, white sections with serif titles, dark footer."""
     by = {it['id']: it for it in items}
     sig = sorted(answer['sinais'], key=lambda s: -s['peso'])
     e = html.escape
-    subj = subject(sector, len(sig), today)
+    subj = subject(sector, len(sig), today, extra)
     pre = answer['abertura'].strip()
     pad = 'padding-left:28px;padding-right:28px'
 
@@ -544,6 +578,20 @@ def render(sector, answer, items, nums, fx, today, unsubscribe='{{{RESEND_UNSUBS
                       f'style="font:600 16px/1.4 {SANS};color:{CO};text-decoration:underline">'
                       f'Todas as projeções do mercado</a></td></tr>')
 
+    extra_block = ''
+    if extra:
+        x = {k: e(v) for k, v in extra.items()}
+        extra_block = (
+            f'<tr><td class="px" bgcolor="{PALE}" style="background:{PALE};{pad};padding-top:34px;padding-bottom:36px">'
+            f'<h2 style="margin:0;font:400 36px/1.05 {SERIF};color:{INK};letter-spacing:-.01em">{x["rotulo"]}.</h2>'
+            f'<p style="margin:8px 0 0;font:15px/1.45 {SANS};color:#3A4160">{x["nota"]}</p>'
+            f'<div style="height:1px;line-height:1px;font-size:1px;background:{INK};margin-top:18px">&nbsp;</div>'
+            f'<p style="margin:20px 0 0;font:400 30px/1.12 {SERIF};color:{CO}">{x["titulo"]}</p>'
+            + ''.join(f'<p style="margin:14px 0 0;font:16px/1.5 {SANS};color:{INK}"><span style="font-weight:600">'
+                      f'{a}</span> {b}</p>' for a, b in (('O fato:', x['fato']), ('Nossa leitura:', x['leitura'])))
+            + f'<p style="margin:14px 0 0;font:14px/1.4 {SANS}"><a href="{x["url"]}" style="color:{CO};'
+              f'text-decoration:underline">{x["fonte"]}</a></p></td></tr>\n')
+
     logo = (f'<img src="{SITE}/assets/email/nowhawk-white.png" width="%d" height="%d" alt="NowHawk" '
             f'style="display:block;border:0;font:700 19px {SANS};color:#FFFFFF">')
     intro = (f'Escolhidos para {e(sector[1].lower()) if sector[0] != "publico" else "o setor público"} entre as '
@@ -554,7 +602,7 @@ def render(sector, answer, items, nums, fx, today, unsubscribe='{{{RESEND_UNSUBS
         '<meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light only">'
         f'<title>{e(subj)}</title><style>{FONTS}{MOBILE}</style></head>\n'
         f'<body style="margin:0;padding:0;background:{CO}">\n'
-        f'<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:{CO}">{e(pre)}'
+        f'<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:{CO}">{e(extra["titulo"] if extra else pre)}'
         f'{"&#8199;&#847;" * 40}</div>\n'
         f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="{CO}" '
         f'style="background:{CO}"><tr><td align="center">\n'
@@ -573,7 +621,7 @@ def render(sector, answer, items, nums, fx, today, unsubscribe='{{{RESEND_UNSUBS
         # white sections, like the radar
         '<tr><td bgcolor="#FFFFFF" style="background:#FFFFFF;padding-bottom:44px">'
         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0">\n'
-        + section('Os sinais de hoje.', intro) + ''.join(signals) + nums_block + fx_block +
+        + extra_block + section('Os sinais de hoje.', intro) + ''.join(signals) + nums_block + fx_block +
         '</table></td></tr>\n'
         # reply invitation, like the site's closing call
         f'<tr><td class="px" bgcolor="{CO}" style="{pad};padding-top:40px;padding-bottom:42px">'
@@ -598,7 +646,11 @@ def render(sector, answer, items, nums, fx, today, unsubscribe='{{{RESEND_UNSUBS
         'investimento.<br>NowHawk, um produto NeuroplianceLAB.</p></td></tr>\n'
         '</table></td></tr></table>\n</body></html>')
 
-    text = [subj, '', sector[1] + ' · ' + long_date(today), '', pre, '', 'OS SINAIS DE HOJE', '']
+    text = [subj, '', sector[1] + ' · ' + long_date(today), '', pre, '']
+    if extra:
+        text += [extra['rotulo'].upper(), extra['nota'], '', extra['titulo'], f'O fato: {extra["fato"]}',
+                 f'Nossa leitura: {extra["leitura"]}', f'{extra["fonte"]}: {extra["url"]}', '']
+    text += ['OS SINAIS DE HOJE', '']
     for s in sig:
         it = by[s['id']]
         text += [s['titulo'].strip(), f'Peso {s["peso"]} de 5 · {it["source"]}',
@@ -700,7 +752,7 @@ def build(cfg, today, now, sectors, kind=None):
         answer, u = got
         for k in usage:
             usage[k] += u.get(k, 0) or 0
-        subj, body, text = render(sector, answer, items, nums, fx, today)
+        subj, body, text = render(sector, answer, items, nums, fx, today, extra=featured(cfg, sector, today))
         done[sector[0]] = {'subject': subj, 'html': body, 'text': text, 'answer': answer}
         if kind:
             archive(today, sector, answer, items, nums, fx, kind)
