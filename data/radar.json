@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T12:03:10Z",
+ "updated": "2026-12-23T12:04:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T12:03:10Z",
-   "seconds": 2.2
+   "at": "2026-12-23T12:04:38Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T12:03:10Z",
-   "seconds": 0.5
+   "at": "2026-12-23T12:04:38Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T12:03:10Z",
-   "seconds": 3.4
+   "at": "2026-12-23T12:04:38Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T12:03:10Z",
+   "at": "2026-12-23T12:04:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T12:03:10Z",
-   "seconds": 1.1
+   "at": "2026-12-23T12:04:38Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -230,6 +230,12 @@
    "time": "2026-12-23T11:56:00Z"
   },
   {
+   "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+   "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+   "source": "The Guardian",
+   "time": "2026-12-23T11:55:29Z"
+  },
+  {
    "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
    "source": "The New York Times",
@@ -276,12 +282,6 @@
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
    "source": "The New York Times",
    "time": "2026-12-23T10:50:00Z"
-  },
-  {
-   "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-   "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-   "source": "The Guardian",
-   "time": "2026-12-23T10:47:26Z"
   },
   {
    "title": "Israeli attacks kill at least five people in Gaza",
