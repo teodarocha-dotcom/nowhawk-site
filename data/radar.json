@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T07:04:29Z",
+ "updated": "2026-12-23T07:19:13Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T07:04:29Z",
-   "seconds": 3.1
+   "at": "2026-12-23T07:19:13Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T07:04:29Z",
-   "seconds": 0.6
+   "at": "2026-12-23T07:19:13Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T07:04:29Z",
-   "seconds": 2.8
+   "at": "2026-12-23T07:19:13Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T07:04:29Z",
-   "seconds": 2.2
+   "at": "2026-12-23T07:19:13Z",
+   "seconds": 2.4
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "source": "The Guardian",
+   "time": "2026-12-23T07:03:59Z"
+  },
+  {
    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
    "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
    "source": "Al Jazeera",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
    "source": "The Guardian",
    "time": "2026-12-23T06:00:25Z"
-  },
-  {
-   "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-   "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-   "source": "The Guardian",
-   "time": "2026-12-23T05:12:59Z"
   }
  ],
  "brasil_no_mundo": [
