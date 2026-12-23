@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T10:03:31Z",
+ "updated": "2026-12-23T10:18:22Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T10:03:31Z",
-   "seconds": 1.9
+   "at": "2026-12-23T10:18:22Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T10:03:31Z",
-   "seconds": 0.6
+   "at": "2026-12-23T10:18:22Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T10:03:31Z",
-   "seconds": 6.3
+   "at": "2026-12-23T10:18:22Z",
+   "seconds": 3.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T10:03:31Z",
+   "at": "2026-12-23T10:18:22Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T10:03:31Z",
-   "seconds": 2.1
+   "at": "2026-12-23T10:18:22Z",
+   "seconds": 2.4
   },
   "expectativas": {
    "ok": true,
@@ -218,16 +218,46 @@
  ],
  "mundo": [
   {
+   "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T10:16:02Z"
+  },
+  {
+   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T10:15:38Z"
+  },
+  {
+   "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T10:12:22Z"
+  },
+  {
+   "title": "Are the US and Israel shifting strategy in the war on Iran?",
+   "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T10:07:28Z"
+  },
+  {
+   "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T10:06:54Z"
+  },
+  {
+   "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/that-name-brand-jewelry-under-the-christmas-tree-might-be-pawnshop-gold.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T10:02:09Z"
+  },
+  {
    "title": "Lebanon: Hezbollah supporters block roads, light fires",
    "url": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T10:02:00Z"
-  },
-  {
-   "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T10:00:32Z"
   },
   {
    "title": "Why new US chip controls will be all but impossible to enforce",
@@ -236,10 +266,10 @@
    "time": "2026-12-23T09:57:01Z"
   },
   {
-   "title": "What to Know About the Anti-Government Protests in Israel",
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T09:50:53Z"
+   "title": "Trump and Eisenkot meet at Mar-a-Lago",
+   "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
+   "source": "France 24",
+   "time": "2026-12-23T09:42:02Z"
   },
   {
    "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
@@ -248,46 +278,16 @@
    "time": "2026-12-23T09:41:01Z"
   },
   {
+   "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+   "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+   "source": "France 24",
+   "time": "2026-12-23T09:39:50Z"
+  },
+  {
    "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T09:34:19Z"
-  },
-  {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T09:23:59Z"
-  },
-  {
-   "title": "Russia strikes Ukraine ahead of truce",
-   "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
-   "source": "France 24",
-   "time": "2026-12-23T09:22:55Z"
-  },
-  {
-   "title": "Plan to close a women’s prison in England shelved as recalls surge",
-   "url": "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
-   "source": "The Guardian",
-   "time": "2026-12-23T09:00:30Z"
-  },
-  {
-   "title": "‘Nonsense’: Polanski rejects criticism over handling of Zionism motion",
-   "url": "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party",
-   "source": "The Guardian",
-   "time": "2026-12-23T09:00:29Z"
-  },
-  {
-   "title": "Germany: AfD hires ex-criminal in state Justice Ministry — reports",
-   "url": "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T08:45:00Z"
-  },
-  {
-   "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
-   "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T08:42:43Z"
   }
  ],
  "brasil_no_mundo": [
