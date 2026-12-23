@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-23T14:47:30Z",
+ "updated": "2026-12-23T15:02:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T14:47:30Z",
-   "seconds": 2.7
+   "at": "2026-12-23T15:02:08Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T14:47:30Z",
-   "seconds": 0.3
+   "at": "2026-12-23T15:02:08Z",
+   "seconds": 5.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T14:47:30Z",
-   "seconds": 1.6
+   "at": "2026-12-23T15:02:08Z",
+   "seconds": 3.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T14:47:30Z",
+   "at": "2026-12-23T15:02:08Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T14:47:30Z",
-   "seconds": 0.9
+   "at": "2026-12-23T15:02:08Z",
+   "seconds": 2.6
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-23T11:48:27Z",
-   "seconds": 1.4
+   "at": "2026-12-23T15:02:08Z",
+   "seconds": 1.8
   }
  },
  "brasil": [
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Different type of mpox on the rise in US, warns CDC",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc",
+   "source": "The Guardian",
+   "time": "2026-12-23T14:43:13Z"
+  },
+  {
    "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
    "source": "The New York Times",
@@ -228,6 +234,12 @@
    "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
    "source": "The New York Times",
    "time": "2026-12-23T14:35:44Z"
+  },
+  {
+   "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
+   "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+   "source": "The Guardian",
+   "time": "2026-12-23T14:33:16Z"
   },
   {
    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
@@ -258,18 +270,6 @@
    "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
    "source": "France 24",
    "time": "2026-12-23T14:13:34Z"
-  },
-  {
-   "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "source": "The Guardian",
-   "time": "2026-12-23T14:07:25Z"
-  },
-  {
-   "title": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
-   "source": "The Guardian",
-   "time": "2026-12-23T14:00:38Z"
   },
   {
    "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
