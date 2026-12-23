@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T10:48:09Z",
+ "updated": "2026-12-23T11:03:06Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T10:48:09Z",
-   "seconds": 1.7
+   "at": "2026-12-23T11:03:06Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T10:48:09Z",
-   "seconds": 0.8
+   "at": "2026-12-23T11:03:06Z",
+   "seconds": 3.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T10:48:09Z",
-   "seconds": 4.4
+   "at": "2026-12-23T11:03:06Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T10:48:09Z",
+   "at": "2026-12-23T11:03:06Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T10:48:09Z",
-   "seconds": 1.9
+   "at": "2026-12-23T11:03:06Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,30 @@
  ],
  "mundo": [
   {
+   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T10:59:23Z"
+  },
+  {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T10:59:03Z"
+  },
+  {
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T10:54:54Z"
+  },
+  {
+   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T10:50:00Z"
+  },
+  {
    "title": "Israeli attacks kill at least four people in Gaza",
    "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
    "source": "Al Jazeera",
@@ -228,6 +252,12 @@
    "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T10:39:00Z"
+  },
+  {
+   "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+   "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+   "source": "The Guardian",
+   "time": "2026-12-23T10:30:22Z"
   },
   {
    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
@@ -248,46 +278,16 @@
    "time": "2026-12-23T10:23:24Z"
   },
   {
-   "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T10:16:02Z"
-  },
-  {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T10:15:38Z"
-  },
-  {
-   "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T10:12:22Z"
-  },
-  {
    "title": "Are the US and Israel shifting strategy in the war on Iran?",
    "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T10:07:28Z"
   },
   {
-   "title": "Lebanon: Hezbollah supporters block roads, light fires",
-   "url": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T10:02:00Z"
-  },
-  {
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T09:57:01Z"
-  },
-  {
-   "title": "Trump and Eisenkot meet at Mar-a-Lago",
-   "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
-   "source": "France 24",
-   "time": "2026-12-23T09:42:02Z"
+   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+   "source": "The Guardian",
+   "time": "2026-12-23T10:03:28Z"
   }
  ],
  "brasil_no_mundo": [
