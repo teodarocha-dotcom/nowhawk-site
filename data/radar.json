@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T15:02:08Z",
+ "updated": "2026-12-23T15:17:44Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T15:02:08Z",
-   "seconds": 2.8
+   "at": "2026-12-23T15:17:44Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T15:02:08Z",
-   "seconds": 5.5
+   "at": "2026-12-23T15:17:44Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T15:02:08Z",
-   "seconds": 3.4
+   "at": "2026-12-23T15:17:44Z",
+   "seconds": 4.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T15:02:08Z",
+   "at": "2026-12-23T15:17:44Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T15:02:08Z",
-   "seconds": 2.6
+   "at": "2026-12-23T15:17:44Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,18 @@
  ],
  "agro": [
   {
+   "title": "ARTIGO – Agricultura digital: tecnologia a serviço de decisões mais assertivas",
+   "url": "https://agfeed.com.br/campo-das-ideias/artigo-agricultura-digital-tecnologia-a-servico-de-decisoes-mais-assertivas",
+   "source": "AgFeed",
+   "time": "2026-12-23T15:12:06Z"
+  },
+  {
+   "title": "Inpasa inicia operação de biorrefinaria de etanol de milho e sorgo em Goiás",
+   "url": "https://www.canalrural.com.br/economia/inpasa-inicia-operacao-de-biorrefinaria-de-etanol-de-milho-e-sorgo-em-goias/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T14:46:46Z"
+  },
+  {
    "title": "Calor e seca: veja como preparar o rebanho para o verão",
    "url": "https://www.canalrural.com.br/pecuaria/calor-e-seca-veja-como-preparar-o-rebanho-para-o-verao/",
    "source": "Canal Rural",
@@ -168,12 +180,6 @@
    "time": "2026-12-23T12:31:52Z"
   },
   {
-   "title": "Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Triângulo Mineiro",
-   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-estabilidade-antes-do-natal-mas-femeas-caem-no-triangulo-mineiro/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T12:31:25Z"
-  },
-  {
    "title": "Mapfre mira retomada “conservadora” no seguro rural em 2027. E já pensa em La Niña",
    "url": "https://agfeed.com.br/negocios/mapfre-mira-retomada-conservadora-no-seguro-rural-em-2027-e-ja-pensa-em-la-nina",
    "source": "AgFeed",
@@ -208,15 +214,33 @@
    "url": "https://agfeed.com.br/negocios/apos-recuo-em-2026-bauer-busca-irrigar-crescimento-no-brasil-com-tecnologia-e-credito",
    "source": "AgFeed",
    "time": "2026-12-22T10:28:59Z"
-  },
-  {
-   "title": "Café forte em 2027: indústria está mais rentável, mas produtores não têm pressa para vender",
-   "url": "https://agfeed.com.br/economia/cafe-forte-em-2027-industria-esta-mais-rentavel-mas-produtores-nao-tem-pressa-para-vender",
-   "source": "AgFeed",
-   "time": "2026-12-21T22:30:45Z"
   }
  ],
  "mundo": [
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "source": "CNBC",
+   "time": "2026-12-23T15:16:06Z"
+  },
+  {
+   "title": "Pet owners given more information on vet costs as reforms kick in",
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T15:14:00Z"
+  },
+  {
+   "title": "What to Know About the Mysterious New MERS Cases in China",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T15:10:19Z"
+  },
+  {
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "source": "The Guardian",
+   "time": "2026-12-23T14:57:51Z"
+  },
   {
    "title": "Different type of mpox on the rise in US, warns CDC",
    "url": "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc",
@@ -242,26 +266,8 @@
    "time": "2026-12-23T14:33:16Z"
   },
   {
-   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T14:32:58Z"
-  },
-  {
-   "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-   "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-   "source": "The Guardian",
-   "time": "2026-12-23T14:22:17Z"
-  },
-  {
-   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "CNBC",
-   "time": "2026-12-23T14:20:19Z"
-  },
-  {
-   "title": "Balochistan attack hits Pakistan's mineral ambitions",
-   "url": "https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-all-1573-rdf",
+   "title": "Pakistan's mineral ambitions hampered by division, violence",
+   "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T14:15:00Z"
   },
@@ -282,12 +288,6 @@
    "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
    "source": "France 24",
    "time": "2026-12-23T13:44:43Z"
-  },
-  {
-   "title": "DR Congo: Fighting threatens efforts to contain Ebola",
-   "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T13:41:00Z"
   }
  ],
  "brasil_no_mundo": [
