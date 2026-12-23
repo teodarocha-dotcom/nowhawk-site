@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed": true,
-"https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more": true,
 "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c": false,
 "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto": true,
 "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb": true,
@@ -800,6 +798,8 @@
 "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss": false,
 "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss": true,
 "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce": true,
-"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario": true
+"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario": true,
+"https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": true,
+"https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes": true
 }
 }
