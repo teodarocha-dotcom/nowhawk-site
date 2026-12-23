@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T13:47:58Z",
+ "updated": "2026-12-23T14:02:41Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T13:47:58Z",
-   "seconds": 3.1
+   "at": "2026-12-23T14:02:41Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T13:47:58Z",
-   "seconds": 0.6
+   "at": "2026-12-23T14:02:41Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T13:47:58Z",
-   "seconds": 3.4
+   "at": "2026-12-23T14:02:41Z",
+   "seconds": 3.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T13:47:58Z",
+   "at": "2026-12-23T14:02:41Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T13:47:58Z",
-   "seconds": 2.2
+   "at": "2026-12-23T14:02:41Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -34,7 +34,7 @@
  },
  "brasil": [
   {
-   "title": "IBGE: prévia da inflação sobe 0,67 em dezembro",
+   "title": "IBGE: prévia da inflação sobe 0,67% em dezembro",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
    "source": "Agência Brasil",
    "time": "2026-12-23T13:36:00Z",
@@ -119,6 +119,12 @@
   }
  ],
  "agro": [
+  {
+   "title": "Inpasa estreia em Goiás com usina de R$ 2,4 bi e avança em plano de expansão",
+   "url": "https://agfeed.com.br/negocios/inpasa-estreia-em-goias-com-usina-de-r-24-bi-e-avanca-em-plano-de-expansao",
+   "source": "AgFeed",
+   "time": "2026-12-23T13:49:12Z"
+  },
   {
    "title": "Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026",
    "url": "https://www.canalrural.com.br/pecuaria/alta-genetics-supera-9-milhoes-de-doses-de-semen-vendidas-no-brasil-em-2026/",
@@ -208,15 +214,15 @@
    "url": "https://agfeed.com.br/economia/cafe-forte-em-2027-industria-esta-mais-rentavel-mas-produtores-nao-tem-pressa-para-vender",
    "source": "AgFeed",
    "time": "2026-12-21T22:30:45Z"
-  },
-  {
-   "title": "Com dívida milionária e cheques voadores, Frigorífico 3 Irmãos fecha e deixa produtores sem respostas",
-   "url": "https://agfeed.com.br/negocios/com-divida-milionaria-e-cheques-voadores-frigorifico-3-irmaos-fecha-e-deixa-produtores-sem-respostas",
-   "source": "AgFeed",
-   "time": "2026-12-21T20:32:42Z"
   }
  ],
  "mundo": [
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "source": "CNBC",
+   "time": "2026-12-23T14:01:37Z"
+  },
   {
    "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
    "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
@@ -230,8 +236,8 @@
    "time": "2026-12-23T13:43:24Z"
   },
   {
-   "title": "DR Congo: Fighting threatens efforts to contain EBola outbreak",
-   "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola-outbreak/a-80287510?maca=en-rss-en-all-1573-rdf",
+   "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+   "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T13:41:00Z"
   },
@@ -242,22 +248,28 @@
    "time": "2026-12-23T13:40:05Z"
   },
   {
-   "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "CNBC",
-   "time": "2026-12-23T13:37:35Z"
-  },
-  {
    "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T13:37:26Z"
   },
   {
+   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+   "source": "The Guardian",
+   "time": "2026-12-23T13:35:13Z"
+  },
+  {
    "title": "German cities turn to controversial tax to bolster budgets",
    "url": "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T13:33:00Z"
+  },
+  {
+   "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+   "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+   "source": "The Guardian",
+   "time": "2026-12-23T13:32:58Z"
   },
   {
    "title": "MacKenzie Scott gives $4.5m to Gullah Geechee organizations in South Carolina",
@@ -276,18 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T12:55:20Z"
-  },
-  {
-   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T12:49:58Z"
-  },
-  {
-   "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-   "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-   "source": "The Guardian",
-   "time": "2026-12-23T12:48:31Z"
   }
  ],
  "brasil_no_mundo": [
