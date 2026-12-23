@@ -448,5 +448,55 @@
     "hora": "2026-12-23T14:22:17Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-23T18:00:40Z",
+  "abertura": "A inflação brasileira acelera no fim do ano, os juros futuros sobem e o mundo vê tensão entre EUA e China e queda do petróleo após fala de Trump.",
+  "abertura_en": "Brazilian inflation is speeding up at year-end and future interest rates are rising, while the world watches US-China tension and an oil price drop after Trump's remarks.",
+  "abertura_es": "La inflación brasileña se acelera al cierre del año y las tasas futuras suben, mientras el mundo observa la tensión entre EE. UU. y China y la caída del petróleo tras los dichos de Trump.",
+  "itens": [
+   {
+    "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+    "titulo_en": "Inflation preview accelerates in December and the year closes at 5.08%",
+    "titulo_es": "La preinflación se acelera en diciembre y el año cierra en 5,08%",
+    "por_que": "Preços mais altos elevam custos de insumos, salários e contratos reajustados pela inflação, e pressionam a margem das empresas.",
+    "por_que_en": "Higher prices raise the cost of inputs, wages and inflation-indexed contracts, and put pressure on company margins.",
+    "por_que_es": "Precios más altos elevan los costos de insumos, salarios y contratos indexados a la inflación, y presionan los márgenes de las empresas.",
+    "acompanhar": "O IPCA de dezembro e as próximas decisões do Banco Central sobre os juros.",
+    "acompanhar_en": "December's IPCA inflation reading and the Central Bank's next interest rate decisions.",
+    "acompanhar_es": "El IPCA de diciembre y las próximas decisiones del Banco Central sobre las tasas de interés.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+    "hora": "2026-12-23T13:36:00Z"
+   },
+   {
+    "titulo": "Juros futuros sobem após abertura do IPCA-15 e avanço dos Treasuries",
+    "titulo_en": "Futures interest rates rise after IPCA-15 reading and rise in Treasury yields",
+    "titulo_es": "Las tasas futuras suben tras el IPCA-15 y el avance de los Treasuries",
+    "por_que": "Juros futuros mais altos indicam crédito potencialmente mais caro para financiar capital de giro e investimentos das empresas.",
+    "por_que_en": "Higher futures rates point to potentially more expensive credit to finance companies' working capital and investment.",
+    "por_que_es": "Tasas futuras más altas indican crédito potencialmente más caro para financiar el capital de trabajo y las inversiones de las empresas.",
+    "acompanhar": "Os juros futuros nos próximos dias e a ata do Banco Central.",
+    "acompanhar_en": "Futures rates in the coming days and the Central Bank's minutes.",
+    "acompanhar_es": "Las tasas futuras en los próximos días y el acta del Banco Central.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/juros-futuros-sobem-apos-abertura-do-ipca-15-e-avanco-dos-treasuries/",
+    "hora": "2026-12-23T12:36:36Z"
+   },
+   {
+    "titulo": "China avalia proibir exportação de terras raras após limites dos EUA a chips de IA",
+    "titulo_en": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "titulo_es": "China evalúa prohibir la exportación de tierras raras tras límites de EE. UU. a chips de IA",
+    "por_que": "Terras raras entram em eletrônicos e equipamentos. Uma proibição pode afetar cadeias de suprimento e custos de empresas que importam esses itens.",
+    "por_que_en": "Rare earths go into electronics and equipment. A ban could affect supply chains and costs for companies that import these items.",
+    "por_que_es": "Las tierras raras se usan en electrónicos y equipos. Una prohibición podría afectar las cadenas de suministro y los costos de empresas que importan estos productos.",
+    "acompanhar": "Resposta oficial da China e novas medidas dos EUA sobre chips.",
+    "acompanhar_en": "China's official response and new US measures on chips.",
+    "acompanhar_es": "La respuesta oficial de China y nuevas medidas de EE. UU. sobre chips.",
+    "fonte": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+    "hora": "2026-12-23T17:14:53Z"
+   }
+  ]
  }
 ]
