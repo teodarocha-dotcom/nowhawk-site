@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-23T21:07:52Z",
+ "updated": "2026-12-23T21:22:46Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T21:07:52Z",
-   "seconds": 2.4
+   "at": "2026-12-23T21:22:46Z",
+   "seconds": 3.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T21:07:52Z",
-   "seconds": 0.4
+   "at": "2026-12-23T21:22:46Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T21:07:52Z",
-   "seconds": 1.8
+   "at": "2026-12-23T21:22:46Z",
+   "seconds": 3.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T21:07:52Z",
+   "at": "2026-12-23T21:22:46Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T21:07:52Z",
+   "at": "2026-12-23T21:22:46Z",
    "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-23T18:14:49Z",
-   "seconds": 1.4
+   "at": "2026-12-23T21:22:46Z",
+   "seconds": 2.5
   }
  },
  "brasil": [
   {
-   "title": "Receita apreende 111 toneladas de produtos irregulares no Porto do Rio",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-111-toneladas-de-produtos-irregulares-no-porto-do-rio",
+   "title": "Receita apreende produtos com indícios de irregularidades no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
    "source": "Agência Brasil",
    "time": "2026-12-23T21:06:00Z",
    "tag": "Economia"
@@ -120,18 +120,6 @@
  ],
  "agro": [
   {
-   "title": "Projeto prevê biodiesel a 20% até 2030 e pode aquecer mercado da soja",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-preve-biodiesel-a-20-ate-2030-e-pode-aquecer-mercado-da-soja/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:03:15Z"
-  },
-  {
-   "title": "BNDES divulga resultado do edital Restaura Rio Doce com apoio de até R$ 618,75 milhões",
-   "url": "https://www.canalrural.com.br/politica/bndes-divulga-resultado-do-edital-restaura-rio-doce-com-apoio-de-ate-r-61875-milhoes/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:01:50Z"
-  },
-  {
    "title": "Reforma tributária pode provocar nova onda de falências de frigoríficos, alerta Abrafrigo",
    "url": "https://www.canalrural.com.br/pecuaria/reforma-tributaria-pode-provocar-nova-onda-de-falencias-de-frigorificos-alerta-abrafrigo/",
    "source": "Canal Rural",
@@ -172,6 +160,18 @@
    "url": "https://www.canalrural.com.br/economia/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda/",
    "source": "Canal Rural",
    "time": "2026-12-23T18:48:40Z"
+  },
+  {
+   "title": "Crédito rural: falhas ambientais podem barrar produtores regulares, aponta FGV",
+   "url": "https://www.canalrural.com.br/agricultura/agronegocio/credito-rural-falhas-ambientais-podem-barrar-produtores-regulares-aponta-fgv/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T18:10:09Z"
+  },
+  {
+   "title": "Venda de sêmen de brangus dispara mais de 35% e deve superar 1 milhão de doses",
+   "url": "https://www.canalrural.com.br/pecuaria/venda-de-semen-de-brangus-dispara-mais-de-35-e-deve-superar-1-milhao-de-doses/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T17:54:41Z"
   },
   {
    "title": "ARTIGO – Agricultura digital: tecnologia a serviço de decisões mais assertivas",
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+   "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+   "source": "France 24",
+   "time": "2026-12-23T21:05:23Z"
+  },
+  {
    "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
    "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
    "source": "The Guardian",
@@ -254,7 +260,7 @@
    "time": "2026-12-23T19:34:01Z"
   },
   {
-   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
    "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
    "source": "The Guardian",
    "time": "2026-12-23T19:28:27Z"
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
    "source": "The New York Times",
    "time": "2026-12-23T18:59:06Z"
-  },
-  {
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T18:43:15Z"
   }
  ],
  "brasil_no_mundo": [
