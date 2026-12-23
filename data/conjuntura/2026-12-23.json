@@ -48,5 +48,55 @@
     "hora": "2026-12-22T21:45:23Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-23T10:04:12Z",
+  "abertura": "Nesta manhã, o STF caminha para limitar decisões individuais, o Banco Central informa vazamento de chaves Pix e novos controles dos EUA sobre chips preocupam o comércio global.",
+  "abertura_en": "This morning, Brazil's Supreme Court moves toward limiting single-justice rulings, the Central Bank reports exposed Pix keys, and new US chip controls raise concerns for global trade.",
+  "abertura_es": "Esta mañana, el STF avanza hacia limitar las decisiones individuales, el Banco Central informa la exposición de claves Pix y los nuevos controles de EE. UU. sobre chips inquietan al comercio global.",
+  "itens": [
+   {
+    "titulo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+    "titulo_en": "Zanin brings forward his vote, and Supreme Court has 2-1 majority to limit individual rulings",
+    "titulo_es": "Zanin adelanta su voto, y el STF tiene 2 a 1 para limitar decisiones individuales",
+    "por_que": "Decisões de um só ministro podem mudar regras e contratos de empresas. Limitar esse poder tende a dar mais previsibilidade jurídica.",
+    "por_que_en": "Single-justice rulings can change rules and contracts affecting companies. Limiting that power tends to bring more legal predictability.",
+    "por_que_es": "Las decisiones de un solo ministro pueden cambiar reglas y contratos de empresas. Limitar ese poder tiende a dar más previsibilidad jurídica.",
+    "acompanhar": "Os votos dos demais ministros e o resultado final do julgamento.",
+    "acompanhar_en": "The remaining justices' votes and the final result of the judgment.",
+    "acompanhar_es": "Los votos de los demás ministros y el resultado final del juicio.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+    "hora": "2026-12-22T23:39:00Z"
+   },
+   {
+    "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+    "titulo_en": "Central Bank reports exposure of data from 471,000 Pix keys",
+    "titulo_es": "El Banco Central informa la exposición de datos de 471 mil claves Pix",
+    "por_que": "Empresas que recebem pagamentos por Pix podem ter clientes afetados. Aumenta o risco de golpes e a atenção com segurança de dados.",
+    "por_que_en": "Companies receiving Pix payments may have affected customers. It raises fraud risk and the need for attention to data security.",
+    "por_que_es": "Las empresas que reciben pagos por Pix pueden tener clientes afectados. Aumenta el riesgo de fraudes y la atención a la seguridad de datos.",
+    "acompanhar": "Orientações do BC e comunicados dos bancos e instituições de pagamento.",
+    "acompanhar_en": "Central Bank guidance and notices from banks and payment institutions.",
+    "acompanhar_es": "Orientaciones del Banco Central y comunicados de bancos e instituciones de pago.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+    "hora": "2026-12-22T22:49:00Z"
+   },
+   {
+    "titulo": "Por que os novos controles de chips dos EUA serão quase impossíveis de aplicar",
+    "titulo_en": "Why new US chip controls will be all but impossible to enforce",
+    "titulo_es": "Por qué los nuevos controles de chips de EE. UU. serán casi imposibles de aplicar",
+    "por_que": "Regras americanas sobre chips podem afetar o custo e a oferta de eletrônicos e equipamentos que empresas no Brasil importam.",
+    "por_que_en": "US chip rules may affect the cost and supply of electronics and equipment that companies in Brazil import.",
+    "por_que_es": "Las reglas estadounidenses sobre chips pueden afectar el costo y la oferta de electrónicos y equipos que importan las empresas en Brasil.",
+    "acompanhar": "Detalhes das regras e reação de fornecedores e de outros países.",
+    "acompanhar_en": "Details of the rules and reactions from suppliers and other countries.",
+    "acompanhar_es": "Detalles de las reglas y reacción de proveedores y otros países.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-23T09:57:01Z"
+   }
+  ]
  }
 ]
