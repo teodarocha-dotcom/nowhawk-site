@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T10:18:22Z",
+ "updated": "2026-12-23T10:33:19Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T10:18:22Z",
-   "seconds": 2.7
+   "at": "2026-12-23T10:33:19Z",
+   "seconds": 3.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T10:18:22Z",
-   "seconds": 1.0
+   "at": "2026-12-23T10:33:19Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T10:18:22Z",
-   "seconds": 3.6
+   "at": "2026-12-23T10:33:19Z",
+   "seconds": 3.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T10:18:22Z",
+   "at": "2026-12-23T10:33:19Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T10:18:22Z",
-   "seconds": 2.4
+   "at": "2026-12-23T10:33:19Z",
+   "seconds": 12.0
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T10:27:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
@@ -109,16 +116,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-22T14:59:00Z",
    "tag": "Política"
-  },
-  {
-   "title": "Recesso parlamentar começa nesta quarta-feira",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T14:39:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
+  {
+   "title": "Mapfre mira retomada “conservadora” no seguro rural em 2027. E já pensa em La Niña",
+   "url": "https://agfeed.com.br/negocios/mapfre-mira-retomada-conservadora-no-seguro-rural-em-2027-e-ja-pensa-em-la-nina",
+   "source": "AgFeed",
+   "time": "2026-12-23T10:27:41Z"
+  },
   {
    "title": "Bahia deve ter máximas de até 39 °C entre sexta-feira (25) e sábado (26)",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-39-c-entre-sexta-feira-25-e-sabado-26/",
@@ -208,15 +214,21 @@
    "url": "https://agfeed.com.br/negocios/com-divida-milionaria-e-cheques-voadores-frigorifico-3-irmaos-fecha-e-deixa-produtores-sem-respostas",
    "source": "AgFeed",
    "time": "2026-12-21T20:32:42Z"
-  },
-  {
-   "title": "Setor de máquinas agrícolas encolhe à metade em quatro anos e já vê demanda represada de R$ 40 bi",
-   "url": "https://agfeed.com.br/economia/setor-de-maquinas-agricolas-encolhe-a-metade-em-quatro-anos-e-ja-ve-demanda-represada-de-r-40-bi",
-   "source": "AgFeed",
-   "time": "2026-12-21T15:06:13Z"
   }
  ],
  "mundo": [
+  {
+   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T10:27:36Z"
+  },
+  {
+   "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T10:19:19Z"
+  },
   {
    "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
@@ -230,12 +242,6 @@
    "time": "2026-12-23T10:15:38Z"
   },
   {
-   "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T10:12:22Z"
-  },
-  {
    "title": "Are the US and Israel shifting strategy in the war on Iran?",
    "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
    "source": "Al Jazeera",
@@ -246,12 +252,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T10:06:54Z"
-  },
-  {
-   "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/that-name-brand-jewelry-under-the-christmas-tree-might-be-pawnshop-gold.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T10:02:09Z"
   },
   {
    "title": "Lebanon: Hezbollah supporters block roads, light fires",
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6635,
-   "prev": 5.6759,
+   "label": "Dólar",
+   "value": 5.6769,
+   "prev": null,
    "unit": "R$",
    "date": "22/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
