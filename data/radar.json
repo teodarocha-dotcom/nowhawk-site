@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-23T21:52:45Z",
+ "updated": "2026-12-23T22:08:16Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T21:52:45Z",
-   "seconds": 2.2
+   "at": "2026-12-23T22:08:16Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T21:52:45Z",
-   "seconds": 0.5
+   "at": "2026-12-23T22:08:16Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T21:52:45Z",
-   "seconds": 5.6
+   "at": "2026-12-23T22:08:16Z",
+   "seconds": 4.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T21:52:45Z",
+   "at": "2026-12-23T22:08:16Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T21:52:45Z",
+   "at": "2026-12-23T22:08:16Z",
    "seconds": 1.8
   },
   "expectativas": {
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "BNDES seleciona instituições para o Restaura Rio Doce",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T21:56:00Z",
+   "tag": "Meio Ambiente"
+  },
   {
    "title": "Receita apreende produtos com indícios de irregularidades no Rio",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
@@ -109,21 +116,38 @@
    "source": "Agência Brasil",
    "time": "2026-12-23T10:27:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T23:39:00Z",
-   "tag": "Justiça"
   }
  ],
  "agro": [
+  {
+   "title": "Boi gordo perde força às vésperas do Natal; veja as cotações",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:53:41Z"
+  },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
    "url": "https://agfeed.com.br/negocios/eldorado-brasil-celulose-tem-novo-ceo-e-avanca-na-reorganizacao-societaria-com-a-jf",
    "source": "AgFeed",
    "time": "2026-12-23T21:46:34Z"
+  },
+  {
+   "title": "Mato Grosso do Sul corre contra o tempo para recuperar estradas após temporais",
+   "url": "https://www.canalrural.com.br/diversos/mato-grosso-do-sul-corre-contra-o-tempo-para-recuperar-estradas-apos-temporais/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:44:30Z"
+  },
+  {
+   "title": "Ibovespa fecha em alta de 0,63% e dólar comercial recua a R$ 5,6476",
+   "url": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-alta-de-063-e-dolar-comercial-recua-a-r-56476/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:42:29Z"
+  },
+  {
+   "title": "Calor deve levar máximas de até 40 °C a 16 municípios de Goiás",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/go/calor-deve-levar-maximas-de-ate-40-c-a-16-municipios-de-goias/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:37:54Z"
   },
   {
    "title": "Calor deve levar máximas de até 39°C a 19 municípios de Minas Gerais",
@@ -148,30 +172,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/onda-de-calor-deve-levar-maximas-a-38c-no-rio-grande-do-sul/",
    "source": "Canal Rural",
    "time": "2026-12-23T21:32:19Z"
-  },
-  {
-   "title": "Calor deve levar máximas a 39°C em 18 municípios de São Paulo",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/sp/calor-deve-levar-maximas-a-39c-em-18-municipios-de-sao-paulo/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:31:15Z"
-  },
-  {
-   "title": "Projeto prevê biodiesel a 20% até 2030 e pode aquecer mercado da soja",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-preve-biodiesel-a-20-ate-2030-e-pode-aquecer-mercado-da-soja/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:03:15Z"
-  },
-  {
-   "title": "BNDES divulga resultado do edital Restaura Rio Doce com apoio de até R$ 618,75 milhões",
-   "url": "https://www.canalrural.com.br/politica/bndes-divulga-resultado-do-edital-restaura-rio-doce-com-apoio-de-ate-r-61875-milhoes/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:01:50Z"
-  },
-  {
-   "title": "Reforma tributária pode provocar nova onda de falências de frigoríficos, alerta Abrafrigo",
-   "url": "https://www.canalrural.com.br/pecuaria/reforma-tributaria-pode-provocar-nova-onda-de-falencias-de-frigorificos-alerta-abrafrigo/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T20:29:34Z"
   },
   {
    "title": "As armas do setor de aves e suínos contra o protecionismo para seguir crescendo em 2027",
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "International force to deploy to Gaza by February: Board of Peace official",
+   "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T21:43:13Z"
+  },
+  {
    "title": "Borrowing to eat: How Yemeni families are surviving on credit",
    "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
    "source": "Al Jazeera",
@@ -228,12 +234,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T21:33:27Z"
-  },
-  {
-   "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-   "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T21:32:01Z"
   },
   {
    "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
