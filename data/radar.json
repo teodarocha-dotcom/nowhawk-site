@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T18:14:49Z",
+ "updated": "2026-12-23T18:29:37Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T18:14:49Z",
-   "seconds": 2.6
+   "at": "2026-12-23T18:29:37Z",
+   "seconds": 2.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T18:14:49Z",
-   "seconds": 0.8
+   "at": "2026-12-23T18:29:37Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T18:14:49Z",
-   "seconds": 2.4
+   "at": "2026-12-23T18:29:37Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T18:14:49Z",
+   "at": "2026-12-23T18:29:37Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T18:14:49Z",
-   "seconds": 1.0
+   "at": "2026-12-23T18:29:37Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T18:22:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Planalto afirma que segurança para a posse de Lula está garantida",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-22T21:01:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T21:00:00Z",
-   "tag": "Saúde"
   }
  ],
  "agro": [
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T18:28:52Z"
+  },
+  {
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-23T18:21:04Z"
+  },
+  {
    "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
    "url": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
    "source": "France 24",
@@ -272,22 +284,10 @@
    "time": "2026-12-23T16:54:36Z"
   },
   {
-   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T16:43:00Z"
-  },
-  {
    "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
    "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T16:34:23Z"
-  },
-  {
-   "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-   "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-   "source": "France 24",
-   "time": "2026-12-23T16:23:33Z"
   }
  ],
  "brasil_no_mundo": [
