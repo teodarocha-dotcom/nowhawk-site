@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T20:22:54Z",
+ "updated": "2026-12-23T20:37:55Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T20:22:54Z",
-   "seconds": 1.8
+   "at": "2026-12-23T20:37:55Z",
+   "seconds": 3.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T20:22:54Z",
-   "seconds": 0.4
+   "at": "2026-12-23T20:37:55Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T20:22:54Z",
-   "seconds": 5.7
+   "at": "2026-12-23T20:37:55Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T20:22:54Z",
+   "at": "2026-12-23T20:37:55Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T20:22:54Z",
-   "seconds": 2.4
+   "at": "2026-12-23T20:37:55Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T20:19:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-22T22:49:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T21:58:00Z",
-   "tag": "Meio Ambiente"
   }
  ],
  "agro": [
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T20:25:24Z"
+  },
+  {
    "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
    "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
    "source": "The Guardian",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T18:43:15Z"
-  },
-  {
-   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T18:41:32Z"
   }
  ],
  "brasil_no_mundo": [
