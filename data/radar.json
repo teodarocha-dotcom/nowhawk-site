@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T13:03:06Z",
+ "updated": "2026-12-23T13:18:06Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T13:03:06Z",
+   "at": "2026-12-23T13:18:06Z",
    "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T13:03:06Z",
-   "seconds": 0.7
+   "at": "2026-12-23T13:18:06Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T13:03:06Z",
-   "seconds": 1.8
+   "at": "2026-12-23T13:18:06Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T13:03:06Z",
+   "at": "2026-12-23T13:18:06Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T13:03:06Z",
-   "seconds": 1.9
+   "at": "2026-12-23T13:18:06Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -224,10 +224,28 @@
    "time": "2026-12-23T13:01:38Z"
   },
   {
+   "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+   "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T12:58:12Z"
+  },
+  {
+   "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+   "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T12:55:20Z"
+  },
+  {
    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
    "source": "The New York Times",
    "time": "2026-12-23T12:49:58Z"
+  },
+  {
+   "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+   "source": "The Guardian",
+   "time": "2026-12-23T12:48:31Z"
   },
   {
    "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
@@ -254,40 +272,22 @@
    "time": "2026-12-23T12:30:32Z"
   },
   {
-   "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-   "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-   "source": "The Guardian",
-   "time": "2026-12-23T12:27:00Z"
-  },
-  {
    "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
    "source": "NPR",
    "time": "2026-12-23T12:14:37Z"
   },
   {
-   "title": "Can the US and China maintain their brittle truce in 2027?",
-   "url": "https://www.dw.com/en/can-the-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T12:09:00Z"
-  },
-  {
-   "title": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
-   "url": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
+   "title": "US forces stage exercises near Cuba",
+   "url": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba",
    "source": "France 24",
-   "time": "2026-12-23T12:03:51Z"
+   "time": "2026-12-23T12:12:35Z"
   },
   {
-   "title": "Serbia's Student List nominates economics professor as prime minister",
-   "url": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T11:56:00Z"
-  },
-  {
-   "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T11:21:00Z"
+   "title": "US President: \"No immediate plan\" for more stikres on Iran",
+   "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+   "source": "France 24",
+   "time": "2026-12-23T12:11:20Z"
   }
  ],
  "brasil_no_mundo": [
