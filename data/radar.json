@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T08:48:57Z",
+ "updated": "2026-12-23T09:03:52Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T08:48:57Z",
-   "seconds": 1.8
+   "at": "2026-12-23T09:03:52Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T08:48:57Z",
-   "seconds": 0.2
+   "at": "2026-12-23T09:03:52Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T08:48:57Z",
-   "seconds": 2.5
+   "at": "2026-12-23T09:03:52Z",
+   "seconds": 3.9
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T08:48:57Z",
-   "seconds": 12.7
+   "at": "2026-12-23T09:03:52Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -224,6 +224,12 @@
    "time": "2026-12-23T08:45:00Z"
   },
   {
+   "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+   "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T08:42:43Z"
+  },
+  {
    "title": "India-Bangladesh ties turn icy as ​Sheikh Hasina plans return",
    "url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -278,12 +284,6 @@
    "time": "2026-12-23T07:05:53Z"
   },
   {
-   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-   "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T06:49:52Z"
-  },
-  {
    "title": "A.I. vs. a Killer Disease",
    "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
    "source": "The New York Times",
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6769,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6635,
+   "prev": 5.6759,
    "unit": "R$",
    "date": "22/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
