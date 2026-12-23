@@ -1,0 +1,52 @@
+[
+ {
+  "updated": "2026-12-23T09:04:30Z",
+  "abertura": "STF caminha para limitar decisões individuais, o BC reporta exposição de dados do Pix e a Petrobras amplia a apuração sobre sua estratégia comercial de combustíveis.",
+  "abertura_en": "The Supreme Court is moving to limit individual rulings, the central bank reports exposed Pix data, and Petrobras extends its review of its fuel pricing strategy.",
+  "abertura_es": "El STF avanza hacia limitar decisiones individuales, el Banco Central informa exposición de datos de Pix y Petrobras amplía la revisión de su estrategia comercial de combustibles.",
+  "itens": [
+   {
+    "titulo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+    "titulo_en": "Zanin brings forward his vote, and Supreme Court has 2-1 to limit individual rulings",
+    "titulo_es": "Zanin adelanta su voto y el STF tiene 2 a 1 para limitar decisiones individuales",
+    "por_que": "Decisões individuais de ministros podem suspender leis e regras. Limitá-las tende a dar mais previsibilidade jurídica a empresas.",
+    "por_que_en": "Individual rulings by justices can suspend laws and rules. Limiting them may give companies more legal predictability.",
+    "por_que_es": "Las decisiones individuales de ministros pueden suspender leyes y reglas. Limitarlas puede dar más previsibilidad jurídica a las empresas.",
+    "acompanhar": "Os votos dos demais ministros e o resultado final do julgamento.",
+    "acompanhar_en": "The other justices' votes and the final result of the judgment.",
+    "acompanhar_es": "Los votos de los demás ministros y el resultado final del juicio.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+    "hora": "2026-12-22T23:39:00Z"
+   },
+   {
+    "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+    "titulo_en": "Central bank reports exposure of data from 471,000 Pix keys",
+    "titulo_es": "El Banco Central informa exposición de datos de 471 mil claves Pix",
+    "por_que": "Empresas que recebem por Pix podem ter clientes afetados. Aumenta o risco de golpes e a pressão por segurança e atendimento.",
+    "por_que_en": "Companies that accept Pix may have affected customers. This raises fraud risk and pressure on security and customer service.",
+    "por_que_es": "Las empresas que cobran por Pix pueden tener clientes afectados. Aumenta el riesgo de fraudes y la presión por seguridad y atención.",
+    "acompanhar": "Orientações do BC às instituições e possíveis novas regras de segurança.",
+    "acompanhar_en": "Central bank guidance to institutions and possible new security rules.",
+    "acompanhar_es": "Orientaciones del Banco Central a las instituciones y posibles nuevas reglas de seguridad.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+    "hora": "2026-12-22T22:49:00Z"
+   },
+   {
+    "titulo": "Petrobras estende apuração da estratégia comercial de diesel e gasolina",
+    "titulo_en": "Petrobras extends review of its commercial strategy for diesel and gasoline",
+    "titulo_es": "Petrobras extiende la revisión de su estrategia comercial de diésel y gasolina",
+    "por_que": "Diesel e gasolina pesam nos custos de transporte e logística. A estratégia de preços da Petrobras afeta quase todas as empresas.",
+    "por_que_en": "Diesel and gasoline weigh on transport and logistics costs. Petrobras' pricing strategy affects nearly all companies.",
+    "por_que_es": "El diésel y la gasolina pesan en los costos de transporte y logística. La estrategia de precios de Petrobras afecta a casi todas las empresas.",
+    "acompanhar": "Conclusão da apuração e qualquer mudança nos preços nas refinarias.",
+    "acompanhar_en": "The review's conclusion and any change in refinery prices.",
+    "acompanhar_es": "La conclusión de la revisión y cualquier cambio en los precios en las refinerías.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina/",
+    "hora": "2026-12-22T21:45:23Z"
+   }
+  ]
+ }
+]
