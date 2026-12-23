@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss": true,
-"https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html": true,
-"https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html": true,
 "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss": true,
 "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference": true,
 "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss": false,
@@ -800,6 +797,9 @@
 "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate": true,
 "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban": false,
 "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html": false,
-"https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf": false
+"https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf": false,
+"https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution": true,
+"https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest": false,
+"https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss": true
 }
 }

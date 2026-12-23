@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T17:45:25Z",
+ "updated": "2026-12-23T18:00:06Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T17:45:25Z",
-   "seconds": 2.2
+   "at": "2026-12-23T18:00:06Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T17:45:25Z",
-   "seconds": 0.4
+   "at": "2026-12-23T18:00:06Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T17:45:25Z",
-   "seconds": 4.4
+   "at": "2026-12-23T18:00:06Z",
+   "seconds": 3.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T17:45:25Z",
+   "at": "2026-12-23T18:00:06Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T17:45:25Z",
-   "seconds": 1.2
+   "at": "2026-12-23T18:00:06Z",
+   "seconds": 1.1
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+   "url": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
+   "source": "France 24",
+   "time": "2026-12-23T17:55:11Z"
+  },
+  {
+   "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+   "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+   "source": "The Guardian",
+   "time": "2026-12-23T17:41:29Z"
+  },
+  {
+   "title": "Argentina approves tax breaks to attract AI data centre investment",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T17:36:55Z"
+  },
+  {
    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
    "source": "The New York Times",
@@ -234,12 +252,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
    "source": "The Guardian",
    "time": "2026-12-23T17:21:09Z"
-  },
-  {
-   "title": "More than 80 peers attended under 10% of Lords sittings this year and eight none at all",
-   "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
-   "source": "The Guardian",
-   "time": "2026-12-23T17:19:59Z"
   },
   {
    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
@@ -276,18 +288,6 @@
    "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
    "source": "France 24",
    "time": "2026-12-23T16:23:33Z"
-  },
-  {
-   "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-   "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T15:52:23Z"
-  },
-  {
-   "title": "Myanmar military announces Christmas ceasefire",
-   "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T15:46:00Z"
   }
  ],
  "brasil_no_mundo": [
