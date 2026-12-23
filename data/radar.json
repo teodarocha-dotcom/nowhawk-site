@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T00:24:35Z",
+ "updated": "2026-12-23T00:39:24Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T00:24:35Z",
-   "seconds": 1.9
+   "at": "2026-12-23T00:39:24Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T00:24:35Z",
-   "seconds": 0.8
+   "at": "2026-12-23T00:39:24Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T00:24:35Z",
-   "seconds": 3.3
+   "at": "2026-12-23T00:39:24Z",
+   "seconds": 2.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T00:24:35Z",
-   "seconds": 1.0
+   "at": "2026-12-23T00:39:24Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Previsão indica máximas de até 39°C em 18 municípios de Mato Grosso",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/previsao-indica-maximas-de-ate-39c-em-18-municipios-de-mato-grosso/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T00:16:58Z"
+  },
+  {
    "title": "O papel do autocontrole na modernização da defesa agropecuária brasileira",
    "url": "https://www.canalrural.com.br/opiniao-noticias/o-papel-do-autocontrole-na-modernizacao-da-defesa-agropecuaria-brasileira/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/politica/portaria-redefine-criterios-de-seguros-em-concessoes-de-portos-aeroportos-e-hidrovias/",
    "source": "Canal Rural",
    "time": "2026-12-22T21:13:26Z"
-  },
-  {
-   "title": "Eldorado Brasil conquista dois prêmios por inovação industrial no Congresso Internacional da ABTCP",
-   "url": "https://www.canalrural.com.br/agricultura/investimento-em-pesquisa-rende-a-eldorado-brasil-dois-premios-por-inovacao-industrial-no-congresso-internacional-da-abtcp/",
-   "source": "Canal Rural",
-   "time": "2026-12-22T21:06:07Z"
   },
   {
    "title": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
@@ -230,6 +230,12 @@
    "time": "2026-12-23T00:01:37Z"
   },
   {
+   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T00:00:00Z"
+  },
+  {
    "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
    "url": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
    "source": "The Guardian",
@@ -282,12 +288,6 @@
    "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
    "source": "France 24",
    "time": "2026-12-22T21:45:24Z"
-  },
-  {
-   "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
-   "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-22T21:25:00Z"
   }
  ],
  "brasil_no_mundo": [
