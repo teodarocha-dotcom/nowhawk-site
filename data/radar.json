@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T16:17:03Z",
+ "updated": "2026-12-23T16:31:49Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T16:17:03Z",
-   "seconds": 1.9
+   "at": "2026-12-23T16:31:49Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T16:17:03Z",
+   "at": "2026-12-23T16:31:49Z",
    "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T16:17:03Z",
-   "seconds": 3.4
+   "at": "2026-12-23T16:31:49Z",
+   "seconds": 3.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T16:17:03Z",
+   "at": "2026-12-23T16:31:49Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T16:17:03Z",
-   "seconds": 2.2
+   "at": "2026-12-23T16:31:49Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -224,6 +224,18 @@
    "time": "2026-12-23T16:14:08Z"
   },
   {
+   "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+   "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+   "source": "The Guardian",
+   "time": "2026-12-23T16:12:28Z"
+  },
+  {
+   "title": "Train prison officers in England and Wales to tag offenders on release, watchdog says",
+   "url": "https://www.theguardian.com/society/2026/dec/23/train-prison-officers-tag-offenders-on-release-watchdog-advises",
+   "source": "The Guardian",
+   "time": "2026-12-23T16:06:33Z"
+  },
+  {
    "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
    "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
    "source": "Al Jazeera",
@@ -254,12 +266,6 @@
    "time": "2026-12-23T15:37:13Z"
   },
   {
-   "title": "Private equity sweeps up US fertility clinics – and may push unproven tests for profit",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
-   "source": "The Guardian",
-   "time": "2026-12-23T15:27:40Z"
-  },
-  {
    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -282,12 +288,6 @@
    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "source": "CNBC",
    "time": "2026-12-23T15:16:06Z"
-  },
-  {
-   "title": "Pet owners given more information on vet costs as reforms kick in",
-   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T15:14:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -308,10 +308,10 @@
   },
   "dolar": {
    "label": "Dólar comercial",
-   "value": 5.6635,
-   "prev": 5.6759,
+   "value": 5.6568,
+   "prev": 5.6635,
    "unit": "R$",
-   "date": "22/12/2026",
+   "date": "23/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
