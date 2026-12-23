@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T03:08:31Z",
+ "updated": "2026-12-23T03:23:35Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T03:08:31Z",
-   "seconds": 2.3
+   "at": "2026-12-23T03:23:35Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T03:08:31Z",
-   "seconds": 0.3
+   "at": "2026-12-23T03:23:35Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T03:08:31Z",
-   "seconds": 5.1
+   "at": "2026-12-23T03:23:35Z",
+   "seconds": 5.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T03:08:31Z",
-   "seconds": 2.5
+   "at": "2026-12-23T03:23:35Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+   "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T02:55:49Z"
+  },
+  {
+   "title": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T02:55:23Z"
+  },
+  {
    "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
    "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
    "source": "The Guardian",
@@ -264,18 +276,6 @@
    "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
    "source": "France 24",
    "time": "2026-12-23T00:52:58Z"
-  },
-  {
-   "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T00:33:28Z"
-  },
-  {
-   "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T00:18:25Z"
   },
   {
    "title": "Why TV prices are beating inflation",
