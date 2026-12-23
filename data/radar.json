@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T18:29:37Z",
+ "updated": "2026-12-23T18:44:17Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T18:29:37Z",
-   "seconds": 2.9
+   "at": "2026-12-23T18:44:17Z",
+   "seconds": 5.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T18:29:37Z",
+   "at": "2026-12-23T18:44:17Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T18:29:37Z",
-   "seconds": 1.8
+   "at": "2026-12-23T18:44:17Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-23T18:29:37Z",
+   "at": "2026-12-23T18:44:17Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T18:29:37Z",
-   "seconds": 1.4
+   "at": "2026-12-23T18:44:17Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
+   "source": "Agência Brasil",
+   "time": "2026-12-23T18:36:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
@@ -109,16 +116,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-22T21:47:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
-   "source": "Agência Brasil",
-   "time": "2026-12-22T21:01:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
+  {
+   "title": "Crédito rural: falhas ambientais podem barrar produtores regulares, aponta FGV",
+   "url": "https://www.canalrural.com.br/agricultura/agronegocio/credito-rural-falhas-ambientais-podem-barrar-produtores-regulares-aponta-fgv/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T18:10:09Z"
+  },
   {
    "title": "Venda de sêmen de brangus dispara mais de 35% e deve superar 1 milhão de doses",
    "url": "https://www.canalrural.com.br/pecuaria/venda-de-semen-de-brangus-dispara-mais-de-35-e-deve-superar-1-milhao-de-doses/",
@@ -168,12 +174,6 @@
    "time": "2026-12-23T14:46:46Z"
   },
   {
-   "title": "Calor e seca: veja como preparar o rebanho para o verão",
-   "url": "https://www.canalrural.com.br/pecuaria/calor-e-seca-veja-como-preparar-o-rebanho-para-o-verao/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T14:01:00Z"
-  },
-  {
    "title": "Inpasa estreia em Goiás com usina de R$ 2,4 bi e avança em plano de expansão",
    "url": "https://agfeed.com.br/negocios/inpasa-estreia-em-goias-com-usina-de-r-24-bi-e-avanca-em-plano-de-expansao",
    "source": "AgFeed",
@@ -218,16 +218,34 @@
  ],
  "mundo": [
   {
-   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T18:28:52Z"
-  },
-  {
    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "time": "2026-12-23T18:21:04Z"
+   "time": "2026-12-23T18:43:15Z"
+  },
+  {
+   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T18:41:32Z"
+  },
+  {
+   "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T18:41:29Z"
+  },
+  {
+   "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+   "source": "The New York Times",
+   "time": "2026-12-23T18:31:57Z"
+  },
+  {
+   "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+   "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T18:27:32Z"
   },
   {
    "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
@@ -246,18 +264,6 @@
    "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-23T17:36:55Z"
-  },
-  {
-   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T17:33:34Z"
-  },
-  {
-   "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-   "source": "The New York Times",
-   "time": "2026-12-23T17:25:34Z"
   },
   {
    "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T16:54:36Z"
-  },
-  {
-   "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-   "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T16:34:23Z"
   }
  ],
  "brasil_no_mundo": [
