@@ -375,7 +375,7 @@ def prompt(sector, items, nums, fx, today):
     for it in items:
         tag = f' [{it["tag"]}]' if it.get('tag') else ''
         lines.append(f'{it["id"]} | {it["source"]}{tag} | {it["time"][5:16].replace("T", " ")} | {it["title"]}')
-    lines += ['', 'Escolha de 3 a 5 sinais, só do foco do setor, e entregue o brief. A abertura fala só dos sinais escolhidos.']
+    lines += ['', 'Escolha de 3 a 5 sinais, só do foco do setor, e entregue o brief. A abertura fala só dos três sinais de maior peso.']
     return '\n'.join(lines)
 
 
@@ -522,10 +522,13 @@ def weight_dot(n):
     return SIG if n >= 4 else CO if n == 3 else '#9AA0B4'
 
 
+EMAIL_SIGNALS = 3  # the free Morning Brief carries the three heaviest; the archive and the Termômetro keep all of them
+
+
 def render(sector, answer, items, nums, fx, today, unsubscribe='{{{RESEND_UNSUBSCRIBE_URL}}}', extra=None):
     """The e-mail follows the site: cobalt opening, white sections with serif titles, dark footer."""
     by = {it['id']: it for it in items}
-    sig = sorted(answer['sinais'], key=lambda s: -s['peso'])
+    sig = sorted(answer['sinais'], key=lambda s: -s['peso'])[:EMAIL_SIGNALS]
     e = html.escape
     subj = subject(sector, len(sig), today, extra)
     pre = answer['abertura'].strip()

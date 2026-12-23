@@ -27,7 +27,7 @@ DIAS_EN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', '
 
 TXT = {
     'pt': {
-        'lang': 'pt-BR', 'locale': 'pt_BR', 'og': 'og-pt-3.png', 'base': 'conjuntura/', 'home': '/', 'buy': 'Testar grátis',
+        'lang': 'pt-BR', 'locale': 'pt_BR', 'og': 'og-pt-3.png', 'base': 'conjuntura/', 'home': '/', 'buy': 'Receber grátis',
         'hub_title': 'Resumo da conjuntura: o que importa agora no Brasil | NowHawk',
         'hub_h1': 'Resumo da conjuntura.',
         'hub_lead': 'Os três fatos das últimas horas que mais importam para quem dirige empresas no Brasil, cada um com o motivo, '
@@ -45,14 +45,14 @@ TXT = {
         'prev': '← {d}', 'next': '{d} →', 'all': 'Todos os dias',
         'note': 'Informação e análise de notícias públicas, não recomendação de investimento.',
         'box_h': 'Quer isso para o seu setor?',
-        'box_p': 'O Morning Brief traz, todo dia útil antes das 7h, os 3 a 5 sinais que mais importam para o seu setor, '
-                 'com o motivo e a fonte de cada um. 7 dias grátis, sem cartão. Depois, R$&nbsp;19,90 por mês, só se você quiser.',
-        'box_a': 'Assinar o Morning Brief', 'box_href': '/#start', 'try': 'Testar 7 dias grátis', 'try_href': '/#teste',
+        'box_p': 'O Morning Brief traz, todo dia útil antes das 7h, os 3 sinais que mais importam para o seu setor, '
+                 'com o motivo e a fonte de cada um. Grátis, sem cartão e sem prazo para acabar.',
+        'box_a': 'Para empresas', 'box_href': '/#teams', 'try': 'Receber grátis', 'try_href': '/#teste',
         'at': 'às', 'alt': 'English',
         'headline': 'Resumo da conjuntura de {d}', 'day_link': 'Ver todos os resumos do dia',
     },
     'en': {
-        'lang': 'en', 'locale': 'en_US', 'og': 'og-en-3.png', 'base': 'en/big-picture/', 'home': '/en/', 'buy': 'Try it free',
+        'lang': 'en', 'locale': 'en_US', 'og': 'og-en-3.png', 'base': 'en/big-picture/', 'home': '/en/', 'buy': 'Get it free',
         'hub_title': "Brazil's big picture, hour by hour | NowHawk",
         'hub_h1': "Brazil's big picture.",
         'hub_lead': 'The three developments of the last hours that matter most to people who run businesses in Brazil, each with '
@@ -71,9 +71,9 @@ TXT = {
         'prev': '← {d}', 'next': '{d} →', 'all': 'All days',
         'note': 'Information and analysis of public news, not investment advice.',
         'box_h': 'Want this for your sector?',
-        'box_p': 'The Morning Brief brings the 3 to 5 signals that matter most to your sector, every weekday before 7:00 '
-                 'Brasília time, each with why it matters and its source. In Portuguese. 7 days free, no card. Then R$&nbsp;19.90 a month, only if you want it.',
-        'box_a': 'Subscribe to the Morning Brief', 'box_href': '/en/#start', 'try': 'Try it free for 7 days', 'try_href': '/en/#teste',
+        'box_p': 'The Morning Brief brings the 3 signals that matter most to your sector, every weekday before 7:00 '
+                 'Brasília time, each with why it matters and its source. In Portuguese. Free, no card, no end date.',
+        'box_a': 'For companies', 'box_href': '/en/#teams', 'try': 'Get it free', 'try_href': '/en/#teste',
         'at': 'at', 'alt': 'Português',
         'headline': "Brazil's big picture on {d}", 'day_link': "See all of the day's summaries",
     },
@@ -82,7 +82,7 @@ TXT = {
 FOOT_EN = ('<footer class="foot"><div class="w">' + ENDERECO_RODAPE.replace('Endereço comercial', 'Business address').replace('CEP&nbsp;01452-001', '01452-001, Brazil') + '<span>© 2026 NowHawk. All rights reserved.</span>'
            '<nav aria-label="Footer"><a href="/en/">Home</a><a href="/en/#radar">Live radar</a><a href="/en/big-picture/">Big picture</a>'
            '<a href="/exemplo/">Sample brief</a><a href="/setores/">Sectors</a><a href="/indicadores/">Indicators</a><a href="/copom/">Copom</a>'
-           '<a href="/en/#start">Subscribe</a><a href="/termos/">Terms</a><a href="/privacidade/">Privacy</a><a href="/">Português</a><a href="https://www.youtube.com/@nowhawk" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/company/nowhawk/" rel="me noopener">LinkedIn</a><a href="https://www.instagram.com/nowhawkintelligence/" rel="me noopener">Instagram</a></nav>'
+           '<a href="/en/#start">Pricing</a><a href="/termos/">Terms</a><a href="/privacidade/">Privacy</a><a href="/">Português</a><a href="https://www.youtube.com/@nowhawk" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/company/nowhawk/" rel="me noopener">LinkedIn</a><a href="https://www.instagram.com/nowhawkintelligence/" rel="me noopener">Instagram</a></nav>'
            '<span class="cr">Site by NeuroplianceLAB</span></div></footer>')
 
 
@@ -383,7 +383,7 @@ def build_edition(slug, recs, idx, out_dir, icon_tag, mark):
 {setores.card(rec, mark)}
 <p class="note">Informação e análise de notícias públicas, não recomendação de investimento.</p>
 <nav class="pn" aria-label="Outras edições">{''.join(nav)}</nav>
-<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba a de amanhã antes das 7h.</h2><p>{setores.PRICE}</p><a class="btn" href="/?setor={slug}#teste">Testar 7 dias grátis</a><a class="try" href="/?setor={slug}#start">Assinar {esc(name)}</a></aside>
+<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba a de amanhã antes das 7h.</h2><p>{setores.PRICE}</p><a class="btn" href="/?setor={slug}#teste">Receber grátis</a><a class="try" href="/#teams">Para empresas</a></aside>
 </main>
 {setores.FOOT}
 </body>

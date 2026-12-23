@@ -1,4 +1,4 @@
-"""/videos/ and one page per video: what the video says, every number with its source, and the invitation to the free week.
+"""/videos/ and one page per video: what the video says, every number with its source, and the invitation to the free Morning Brief.
 
 The texts come from the approved scripts of the videos. A video that already has an article (/artigos/) keeps it as its
 page, so the same text never lives at two addresses; the list links there. build_all() returns sitemap rows plus the urls
@@ -127,7 +127,7 @@ def build_video(v, out_dir, icon_tag):
             f'<img src="/assets/{v["img"]}" width="1280" height="720" alt="{esc(v["alt"])}"></a>'
             f'<figcaption>Assista no YouTube ({v["dur"]})</figcaption></figure>\n'
             f'<div class="vgo"><p><b>Todo dia tem um número assim que mexe com o seu setor.</b> O NowHawk manda por e-mail, antes das 7h, com a fonte.</p>'
-            f'<a class="btn" href="/?setor={v["setor"]}#teste">Testar 7 dias grátis</a></div>\n'
+            f'<a class="btn" href="/?setor={v["setor"]}#teste">Receber grátis</a></div>\n'
             f'{secs}<section class="sec" id="fontes" aria-labelledby="vf"><h2 id="vf">Cada número, com a fonte</h2>\n<ul class="fonts">{rows}</ul>\n'
             f'<p class="src2">Números lidos em {data_longa(v["published"])}. Informação e análise, não recomendação de investimento.</p></section>\n'
             '<p class="note"><a href="/videos/">Ver todos os vídeos</a></p>\n')

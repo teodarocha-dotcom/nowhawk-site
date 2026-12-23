@@ -701,7 +701,7 @@ def build_metodo(out_dir, icon_tag):
 <section class="sec" aria-labelledby="m2"><h2 id="m2">Só o que a fonte publicou</h2>
 <p>Nenhum fato, número, nome ou data além do que a fonte publicou. Quando a notícia não basta para afirmar um efeito, dizemos o que acompanhar, em vez de adivinhar. Manchetes em outra língua são traduzidas de forma fiel.</p></section>
 <section class="sec" aria-labelledby="m3"><h2 id="m3">Só o que muda decisões</h2>
-<p>Cada Morning Brief traz de 3 a 5 sinais que importam para empresas do <a href="/setores/">seu setor</a>, nunca dois sobre o mesmo fato. Crimes isolados, esportes, celebridades e curiosidades ficam de fora.</p>
+<p>Cada Morning Brief traz os 3 sinais que mais importam para empresas do <a href="/setores/">seu setor</a>, nunca dois sobre o mesmo fato. Crimes isolados, esportes, celebridades e curiosidades ficam de fora.</p>
 <p>Cada sinal tem um peso de 1 a 5: <b>5</b> muda decisões desta semana, <b>3</b> merece atenção e <b>1</b> é contexto que vale saber. Os pesos de todos os setores, dia a dia, formam o <a href="/termometro/">Termômetro NowHawk</a>.</p></section>
 <section class="sec" aria-labelledby="m4"><h2 id="m4">Inteligência artificial, com regras e checagem</h2>
 <p>Usamos inteligência artificial para ler as fontes e escrever os sinais, sempre com regras fixas. Antes de cada envio, uma checagem automática confere se cada sinal corresponde a uma notícia real, com a fonte e o link, e se nenhum texto recomenda investimento. O que não passa na checagem não é enviado.</p></section>
@@ -884,7 +884,7 @@ def build_termometro(out_dir, icon_tag):
 <p class="lead">Quanto o noticiário pesou em cada setor da economia, todo dia útil. {lead_txt}</p>
 {now_html}
 <section class="sec" aria-labelledby="t3"><h2 id="t3">Como é medido</h2>
-<p>Todo dia útil, o Morning Brief de cada setor escolhe de 3 a 5 sinais nas manchetes mais recentes e dá a cada um um peso de 1 a 5: <b>5</b> muda decisões desta semana, <b>3</b> merece atenção e <b>1</b> é contexto. Os <a href="/metodo/">nossos padrões</a> explicam as regras.</p>
+<p>Todo dia útil, o NowHawk escolhe de 3 a 5 sinais de cada setor nas manchetes mais recentes e dá a cada um um peso de 1 a 5: <b>5</b> muda decisões desta semana, <b>3</b> merece atenção e <b>1</b> é contexto. Os <a href="/metodo/">nossos padrões</a> explicam as regras.</p>
 <ul class="chg">
 <li><b>Peso total:</b> a soma dos pesos dos sinais do dia, de 0 a 25. Quanto maior, mais coisa relevante para o setor apareceu no noticiário.</li>
 <li><b>Sinais fortes:</b> quantos sinais tiveram peso 4 ou 5.</li>
@@ -972,7 +972,7 @@ def build_imprensa(out_dir, icon_tag, data, today):
 <li><a href="/boletim-focus/">Todas as edições do Boletim Focus</a> e <a href="/ipca/">todos os IPCAs</a>, uma página para cada.</li>
 </ul></section>
 <section class="sec" aria-labelledby="p4"><h2 id="p4">Sobre o NowHawk</h2>
-<p>Todo dia útil, antes das 7h, o Morning Brief chega por e-mail com os 3 a 5 fatos que podem mudar decisões em um de nove setores, cada um com peso de 1 a 5, o motivo e a fonte. Criado por <a href="/quem-faz/">Tenório Rocha</a>. Os compromissos editoriais estão em <a href="/metodo/">Nossos padrões</a>. O NowHawk não faz recomendação de investimento e não toma lado político.</p>
+<p>Todo dia útil, antes das 7h, o Morning Brief chega por e-mail com os 3 fatos que mais podem mudar decisões em um de nove setores, cada um com peso de 1 a 5, o motivo e a fonte. Criado por <a href="/quem-faz/">Tenório Rocha</a>. Os compromissos editoriais estão em <a href="/metodo/">Nossos padrões</a>. O NowHawk não faz recomendação de investimento e não toma lado político.</p>
 <p><a href="/assets/logo.png">Baixar o logo (PNG)</a></p></section>
 <section class="sec" aria-labelledby="p5"><h2 id="p5">Fale com a gente</h2>
 <p>Pedidos de entrevista, dados ou esclarecimentos: contato@nowhawk.com.</p></section>

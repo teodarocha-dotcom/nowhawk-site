@@ -1,4 +1,4 @@
-// Shared pieces of the free-week sign-up (Semana grátis): CORS, Resend calls, the signed link and the e-mails.
+// Shared pieces of the free Morning Brief sign-up: CORS, Resend calls, the signed link and the e-mails.
 import CFG from "./config.json"
 
 export const SITE = "https://nowhawk.com"
@@ -68,6 +68,15 @@ async function hmacKey(): Promise<CryptoKey> {
   // derived from the Resend key, so there is no second secret to keep
   const raw = await crypto.subtle.digest("SHA-256", enc.encode("nowhawk-semana-gratis|" + apiKey()))
   return crypto.subtle.importKey("raw", raw, { name: "HMAC", hash: "SHA-256" }, false, ["sign", "verify"])
+}
+
+// Is this address getting the Morning Brief now? In the list and not unsubscribed. When Resend does not say which lists
+// it is in, an existing subscribed contact counts as in: nobody gets a second welcome by mistake.
+export async function inList(email: string, found: { status: number; data: any }): Promise<boolean> {
+  if (found.status !== 200 || !found.data?.email || found.data.unsubscribed) return false
+  const r = await resend("GET", `/contacts/${encodeURIComponent(email)}/segments`)
+  if (r.status !== 200 || !Array.isArray(r.data?.data)) return true
+  return r.data.data.some((x: any) => x?.id === CFG.segment_id)
 }
 
 export async function sign(data: { e: string; s: string; x: number }): Promise<string> {

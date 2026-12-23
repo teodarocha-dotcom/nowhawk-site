@@ -8,7 +8,7 @@ from divulgacoes import page, crumbs, esc, SITE
 
 URL = SITE + 'radar-executivo/'
 TITLE = 'Radar executivo: notícias filtradas por setor | NowHawk'
-DESC = ('O NowHawk lê fontes públicas a cada 15 minutos e entrega, antes das 7h, os 3 a 5 fatos que pesam no seu setor, '
+DESC = ('O NowHawk lê fontes públicas a cada 15 minutos e entrega, antes das 7h, os 3 fatos que pesam no seu setor, '
         'com peso de 1 a 5 e a fonte de cada linha.')
 
 SETORES = [('varejo', 'Varejo e consumo'), ('financas', 'Serviços financeiros'), ('tecnologia', 'Tecnologia'),
@@ -31,9 +31,9 @@ FAQ = [
      'cada envio.'),
     ('O NowHawk recomenda investimentos?',
      'Não. É informação e análise. O NowHawk não recomenda comprar, vender ou manter ativos e não toma lado político.'),
-    ('Quanto custa e como eu testo?',
-     'O radar ao vivo do site é gratuito. O Morning Brief custa R$ 19,90 por mês ou R$ 199 por ano. Para testar, escolha o '
-     'seu setor e deixe o seu e-mail: são 7 dias grátis, sem cartão.'),
+    ('Quanto custa?',
+     'O radar ao vivo do site e o Morning Brief são gratuitos: escolha o seu setor e deixe o seu e-mail. Para diretoria, '
+     'comercial e compras, o NowHawk Empresas custa R$ 490 por mês, para até 5 pessoas, com 30 dias de teste.'),
 ]
 
 CSS = """
@@ -64,11 +64,11 @@ def build(out_dir, icon_tag):
     body = f"""{crumbs(trail)}
 <h1>Radar executivo: notícias filtradas por setor.</h1>
 <p class="lead">Um radar executivo lê as notícias por você e entrega só o que pode mudar uma decisão no seu setor. O NowHawk faz isso a cada 15 minutos, com fontes públicas do Brasil e do mundo, e manda o resultado por e-mail todo dia útil, antes das 7h.</p>
-<div class="cta2"><a class="btn btn-co" href="/#teste">Testar 7 dias grátis</a><a class="try" href="/exemplo/">Ver um Morning Brief de verdade</a></div>
+<div class="cta2"><a class="btn btn-co" href="/#teste">Receber grátis</a><a class="try" href="/exemplo/">Ver um Morning Brief de verdade</a></div>
 <section class="sec" aria-labelledby="r1"><h2 id="r1">Como o NowHawk filtra as notícias</h2>
 <ol class="steps">
 <li><b>Lê.</b> Fontes públicas do Brasil e do mundo, 96 vezes por dia: Agência Brasil, Canal Rural, AgFeed, BBC, Al Jazeera, DW, France 24, The Guardian, NPR, ONU News, CNBC e The New York Times, além do Banco Central e do IBGE.</li>
-<li><b>Escolhe.</b> Para cada um dos nove setores, separa de 3 a 5 fatos que podem mudar uma decisão. Crimes isolados, esportes, celebridades e curiosidades ficam de fora.</li>
+<li><b>Escolhe.</b> Para cada um dos nove setores, separa os fatos que podem mudar uma decisão e fica com os 3 de maior peso. Crimes isolados, esportes, celebridades e curiosidades ficam de fora.</li>
 <li><b>Pesa.</b> Cada fato ganha um peso de 1 a 5: 5 muda decisões desta semana, 3 merece atenção e 1 é contexto que vale saber. Junto vêm o motivo e o link da fonte original.</li>
 <li><b>Entrega.</b> Todo dia útil, antes das 7h, no seu e-mail. O <a href="/#radar">radar ao vivo</a> do site é gratuito e se atualiza a cada 15 minutos.</li>
 </ol></section>
@@ -79,14 +79,14 @@ def build(out_dir, icon_tag):
 <ul class="setl">{setl}</ul></section>
 <section class="sec" aria-labelledby="r4"><h2 id="r4">Radar executivo, clipping ou newsletter</h2>
 <div class="scroll"><table class="tbl cmp"><thead><tr><th scope="col"><span class="vh">Comparação</span></th><th scope="col">Radar executivo NowHawk</th><th scope="col">Clipping</th><th scope="col">Newsletter</th></tr></thead><tbody>
-<tr><th scope="row">O que entrega</th><td>De 3 a 5 fatos que pesam no seu setor</td><td>Todas as menções a um tema ou marca</td><td>O mesmo resumo para todos os leitores</td></tr>
+<tr><th scope="row">O que entrega</th><td>Os 3 fatos que mais pesam no seu setor</td><td>Todas as menções a um tema ou marca</td><td>O mesmo resumo para todos os leitores</td></tr>
 <tr><th scope="row">Quem filtra</th><td>O NowHawk, por setor, com peso de 1 a 5</td><td>Você, depois de receber</td><td>O editor, pensando no público geral</td></tr>
 <tr><th scope="row">Quando chega</th><td>Radar a cada 15 minutos; e-mail todo dia útil antes das 7h</td><td>Varia</td><td>Em geral, uma vez por dia</td></tr>
 <tr><th scope="row">Fonte de cada linha</th><td>Sempre, com link</td><td>Depende do serviço</td><td>Depende do serviço</td></tr>
 </tbody></table></div></section>
 <section class="sec" aria-labelledby="r5"><h2 id="r5">Quanto custa</h2>
-<p>O radar ao vivo do site é gratuito. O Morning Brief custa R$ 19,90 por mês ou R$ 199 por ano, com um setor por assinatura. Dá para testar por 7 dias sem cartão, e nada é cobrado no fim. Para equipes, montamos uma <a href="/#teams">proposta</a>.</p>
-<div class="cta2"><a class="btn btn-co" href="/#teste">Testar 7 dias grátis</a></div></section>
+<p>O radar ao vivo do site e o Morning Brief são gratuitos, sem cartão e sem prazo para acabar. Para diretoria, comercial e compras, o <a href="/#teams">NowHawk Empresas</a> custa R$ 490 por mês, para até 5 pessoas, e começa com indústria e logística.</p>
+<div class="cta2"><a class="btn btn-co" href="/#teste">Receber grátis</a></div></section>
 <section class="sec qa" aria-labelledby="r6"><h2 id="r6">Perguntas frequentes</h2>
 {qa}</section>
 <p class="src2"><i>Informação e análise, não recomendação de investimento.</i> Veja <a href="/metodo/">nossos padrões</a>.</p>
@@ -97,7 +97,7 @@ def build(out_dir, icon_tag):
     return URL
 
 
-MODIFIED = '2026-12-21'
+MODIFIED = '2026-12-23'
 
 
 def build_all(out_dir, home_html):

@@ -99,7 +99,7 @@ def negocio():
                        'plano': plan, 'valor': round(value, 2)})
         start = max(paid, asaas.day(p.get('dueDate')) or paid)
         until = start + timedelta(days=asaas.PLANS[plan]['days'] + asaas.GRACE_DAYS)
-        w = windows.setdefault(p['customer'], {}).setdefault(slug, {'first': paid, 'until': until, 'plan': plan})
+        w = windows.setdefault(p['customer'], {}).setdefault(slug, {'first': paid, 'until': until, 'plan': plan, 'valor': value})
         w['first'], w['until'] = min(w['first'], paid), max(w['until'], until)
 
     def active_on(d):
@@ -136,7 +136,7 @@ def negocio():
         'novos_30': sum(1 for c, f in first_of.items() if f >= TODAY - timedelta(days=30)),
         'sairam_30': sum(1 for c in windows if c not in people and TODAY - timedelta(days=30) <= last_of[c] < TODAY),
         'reembolsos_30': refunds_30,
-        'mrr': round(por_plano['mensal'] * asaas.PLANS['mensal']['value'] + por_plano['anual'] * asaas.PLANS['anual']['value'] / 12, 2),
+        'mrr': round(sum(w['valor'] / (12 if w['plan'] == 'anual' else 1) for _, _, w in subs), 2),
         'receita_mes': {'bruto': this_m[1], 'liquido': this_m[2], 'vendas': this_m[3]},
         'receita_mes_anterior': {'bruto': last_m[1], 'liquido': last_m[2], 'vendas': last_m[3]},
         'receita_12m': round(sum(m[1] for m in mes_lista), 2),
@@ -167,8 +167,6 @@ def lista():
         members = asaas.segment_members(cfg)
         out['leitores'] = sum(1 for u in members.values() if not u)
         out['descadastrados'] = sum(1 for u in members.values() if u)
-        if cfg.get('trial_segment_id'):
-            out['semana_gratis'] = len(asaas.segment_contacts(cfg['trial_segment_id']))
     except (Exception, SystemExit) as e:
         out['erro'] = quiet(e)
     # The public state file no longer keeps broadcast ids (they showed which sectors have readers):

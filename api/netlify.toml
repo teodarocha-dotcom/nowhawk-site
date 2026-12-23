@@ -1,4 +1,4 @@
-# NowHawk API: the free-week sign-up (Semana grátis). Two functions, no build step.
+# NowHawk API: the free Morning Brief sign-up. Two functions, no build step.
 [build]
   publish = "public"
   command = "echo sem build"

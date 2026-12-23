@@ -1,5 +1,5 @@
 /* NowHawk: eventos do funil para o contador de visitas (Umami, sem cookies).
-   Nenhum dado pessoal é enviado: só o nome do evento, o setor escolhido e o plano. */
+   Nenhum dado pessoal é enviado: só o nome do evento e o setor escolhido. */
 (function () {
   'use strict';
   /* nowhawk.com/#nao-contar tira este navegador da contagem; nowhawk.com/#contar coloca de volta. */
@@ -18,27 +18,24 @@
     setTimeout(function () { if (b.parentNode) b.parentNode.removeChild(b); }, 7000);
   })();
   function t(nome, dados) { try { if (window.umami && window.umami.track) window.umami.track(nome, dados || {}); } catch (e) {} }
-  function setor() { var c = document.querySelector('#sub-sec .chip[aria-pressed="true"]'); return c ? (c.getAttribute('data-v') || '') : ''; }
+  function setor() { var c = document.getElementById('h-sec'); return c ? (c.value || '') : ''; }
   function visto(id, nome) {
     var el = document.getElementById(id), foi = false;
     if (!el || !window.MutationObserver) return;
     new MutationObserver(function () { if (!el.hidden && !foi) { foi = true; t(nome, { setor: setor() }); } })
       .observe(el, { attributes: true, attributeFilter: ['hidden'] });
   }
-  visto('h-ok', 'semana_gratis_pedida');       /* primeira tela: a mensagem "Olhe o seu e-mail" apareceu */
-  visto('tr-ok', 'semana_gratis_pedida');      /* o mesmo, no formulário da seção de planos */
+  visto('h-ok', 'brief_gratis_pedido');        /* primeira tela: a mensagem "Olhe o seu e-mail" apareceu */
   (function () {                               /* o setor escolhido na primeira tela, uma vez por visita */
     var s = document.getElementById('h-sec'), foi = false;
     if (s) s.addEventListener('change', function () { if (s.value && !foi) { foi = true; t('setor_escolhido', { setor: s.value }); } });
   })();
-  visto('tm-done', 'demonstracao_pedida');     /* o pedido de demonstração para equipes foi enviado */
+  visto('tm-done', 'teste_empresa_pedido');    /* o pedido de teste para empresas foi enviado */
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a') : null; if (!a) return;
     var h = a.getAttribute('href') || '';
-    if (/^https:\/\/(www\.)?asaas\.com\//.test(h)) {
-      var p = document.querySelector('.sub-p[aria-pressed="true"]');
-      t('clique_pagar', { plano: p ? (p.getAttribute('data-plan') || '') : '', setor: setor() });
-    } else if (h === '#teste') { t('clique_semana_gratis'); }
-    else if (h === '#start' && a.id !== 'sub-go') { t('clique_assinar'); }
+    if (/#teste$/.test(h)) { t('clique_brief_gratis'); }
+    else if (/#(teams|tm-d)$/.test(h)) { t('clique_empresas'); }
+    else if (h === '#start' || h === '#pricing') { t('clique_planos'); }
   }, true);
 })();

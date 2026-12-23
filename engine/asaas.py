@@ -1,20 +1,17 @@
-"""NowHawk subscriptions, paid through Asaas, delivered by the Morning Brief.
+"""Payments made on Asaas, connected to the Morning Brief.
 
-  python3 engine/asaas.py setup    create the payment links (each sector x monthly / annual) once and save
-                                   their public addresses in data/assinar.json; safe to run again
-  python3 engine/asaas.py sync     find who paid, add them to the Morning Brief with a welcome email,
-                                   take out who stopped paying, and end each free week (Semana grátis)
-                                   after 7 days; runs with every radar update
+  python3 engine/asaas.py sync     find who paid through one of our links and make sure they get the Morning
+                                   Brief, with a welcome email; runs with every radar update
   python3 engine/asaas.py status   print counts only
+
+The Morning Brief is free (December 2026): nobody is taken out of the list for not paying, and there is no trial to end.
+The old payment links stay in data/assinar.json only so a payment made on one of them is still recognised, until they
+are gone from Asaas; sync switches them off (a link can be switched on again there). Companies (NowHawk Empresas) are charged by hand in Asaas after the 30-day trial.
 
 Needs the ASAAS_API_KEY secret (and RESEND_API_KEY for sync). The repository and its workflow logs are public,
 so no e-mail address, name, subscriber count or sale is ever printed or written here. Asaas shows the sales.
 Every sector is written each morning (data/brief-config.json "active" lists them all), so a reader can switch
 sector on the preference page at any time.
-
-The free week: the sign-up at nowhawk-api.netlify.app (api/) puts a confirmed address in "Morning Brief" and in
-"Semana grátis". Seven days after that, sync takes it out of both lists and sends one e-mail with the links to
-subscribe, unless the person paid: then it only leaves "Semana grátis" and gets the usual welcome.
 """
 import json
 import os
@@ -33,18 +30,15 @@ ROOT = brief.ROOT
 LINKS = os.path.join(ROOT, 'data', 'assinar.json')
 API = os.environ.get('ASAAS_API_URL', 'https://api.asaas.com/v3').rstrip('/')
 SITE = 'https://nowhawk.com'
-SUCCESS_URL = SITE + '/bem-vindo/'
 BRT = timezone(timedelta(hours=-3))
 
 # what each plan buys: the days one payment covers, plus a few days to pay a renewal late
 PLANS = {
-    'mensal': {'value': 19.90, 'cycle': 'MONTHLY', 'name': 'plano mensal', 'days': 31},
-    'anual': {'value': 199.00, 'cycle': 'YEARLY', 'name': 'plano anual', 'days': 366},
+    'mensal': {'days': 31},
+    'anual': {'days': 366},
 }
 GRACE_DAYS = 7
 FRESH_DAYS = 3          # a sector bought this recently is switched on even for an existing reader
-LAPSE_LOOKBACK = 30     # readers whose paid period ended up to this many days ago are taken out of the list
-TRIAL_DAYS = 7          # the free week, counted from the confirmation (the contact's creation in Resend)
 PAID = {'RECEIVED', 'CONFIRMED', 'RECEIVED_IN_CASH'}
 NAMES = {s[0]: (s[1], s[2]) for s in brief.SECTORS}
 EMAIL_RE = re.compile(r'[^@\s"<>]+@[^@\s"<>]+\.[^@\s"<>]+')
@@ -106,75 +100,6 @@ def day(v):
 
 def today():
     return datetime.now(BRT).date()
-
-
-# ---------------------------------------------------------------- links
-def ref(slug, plan):
-    return f'nowhawk:{slug}:{plan}'
-
-
-def link_body(slug, plan, callback=True):
-    long, _ = NAMES[slug]
-    p = PLANS[plan]
-    body = {
-        'name': f'NowHawk Morning Brief, {long}, {p["name"]}',
-        'description': (f'E-mail em dias úteis, antes das 7h, com os sinais do dia para {long}, cada um com a fonte. '
-                        'Informação e análise, não recomendação de investimento. Cancele quando quiser. '
-                        'Você tem 7 dias para desistir e receber o valor de volta.'),
-        'billingType': 'UNDEFINED', 'chargeType': 'RECURRENT', 'subscriptionCycle': p['cycle'],
-        'value': p['value'], 'dueDateLimitDays': 3, 'notificationEnabled': True,
-        'externalReference': ref(slug, plan),
-    }
-    if callback:
-        body['callback'] = {'successUrl': SUCCESS_URL, 'autoRedirect': True}
-    return body
-
-
-def setup():
-    saved = brief.load(LINKS, {})
-    links = saved.get('links') or {}
-    existing = {}
-    for x in pages('/paymentLinks'):
-        if x.get('deleted') or x.get('active') is False:
-            continue
-        existing.setdefault(x.get('externalReference') or '', x)
-    made = reused = 0
-    callback_ok = True
-    for slug in NAMES:
-        for plan in PLANS:
-            have = existing.get(ref(slug, plan))
-            if not have:
-                try:
-                    have = asaas('POST', '/paymentLinks', link_body(slug, plan))
-                except RuntimeError as e:
-                    if not re.search(r'callback|successUrl|dom[ií]nio|site', str(e), re.I):
-                        raise
-                    callback_ok = False
-                    have = asaas('POST', '/paymentLinks', link_body(slug, plan, callback=False))
-                made += 1
-            else:
-                reused += 1
-            links.setdefault(slug, {})[plan] = {'id': have['id'], 'url': have.get('url'), 'valor': PLANS[plan]['value']}
-    # links made before the site was registered in Asaas get the return to nowhawk.com/bem-vindo/ now
-    if not saved.get('callback') or not callback_ok:
-        callback_ok = True
-        for slug in links:
-            for plan, v in links[slug].items():
-                try:
-                    asaas('PUT', f'/paymentLinks/{v["id"]}', {'callback': {'successUrl': SUCCESS_URL, 'autoRedirect': True}})
-                except RuntimeError:
-                    callback_ok = False
-    missing = [f'{s}/{p}' for s in links for p, v in links[s].items() if not v.get('url')]
-    brief.save(LINKS, {'updated': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
-                       'callback': callback_ok, 'links': links})
-    print(f'{made} links criados, {reused} já existiam. Volta para o site depois de pagar: '
-          f'{"ligada" if callback_ok else "DESLIGADA"}.')
-    if not callback_ok:
-        print('Para ligar a volta ao site: no Asaas, abra Minha conta, aba Informações, coloque o site '
-              'https://nowhawk.com e salve. Depois rode este modo de novo.')
-    if missing:
-        raise SystemExit('Links sem endereço: ' + ', '.join(missing))
-    return 0
 
 
 # ---------------------------------------------------------------- who paid
@@ -239,41 +164,6 @@ def segment_members(cfg):
     return out
 
 
-def segment_contacts(seg_id):
-    """{email (lower case): contact} for everyone in a Resend segment; each contact has created_at and unsubscribed."""
-    out, after = {}, None
-    for _ in range(200):
-        q = {'segment_id': seg_id, 'limit': 100}
-        if after:
-            q['after'] = after
-        got = brief.resend('GET', '/contacts?' + urllib.parse.urlencode(q))
-        data = got.get('data') or []
-        for c in data:
-            if c.get('email'):
-                out[c['email'].lower()] = c
-        if not got.get('has_more') or not data:
-            break
-        after = data[-1].get('id')
-    return out
-
-
-def created_at(c):
-    """Resend's creation time (UTC), as '2026-12-20 03:22:41.123+00' or ISO; None when it cannot be read."""
-    m = re.match(r'(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})', str(c.get('created_at') or ''))
-    if not m:
-        return None
-    return datetime(*map(int, m.groups()), tzinfo=timezone.utc)
-
-
-def leave_segment(seg_id, email):
-    """Take a contact out of a segment; not being in it counts as done."""
-    try:
-        brief.resend('DELETE', f'/contacts/{urllib.parse.quote(email)}/segments/{seg_id}')
-    except RuntimeError as e:
-        if 'HTTP 404' not in str(e):
-            raise
-
-
 def contact_topics(cfg, email):
     try:
         got = brief.resend('GET', f'/contacts/{urllib.parse.quote(email)}/topics')
@@ -296,10 +186,6 @@ def add_reader(cfg, email, slugs, known):
     brief.resend('POST', f'/contacts/{e}/segments/{cfg["segment_id"]}', {})
     brief.resend('PATCH', f'/contacts/{e}', {'unsubscribed': False})
     brief.resend('PATCH', f'/contacts/{e}/topics', topics)
-
-
-def remove_reader(cfg, email):
-    brief.resend('DELETE', f'/contacts/{urllib.parse.quote(email)}/segments/{cfg["segment_id"]}')
 
 
 def email_html(title, paras, cta=None):
@@ -342,56 +228,13 @@ def welcome(cfg, email, slugs, plan, added=False):
     brief.resend('POST', '/emails', payload)
 
 
-def trial_end(cfg, email, slug, links):
-    name = NAMES[slug][0] if slug in NAMES else None
-    plans = links.get(slug) or {}
-    year, month = (plans.get('anual') or {}).get('url'), (plans.get('mensal') or {}).get('url')
-    title = 'Sua semana grátis acabou.'
-    paras = [(f'Esperamos que o Morning Brief de <b>{name}</b> tenha chegado antes das suas reuniões nesta semana.' if name
-              else 'Esperamos que o Morning Brief tenha chegado antes das suas reuniões nesta semana.'),
-             'Para continuar recebendo todo dia útil antes das 7h, assine por <b>R$&nbsp;199 por ano</b> (dois meses grátis) '
-             + (f'ou por <a href="{month}" style="color:#1534C9">R$&nbsp;19,90 por mês</a>. ' if month else 'ou por R$&nbsp;19,90 por mês. ')
-             + 'O pagamento é no Asaas, com Pix, boleto ou cartão, e você tem 7 dias para desistir e receber o valor de volta.',
-             'Se não quiser continuar, não precisa fazer nada. Este é o último e-mail sobre a semana grátis.']
-    cta = ('Assinar por R$ 199 por ano', year) if year else ('Assinar o Morning Brief', SITE + '/#start')
-    payload = {'from': cfg['from'], 'to': [email], 'subject': 'Sua semana grátis acabou | NowHawk',
-               'html': email_html(title, paras, cta),
-               'text': title + '\n\n' + '\n\n'.join(re.sub('<[^>]+>', '', p).replace('&nbsp;', ' ') for p in paras)
-               + f'\n\n{cta[0]}: {cta[1]}' + (f'\nPlano mensal: {month}' if month else '')}
-    if cfg.get('reply_to'):
-        payload['reply_to'] = cfg['reply_to']
-    brief.resend('POST', '/emails', payload)
-
-
-def end_trials(cfg, links, trial, paying, stats):
-    """Seven days after the confirmation, a free week ends: out of both lists, then one e-mail (never twice)."""
-    now = datetime.now(timezone.utc)
-    done = 0
-    for email, c in trial.items():
-        if email in paying:
-            continue
-        start = created_at(c)
-        if not start or now < start + timedelta(days=TRIAL_DAYS):
-            continue
-        if done >= 50:  # a safety limit for one run
-            break
-        on = contact_topics(cfg, c['email']) or set()
-        try:
-            leave_segment(cfg['segment_id'], c['email'])
-            leave_segment(cfg['trial_segment_id'], c['email'])
-        except RuntimeError as e:
-            stats['erros'] += 1
-            print('não deu certo encerrar uma semana grátis:', scrub(e)[:160])
-            continue
-        done += 1
-        stats['testes encerrados'] = stats.get('testes encerrados', 0) + 1
-        if c.get('unsubscribed'):
-            continue
-        slug = next((s for s, *_ in brief.SECTORS if s in on), None)
-        try:
-            trial_end(cfg, c['email'], slug, links)
-        except RuntimeError as e:
-            print('aviso de fim da semana grátis não enviado:', scrub(e)[:160])
+def close_old_links(links):
+    """Switch off the payment links of the old plans (active=false, which Asaas can undo). Only the links listed in
+    data/assinar.json; one GET when there is nothing left to do."""
+    ours = {v['id'] for plans in links.values() for v in plans.values()}
+    for x in pages('/paymentLinks', {'active': 'true'}):
+        if x.get('id') in ours and x.get('active') is not False and not x.get('deleted'):
+            asaas('PUT', f'/paymentLinks/{x["id"]}', {'active': False})
 
 
 def sync():
@@ -399,26 +242,24 @@ def sync():
     saved = brief.load(LINKS, {})
     links = saved.get('links') or {}
     if not links:
-        print('Ainda não há links de assinatura. Rode o modo setup.')
+        print('Não há links de pagamento antigos para conferir.')
         return 0
     if not cfg.get('segment_id'):
         raise SystemExit('A lista do Morning Brief não está configurada (brief_setup.py setup).')
+    try:
+        close_old_links(links)
+    except RuntimeError as e:
+        print('links antigos ainda ligados:', scrub(e)[:160])
     now = today()
-    trial = segment_contacts(cfg['trial_segment_id']) if cfg.get('trial_segment_id') else {}
     subs, skipped = subscriptions(links, now)
     active = {c: {s for s, r in v.items() if r['until'] >= now} for c, v in subs.items()}
-    lapsed = [c for c, v in subs.items() if not active[c] and max(r['until'] for r in v.values()) >= now - timedelta(days=LAPSE_LOOKBACK)]
-    work = [c for c in subs if active[c]] + lapsed
+    work = [c for c in subs if active[c]]
     if not work:
-        stats = {'erros': 0}
-        if trial:
-            end_trials(cfg, links, trial, set(), stats)
-        print('Assinaturas conferidas.' + (' Houve erro; a próxima atualização tenta de novo.' if stats['erros'] else ''))
-        return 1 if stats['erros'] else 0
+        print('Assinaturas conferidas.')
+        return 0
     members = segment_members(cfg)
-    stats = {'novos': 0, 'setor': 0, 'saíram': 0, 'sem e-mail': 0, 'erros': 0}  # kept out of the public log
+    stats = {'novos': 0, 'setor': 0, 'sem e-mail': 0, 'erros': 0}  # kept out of the public log
     sent = 0
-    paying = set()
     for cid in work:
         try:
             cust = asaas('GET', f'/customers/{cid}')
@@ -431,26 +272,7 @@ def sync():
             continue
         known = email.lower() in members
         slugs = sorted(active[cid])
-        if slugs:
-            paying.add(email.lower())
         try:
-            if slugs and email.lower() in trial:
-                # paid during (or right after) the free week: stays on the list, leaves "Semana grátis", gets the welcome
-                on = contact_topics(cfg, email) or set()
-                add_reader(cfg, email, sorted(on | set(slugs)), known=known)
-                leave_segment(cfg['trial_segment_id'], email)
-                trial.pop(email.lower(), None)
-                stats['assinaram depois do teste'] = stats.get('assinaram depois do teste', 0) + 1
-                try:
-                    welcome(cfg, email, slugs, subs[cid][slugs[0]]['plan'])
-                except RuntimeError as e:
-                    print('boas-vindas não enviadas:', scrub(e)[:160])
-                continue
-            if not slugs:
-                if known:
-                    remove_reader(cfg, email)
-                    stats['saíram'] += 1
-                continue
             if not known:
                 if sent >= 50:  # a safety limit for one run; the rest are handled in the next update
                     continue
@@ -478,9 +300,6 @@ def sync():
         except RuntimeError as e:
             stats['erros'] += 1
             print('não deu certo para um assinante:', scrub(e)[:160])
-    # a free week ends only when every paying customer was checked, so nobody who paid loses the brief
-    if trial and not stats['erros']:
-        end_trials(cfg, links, trial, paying, stats)
     if os.environ.get('ASAAS_VERBOSE') == '1':  # local tests only, never in the public workflow log
         print(stats, 'sem setor:', skipped)
     print('Assinaturas conferidas.' + (' Houve erro com algum assinante; a próxima atualização tenta de novo.' if stats['erros'] else ''))
@@ -500,7 +319,7 @@ def status():
 
 def main(argv):
     mode = argv[1] if len(argv) > 1 else 'status'
-    fn = {'setup': setup, 'sync': sync, 'status': status}.get(mode)
+    fn = {'sync': sync, 'status': status}.get(mode)
     if not fn:
         print(__doc__)
         return 2

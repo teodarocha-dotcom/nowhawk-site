@@ -10,7 +10,7 @@ Tudo o que está no site é feito por este repositório, de forma aberta.
 - [Radar ao vivo](https://nowhawk.com/#radar): manchetes do Brasil e do mundo, Selic, dólar, IPCA e probabilidades de mercado, a cada 15 minutos.
 - [Resumo da conjuntura](https://nowhawk.com/conjuntura/): a cada hora, das 6h às 22h (Brasília), os três fatos que mais importam para as empresas no Brasil, com o motivo, o que acompanhar e a fonte. Uma página por dia, também [em inglês](https://nowhawk.com/en/big-picture/).
 - [Selic, dólar e IPCA hoje](https://nowhawk.com/indicadores/) e [o que o mercado espera (Boletim Focus)](https://nowhawk.com/expectativas/), com a fonte oficial de cada número.
-- [Morning Brief](https://nowhawk.com/exemplo/): todo dia útil antes das 7h, os 3 a 5 sinais que mais importam para um setor. [Um brief para cada setor](https://nowhawk.com/setores/): varejo, finanças, tecnologia, energia, saúde, mídia, indústria e setor público. Cada edição fica pública no dia seguinte ao envio.
+- [Morning Brief](https://nowhawk.com/exemplo/): grátis, todo dia útil antes das 7h, os 3 sinais que mais importam para um setor. [Um brief para cada setor](https://nowhawk.com/setores/): varejo, finanças, tecnologia, energia, saúde, mídia, indústria e setor público. Cada edição fica pública no dia seguinte ao envio.
 
 ## Dados abertos
 

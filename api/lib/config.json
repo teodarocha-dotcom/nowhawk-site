@@ -1,6 +1,5 @@
 {
  "segment_id": "3733ae3d-89e9-44e8-86ee-5835b749a3f3",
- "trial_segment_id": "e77974bc-07c1-4f51-bdf9-9462a495016b",
  "from": "NowHawk Morning Brief <brief@nowhawk.com>",
  "reply_to": "contato@nowhawk.com",
  "sectors": {
@@ -40,6 +39,5 @@
    "name": "Setor público",
    "topic": "5df2af77-91d8-4f5e-840c-4727bac31eb3"
   }
- },
- "trial_days": 7
+ }
 }

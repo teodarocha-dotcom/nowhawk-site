@@ -101,10 +101,11 @@ FOOT = ('<footer class="foot"><div class="w">' + ENDERECO_RODAPE + '<span>© 202
         '<nav aria-label="Rodapé"><a href="/">Início</a><a href="/#radar">Radar ao vivo</a><a href="/conjuntura/">Resumo da conjuntura</a><a href="/exemplo/">Brief de exemplo</a>'
         '<a href="/setores/">Setores</a><a href="/indicadores/">Indicadores</a><a href="/expectativas/">Projeções</a><a href="/copom/">Copom</a><a href="/agenda/">Agenda econômica</a>'
         '<a href="/termometro/">Termômetro</a><a href="/metodo/">Nossos padrões</a><a href="/quem-faz/">Quem faz</a><a href="/imprensa/">Imprensa</a><a href="/radar-executivo/">Radar executivo</a><a href="/artigos/">Artigos</a><a href="/videos/">Vídeos</a>'
-        '<a href="/#start">Assinar</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a><a href="https://www.youtube.com/@nowhawk" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/company/nowhawk/" rel="me noopener">LinkedIn</a><a href="https://www.instagram.com/nowhawkintelligence/" rel="me noopener">Instagram</a></nav>'
+        '<a href="/#start">Planos</a><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><a href="/en/">English</a><a href="https://www.youtube.com/@nowhawk" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/company/nowhawk/" rel="me noopener">LinkedIn</a><a href="https://www.instagram.com/nowhawkintelligence/" rel="me noopener">Instagram</a></nav>'
         '<span class="cr">Site criado por NeuroplianceLAB</span></div></footer>')
 
-PRICE = '7 dias grátis, sem cartão. Depois, R$&nbsp;19,90 por mês ou R$&nbsp;199 por ano, só se você quiser.'
+PRICE = 'Grátis, sem cartão e sem prazo para acabar.'
+SHOWN = 3  # quantos sinais o Morning Brief grátis leva; as edições antigas, no arquivo, ficam inteiras
 
 
 def sector_list():
@@ -164,9 +165,10 @@ def safe(u):
     return u if re.match(r'^https?://', u or '') else '#'
 
 
-def card(rec, mark):
-    slug, sig = rec['sector'], rec['sinais']
-    subj = rec.get('subject') if rec.get('kind') == 'edicao' else f'{brief.SECTOR[slug][2]}: {len(sig)} sinais para hoje'
+def card(rec, mark, n=None):
+    """The edition as an e-mail; n shows only the first signals, as the free Morning Brief does."""
+    slug, sig = rec['sector'], rec['sinais'][:n]
+    subj = rec.get('subject') if rec.get('kind') == 'edicao' and len(sig) == len(rec['sinais']) else f'{brief.SECTOR[slug][2]}: {len(sig)} sinais para hoje'
     items = []
     for s in sig:
         p = int(s.get('peso') or 1)
@@ -199,7 +201,7 @@ def card(rec, mark):
             f'<p class="ab">{esc(rec.get("abertura"))}</p></div>'
             f'<ol class="sigs">{"".join(items)}</ol>{nums}{fxh}'
             '<p class="mail-f">Informação e análise de notícias públicas, não recomendação de investimento. '
-            'Para trocar de setor ou cancelar, basta responder o e-mail.</p></article>')
+            'Para trocar de setor ou parar de receber, use o link no fim do e-mail.</p></article>')
 
 
 def note(rec):
@@ -245,7 +247,7 @@ def head(title, desc, url, ld, icon_tag, og_title):
 <script defer src="https://cloud.umami.is/script.js" data-website-id="e9d4a90c-9717-4183-8d10-47822b18810d" data-domains="nowhawk.com,www.nowhawk.com"></script>
 </head>
 <body>
-<header class="top"><div class="w"><a class="brand" href="/">{brand_mark[0]}NowHawk</a><a class="cta" href="/#teste">Testar grátis</a></div></header>
+<header class="top"><div class="w"><a class="brand" href="/">{brand_mark[0]}NowHawk</a><a class="cta" href="/#teste">Receber grátis</a></div></header>
 '''
 
 
@@ -259,13 +261,10 @@ def crumbs_ld(url, trail):
 
 def service_ld(url, slug=None):
     name = 'NowHawk Morning Brief' + (f': {brief.SECTOR[slug][1]}' if slug else '')
-    offer = lambda nm, price, per: {
-        '@type': 'Offer', 'name': nm, 'price': price, 'priceCurrency': 'BRL', 'availability': 'https://schema.org/InStock',
-        'url': SITE + (f'?setor={slug}' if slug else '') + '#start',
-        'priceSpecification': {'@type': 'UnitPriceSpecification', 'price': price, 'priceCurrency': 'BRL', 'billingDuration': per}}
     return {'@type': 'Service', '@id': url + '#service', 'name': name, 'provider': ORG_REF,
             'serviceType': 'Boletim diário de inteligência de mercado por e-mail', 'areaServed': 'BR', 'inLanguage': 'pt-BR',
-            'offers': [offer('Plano mensal', '19.90', 'P1M'), offer('Plano anual', '199.00', 'P1Y')]}
+            'offers': {'@type': 'Offer', 'name': 'Morning Brief grátis', 'price': '0', 'priceCurrency': 'BRL', 'availability': 'https://schema.org/InStock',
+                       'url': SITE + (f'?setor={slug}' if slug else '') + '#teste'}}
 
 
 def write(out_dir, rel, page):
@@ -285,16 +284,16 @@ def build_sector(slug, rec, out_dir, icon_tag, mark, past=''):
     name = brief.SECTOR[slug][1]
     url = f'{SITE}setores/{slug}/'
     title = f'Notícias {de(slug)} que importam, antes das 7h | NowHawk'
-    desc = (f'O Morning Brief de {name}: todo dia útil, antes das 7h, os 3 a 5 sinais do Brasil e do mundo que mais mexem com '
-            f'{ALVO[slug]}, com o motivo e a fonte de cada um. Veja um exemplo real. R$ 19,90 por mês.')
+    desc = (f'O Morning Brief de {name}: todo dia útil, antes das 7h, os 3 sinais do Brasil e do mundo que mais mexem com '
+            f'{ALVO[slug]}, com o motivo e a fonte de cada um. Grátis. Veja um exemplo real.')
     faq = [
         (f'O que vem no Morning Brief de {name}?',
-         'Um e-mail todo dia útil, antes das 7h, com 3 a 5 sinais escolhidos para o setor. Cada sinal tem peso de 1 a 5, '
+         'Um e-mail todo dia útil, antes das 7h, com 3 sinais escolhidos para o setor. Cada sinal tem peso de 1 a 5, '
          'o motivo de importar e o link da fonte. O e-mail também traz Selic, dólar, IPCA e o que o mercado espera, pelo Boletim Focus.'),
-        ('Quanto custa?', 'Você pode testar 7 dias grátis, sem cartão. Depois, R$ 19,90 por mês ou R$ 199 por ano, pagos no Asaas '
-                          'com Pix, boleto ou cartão. Nos 7 dias depois de pagar, '
-                          'você pode desistir e receber todo o dinheiro de volta.'),
-        ('Posso trocar de setor depois?', 'Sim. Responda qualquer Morning Brief pedindo a troca, e o brief seguinte já chega do novo setor.'),
+        ('Quanto custa?', 'Nada. O Morning Brief é gratuito, sem cartão e sem prazo para acabar. Para diretoria, comercial e '
+                          'compras, existe o NowHawk Empresas, por R$ 490 por mês para até 5 pessoas, que começa com '
+                          'indústria e logística.'),
+        ('Posso trocar de setor depois?', 'Sim. Use o link Trocar de setor ou parar de receber, no fim de qualquer Morning Brief.'),
         ('É recomendação de investimento?', 'Não. É informação e análise de notícias públicas. O Morning Brief nunca recomenda comprar '
                                             'ou vender ativos.'),
     ]
@@ -307,15 +306,15 @@ def build_sector(slug, rec, out_dir, icon_tag, mark, past=''):
         {'@type': 'FAQPage', '@id': url + '#faq', 'inLanguage': 'pt-BR', 'mainEntity': [
             {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]},
     ]}
-    sample = (card(rec, mark) + note(rec)) if rec else \
+    sample = (card(rec, mark, SHOWN) + note(rec)) if rec else \
         '<p class="empty">O primeiro exemplo deste setor aparece aqui depois da próxima edição do Morning Brief.</p>'
     others = ''.join(f'<li><a href="/setores/{s[0]}/">{esc(s[1])}</a></li>' for s in sector_list() if s[0] != slug)
-    buy = (f'<a class="btn btn-co" href="/?setor={slug}#teste">Testar 7 dias grátis</a>'
-           f'<a class="try" href="/?setor={slug}#start">Assinar {esc(name)}</a>')
+    buy = (f'<a class="btn btn-co" href="/?setor={slug}#teste">Receber grátis</a>'
+           f'<a class="try" href="/#teams">Para empresas</a>')
     page = head(title, desc, url, ld, icon_tag, f'{name}: o Morning Brief do setor') + f'''<main class="w">
 <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / <a href="/setores/">Setores</a> / {esc(name)}</nav>
 <h1>{esc(name)}, todo dia útil antes das 7h.</h1>
-<p class="lead">O Morning Brief de {esc(name)} traz os 3 a 5 sinais do Brasil e do mundo que mais mexem com {esc(ALVO[slug])}, cada um com o motivo de importar e a fonte. Leitura de três minutos.</p>
+<p class="lead">O Morning Brief de {esc(name)} traz os 3 sinais do Brasil e do mundo que mais mexem com {esc(ALVO[slug])}, cada um com o motivo de importar e a fonte. Leitura de três minutos.</p>
 <div class="buy">{buy}<p>{PRICE}</p></div>
 <section class="sec" aria-labelledby="w-t"><h2 id="w-t">O que o falcão vigia neste setor</h2>
 <ul class="tags">{"".join(f"<li>{esc(w)}</li>" for w in watch(slug))}</ul></section>
@@ -324,14 +323,14 @@ def build_sector(slug, rec, out_dir, icon_tag, mark, past=''):
 {sample}</section>
 {past}
 <section class="sec" aria-labelledby="how-t"><h2 id="how-t">Como funciona</h2><ol class="how">
-<li><span>Você assina e escolhe {esc(name)}. O pagamento é no Asaas, com Pix, boleto ou cartão.</span></li>
+<li><span>Você escolhe {esc(name)}, deixa o seu e-mail e confirma pelo link que mandamos. Não pedimos cartão.</span></li>
 <li><span>Todo dia útil de madrugada, o robô do NowHawk lê as manchetes do Brasil e do mundo e escolhe as que mais importam para o setor, usando só o que as fontes publicaram.</span></li>
 <li><span>Antes das 7h, o brief chega no seu e-mail, com o motivo de cada sinal e a fonte de cada linha.</span></li>
 </ol></section>
 <section class="sec qa" aria-labelledby="qa-t"><h2 id="qa-t">Perguntas</h2>
 {"".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq)}</section>
 <section class="sec" aria-labelledby="o-t"><h2 id="o-t">Outros setores</h2><ul class="pick">{others}</ul></section>
-<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba o próximo antes das 7h.</h2><p>{PRICE} Cancele quando quiser, respondendo qualquer brief.</p><a class="btn" href="/?setor={slug}#teste">Testar 7 dias grátis</a><a class="try" href="/?setor={slug}#start">Assinar {esc(name)}</a></aside>
+<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba o próximo antes das 7h.</h2><p>{PRICE} Para parar, use o link no fim de qualquer brief.</p><a class="btn" href="/?setor={slug}#teste">Receber grátis</a><a class="try" href="/#teams">Para empresas</a></aside>
 </main>
 {FOOT}
 </body>
@@ -361,13 +360,13 @@ def build_index(picked, out_dir, icon_tag):
             t = rec['sinais'][0]['titulo'].strip()
             top = f' Exemplo: {esc(t)}{"" if t[-1:] in ".?!" else "."}'
         cards.append(f'<li><a href="/setores/{s[0]}/"><h2>{esc(s[1])}</h2>'
-                     f'<p>Para {esc(ALVO[s[0]])}.{top}</p><span>Ver um brief e assinar</span></a></li>')
+                     f'<p>Para {esc(ALVO[s[0]])}.{top}</p><span>Ver um brief de verdade</span></a></li>')
     page = head(title, desc, url, ld, icon_tag, 'Um Morning Brief para cada setor') + f'''<main class="w">
 <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / Setores</nav>
 <h1>Um Morning Brief para cada setor.</h1>
-<p class="lead">Escolha o setor que você acompanha. Todo dia útil, antes das 7h, chegam os 3 a 5 sinais que mais importam para ele, cada um com o motivo e a fonte.</p>
+<p class="lead">Escolha o setor que você acompanha. Todo dia útil, antes das 7h, chegam os 3 sinais que mais importam para ele, cada um com o motivo e a fonte.</p>
 <ul class="sx">{"".join(cards)}</ul>
-<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Não sabe qual escolher?</h2><p>Comece pelo setor da sua empresa. Você pode trocar quando quiser, respondendo qualquer brief. {PRICE}</p><a class="btn" href="/#teste">Testar 7 dias grátis</a><a class="try" href="/#start">Assinar o Morning Brief</a></aside>
+<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Não sabe qual escolher?</h2><p>Comece pelo setor da sua empresa. Você pode trocar quando quiser, pelo link no fim de qualquer brief. {PRICE}</p><a class="btn" href="/#teste">Receber grátis</a><a class="try" href="/#teams">Para empresas</a></aside>
 </main>
 {FOOT}
 </body>
@@ -384,14 +383,14 @@ def build_exemplo(picked, out_dir, icon_tag, mark):
     url = SITE + 'exemplo/'
     title = 'Veja um Morning Brief de verdade | NowHawk'
     desc = ('Um exemplo real do Morning Brief do NowHawk, do jeito que chega no e-mail todo dia útil antes das 7h: '
-            '3 a 5 sinais do seu setor, o motivo de cada um e a fonte.')
+            '3 sinais do seu setor, o motivo de cada um e a fonte.')
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'pt-BR',
          'isPartOf': {'@id': SITE + '#website'}, 'publisher': ORG_REF, 'breadcrumb': {'@id': url + '#crumbs'},
          'about': {'@id': SITE + '#morning-brief'}, **({'dateModified': rec['date']} if rec else {})},
         crumbs_ld(url, [('Início', SITE), ('Brief de exemplo', url)]),
     ]}
-    sample = (card(rec, mark) + note(rec)) if rec else \
+    sample = (card(rec, mark, SHOWN) + note(rec)) if rec else \
         '<p class="empty">O primeiro exemplo aparece aqui depois da próxima edição do Morning Brief.</p>'
     page = head(title, desc, url, ld, icon_tag, 'Veja um Morning Brief de verdade') + f'''<main class="w">
 <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / Brief de exemplo</nav>
@@ -399,7 +398,7 @@ def build_exemplo(picked, out_dir, icon_tag, mark):
 <p class="lead">É assim que ele chega no seu e-mail, todo dia útil antes das 7h. Este é o de {esc(name)}. Para ver o de outro setor, escolha abaixo.</p>
 {picker(slug, '#exemplo')}
 {sample}
-<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba o seu antes das 7h.</h2><p>A primeira semana é grátis, sem cartão. Depois, R$&nbsp;19,90 por mês ou R$&nbsp;199 por ano, só se você quiser.</p><a class="btn" href="/?setor={slug}#teste">Testar 7 dias grátis</a><a class="try" href="/?setor={slug}#start">Assinar o Morning Brief</a></aside>
+<aside class="box" aria-labelledby="box-t" style="margin-top:48px"><h2 id="box-t">Receba o seu antes das 7h.</h2><p>{PRICE}</p><a class="btn" href="/?setor={slug}#teste">Receber grátis</a><a class="try" href="/#teams">Para empresas</a></aside>
 </main>
 {FOOT}
 </body>

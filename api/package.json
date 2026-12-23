@@ -2,7 +2,7 @@
   "name": "nowhawk-api",
   "private": true,
   "type": "module",
-  "description": "Cadastro da Semana grátis do NowHawk Morning Brief",
+  "description": "Cadastro do Morning Brief grátis do NowHawk",
   "dependencies": {
     "@netlify/blobs": "^11.1.15"
   },
