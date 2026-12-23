@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-23T08:18:54Z",
+ "updated": "2026-12-23T08:33:55Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-23T08:18:54Z",
-   "seconds": 1.4
+   "at": "2026-12-23T08:33:55Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-23T08:18:54Z",
-   "seconds": 0.3
+   "at": "2026-12-23T08:33:55Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-23T08:18:54Z",
+   "at": "2026-12-23T08:33:55Z",
    "seconds": 2.7
   },
   "brasil_no_mundo": {
@@ -23,13 +23,13 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-23T08:18:54Z",
-   "seconds": 0.8
+   "at": "2026-12-23T08:33:55Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-23T05:22:29Z",
-   "seconds": 2.5
+   "at": "2026-12-23T08:33:55Z",
+   "seconds": 2.1
   }
  },
  "brasil": [
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "India-Bangladesh ties turn icy as ​Sheikh Hasina plans return",
+   "url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-23T08:25:00Z"
+  },
+  {
    "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
    "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
    "source": "France 24",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T06:32:00Z"
-  },
-  {
-   "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
-   "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-23T06:21:00Z"
   }
  ],
  "brasil_no_mundo": [
