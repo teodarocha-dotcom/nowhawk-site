@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T13:20:18Z",
+ "updated": "2026-12-24T13:35:16Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T13:20:18Z",
-   "seconds": 1.3
+   "at": "2026-12-24T13:35:16Z",
+   "seconds": 2.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T13:20:18Z",
-   "seconds": 0.4
+   "at": "2026-12-24T13:35:16Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T13:20:18Z",
-   "seconds": 6.0
+   "at": "2026-12-24T13:35:16Z",
+   "seconds": 3.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T13:20:18Z",
+   "at": "2026-12-24T13:35:16Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T13:20:18Z",
-   "seconds": 1.0
+   "at": "2026-12-24T13:35:16Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Consumo de energia no país deve crescer 8,1% na próxima semana, projeta ONS",
+   "url": "https://www.canalrural.com.br/diversos/consumo-de-energia-no-pais-deve-crescer-81-na-proxima-semana-projeta-ons/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T13:22:31Z"
+  },
+  {
    "title": "Previsão indica máximas de até 41 °C em Mato Grosso do Sul no sábado (26)",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/previsao-indica-maximas-de-ate-41-c-em-mato-grosso-do-sul-no-sabado-26/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/mato-grosso-do-sul-deve-ter-maximas-de-ate-41c-no-sabado-26/",
    "source": "Canal Rural",
    "time": "2026-12-24T09:39:51Z"
-  },
-  {
-   "title": "Calor deve levar máximas a 35°C em sete municípios do Paraná no sábado (26)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/calor-deve-levar-maximas-a-35c-em-sete-municipios-do-parana-no-sabado-26/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T09:38:45Z"
   },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T13:27:00Z"
+  },
+  {
    "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
    "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
    "source": "The New York Times",
@@ -264,12 +270,6 @@
    "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-24T12:47:00Z"
-  },
-  {
-   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-   "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T12:46:02Z"
   },
   {
    "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
