@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-24T16:18:35Z",
+ "updated": "2026-12-24T16:33:30Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T16:18:35Z",
-   "seconds": 2.4
+   "at": "2026-12-24T16:33:30Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T16:18:35Z",
+   "at": "2026-12-24T16:33:30Z",
    "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T16:18:35Z",
-   "seconds": 2.5
+   "at": "2026-12-24T16:33:30Z",
+   "seconds": 2.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T16:18:35Z",
+   "at": "2026-12-24T16:33:30Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T16:18:35Z",
+   "at": "2026-12-24T16:33:30Z",
    "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-24T13:20:18Z",
-   "seconds": 1.5
+   "at": "2026-12-24T16:33:30Z",
+   "seconds": 2.4
   }
  },
  "brasil": [
@@ -224,6 +224,12 @@
    "time": "2026-12-24T16:05:00Z"
   },
   {
+   "title": "Two Indian crew missing after tankers struck off Oman coast",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T16:04:11Z"
+  },
+  {
    "title": "Council seeks to reassure people over bank details request",
    "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -276,12 +282,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-24T14:39:19Z"
-  },
-  {
-   "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-   "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T14:36:36Z"
   },
   {
    "title": "US and China agree to extend trade truce by six months",
