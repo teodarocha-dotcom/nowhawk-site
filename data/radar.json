@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T04:46:23Z",
+ "updated": "2026-12-24T05:01:04Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T04:46:23Z",
-   "seconds": 2.3
+   "at": "2026-12-24T05:01:04Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T04:46:23Z",
-   "seconds": 0.5
+   "at": "2026-12-24T05:01:04Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T04:46:23Z",
-   "seconds": 3.6
+   "at": "2026-12-24T05:01:04Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T04:46:23Z",
+   "at": "2026-12-24T05:01:04Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T04:46:23Z",
-   "seconds": 1.4
+   "at": "2026-12-24T05:01:04Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "US and China agree to extend trade truce by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T04:50:47Z"
+  },
+  {
    "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
    "source": "Al Jazeera",
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
    "source": "The New York Times",
    "time": "2026-12-24T01:09:32Z"
-  },
-  {
-   "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-   "source": "The Guardian",
-   "time": "2026-12-24T01:07:00Z"
   }
  ],
  "brasil_no_mundo": [
