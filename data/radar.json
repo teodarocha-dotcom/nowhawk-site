@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T00:03:05Z",
+ "updated": "2026-12-24T00:17:44Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T00:03:05Z",
-   "seconds": 3.9
+   "at": "2026-12-24T00:17:44Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T00:03:05Z",
-   "seconds": 0.4
+   "at": "2026-12-24T00:17:44Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T00:03:05Z",
-   "seconds": 1.8
+   "at": "2026-12-24T00:17:44Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T00:03:05Z",
+   "at": "2026-12-24T00:17:44Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T00:03:05Z",
-   "seconds": 3.4
+   "at": "2026-12-24T00:17:44Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
+   "source": "Agência Brasil",
+   "time": "2026-12-24T00:09:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-23T18:22:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Planalto afirma que segurança para a posse de Lula está garantida",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T15:56:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "Catherine Pollard sworn in as UN's first female interim leader",
+   "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-24T00:11:00Z"
+  },
+  {
+   "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+   "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T00:01:20Z"
+  },
+  {
+   "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T00:00:00Z"
+  },
+  {
    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -248,12 +266,6 @@
    "time": "2026-12-23T23:37:15Z"
   },
   {
-   "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-   "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T23:36:16Z"
-  },
-  {
    "title": "Steinmeier: German democracy 'stronger than some believe'",
    "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -276,18 +288,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
    "source": "The Guardian",
    "time": "2026-12-23T22:46:32Z"
-  },
-  {
-   "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T22:32:54Z"
-  },
-  {
-   "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
-   "source": "The Guardian",
-   "time": "2026-12-23T21:29:06Z"
   }
  ],
  "brasil_no_mundo": [
