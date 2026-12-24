@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T16:03:37Z",
+ "updated": "2026-12-24T16:18:35Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T16:03:37Z",
+   "at": "2026-12-24T16:18:35Z",
    "seconds": 2.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T16:03:37Z",
-   "seconds": 0.9
+   "at": "2026-12-24T16:18:35Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T16:03:37Z",
-   "seconds": 1.4
+   "at": "2026-12-24T16:18:35Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T16:03:37Z",
+   "at": "2026-12-24T16:18:35Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T16:03:37Z",
-   "seconds": 1.9
+   "at": "2026-12-24T16:18:35Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "USDA eleva projeção da safra de milho do Brasil para 146 milhões de toneladas em 2026/27",
+   "url": "https://www.canalrural.com.br/agricultura/usda-eleva-projecao-da-safra-de-milho-do-brasil-para-146-milhoes-de-toneladas-em-2026-27/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T15:52:14Z"
+  },
+  {
    "title": "Calor predomina no país e temperaturas ficam até 5 °C acima da média",
    "url": "https://www.canalrural.com.br/diversos/calor-predomina-no-pais-e-temperaturas-ficam-ate-5-c-acima-da-media/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/calor-deve-levar-maximas-a-39c-em-20-municipios-de-santa-catarina/",
    "source": "Canal Rural",
    "time": "2026-12-24T12:40:43Z"
-  },
-  {
-   "title": "Calor de quase 40°C e temporais: veja a previsão para a véspera de Natal",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/calor-de-quase-40c-e-temporais-veja-a-previsao-para-a-vespera-de-natal/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T12:19:25Z"
   },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Why the AfD wants to unravel the COVID debate again",
+   "url": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-24T16:05:00Z"
+  },
   {
    "title": "Council seeks to reassure people over bank details request",
    "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-24T14:25:11Z"
-  },
-  {
-   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-   "source": "The Guardian",
-   "time": "2026-12-24T14:01:14Z"
   }
  ],
  "brasil_no_mundo": [
@@ -308,10 +308,10 @@
   },
   "dolar": {
    "label": "Dólar comercial",
-   "value": 5.6568,
-   "prev": 5.6635,
+   "value": 5.6779,
+   "prev": 5.6568,
    "unit": "R$",
-   "date": "23/12/2026",
+   "date": "24/12/2026",
    "source": "Banco Central do Brasil"
   },
   "ipca12": {
