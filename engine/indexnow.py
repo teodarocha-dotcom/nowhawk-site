@@ -15,11 +15,11 @@ from datetime import datetime, timezone
 HOST = 'nowhawk.com'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = open(os.path.join(ROOT, 'engine', 'indexnow.key')).read().strip()
-URLS = [f'https://{HOST}/', f'https://{HOST}/en/', f'https://{HOST}/indicadores/', f'https://{HOST}/expectativas/', f'https://{HOST}/exemplo/', f'https://{HOST}/setores/']
+URLS = [f'https://{HOST}/', f'https://{HOST}/en/', f'https://{HOST}/es/', f'https://{HOST}/indicadores/', f'https://{HOST}/expectativas/', f'https://{HOST}/exemplo/', f'https://{HOST}/setores/']
 URLS += [f'https://{HOST}/setores/{s}/' for s in ('varejo', 'financas', 'tecnologia', 'energia', 'saude', 'midia', 'industria', 'agro', 'publico')]
 
-URLS += [f'https://{HOST}/conjuntura/', f'https://{HOST}/en/big-picture/', f'https://{HOST}/llms-full.txt']
-URLS += [f'https://{HOST}/{p}/' for p in ('copom', 'agenda', 'boletim-focus', 'ipca', 'seu-site', 'calendario-economico', 'reforma-tributaria-2027', 'termometro', 'radar-executivo', 'imprensa')]
+URLS += [f'https://{HOST}/conjuntura/', f'https://{HOST}/en/big-picture/', f'https://{HOST}/llms-full.txt', f'https://{HOST}/llms.txt']
+URLS += [f'https://{HOST}/{p}/' for p in ('copom', 'agenda', 'boletim-focus', 'ipca', 'seu-site', 'calendario-economico', 'reforma-tributaria-2027', 'termometro', 'radar-executivo', 'imprensa', 'termos', 'privacidade', 'metodo', 'quem-faz', 'videos', 'artigos')]
 try:  # dated pages that are new or changed today, listed by render.py
     URLS += [u for u in json.load(open(os.path.join(os.environ.get('RUNNER_TEMP') or '/tmp', 'nowhawk-fresh.json')))
              if u.startswith(f'https://{HOST}/') and u not in URLS]
