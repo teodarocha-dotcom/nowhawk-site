@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T00:47:18Z",
+ "updated": "2026-12-24T01:02:01Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T00:47:18Z",
-   "seconds": 3.9
+   "at": "2026-12-24T01:02:01Z",
+   "seconds": 3.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T00:47:18Z",
-   "seconds": 0.5
+   "at": "2026-12-24T01:02:01Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T00:47:18Z",
-   "seconds": 1.9
+   "at": "2026-12-24T01:02:01Z",
+   "seconds": 18.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T00:47:18Z",
+   "at": "2026-12-24T01:02:01Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T00:47:18Z",
-   "seconds": 1.7
+   "at": "2026-12-24T01:02:01Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+   "source": "Agência Brasil",
+   "time": "2026-12-24T00:56:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-23T19:55:00Z",
    "tag": "Saúde"
-  },
-  {
-   "title": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T18:36:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "US and China extend trade truce by six months, freezing tariffs until July",
+   "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+   "source": "France 24",
+   "time": "2026-12-24T00:54:09Z"
+  },
+  {
    "title": "US-China trade truce extended by six months",
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-24T00:39:29Z"
+  },
+  {
+   "title": "US and China extend trade truce by 6 months, Trump administration says",
+   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T00:30:20Z"
   },
   {
    "title": "Catherine Pollard sworn in as UN's first female interim leader",
@@ -260,12 +272,6 @@
    "time": "2026-12-23T23:37:23Z"
   },
   {
-   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-   "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T23:37:15Z"
-  },
-  {
    "title": "Steinmeier: German democracy 'stronger than some believe'",
    "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
    "source": "The Guardian",
    "time": "2026-12-23T22:48:12Z"
-  },
-  {
-   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "source": "The Guardian",
-   "time": "2026-12-23T22:46:32Z"
   }
  ],
  "brasil_no_mundo": [
