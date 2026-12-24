@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T04:31:35Z",
+ "updated": "2026-12-24T04:46:23Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T04:31:35Z",
-   "seconds": 1.8
+   "at": "2026-12-24T04:46:23Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T04:31:35Z",
-   "seconds": 0.7
+   "at": "2026-12-24T04:46:23Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T04:31:35Z",
-   "seconds": 2.7
+   "at": "2026-12-24T04:46:23Z",
+   "seconds": 3.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T04:31:35Z",
+   "at": "2026-12-24T04:46:23Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T04:31:35Z",
-   "seconds": 1.8
+   "at": "2026-12-24T04:46:23Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T04:36:40Z"
+  },
+  {
+   "title": "Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates",
+   "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
+   "source": "France 24",
+   "time": "2026-12-24T04:19:44Z"
+  },
+  {
    "title": "Cyber breach of employment services provider includes jobseekers’ medical data",
    "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
    "source": "The Guardian",
@@ -242,6 +254,12 @@
    "time": "2026-12-24T03:37:00Z"
   },
   {
+   "title": "Dozens killed by El Niño-fueled heavy rain in Peru",
+   "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+   "source": "France 24",
+   "time": "2026-12-24T03:31:05Z"
+  },
+  {
    "title": "Can West Africa stay economically united after the Sahel split?",
    "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
    "source": "Al Jazeera",
@@ -252,12 +270,6 @@
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
    "source": "The New York Times",
    "time": "2026-12-24T02:24:32Z"
-  },
-  {
-   "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-   "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T02:10:17Z"
   },
   {
    "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
@@ -276,18 +288,6 @@
    "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
    "source": "The Guardian",
    "time": "2026-12-24T01:07:00Z"
-  },
-  {
-   "title": "US and China agree to extend trade truce by six months",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T00:39:29Z"
-  },
-  {
-   "title": "Catherine Pollard sworn in as UN's first female interim leader",
-   "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-24T00:11:00Z"
   }
  ],
  "brasil_no_mundo": [
