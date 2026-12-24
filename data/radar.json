@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-24T13:05:36Z",
+ "updated": "2026-12-24T13:20:18Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T13:05:36Z",
-   "seconds": 2.0
+   "at": "2026-12-24T13:20:18Z",
+   "seconds": 1.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T13:05:36Z",
-   "seconds": 0.7
+   "at": "2026-12-24T13:20:18Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T13:05:36Z",
-   "seconds": 1.9
+   "at": "2026-12-24T13:20:18Z",
+   "seconds": 6.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T13:05:36Z",
+   "at": "2026-12-24T13:20:18Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T13:05:36Z",
-   "seconds": 1.9
+   "at": "2026-12-24T13:20:18Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-24T10:12:56Z",
-   "seconds": 2.2
+   "at": "2026-12-24T13:20:18Z",
+   "seconds": 1.5
   }
  },
  "brasil": [
@@ -218,10 +218,28 @@
  ],
  "mundo": [
   {
+   "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+   "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+   "source": "The New York Times",
+   "time": "2026-12-24T13:11:49Z"
+  },
+  {
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T13:07:54Z"
+  },
+  {
    "title": "Trump administration to scrap rules around preventing methane emissions",
    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
    "source": "The Guardian",
    "time": "2026-12-24T13:00:25Z"
+  },
+  {
+   "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+   "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T13:00:19Z"
   },
   {
    "title": "India and Pakistan close 2026 with old rows, new accusations",
@@ -254,12 +272,6 @@
    "time": "2026-12-24T12:46:02Z"
   },
   {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T12:32:00Z"
-  },
-  {
    "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
    "url": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
    "source": "France 24",
@@ -272,22 +284,10 @@
    "time": "2026-12-24T12:02:41Z"
   },
   {
-   "title": "Turkiye begins transfer of Russian S-400 missile systems",
-   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T11:43:44Z"
-  },
-  {
-   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-   "source": "NPR",
-   "time": "2026-12-24T11:30:18Z"
-  },
-  {
-   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-   "source": "NPR",
-   "time": "2026-12-24T11:13:06Z"
+   "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+   "source": "UN News",
+   "time": "2026-12-24T12:00:00Z"
   }
  ],
  "brasil_no_mundo": [
