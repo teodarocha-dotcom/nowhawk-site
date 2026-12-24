@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb": false,
 "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html": false,
 "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon": true,
 "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss": true,
@@ -800,6 +799,7 @@
 "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf": true,
 "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru": true,
 "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss": false,
-"https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss": true,
+"https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked": true
 }
 }
