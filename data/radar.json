@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T00:32:28Z",
+ "updated": "2026-12-24T00:47:18Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T00:32:28Z",
-   "seconds": 1.9
+   "at": "2026-12-24T00:47:18Z",
+   "seconds": 3.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T00:32:28Z",
+   "at": "2026-12-24T00:47:18Z",
    "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T00:32:28Z",
-   "seconds": 2.9
+   "at": "2026-12-24T00:47:18Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T00:32:28Z",
+   "at": "2026-12-24T00:47:18Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T00:32:28Z",
-   "seconds": 2.0
+   "at": "2026-12-24T00:47:18Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
+   "source": "Agência Brasil",
+   "time": "2026-12-24T00:38:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-23T18:36:00Z",
    "tag": "Política"
-  },
-  {
-   "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T18:22:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "US-China trade truce extended by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T00:39:29Z"
+  },
+  {
    "title": "Catherine Pollard sworn in as UN's first female interim leader",
    "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -240,12 +246,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-23T23:54:02Z"
-  },
-  {
-   "title": "US-China trade truce extended by six months, Bessent says",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T23:38:51Z"
   },
   {
    "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
