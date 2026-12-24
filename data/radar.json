@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T23:13:28Z",
+ "updated": "2026-12-24T23:28:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T23:13:28Z",
-   "seconds": 2.0
+   "at": "2026-12-24T23:28:10Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T23:13:28Z",
-   "seconds": 0.4
+   "at": "2026-12-24T23:28:10Z",
+   "seconds": 0.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T23:13:28Z",
-   "seconds": 2.4
+   "at": "2026-12-24T23:28:10Z",
+   "seconds": 3.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T23:13:28Z",
+   "at": "2026-12-24T23:28:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T23:13:28Z",
-   "seconds": 2.3
+   "at": "2026-12-24T23:28:10Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,12 @@
  ],
  "mundo": [
   {
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T23:14:29Z"
+  },
+  {
    "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
    "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
    "source": "The New York Times",
@@ -230,7 +236,7 @@
    "time": "2026-12-24T22:27:55Z"
   },
   {
-   "title": "What’s behind the record $1 trillion US holiday shopping spree?",
+   "title": "What’s behind the $1 trillion US holiday shopping spree?",
    "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-24T22:08:21Z"
@@ -252,12 +258,6 @@
    "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
    "source": "France 24",
    "time": "2026-12-24T21:29:40Z"
-  },
-  {
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T21:22:33Z"
   },
   {
    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
