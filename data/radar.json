@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T07:29:08Z",
+ "updated": "2026-12-24T07:43:48Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T07:29:08Z",
-   "seconds": 1.2
+   "at": "2026-12-24T07:43:48Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T07:29:08Z",
-   "seconds": 0.6
+   "at": "2026-12-24T07:43:48Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T07:29:08Z",
-   "seconds": 1.3
+   "at": "2026-12-24T07:43:48Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T07:29:08Z",
+   "at": "2026-12-24T07:43:48Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T07:29:08Z",
-   "seconds": 1.0
+   "at": "2026-12-24T07:43:48Z",
+   "seconds": 12.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T07:13:41Z"
+  },
+  {
    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -276,12 +282,6 @@
    "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
    "source": "The Guardian",
    "time": "2026-12-24T05:02:56Z"
-  },
-  {
-   "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T04:36:40Z"
   },
   {
    "title": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
