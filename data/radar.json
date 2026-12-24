@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T12:50:34Z",
+ "updated": "2026-12-24T13:05:36Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T12:50:34Z",
-   "seconds": 2.3
+   "at": "2026-12-24T13:05:36Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T12:50:34Z",
-   "seconds": 0.1
+   "at": "2026-12-24T13:05:36Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T12:50:34Z",
-   "seconds": 2.1
+   "at": "2026-12-24T13:05:36Z",
+   "seconds": 1.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T12:50:34Z",
+   "at": "2026-12-24T13:05:36Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T12:50:34Z",
-   "seconds": 1.2
+   "at": "2026-12-24T13:05:36Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,18 @@
  ],
  "agro": [
   {
+   "title": "Previsão indica máximas de até 41 °C em Mato Grosso do Sul no sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/previsao-indica-maximas-de-ate-41-c-em-mato-grosso-do-sul-no-sabado-26/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T12:42:22Z"
+  },
+  {
+   "title": "Calor deve levar máximas a 39°C em 20 municípios de Santa Catarina",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/calor-deve-levar-maximas-a-39c-em-20-municipios-de-santa-catarina/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T12:40:43Z"
+  },
+  {
    "title": "Calor de quase 40°C e temporais: veja a previsão para a véspera de Natal",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/calor-de-quase-40c-e-temporais-veja-a-previsao-para-a-vespera-de-natal/",
    "source": "Canal Rural",
@@ -154,18 +166,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/calor-deve-levar-maximas-a-35c-em-sete-municipios-do-parana-no-sabado-26/",
    "source": "Canal Rural",
    "time": "2026-12-24T09:38:45Z"
-  },
-  {
-   "title": "Mapa registra primeiro bioherbicida do Brasil",
-   "url": "https://www.canalrural.com.br/agricultura/mapa-registra-primeiro-bioherbicida-do-brasil/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T23:03:23Z"
-  },
-  {
-   "title": "Queimadas no Pará elevam degradação florestal da Amazônia em novembro",
-   "url": "https://www.canalrural.com.br/diversos/queimadas-no-para-elevam-degradacao-florestal-da-amazonia-em-novembro/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T22:41:48Z"
   },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
@@ -218,6 +218,36 @@
  ],
  "mundo": [
   {
+   "title": "Trump administration to scrap rules around preventing methane emissions",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+   "source": "The Guardian",
+   "time": "2026-12-24T13:00:25Z"
+  },
+  {
+   "title": "India and Pakistan close 2026 with old rows, new accusations",
+   "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-24T12:56:00Z"
+  },
+  {
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T12:52:12Z"
+  },
+  {
+   "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+   "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-24T12:52:00Z"
+  },
+  {
+   "title": "Why are Iran's top universities slipping in the rankings?",
+   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-24T12:47:00Z"
+  },
+  {
    "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
    "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -234,12 +264,6 @@
    "url": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
    "source": "France 24",
    "time": "2026-12-24T12:21:48Z"
-  },
-  {
-   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T12:14:10Z"
   },
   {
    "title": "Nigel Farage to be given taxpayer-funded armed security",
@@ -264,30 +288,6 @@
    "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
    "source": "NPR",
    "time": "2026-12-24T11:13:06Z"
-  },
-  {
-   "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-   "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T10:46:42Z"
-  },
-  {
-   "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
-   "source": "The Guardian",
-   "time": "2026-12-24T10:41:57Z"
-  },
-  {
-   "title": "Afghanistan claims retaliatory strikes on Pakistan",
-   "url": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-24T10:38:00Z"
-  },
-  {
-   "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T10:34:32Z"
   }
  ],
  "brasil_no_mundo": [
