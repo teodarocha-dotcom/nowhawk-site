@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T21:25:02Z",
+ "updated": "2026-12-24T21:39:45Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T21:25:02Z",
-   "seconds": 2.2
+   "at": "2026-12-24T21:39:45Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T21:25:02Z",
-   "seconds": 0.6
+   "at": "2026-12-24T21:39:45Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T21:25:02Z",
-   "seconds": 1.3
+   "at": "2026-12-24T21:39:45Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T21:25:02Z",
+   "at": "2026-12-24T21:39:45Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T21:25:02Z",
-   "seconds": 1.9
+   "at": "2026-12-24T21:39:45Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -188,10 +188,34 @@
  ],
  "mundo": [
   {
+   "title": "Storms spark US holiday travel chaos",
+   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-24T21:31:00Z"
+  },
+  {
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T21:22:33Z"
+  },
+  {
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T20:56:02Z"
+  },
+  {
    "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
    "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-24T20:24:59Z"
+  },
+  {
+   "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+   "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+   "source": "France 24",
+   "time": "2026-12-24T19:54:09Z"
   },
   {
    "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
@@ -204,6 +228,12 @@
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-24T19:16:27Z"
+  },
+  {
+   "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+   "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+   "source": "France 24",
+   "time": "2026-12-24T18:59:47Z"
   },
   {
    "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
@@ -228,36 +258,6 @@
    "url": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
    "source": "The Guardian",
    "time": "2026-12-24T18:16:54Z"
-  },
-  {
-   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-   "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-   "source": "The New York Times",
-   "time": "2026-12-24T18:10:23Z"
-  },
-  {
-   "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-   "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-   "source": "The New York Times",
-   "time": "2026-12-24T17:44:40Z"
-  },
-  {
-   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T17:14:35Z"
-  },
-  {
-   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-   "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-   "source": "The Guardian",
-   "time": "2026-12-24T17:00:28Z"
-  },
-  {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T16:40:54Z"
   }
  ],
  "brasil_no_mundo": [
