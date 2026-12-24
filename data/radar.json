@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T18:24:48Z",
+ "updated": "2026-12-24T18:39:31Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T18:24:48Z",
-   "seconds": 4.0
+   "at": "2026-12-24T18:39:31Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T18:24:48Z",
-   "seconds": 1.0
+   "at": "2026-12-24T18:39:31Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T18:24:48Z",
-   "seconds": 3.5
+   "at": "2026-12-24T18:39:31Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T18:24:48Z",
+   "at": "2026-12-24T18:39:31Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T18:24:48Z",
-   "seconds": 2.4
+   "at": "2026-12-24T18:39:31Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
+   "source": "Agência Brasil",
+   "time": "2026-12-24T18:32:00Z",
+   "tag": "Saúde"
+  },
   {
    "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
@@ -108,13 +115,6 @@
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
    "source": "Agência Brasil",
    "time": "2026-12-23T22:26:00Z",
-   "tag": "Meio Ambiente"
-  },
-  {
-   "title": "BNDES seleciona instituições para o Restaura Rio Doce",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T21:56:00Z",
    "tag": "Meio Ambiente"
   }
  ],
@@ -218,7 +218,7 @@
  ],
  "mundo": [
   {
-   "title": "Planned strike by Tube workers on New Year’s Eve called off",
+   "title": "Planned strike by tube workers on New Year’s Eve called off",
    "url": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
    "source": "The Guardian",
    "time": "2026-12-24T18:16:54Z"
@@ -254,6 +254,12 @@
    "time": "2026-12-24T17:14:35Z"
   },
   {
+   "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+   "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
+   "source": "France 24",
+   "time": "2026-12-24T17:03:38Z"
+  },
+  {
    "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
    "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
    "source": "Al Jazeera",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-24T15:44:29Z"
-  },
-  {
-   "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
-   "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
-   "source": "France 24",
-   "time": "2026-12-24T15:18:33Z"
   }
  ],
  "brasil_no_mundo": [
