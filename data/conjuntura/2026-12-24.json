@@ -98,5 +98,55 @@
     "hora": "2026-12-24T00:56:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-24T11:37:04Z",
+  "abertura": "EUA e China prorrogam a trégua comercial por seis meses, a energia fica sem custo extra em janeiro e o Distrito Federal avança em socorro ao BRB.",
+  "abertura_en": "The US and China extend their trade truce by six months, power bills carry no extra charge in January, and the Federal District moves to rescue BRB.",
+  "abertura_es": "EE. UU. y China prorrogan la tregua comercial por seis meses, la energía no tendrá costo extra en enero y el Distrito Federal avanza en el rescate del BRB.",
+  "itens": [
+   {
+    "titulo": "US and China extend trade truce by six months, freezing tariffs until July",
+    "titulo_en": "US and China extend trade truce by six months, freezing tariffs until July",
+    "titulo_es": "EE. UU. y China prorrogan la tregua comercial por seis meses y congelan aranceles hasta julio",
+    "por_que": "Tarifas congeladas até julho dão previsibilidade ao comércio entre os dois maiores parceiros do Brasil, o que afeta exportadores, importadores e preços de insumos.",
+    "por_que_en": "Tariffs frozen until July give predictability to trade between Brazil's two largest partners, which affects exporters, importers and input prices.",
+    "por_que_es": "Los aranceles congelados hasta julio dan previsibilidad al comercio entre los dos mayores socios de Brasil, lo que afecta a exportadores, importadores y precios de insumos.",
+    "acompanhar": "Reação do mercado de commodities e a tensão sobre a lei de chips.",
+    "acompanhar_en": "Commodity market reaction and the tension over the chip law.",
+    "acompanhar_es": "La reacción del mercado de commodities y la tensión por la ley de chips.",
+    "fonte": "France 24",
+    "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+    "hora": "2026-12-24T00:54:09Z"
+   },
+   {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+    "titulo_en": "With green tariff flag, electricity will carry no extra cost in January",
+    "titulo_es": "Con bandera tarifaria verde, la energía no tendrá costo extra en enero",
+    "por_que": "Sem cobrança adicional na conta de luz, o custo de energia das empresas não sobe por esse mecanismo no início do ano.",
+    "por_que_en": "With no surcharge on power bills, companies' energy costs do not rise through this mechanism early in the year.",
+    "por_que_es": "Sin cargo adicional en la factura de luz, el costo de energía de las empresas no sube por este mecanismo a comienzos de año.",
+    "acompanhar": "A decisão da bandeira de fevereiro e o nível dos reservatórios.",
+    "acompanhar_en": "The February flag decision and reservoir levels.",
+    "acompanhar_es": "La decisión de la bandera de febrero y el nivel de los embalses.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+    "hora": "2026-12-24T00:56:00Z"
+   },
+   {
+    "titulo": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
+    "titulo_en": "Federal District legislature approves in first round state company to rescue BRB",
+    "titulo_es": "Cámara Legislativa del DF aprueba en primera votación una estatal para rescatar al BRB",
+    "por_que": "O socorro ao BRB mexe com o sistema financeiro e com as contas públicas do Distrito Federal, o que importa a clientes e fornecedores do banco.",
+    "por_que_en": "The BRB rescue touches the financial system and the Federal District's public accounts, which matters to the bank's clients and suppliers.",
+    "por_que_es": "El rescate del BRB afecta al sistema financiero y a las cuentas públicas del Distrito Federal, lo que importa a clientes y proveedores del banco.",
+    "acompanhar": "A votação em segundo turno e os detalhes da estatal.",
+    "acompanhar_en": "The second-round vote and the details of the state company.",
+    "acompanhar_es": "La votación en segunda vuelta y los detalles de la estatal.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
+    "hora": "2026-12-24T00:09:00Z"
+   }
+  ]
  }
 ]
