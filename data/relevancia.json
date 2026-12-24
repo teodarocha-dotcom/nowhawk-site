@@ -1,13 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh": true,
-"https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study": true,
-"https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss": false,
-"https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss": true,
-"https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss": true,
-"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas": true,
-"https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding": false,
 "https://www.theguardian.com/us-news/2026/dec/21/portland-tatas-for-toys-christmas-donations": false,
 "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss": true,
 "https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf": true,
@@ -800,6 +793,13 @@
 "https://news.un.org/feed/view/en/story/2026/12/1169069": true,
 "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill": true,
 "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco": true,
-"https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank": false
+"https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank": false,
+"https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns": true,
+"https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin": true,
+"https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules": true,
+"https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss": true,
+"https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018": false,
+"https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss": false,
+"https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss": true
 }
 }

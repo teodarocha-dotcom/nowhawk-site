@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T13:50:57Z",
+ "updated": "2026-12-24T14:05:37Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T13:50:57Z",
+   "at": "2026-12-24T14:05:37Z",
    "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T13:50:57Z",
-   "seconds": 0.8
+   "at": "2026-12-24T14:05:37Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T13:50:57Z",
-   "seconds": 1.7
+   "at": "2026-12-24T14:05:37Z",
+   "seconds": 5.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T13:50:57Z",
+   "at": "2026-12-24T14:05:37Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T13:50:57Z",
-   "seconds": 1.6
+   "at": "2026-12-24T14:05:37Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
@@ -121,9 +121,9 @@
  "agro": [
   {
    "title": "Consumo de energia no país deve crescer 8,1% na próxima semana, projeta ONS",
-   "url": "https://www.canalrural.com.br/diversos/consumo-de-energia-no-pais-deve-crescer-81-na-proxima-semana-projeta-ons/",
+   "url": "https://www.canalrural.com.br/economia/consumo-de-energia-no-pais-deve-crescer-81-na-proxima-semana-projeta-ons-2/",
    "source": "Canal Rural",
-   "time": "2026-12-24T13:22:31Z"
+   "time": "2026-12-24T13:38:17Z"
   },
   {
    "title": "Previsão indica máximas de até 41 °C em Mato Grosso do Sul no sábado (26)",
@@ -218,22 +218,34 @@
  ],
  "mundo": [
   {
-   "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
+   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
    "source": "The Guardian",
-   "time": "2026-12-24T13:49:53Z"
+   "time": "2026-12-24T14:01:14Z"
   },
   {
-   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+   "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
    "source": "The Guardian",
-   "time": "2026-12-24T13:39:31Z"
+   "time": "2026-12-24T14:00:26Z"
   },
   {
-   "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply",
-   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+   "title": "Labour faces legal challenge after removing most brownfield sites from biodiversity rules",
+   "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
    "source": "The Guardian",
-   "time": "2026-12-24T13:33:50Z"
+   "time": "2026-12-24T14:00:26Z"
+  },
+  {
+   "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+   "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T13:54:46Z"
+  },
+  {
+   "title": "Giant airship company goes into administration",
+   "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T13:34:28Z"
   },
   {
    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
@@ -266,12 +278,6 @@
    "time": "2026-12-24T12:56:00Z"
   },
   {
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T12:52:12Z"
-  },
-  {
    "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
    "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-24T12:47:00Z"
-  },
-  {
-   "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
-   "url": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
-   "source": "France 24",
-   "time": "2026-12-24T12:21:48Z"
   }
  ],
  "brasil_no_mundo": [
