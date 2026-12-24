@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T20:25:35Z",
+ "updated": "2026-12-24T20:40:26Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T20:25:35Z",
-   "seconds": 3.6
+   "at": "2026-12-24T20:40:26Z",
+   "seconds": 4.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T20:25:35Z",
-   "seconds": 0.5
+   "at": "2026-12-24T20:40:26Z",
+   "seconds": 1.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T20:25:35Z",
-   "seconds": 3.0
+   "at": "2026-12-24T20:40:26Z",
+   "seconds": 3.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T20:25:35Z",
+   "at": "2026-12-24T20:40:26Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T20:25:35Z",
-   "seconds": 2.3
+   "at": "2026-12-24T20:40:26Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -194,6 +194,12 @@
  ],
  "mundo": [
   {
+   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T20:24:59Z"
+  },
+  {
    "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
    "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
    "source": "France 24",
@@ -246,12 +252,6 @@
    "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
    "source": "The New York Times",
    "time": "2026-12-24T18:10:23Z"
-  },
-  {
-   "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-   "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T18:01:52Z"
   },
   {
    "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",

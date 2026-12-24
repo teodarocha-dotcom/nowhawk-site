@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-investimentos-e-clima-com-uniao": true,
-"https://www.theguardian.com/us-news/2026/dec/21/ohio-man-rescued-silo": false,
 "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal": false,
 "https://www.theguardian.com/uk-news/2026/dec/21/joanne-young-court-rape-husband-impact-statement": false,
 "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement": true,
@@ -800,6 +798,8 @@
 "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss": true,
 "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar": true,
 "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris": true,
-"https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast": false
+"https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast": false,
+"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida": false,
+"https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss": true
 }
 }
