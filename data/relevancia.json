@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html": false,
-"https://www.theguardian.com/uk-news/2026/dec/21/asylum-seeker-no-choice-inaccessible-home-office-accommodation": false,
 "https://www.dw.com/en/uk-man-receiving-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf": false,
 "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit": true,
 "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young": false,
@@ -800,6 +798,8 @@
 "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss": true,
 "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master": true,
 "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/calendario-do-bolsa-familia-sera-mais-concentrado-em-2027-veja-datas": true,
-"https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london": false
+"https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london": false,
+"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c": false,
+"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas": true
 }
 }

@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T20:55:22Z",
+ "updated": "2026-12-24T21:10:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T20:55:22Z",
-   "seconds": 3.2
+   "at": "2026-12-24T21:10:08Z",
+   "seconds": 3.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T20:55:22Z",
-   "seconds": 0.5
+   "at": "2026-12-24T21:10:08Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T20:55:22Z",
-   "seconds": 2.4
+   "at": "2026-12-24T21:10:08Z",
+   "seconds": 1.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T20:55:22Z",
+   "at": "2026-12-24T21:10:08Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T20:55:22Z",
-   "seconds": 6.4
+   "at": "2026-12-24T21:10:08Z",
+   "seconds": 2.4
   },
   "expectativas": {
    "ok": true,
@@ -41,8 +41,8 @@
    "tag": "Justiça"
   },
   {
-   "title": "Calendário do Bolsa Família será mais concentrado em 2027; veja datas",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/calendario-do-bolsa-familia-sera-mais-concentrado-em-2027-veja-datas",
+   "title": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
    "source": "Agência Brasil",
    "time": "2026-12-24T20:38:00Z",
    "tag": "Economia"
@@ -120,10 +120,16 @@
  ],
  "agro": [
   {
-   "title": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
-   "url": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-4/",
+   "title": "Produtores artesanais: registros crescem quase sete vezes em SP",
+   "url": "https://www.canalrural.com.br/diversos/produtores-artesanais-registros-crescem-quase-sete-vezes-em-sp/",
    "source": "Canal Rural",
-   "time": "2026-12-24T20:09:07Z"
+   "time": "2026-12-24T21:05:00Z"
+  },
+  {
+   "title": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
+   "url": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-6/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T20:56:33Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
@@ -136,18 +142,6 @@
    "url": "https://www.canalrural.com.br/politica/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-3/",
    "source": "Canal Rural",
    "time": "2026-12-24T19:37:48Z"
-  },
-  {
-   "title": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
-   "url": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura-2/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T17:43:25Z"
-  },
-  {
-   "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-   "url": "https://www.canalrural.com.br/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T17:01:00Z"
   },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
