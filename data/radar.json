@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T08:43:04Z",
+ "updated": "2026-12-24T08:57:43Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T08:43:04Z",
-   "seconds": 1.3
+   "at": "2026-12-24T08:57:43Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T08:43:04Z",
-   "seconds": 0.6
+   "at": "2026-12-24T08:57:43Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T08:43:04Z",
-   "seconds": 2.4
+   "at": "2026-12-24T08:57:43Z",
+   "seconds": 3.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T08:43:04Z",
+   "at": "2026-12-24T08:57:43Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T08:43:04Z",
-   "seconds": 1.4
+   "at": "2026-12-24T08:57:43Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T08:44:03Z"
+  },
+  {
+   "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+   "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T08:25:13Z"
+  },
+  {
    "title": "South Korean students protest against chief justice’s impeachment",
    "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
    "source": "Al Jazeera",
@@ -230,25 +242,13 @@
    "time": "2026-12-24T07:55:50Z"
   },
   {
-   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T07:48:00Z"
-  },
-  {
-   "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+   "title": "Bomb kills at least 13 people at funeral ceremony in northwestern Pakistan",
    "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-24T07:41:07Z"
   },
   {
-   "title": "Malaysia king orders ministers who resigned to stay on amid political row",
-   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T07:13:41Z"
-  },
-  {
-   "title": "Live: Ukrainian drone strikes reportedly kill two overnight despite Christmas truce",
+   "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
    "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
    "source": "France 24",
    "time": "2026-12-24T06:56:59Z"

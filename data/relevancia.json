@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death": true,
 "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss": false,
 "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences": false,
 "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf": true,
@@ -800,6 +799,7 @@
 "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss": false,
 "https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation": false,
 "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf": false,
-"https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast": false
+"https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast": false,
+"https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss": true
 }
 }
