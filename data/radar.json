@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T17:32:47Z",
+ "updated": "2026-12-24T17:40:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T17:32:47Z",
-   "seconds": 2.9
+   "at": "2026-12-24T17:40:38Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T17:32:47Z",
-   "seconds": 0.4
+   "at": "2026-12-24T17:40:38Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T17:32:47Z",
-   "seconds": 3.0
+   "at": "2026-12-24T17:40:38Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T17:32:47Z",
+   "at": "2026-12-24T17:40:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T17:32:47Z",
-   "seconds": 2.3
+   "at": "2026-12-24T17:40:38Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
+   "source": "Agência Brasil",
+   "time": "2026-12-24T17:28:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Defeso do caranguejo-uçá já está em vigor em dez estados",
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-23T21:06:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Lula assina indulto de Natal que exclui crimes contra a democracia",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T20:39:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
