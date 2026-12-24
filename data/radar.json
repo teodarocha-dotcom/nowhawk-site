@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-24T09:58:17Z",
+ "updated": "2026-12-24T10:12:56Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T09:58:17Z",
-   "seconds": 1.5
+   "at": "2026-12-24T10:12:56Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T09:58:17Z",
-   "seconds": 0.4
+   "at": "2026-12-24T10:12:56Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T09:58:17Z",
-   "seconds": 2.5
+   "at": "2026-12-24T10:12:56Z",
+   "seconds": 4.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T09:58:17Z",
+   "at": "2026-12-24T10:12:56Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T09:58:17Z",
-   "seconds": 1.9
+   "at": "2026-12-24T10:12:56Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-24T06:59:40Z",
-   "seconds": 2.3
+   "at": "2026-12-24T10:12:56Z",
+   "seconds": 2.2
   }
  },
  "brasil": [
@@ -120,6 +120,24 @@
  ],
  "agro": [
   {
+   "title": "Onda de calor deve levar máximas a 39 °C em 14 municípios de Goiás",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/go/onda-de-calor-deve-levar-maximas-a-39-c-em-14-municipios-de-goias/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T09:41:07Z"
+  },
+  {
+   "title": "Mato Grosso do Sul deve ter máximas de até 41°C no sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/mato-grosso-do-sul-deve-ter-maximas-de-ate-41c-no-sabado-26/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T09:39:51Z"
+  },
+  {
+   "title": "Calor deve levar máximas a 35°C em sete municípios do Paraná no sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/calor-deve-levar-maximas-a-35c-em-sete-municipios-do-parana-no-sabado-26/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T09:38:45Z"
+  },
+  {
    "title": "Mapa registra primeiro bioherbicida do Brasil",
    "url": "https://www.canalrural.com.br/agricultura/mapa-registra-primeiro-bioherbicida-do-brasil/",
    "source": "Canal Rural",
@@ -154,24 +172,6 @@
    "url": "https://www.canalrural.com.br/diversos/mato-grosso-do-sul-corre-contra-o-tempo-para-recuperar-estradas-apos-temporais/",
    "source": "Canal Rural",
    "time": "2026-12-23T21:44:30Z"
-  },
-  {
-   "title": "Ibovespa fecha em alta de 0,63% e dólar comercial recua a R$ 5,6476",
-   "url": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-alta-de-063-e-dolar-comercial-recua-a-r-56476/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:42:29Z"
-  },
-  {
-   "title": "Calor deve levar máximas de até 40 °C a 16 municípios de Goiás",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/go/calor-deve-levar-maximas-de-ate-40-c-a-16-municipios-de-goias/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:37:54Z"
-  },
-  {
-   "title": "Calor deve levar máximas de até 39°C a 19 municípios de Minas Gerais",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/calor-deve-levar-maximas-de-ate-39c-a-19-municipios-de-minas-gerais/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:36:30Z"
   },
   {
    "title": "As armas do setor de aves e suínos contra o protecionismo para seguir crescendo em 2027",
@@ -218,16 +218,52 @@
  ],
  "mundo": [
   {
+   "title": "Chris Mason: Why a chart about disposable income helps explain politics now",
+   "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T10:01:04Z"
+  },
+  {
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "source": "The New York Times",
+   "time": "2026-12-24T10:00:51Z"
+  },
+  {
+   "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
+   "url": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+   "source": "The New York Times",
+   "time": "2026-12-24T10:00:12Z"
+  },
+  {
+   "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+   "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+   "source": "The Guardian",
+   "time": "2026-12-24T10:00:02Z"
+  },
+  {
+   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "source": "NPR",
+   "time": "2026-12-24T10:00:00Z"
+  },
+  {
+   "title": "Russia summons former UK defence secretary Ben Wallace to military court",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
+   "source": "The Guardian",
+   "time": "2026-12-24T09:55:17Z"
+  },
+  {
+   "title": "Ukraine war: Kyiv, Europe call on Russia to extend ceasefire",
+   "url": "https://www.dw.com/en/ukraine-war-kyiv-europe-call-on-russia-to-extend-ceasefire/live-80289926?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-24T09:50:00Z"
+  },
+  {
    "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
    "source": "NPR",
    "time": "2026-12-24T09:46:32Z"
-  },
-  {
-   "title": "Ukraine marks Christmas with temporary ceasefire with Russia",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6089962/ukraine-marks-christmas-with-temporary-ceasefire-with-russia",
-   "source": "NPR",
-   "time": "2026-12-24T09:46:07Z"
   },
   {
    "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
@@ -252,42 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-24T08:57:40Z"
-  },
-  {
-   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T08:44:03Z"
-  },
-  {
-   "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-   "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T08:25:13Z"
-  },
-  {
-   "title": "South Korean students protest against chief justice’s impeachment",
-   "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T08:07:24Z"
-  },
-  {
-   "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
-   "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-   "source": "The Guardian",
-   "time": "2026-12-24T07:55:50Z"
-  },
-  {
-   "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-   "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-   "source": "France 24",
-   "time": "2026-12-24T06:56:59Z"
-  },
-  {
-   "title": "U.S. and China agree to extend their trade truce for 6 months",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-   "source": "NPR",
-   "time": "2026-12-24T06:33:05Z"
   }
  ],
  "brasil_no_mundo": [
