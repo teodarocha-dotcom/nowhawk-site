@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science": true,
-"https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile": true,
-"https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss": true,
 "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf": true,
 "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss": false,
 "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv": false,
@@ -800,6 +797,9 @@
 "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors": true,
 "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss": false,
 "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us": false,
-"https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss": true,
+"https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss": false,
+"https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss": true,
+"https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss": false
 }
 }
