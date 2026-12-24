@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf": true,
-"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf": true,
 "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss": true,
 "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss": false,
 "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html": false,
@@ -800,6 +798,8 @@
 "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building": true,
 "https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates": true,
 "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets": true,
-"https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss": false
+"https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss": false,
+"https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides": true,
+"https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss": true
 }
 }

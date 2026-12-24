@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-24T19:40:11Z",
+ "updated": "2026-12-24T19:55:50Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T19:40:11Z",
-   "seconds": 2.8
+   "at": "2026-12-24T19:55:50Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T19:40:11Z",
-   "seconds": 0.5
+   "at": "2026-12-24T19:55:50Z",
+   "seconds": 1.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T19:40:11Z",
-   "seconds": 3.7
+   "at": "2026-12-24T19:55:50Z",
+   "seconds": 3.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T19:40:11Z",
+   "at": "2026-12-24T19:55:50Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T19:40:11Z",
+   "at": "2026-12-24T19:55:50Z",
    "seconds": 1.6
   },
   "expectativas": {
@@ -121,15 +121,15 @@
  "agro": [
   {
    "title": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
-   "url": "https://www.canalrural.com.br/diversos/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-2/",
+   "url": "https://www.canalrural.com.br/politica/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-3/",
    "source": "Canal Rural",
-   "time": "2026-12-24T19:03:56Z"
+   "time": "2026-12-24T19:37:48Z"
   },
   {
    "title": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
-   "url": "https://www.canalrural.com.br/agricultura/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-2/",
+   "url": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-3/",
    "source": "Canal Rural",
-   "time": "2026-12-24T19:03:27Z"
+   "time": "2026-12-24T19:37:26Z"
   },
   {
    "title": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
@@ -148,18 +148,6 @@
    "url": "https://www.canalrural.com.br/agricultura/usda-eleva-projecao-da-safra-de-milho-do-brasil-para-146-milhoes-de-toneladas-em-2026-27/",
    "source": "Canal Rural",
    "time": "2026-12-24T15:52:14Z"
-  },
-  {
-   "title": "Calor predomina no país e temperaturas ficam até 5 °C acima da média",
-   "url": "https://www.canalrural.com.br/diversos/calor-predomina-no-pais-e-temperaturas-ficam-ate-5-c-acima-da-media/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T15:06:57Z"
-  },
-  {
-   "title": "Plantio de soja no Rio Grande do Sul avança para 90% da área prevista",
-   "url": "https://www.canalrural.com.br/agricultura/plantio-de-soja-no-rio-grande-do-sul-avanca-para-90-da-area-prevista/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T15:06:25Z"
   },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
@@ -211,6 +199,18 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+   "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+   "source": "France 24",
+   "time": "2026-12-24T19:54:09Z"
+  },
+  {
+   "title": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
+   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T19:36:19Z"
+  },
   {
    "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
@@ -266,22 +266,10 @@
    "time": "2026-12-24T17:44:40Z"
   },
   {
-   "title": "Yemen’s children take on the burden of feeding families as war rages",
-   "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T17:38:04Z"
-  },
-  {
    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-24T17:14:35Z"
-  },
-  {
-   "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-   "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
-   "source": "France 24",
-   "time": "2026-12-24T17:03:38Z"
   }
  ],
  "brasil_no_mundo": [
