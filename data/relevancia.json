@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss": false,
-"https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html": false,
 "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-investimentos-e-clima-com-uniao": true,
 "https://www.theguardian.com/us-news/2026/dec/21/ohio-man-rescued-silo": false,
 "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal": false,
@@ -800,6 +798,8 @@
 "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss": false,
 "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides": true,
 "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss": true,
-"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar": true
+"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar": true,
+"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris": true,
+"https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast": false
 }
 }

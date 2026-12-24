@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T20:10:30Z",
+ "updated": "2026-12-24T20:25:35Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T20:10:30Z",
-   "seconds": 4.7
+   "at": "2026-12-24T20:25:35Z",
+   "seconds": 3.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T20:10:30Z",
-   "seconds": 0.6
+   "at": "2026-12-24T20:25:35Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T20:10:30Z",
-   "seconds": 1.6
+   "at": "2026-12-24T20:25:35Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T20:10:30Z",
+   "at": "2026-12-24T20:25:35Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T20:10:30Z",
-   "seconds": 24.3
+   "at": "2026-12-24T20:25:35Z",
+   "seconds": 2.3
   },
   "expectativas": {
    "ok": true,
@@ -34,7 +34,14 @@
  },
  "brasil": [
   {
-   "title": "Santarém volta a registrar muita fumaça e baixa qualidade do ar",
+   "title": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
+   "source": "Agência Brasil",
+   "time": "2026-12-24T20:17:00Z",
+   "tag": "Economia"
+  },
+  {
+   "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
    "source": "Agência Brasil",
    "time": "2026-12-24T20:00:00Z",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-23T23:26:00Z",
    "tag": "Justiça"
-  },
-  {
-   "title": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T23:13:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
@@ -124,6 +124,12 @@
    "url": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-4/",
    "source": "Canal Rural",
    "time": "2026-12-24T20:09:07Z"
+  },
+  {
+   "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
+   "url": "https://agfeed.com.br/negocios/rrp-bioenergia-do-grupo-piccini-recebe-autorizacao-da-anp-para-dobrar-producao-de-etanol",
+   "source": "AgFeed",
+   "time": "2026-12-24T20:06:57Z"
   },
   {
    "title": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
@@ -184,12 +190,6 @@
    "url": "https://agfeed.com.br/negocios/fs-da-start-nas-operacoes-de-nova-usina-em-mato-grosso-com-investimento-de-r-2-bi",
    "source": "AgFeed",
    "time": "2026-12-22T16:05:04Z"
-  },
-  {
-   "title": "Sob pressão financeira, FMC suspende dividendos trimestrais para preservar caixa",
-   "url": "https://agfeed.com.br/negocios/sob-pressao-financeira-fmc-suspende-dividendos-trimestrais-para-preservar-caixa",
-   "source": "AgFeed",
-   "time": "2026-12-22T15:50:03Z"
   }
  ],
  "mundo": [
@@ -200,7 +200,7 @@
    "time": "2026-12-24T19:54:09Z"
   },
   {
-   "title": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
+   "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
    "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-24T19:36:19Z"
@@ -275,6 +275,13 @@
   }
  ],
  "indicadores": {
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "24/12/2026",
+   "source": "Banco Central do Brasil"
+  },
   "dolar": {
    "label": "Dólar comercial",
    "value": 5.6779,
@@ -289,13 +296,6 @@
    "unit": "%",
    "date": "01/11/2026",
    "source": "IBGE"
-  },
-  "selic": {
-   "label": "Selic meta",
-   "value": 13.75,
-   "unit": "% a.a.",
-   "date": "24/12/2026",
-   "source": "Banco Central do Brasil"
   }
  },
  "expectativas": {
