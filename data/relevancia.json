@@ -1,10 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf": true,
-"https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf": false,
-"https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-all-1573-rdf": false,
-"https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html": true,
 "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks": false,
 "https://www.dw.com/en/germany-handball-silver-pride-and-structural-problems/a-80270441?maca=en-rss-en-all-1573-rdf": false,
 "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros": true,
@@ -800,6 +796,10 @@
 "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss": true,
 "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump": false,
 "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026": true,
-"https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html": false
+"https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html": false,
+"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/maioria-dos-idosos-e-gestantes-nao-esta-com-vacina-contra-covid-em-dia": true,
+"https://news.un.org/feed/view/en/story/2026/12/1169073": true,
+"https://news.un.org/feed/view/en/story/2026/12/1169063": false,
+"https://news.un.org/feed/view/en/story/2026/12/1169071": true
 }
 }
