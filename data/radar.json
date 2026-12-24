@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T09:12:22Z",
+ "updated": "2026-12-24T09:27:58Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T09:12:22Z",
-   "seconds": 1.9
+   "at": "2026-12-24T09:27:58Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T09:12:22Z",
-   "seconds": 0.4
+   "at": "2026-12-24T09:27:58Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T09:12:22Z",
-   "seconds": 1.3
+   "at": "2026-12-24T09:27:58Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T09:12:22Z",
+   "at": "2026-12-24T09:27:58Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T09:12:22Z",
-   "seconds": 1.5
+   "at": "2026-12-24T09:27:58Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "Zelenskyy calls for two-week Christmas ceasfire between Ukraine and Russia",
+   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "source": "The Guardian",
+   "time": "2026-12-24T09:18:34Z"
+  },
+  {
    "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
    "source": "The New York Times",
    "time": "2026-12-24T08:58:13Z"
+  },
+  {
+   "title": "Death toll from Nepal flood disaster rises to 4,568",
+   "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T08:57:40Z"
   },
   {
    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
@@ -246,12 +258,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
    "source": "The Guardian",
    "time": "2026-12-24T07:55:50Z"
-  },
-  {
-   "title": "Bomb kills at least 13 people at funeral ceremony in northwestern Pakistan",
-   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T07:41:07Z"
   },
   {
    "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
    "source": "The Guardian",
    "time": "2026-12-24T06:00:54Z"
-  },
-  {
-   "title": "Covid cases surge in lead up to Christmas as new variant spreads in Australia",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-   "source": "The Guardian",
-   "time": "2026-12-24T05:32:10Z"
   }
  ],
  "brasil_no_mundo": [

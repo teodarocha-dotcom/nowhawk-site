@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences": false,
-"https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf": true,
 "https://www.france24.com/en/live-news/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92": false,
 "https://www.theguardian.com/world/2026/dec/21/saudi-diplomats-uk-rape-allegations": false,
 "https://www.theguardian.com/artanddesign/2026/dec/21/museum-realises-pre-raphaelite-copy-is-an-original-rossetti-masterpiece": false,
@@ -800,6 +798,8 @@
 "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf": false,
 "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast": false,
 "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss": true,
-"https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims": false
+"https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims": false,
+"https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia": true,
+"https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss": true
 }
 }
