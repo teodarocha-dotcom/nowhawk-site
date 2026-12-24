@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/live-news/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92": false,
-"https://www.theguardian.com/world/2026/dec/21/saudi-diplomats-uk-rape-allegations": false,
 "https://www.theguardian.com/artanddesign/2026/dec/21/museum-realises-pre-raphaelite-copy-is-an-original-rossetti-masterpiece": false,
 "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation": true,
 "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash": false,
@@ -800,6 +798,8 @@
 "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss": true,
 "https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims": false,
 "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia": true,
-"https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss": true,
+"https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance": true,
+"https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals": false
 }
 }

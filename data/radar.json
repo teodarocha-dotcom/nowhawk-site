@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T09:28:53Z",
+ "updated": "2026-12-24T09:43:37Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T09:28:53Z",
-   "seconds": 1.2
+   "at": "2026-12-24T09:43:37Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T09:28:53Z",
-   "seconds": 0.3
+   "at": "2026-12-24T09:43:37Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T09:28:53Z",
-   "seconds": 0.3
+   "at": "2026-12-24T09:43:37Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T09:28:53Z",
+   "at": "2026-12-24T09:43:37Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T09:28:53Z",
-   "seconds": 1.2
+   "at": "2026-12-24T09:43:37Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Calor deve levar máximas a 35°C em sete municípios do Paraná no sábado (26)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/calor-deve-levar-maximas-a-35c-em-sete-municipios-do-parana-no-sabado-26/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T09:38:45Z"
+  },
+  {
    "title": "Mapa registra primeiro bioherbicida do Brasil",
    "url": "https://www.canalrural.com.br/agricultura/mapa-registra-primeiro-bioherbicida-do-brasil/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-23T21:37:54Z"
   },
   {
-   "title": "Calor deve levar máximas de até 39°C a 19 municípios de Minas Gerais",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/calor-deve-levar-maximas-de-ate-39c-a-19-municipios-de-minas-gerais/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T21:36:30Z"
-  },
-  {
    "title": "As armas do setor de aves e suínos contra o protecionismo para seguir crescendo em 2027",
    "url": "https://agfeed.com.br/economia/as-armas-do-setor-de-aves-e-suinos-contra-o-protecionismo-para-seguir-crescendo-em-2027",
    "source": "AgFeed",
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
+   "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
+   "source": "France 24",
+   "time": "2026-12-24T09:34:10Z"
+  },
+  {
+   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "source": "The Guardian",
+   "time": "2026-12-24T09:21:48Z"
+  },
+  {
    "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
    "source": "The New York Times",
@@ -260,7 +272,7 @@
    "time": "2026-12-24T06:56:59Z"
   },
   {
-   "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+   "title": "U.S. and China agree to extend their trade truce for 6 months",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
    "source": "NPR",
    "time": "2026-12-24T06:33:05Z"
@@ -276,18 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-24T06:22:37Z"
-  },
-  {
-   "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-   "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-   "source": "The Guardian",
-   "time": "2026-12-24T06:00:54Z"
-  },
-  {
-   "title": "Covid cases surge in lead up to Christmas as new variant spreads in Australia",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-   "source": "The Guardian",
-   "time": "2026-12-24T05:32:10Z"
   }
  ],
  "brasil_no_mundo": [
