@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T08:57:43Z",
+ "updated": "2026-12-24T09:11:31Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T08:57:43Z",
-   "seconds": 2.2
+   "at": "2026-12-24T09:11:31Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T08:57:43Z",
-   "seconds": 1.0
+   "at": "2026-12-24T09:11:31Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T08:57:43Z",
-   "seconds": 3.1
+   "at": "2026-12-24T09:11:31Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T08:57:43Z",
+   "at": "2026-12-24T09:11:31Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T08:57:43Z",
-   "seconds": 2.0
+   "at": "2026-12-24T09:11:31Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "source": "The New York Times",
+   "time": "2026-12-24T08:58:13Z"
+  },
+  {
    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
    "source": "The Guardian",
    "time": "2026-12-24T05:32:10Z"
-  },
-  {
-   "title": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-   "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
-   "source": "France 24",
-   "time": "2026-12-24T04:19:44Z"
   }
  ],
  "brasil_no_mundo": [
