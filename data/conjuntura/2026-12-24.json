@@ -398,5 +398,55 @@
     "hora": "2026-12-24T11:37:05Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-24T17:33:24Z",
+  "abertura": "Salário mínimo de 2026 é oficializado, EUA e China prorrogam a trégua comercial e o governo prorroga o imposto sobre exportação de petróleo.",
+  "abertura_en": "The 2026 minimum wage is made official, the US and China extend their trade truce, and the government extends the tax on oil exports.",
+  "abertura_es": "Se oficializa el salario mínimo de 2026, EE. UU. y China prorrogan su tregua comercial y el gobierno prorroga el impuesto a las exportaciones de petróleo.",
+  "itens": [
+   {
+    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+    "titulo_en": "Decree setting minimum wage at R$ 1,743 is published",
+    "titulo_es": "Se publica decreto que fija el salario mínimo en R$ 1.743",
+    "por_que": "O novo piso entra nos custos de folha das empresas e pode afetar contratos e benefícios que usam o salário mínimo como referência.",
+    "por_que_en": "The new floor feeds into payroll costs and may affect contracts and benefits that use the minimum wage as a reference.",
+    "por_que_es": "El nuevo piso entra en los costos de nómina y puede afectar contratos y beneficios que usan el salario mínimo como referencia.",
+    "acompanhar": "Quando o valor passa a valer na folha e quais contratos são reajustados.",
+    "acompanhar_en": "When the value takes effect in payroll and which contracts get adjusted.",
+    "acompanhar_es": "Cuándo el valor rige en la nómina y qué contratos se reajustan.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+    "hora": "2026-12-24T15:06:00Z"
+   },
+   {
+    "titulo": "EUA e China concordam em prorrogar por seis meses a trégua comercial",
+    "titulo_en": "US and China agree to extend trade truce by six months",
+    "titulo_es": "EE. UU. y China acuerdan prorrogar por seis meses la tregua comercial",
+    "por_que": "As duas maiores economias mantêm por mais tempo as regras de comércio atuais, o que dá previsibilidade a exportadores e importadores brasileiros.",
+    "por_que_en": "The two largest economies keep current trade rules for longer, which gives Brazilian exporters and importers more predictability.",
+    "por_que_es": "Las dos mayores economías mantienen por más tiempo las reglas comerciales actuales, lo que da previsibilidad a exportadores e importadores brasileños.",
+    "acompanhar": "Os efeitos sobre preços de commodities e a tensão em torno da lei de chips.",
+    "acompanhar_en": "Effects on commodity prices and the tension over the chip law.",
+    "acompanhar_es": "Los efectos sobre precios de commodities y la tensión por la ley de chips.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-24T14:25:11Z"
+   },
+   {
+    "titulo": "Gecex prorroga por 60 dias imposto de 12% sobre exportações de petróleo",
+    "titulo_en": "Gecex extends 12% tax on oil exports for 60 days",
+    "titulo_es": "Gecex prorroga por 60 días el impuesto de 12% a las exportaciones de petróleo",
+    "por_que": "A cobrança continua sobre exportadoras de petróleo e pode pesar na receita e nas decisões de venda ao exterior.",
+    "por_que_en": "The levy continues on oil exporters and may weigh on revenue and decisions on foreign sales.",
+    "por_que_es": "El cobro continúa sobre los exportadores de petróleo y puede pesar en los ingresos y en las decisiones de venta al exterior.",
+    "acompanhar": "O que o governo decidirá ao fim dos 60 dias.",
+    "acompanhar_en": "What the government decides when the 60 days end.",
+    "acompanhar_es": "Qué decidirá el gobierno al término de los 60 días.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/gecex-prorroga-por-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo/",
+    "hora": "2026-12-24T11:37:05Z"
+   }
+  ]
  }
 ]
