@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T04:01:06Z",
+ "updated": "2026-12-24T04:16:36Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T04:01:06Z",
-   "seconds": 1.5
+   "at": "2026-12-24T04:16:36Z",
+   "seconds": 2.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T04:01:06Z",
-   "seconds": 0.3
+   "at": "2026-12-24T04:16:36Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T04:01:06Z",
-   "seconds": 1.0
+   "at": "2026-12-24T04:16:36Z",
+   "seconds": 3.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T04:01:06Z",
+   "at": "2026-12-24T04:16:36Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T04:01:06Z",
-   "seconds": 11.7
+   "at": "2026-12-24T04:16:36Z",
+   "seconds": 2.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Finland shoots down flying object, probes suspected airspace violation",
+   "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T03:46:57Z"
+  },
+  {
    "title": "Peru landslide death toll jumps as rescue efforts continue",
    "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -258,12 +264,6 @@
    "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
    "source": "The New York Times",
    "time": "2026-12-24T01:19:48Z"
-  },
-  {
-   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-   "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T01:12:41Z"
   },
   {
    "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.652,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6568,
+   "prev": 5.6635,
    "unit": "R$",
    "date": "23/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
