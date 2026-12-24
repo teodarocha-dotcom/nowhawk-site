@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T11:21:39Z",
+ "updated": "2026-12-24T11:36:16Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T11:21:39Z",
-   "seconds": 2.1
+   "at": "2026-12-24T11:36:16Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T11:21:39Z",
+   "at": "2026-12-24T11:36:16Z",
    "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T11:21:39Z",
-   "seconds": 3.7
+   "at": "2026-12-24T11:36:16Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T11:21:39Z",
+   "at": "2026-12-24T11:36:16Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T11:21:39Z",
-   "seconds": 1.9
+   "at": "2026-12-24T11:36:16Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+   "source": "NPR",
+   "time": "2026-12-24T11:30:18Z"
+  },
+  {
+   "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T11:22:53Z"
+  },
+  {
    "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
    "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
    "source": "NPR",
@@ -276,18 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
    "source": "The New York Times",
    "time": "2026-12-24T10:00:12Z"
-  },
-  {
-   "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
-   "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
-   "source": "The Guardian",
-   "time": "2026-12-24T10:00:02Z"
-  },
-  {
-   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-   "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-   "source": "NPR",
-   "time": "2026-12-24T10:00:00Z"
   }
  ],
  "brasil_no_mundo": [
