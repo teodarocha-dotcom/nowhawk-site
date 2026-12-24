@@ -748,5 +748,55 @@
     "hora": "2026-12-23T22:48:12Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-24T00:18:16Z",
+  "abertura": "Equipe econômica e ministérios definidos, dólar em queda, inflação do ano em 5,08%, trégua comercial entre EUA e China prorrogada e petróleo sob tensão no Oriente Médio.",
+  "abertura_en": "Economic team and ministries set, dollar falling, 2026 inflation at 5.08%, US-China trade truce extended and oil under Middle East tension.",
+  "abertura_es": "Equipo económico y ministerios definidos, dólar a la baja, inflación del año en 5,08%, tregua comercial EE. UU.-China prorrogada y petróleo bajo tensión en Medio Oriente.",
+  "itens": [
+   {
+    "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+    "titulo_en": "Dollar falls to R$ 5.64 after economic team is confirmed",
+    "titulo_es": "El dólar cae a R$ 5,64 tras la confirmación del equipo económico",
+    "por_que": "O câmbio mais baixo alivia o custo de importações e de dívidas em dólar para empresas, e mostra reação do mercado à nova equipe da Fazenda.",
+    "por_que_en": "A lower exchange rate eases the cost of imports and dollar debt for companies, and shows the market reacting to the new Finance team.",
+    "por_que_es": "Un tipo de cambio más bajo alivia el costo de importaciones y deudas en dólares de las empresas, y muestra la reacción del mercado al nuevo equipo de Hacienda.",
+    "acompanhar": "Se o dólar se mantém abaixo de R$ 5,65 e quais medidas a equipe da Fazenda anuncia.",
+    "acompanhar_en": "Whether the dollar stays below R$ 5.65 and which measures the Finance team announces.",
+    "acompanhar_es": "Si el dólar se mantiene bajo R$ 5,65 y qué medidas anuncia el equipo de Hacienda.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+    "hora": "2026-12-23T23:13:00Z"
+   },
+   {
+    "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+    "titulo_en": "Inflation preview accelerates in December, year closes at 5.08%",
+    "titulo_es": "La preinflación se acelera en diciembre y el año cierra en 5,08%",
+    "por_que": "Inflação acima de 5% pressiona custos e preços e pesa nas decisões sobre juros, reajustes de contratos e salários.",
+    "por_que_en": "Inflation above 5% pressures costs and prices and weighs on decisions about interest rates, contract adjustments and wages.",
+    "por_que_es": "Una inflación superior al 5% presiona costos y precios y pesa en las decisiones sobre tasas de interés, reajustes de contratos y salarios.",
+    "acompanhar": "O índice oficial de dezembro e os sinais do novo governo sobre controle de preços e juros.",
+    "acompanhar_en": "The official December index and signals from the new government on price and interest rate control.",
+    "acompanhar_es": "El índice oficial de diciembre y las señales del nuevo gobierno sobre control de precios y tasas de interés.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+    "hora": "2026-12-23T13:36:00Z"
+   },
+   {
+    "titulo": "EUA e China concordam em prorrogar trégua comercial por mais seis meses",
+    "titulo_en": "US and China agree to extend trade truce for another six months",
+    "titulo_es": "EE. UU. y China acuerdan prorrogar la tregua comercial por seis meses más",
+    "por_que": "Menos risco de nova escalada de tarifas entre os dois maiores parceiros comerciais do Brasil, o que dá mais previsibilidade a exportadores.",
+    "por_que_en": "Less risk of a new tariff escalation between Brazil's two largest trading partners, giving exporters more predictability.",
+    "por_que_es": "Menor riesgo de nueva escalada arancelaria entre los dos mayores socios comerciales de Brasil, lo que da más previsibilidad a los exportadores.",
+    "acompanhar": "Os termos da prorrogação e a possível restrição chinesa a terras raras.",
+    "acompanhar_en": "The terms of the extension and a possible Chinese restriction on rare earths.",
+    "acompanhar_es": "Los términos de la prórroga y una posible restricción china a las tierras raras.",
+    "fonte": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+    "hora": "2026-12-23T22:48:12Z"
+   }
+  ]
  }
 ]
