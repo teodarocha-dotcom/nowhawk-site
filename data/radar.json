@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T10:12:56Z",
+ "updated": "2026-12-24T10:28:41Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T10:12:56Z",
-   "seconds": 1.9
+   "at": "2026-12-24T10:28:41Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T10:12:56Z",
-   "seconds": 0.5
+   "at": "2026-12-24T10:28:41Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T10:12:56Z",
-   "seconds": 4.4
+   "at": "2026-12-24T10:28:41Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T10:12:56Z",
+   "at": "2026-12-24T10:28:41Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T10:12:56Z",
-   "seconds": 2.0
+   "at": "2026-12-24T10:28:41Z",
+   "seconds": 3.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "source": "The Guardian",
+   "time": "2026-12-24T10:10:38Z"
+  },
+  {
    "title": "Chris Mason: Why a chart about disposable income helps explain politics now",
    "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -270,12 +276,6 @@
    "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
    "source": "France 24",
    "time": "2026-12-24T09:34:10Z"
-  },
-  {
-   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-   "source": "The Guardian",
-   "time": "2026-12-24T09:21:48Z"
   },
   {
    "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
