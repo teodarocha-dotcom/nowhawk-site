@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T10:58:18Z",
+ "updated": "2026-12-24T10:59:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T10:58:18Z",
+   "at": "2026-12-24T10:59:08Z",
    "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T10:58:18Z",
-   "seconds": 0.6
+   "at": "2026-12-24T10:59:08Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T10:58:18Z",
+   "at": "2026-12-24T10:59:08Z",
    "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T10:58:18Z",
+   "at": "2026-12-24T10:59:08Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T10:58:18Z",
-   "seconds": 12.0
+   "at": "2026-12-24T10:59:08Z",
+   "seconds": 12.9
   },
   "expectativas": {
    "ok": true,
@@ -224,12 +224,6 @@
    "time": "2026-12-24T10:53:36Z"
   },
   {
-   "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-   "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T10:46:42Z"
-  },
-  {
    "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
    "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
    "source": "The Guardian",
@@ -288,6 +282,12 @@
    "url": "https://www.dw.com/en/ukraine-war-kyiv-europe-call-on-russia-to-extend-ceasefire/live-80289926?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-24T09:50:00Z"
+  },
+  {
+   "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+   "source": "NPR",
+   "time": "2026-12-24T09:46:32Z"
   }
  ],
  "brasil_no_mundo": [
