@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T15:34:13Z",
+ "updated": "2026-12-24T15:48:58Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T15:34:13Z",
-   "seconds": 1.7
+   "at": "2026-12-24T15:48:58Z",
+   "seconds": 3.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T15:34:13Z",
+   "at": "2026-12-24T15:48:58Z",
    "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T15:34:13Z",
-   "seconds": 5.0
+   "at": "2026-12-24T15:48:58Z",
+   "seconds": 2.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T15:34:13Z",
+   "at": "2026-12-24T15:48:58Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T15:34:13Z",
-   "seconds": 1.6
+   "at": "2026-12-24T15:48:58Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Defeso do caranguejo-uçá já está em vigor em dez estados",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0",
+   "source": "Agência Brasil",
+   "time": "2026-12-24T15:39:00Z",
+   "tag": "Meio Ambiente"
+  },
   {
    "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
@@ -108,13 +115,6 @@
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
    "source": "Agência Brasil",
    "time": "2026-12-23T20:39:00Z",
-   "tag": "Política"
-  },
-  {
-   "title": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T20:19:00Z",
    "tag": "Política"
   }
  ],
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Council seeks to reassure people over bank details request",
+   "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T15:44:29Z"
+  },
+  {
    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -242,7 +248,7 @@
    "time": "2026-12-24T15:05:28Z"
   },
   {
-   "title": "Two killed, several injured in car explosion in Syria’s Damascus",
+   "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
    "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-24T15:00:34Z"
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
    "source": "The Guardian",
    "time": "2026-12-24T14:01:14Z"
-  },
-  {
-   "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
-   "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
-   "source": "The Guardian",
-   "time": "2026-12-24T14:00:26Z"
   }
  ],
  "brasil_no_mundo": [
