@@ -448,5 +448,55 @@
     "hora": "2026-12-24T11:37:05Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-24T18:40:07Z",
+  "abertura": "Salário mínimo de 2026 definido, comércio entre EUA e China com trégua prorrogada e energia em alta marcam o dia, com cessar-fogo na Ucrânia em vigor.",
+  "abertura_en": "The 2026 minimum wage is set, the US-China trade truce is extended and energy use is rising, while the Ukraine ceasefire holds for now.",
+  "abertura_es": "El salario mínimo de 2026 quedó definido, la tregua comercial entre EE. UU. y China se extendió y el consumo de energía sube, mientras el alto el fuego en Ucrania se mantiene por ahora.",
+  "itens": [
+   {
+    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+    "titulo_en": "Decree setting the minimum wage at R$ 1,743 is published",
+    "titulo_es": "Se publica el decreto que fija el salario mínimo en R$ 1.743",
+    "por_que": "O novo piso altera a folha de pagamento e os custos de contratos e benefícios atrelados ao salário mínimo nas empresas.",
+    "por_que_en": "The new wage floor changes payroll and the cost of contracts and benefits tied to the minimum wage.",
+    "por_que_es": "El nuevo piso cambia la nómina y el costo de contratos y beneficios vinculados al salario mínimo.",
+    "acompanhar": "Acompanhe quando o valor passa a valer e o reajuste de contratos e benefícios.",
+    "acompanhar_en": "Watch when the value takes effect and how contracts and benefits are adjusted.",
+    "acompanhar_es": "Siga cuándo el valor entra en vigor y cómo se reajustan contratos y beneficios.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+    "hora": "2026-12-24T15:06:00Z"
+   },
+   {
+    "titulo": "EUA e China concordam em prorrogar a trégua comercial por seis meses",
+    "titulo_en": "US and China agree to extend trade truce by six months",
+    "titulo_es": "EE. UU. y China acuerdan prorrogar la tregua comercial por seis meses",
+    "por_que": "Os dois países são grandes parceiros comerciais do Brasil. Menos tensão entre eles reduz o risco para exportadores e para cadeias de suprimento.",
+    "por_que_en": "Both countries are major trading partners of Brazil. Less tension between them lowers risk for exporters and supply chains.",
+    "por_que_es": "Ambos países son grandes socios comerciales de Brasil. Menos tensión entre ellos reduce el riesgo para exportadores y cadenas de suministro.",
+    "acompanhar": "Acompanhe a lei sobre vendas de chips, citada como fonte de tensão.",
+    "acompanhar_en": "Watch the chip sales law, cited as a source of tension.",
+    "acompanhar_es": "Siga la ley sobre venta de chips, citada como fuente de tensión.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-24T14:25:11Z"
+   },
+   {
+    "titulo": "Consumo de energia no país deve crescer 8,1% na próxima semana, projeta ONS",
+    "titulo_en": "ONS projects energy use in Brazil to grow 8.1% next week",
+    "titulo_es": "ONS proyecta que el consumo de energía en Brasil crezca 8,1% la próxima semana",
+    "por_que": "Calor forte e consumo maior pressionam o sistema elétrico e podem afetar custos de energia e a operação de empresas.",
+    "por_que_en": "Strong heat and higher demand strain the power system and may affect energy costs and company operations.",
+    "por_que_es": "El calor fuerte y la mayor demanda presionan el sistema eléctrico y pueden afectar costos de energía y la operación de empresas.",
+    "acompanhar": "Acompanhe os avisos do ONS e a previsão de calor para os próximos dias.",
+    "acompanhar_en": "Watch ONS notices and the heat forecast for the coming days.",
+    "acompanhar_es": "Siga los avisos del ONS y el pronóstico de calor de los próximos días.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/consumo-de-energia-no-pais-deve-crescer-81-na-proxima-semana-projeta-ons-2/",
+    "hora": "2026-12-24T13:38:17Z"
+   }
+  ]
  }
 ]
