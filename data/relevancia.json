@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts": true,
-"https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco": true,
-"https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss": false,
 "https://www.npr.org/2026/12/21/nx-s1-6082605/palestinians-hope-israels-new-prime-minister-will-bring-a-change-after-years-of-war": true,
 "https://www.npr.org/2026/12/21/nx-s1-6063361/for-iranians-winter-solstice-symbolizes-triumph-of-light-over-darkness-amid-war": false,
 "https://www.npr.org/2026/12/21/nx-s1-6085166/at-least-50-killed-in-coal-mine-explosion-in-eastern-india": true,
@@ -800,6 +797,9 @@
 "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html": false,
 "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss": true,
 "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia": true,
-"https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss": true,
+"https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest": false,
+"https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss": true,
+"https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf": true
 }
 }
