@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T14:35:09Z",
+ "updated": "2026-12-24T14:50:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T14:35:09Z",
-   "seconds": 3.4
+   "at": "2026-12-24T14:50:10Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T14:35:09Z",
-   "seconds": 0.4
+   "at": "2026-12-24T14:50:10Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T14:35:09Z",
-   "seconds": 4.5
+   "at": "2026-12-24T14:50:10Z",
+   "seconds": 4.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T14:35:09Z",
+   "at": "2026-12-24T14:50:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T14:35:09Z",
-   "seconds": 3.5
+   "at": "2026-12-24T14:50:10Z",
+   "seconds": 0.7
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Funcafé: o dinheiro do café tem destino",
+   "url": "https://www.canalrural.com.br/opiniao-noticias/funcafe-o-dinheiro-do-cafe-tem-destino/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T14:39:33Z"
+  },
+  {
    "title": "Plantio de milho na Argentina atinge 75,2% da área prevista",
    "url": "https://www.canalrural.com.br/agricultura/plantio-de-milho-na-argentina-atinge-752-da-area-prevista/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/economia/gecex-prorroga-por-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo/",
    "source": "Canal Rural",
    "time": "2026-12-24T11:37:05Z"
-  },
-  {
-   "title": "Onda de calor deve levar máximas a 39 °C em 14 municípios de Goiás",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/go/onda-de-calor-deve-levar-maximas-a-39-c-em-14-municipios-de-goias/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T09:41:07Z"
   },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
@@ -217,6 +217,18 @@
   }
  ],
  "mundo": [
+  {
+   "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+   "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+   "source": "The New York Times",
+   "time": "2026-12-24T14:43:45Z"
+  },
+  {
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "source": "NPR",
+   "time": "2026-12-24T14:40:34Z"
+  },
   {
    "title": "US and China agree to extend trade truce by six months",
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -276,18 +288,6 @@
    "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-24T12:56:00Z"
-  },
-  {
-   "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-   "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-24T12:52:00Z"
-  },
-  {
-   "title": "Why are Iran's top universities slipping in the rankings?",
-   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-24T12:47:00Z"
   }
  ],
  "brasil_no_mundo": [
