@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T21:39:45Z",
+ "updated": "2026-12-24T21:54:31Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T21:39:45Z",
-   "seconds": 2.1
+   "at": "2026-12-24T21:54:31Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T21:39:45Z",
+   "at": "2026-12-24T21:54:31Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T21:39:45Z",
-   "seconds": 2.5
+   "at": "2026-12-24T21:54:31Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T21:39:45Z",
+   "at": "2026-12-24T21:54:31Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T21:39:45Z",
-   "seconds": 1.8
+   "at": "2026-12-24T21:54:31Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -120,16 +120,16 @@
  ],
  "agro": [
   {
+   "title": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
+   "url": "https://www.canalrural.com.br/economia/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-7/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T21:12:32Z"
+  },
+  {
    "title": "Produtores artesanais: registros crescem quase sete vezes em SP",
    "url": "https://www.canalrural.com.br/diversos/produtores-artesanais-registros-crescem-quase-sete-vezes-em-sp/",
    "source": "Canal Rural",
    "time": "2026-12-24T21:05:00Z"
-  },
-  {
-   "title": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
-   "url": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-6/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T20:56:33Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
@@ -187,6 +187,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "source": "The Guardian",
+   "time": "2026-12-24T21:41:34Z"
+  },
   {
    "title": "Storms spark US holiday travel chaos",
    "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
@@ -252,12 +258,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-24T18:38:02Z"
-  },
-  {
-   "title": "Planned strike by tube workers on New Year’s Eve called off",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
-   "source": "The Guardian",
-   "time": "2026-12-24T18:16:54Z"
   }
  ],
  "brasil_no_mundo": [
