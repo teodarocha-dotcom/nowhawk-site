@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T12:35:41Z",
+ "updated": "2026-12-24T12:50:34Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T12:35:41Z",
-   "seconds": 1.1
+   "at": "2026-12-24T12:50:34Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T12:35:41Z",
-   "seconds": 0.4
+   "at": "2026-12-24T12:50:34Z",
+   "seconds": 0.1
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T12:35:41Z",
-   "seconds": 2.0
+   "at": "2026-12-24T12:50:34Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T12:35:41Z",
+   "at": "2026-12-24T12:50:34Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T12:35:41Z",
-   "seconds": 1.5
+   "at": "2026-12-24T12:50:34Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Calor de quase 40°C e temporais: veja a previsão para a véspera de Natal",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/calor-de-quase-40c-e-temporais-veja-a-previsao-para-a-vespera-de-natal/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T12:19:25Z"
+  },
+  {
    "title": "Mapa conclui controle da doença de Newcastle em granjas de perus de SC",
    "url": "https://www.canalrural.com.br/aves-e-suinos/mapa-conclui-controle-da-doenca-de-newcastle-em-granjas-de-perus-de-sc/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/diversos/queimadas-no-para-elevam-degradacao-florestal-da-amazonia-em-novembro/",
    "source": "Canal Rural",
    "time": "2026-12-23T22:41:48Z"
-  },
-  {
-   "title": "Onda de calor no Brasil impulsiona preços da soja em Chicago; veja cotações",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/onda-de-calor-no-brasil-impulsiona-precos-da-soja-em-chicago-veja-cotacoes/",
-   "source": "Canal Rural",
-   "time": "2026-12-23T22:06:06Z"
   },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T12:46:02Z"
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T12:32:00Z"
+  },
+  {
    "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
    "url": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
    "source": "France 24",
@@ -230,22 +242,10 @@
    "time": "2026-12-24T12:14:10Z"
   },
   {
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T12:04:53Z"
-  },
-  {
    "title": "Nigel Farage to be given taxpayer-funded armed security",
    "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
    "source": "The Guardian",
    "time": "2026-12-24T12:02:41Z"
-  },
-  {
-   "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
-   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T11:59:46Z"
   },
   {
    "title": "Turkiye begins transfer of Russian S-400 missile systems",

@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/ukraine-strikes-crimea-bridge-again": true,
 "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92": false,
 "https://www.france24.com/en/french-school-pupils-volunteering-on-israeli-military-bases-investigation-finds": true,
 "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon": true,
@@ -800,6 +799,7 @@
 "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground": false,
 "https://www.dw.com/en/germany-teenager-trainsurfs-from-hamburg-to-hanover/a-80292050?maca=en-rss-en-all-1573-rdf": false,
 "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised": true,
-"https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan": true
+"https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan": true,
+"https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss": true
 }
 }
