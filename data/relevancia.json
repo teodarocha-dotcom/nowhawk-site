@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.npr.org/2026/12/21/nx-s1-6086800/violent-far-right-protests-challenge-israels-new-government": true,
 "https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf": false,
 "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods": true,
 "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific": true,
@@ -800,6 +799,7 @@
 "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan": true,
 "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires": true,
 "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss": false,
-"https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss": true
+"https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss": true,
+"https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow": false
 }
 }
