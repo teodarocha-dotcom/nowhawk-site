@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges": true,
-"https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength": false,
 "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death": true,
 "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss": false,
 "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences": false,
@@ -800,6 +798,8 @@
 "https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world": false,
 "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss": true,
 "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss": false,
-"https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation": false
+"https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation": false,
+"https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf": false,
+"https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast": false
 }
 }
