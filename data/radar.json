@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-24T02:01:31Z",
+ "updated": "2026-12-24T02:16:12Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T02:01:31Z",
-   "seconds": 1.5
+   "at": "2026-12-24T02:16:12Z",
+   "seconds": 1.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T02:01:31Z",
-   "seconds": 0.5
+   "at": "2026-12-24T02:16:12Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T02:01:31Z",
-   "seconds": 3.3
+   "at": "2026-12-24T02:16:12Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T02:01:31Z",
+   "at": "2026-12-24T02:16:12Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T02:01:31Z",
+   "at": "2026-12-24T02:16:12Z",
    "seconds": 2.3
   },
   "expectativas": {
