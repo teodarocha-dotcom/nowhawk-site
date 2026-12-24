@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf": false,
-"https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods": true,
 "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific": true,
 "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast": true,
 "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal": true,
@@ -800,6 +798,8 @@
 "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires": true,
 "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss": false,
 "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss": true,
-"https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow": false
+"https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow": false,
+"https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security": true,
+"https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss": true
 }
 }
