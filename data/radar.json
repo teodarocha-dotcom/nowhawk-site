@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T02:45:52Z",
+ "updated": "2026-12-24T03:00:29Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T02:45:52Z",
-   "seconds": 1.5
+   "at": "2026-12-24T03:00:29Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T02:45:52Z",
-   "seconds": 0.3
+   "at": "2026-12-24T03:00:29Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T02:45:52Z",
-   "seconds": 0.9
+   "at": "2026-12-24T03:00:29Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T02:45:52Z",
+   "at": "2026-12-24T03:00:29Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T02:45:52Z",
-   "seconds": 1.2
+   "at": "2026-12-24T03:00:29Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Can West Africa stay economically united after the Sahel split?",
+   "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T02:33:44Z"
+  },
+  {
    "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
    "source": "The New York Times",
@@ -264,12 +270,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-24T00:39:29Z"
-  },
-  {
-   "title": "US and China extend trade truce by 6 months, Trump administration says",
-   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T00:30:20Z"
   },
   {
    "title": "Catherine Pollard sworn in as UN's first female interim leader",
