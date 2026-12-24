@@ -198,5 +198,55 @@
     "hora": "2026-12-24T00:54:09Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-24T13:35:53Z",
+  "abertura": "Na véspera de Natal, EUA e China prorrogam a trégua comercial, o Brasil prorroga imposto sobre petróleo exportado e o calor deve elevar o consumo de energia.",
+  "abertura_en": "On Christmas Eve, the US and China extend their trade truce, Brazil extends a tax on oil exports and heat is expected to raise energy consumption.",
+  "abertura_es": "En la víspera de Navidad, EE. UU. y China prorrogan su tregua comercial, Brasil prorroga un impuesto a las exportaciones de petróleo y el calor debería elevar el consumo de energía.",
+  "itens": [
+   {
+    "titulo": "Gecex prorroga por 60 dias imposto de 12% sobre exportações de petróleo",
+    "titulo_en": "Gecex extends 12% tax on oil exports for 60 days",
+    "titulo_es": "Gecex prorroga por 60 días el impuesto de 12% a las exportaciones de petróleo",
+    "por_que": "Exportadoras de petróleo seguem pagando a alíquota de 12% por mais 60 dias, o que pesa em custos e receitas de quem vende ao exterior.",
+    "por_que_en": "Oil exporters keep paying the 12% rate for 60 more days, which weighs on costs and revenue for those selling abroad.",
+    "por_que_es": "Los exportadores de petróleo seguirán pagando la tasa de 12% por 60 días más, lo que pesa en costos e ingresos de quienes venden al exterior.",
+    "acompanhar": "Acompanhar se o governo renova, altera ou encerra o imposto ao fim dos 60 dias.",
+    "acompanhar_en": "Watch whether the government renews, changes or ends the tax after 60 days.",
+    "acompanhar_es": "Seguir si el gobierno renueva, cambia o termina el impuesto al cabo de 60 días.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/gecex-prorroga-por-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo/",
+    "hora": "2026-12-24T11:37:05Z"
+   },
+   {
+    "titulo": "EUA e China concordam em prorrogar trégua comercial por 6 meses",
+    "titulo_en": "US and China agree to extend their trade truce for 6 months",
+    "titulo_es": "EE. UU. y China acuerdan prorrogar su tregua comercial por 6 meses",
+    "por_que": "A trégua adia novas tarifas entre as duas maiores economias, o que dá mais previsibilidade a empresas brasileiras que exportam ou importam com ambas.",
+    "por_que_en": "The truce postpones new tariffs between the two largest economies, giving more predictability to Brazilian companies that export to or import from both.",
+    "por_que_es": "La tregua aplaza nuevos aranceles entre las dos mayores economías, lo que da más previsibilidad a empresas brasileñas que exportan o importan con ambas.",
+    "acompanhar": "Acompanhar a tensão sobre chips de inteligência artificial, citada junto ao acordo.",
+    "acompanhar_en": "Watch the tension over AI chips, mentioned alongside the deal.",
+    "acompanhar_es": "Seguir la tensión por los chips de inteligencia artificial, mencionada junto al acuerdo.",
+    "fonte": "NPR",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "hora": "2026-12-24T06:33:05Z"
+   },
+   {
+    "titulo": "Consumo de energia no país deve crescer 8,1% na próxima semana, projeta ONS",
+    "titulo_en": "Energy consumption in Brazil should grow 8.1% next week, ONS projects",
+    "titulo_es": "El consumo de energía en Brasil debería crecer 8,1% la próxima semana, proyecta el ONS",
+    "por_que": "Com ondas de calor previstas em vários estados, a demanda maior por energia pressiona o sistema elétrico e pode afetar custos e operação das empresas.",
+    "por_que_en": "With heat waves forecast in several states, higher power demand strains the electric system and may affect companies' costs and operations.",
+    "por_que_es": "Con olas de calor previstas en varios estados, la mayor demanda de energía presiona el sistema eléctrico y puede afectar costos y operación de las empresas.",
+    "acompanhar": "Acompanhar novos boletins do ONS e a previsão de temperaturas para o fim de semana.",
+    "acompanhar_en": "Watch new ONS bulletins and the weekend temperature forecast.",
+    "acompanhar_es": "Seguir nuevos boletines del ONS y el pronóstico de temperaturas para el fin de semana.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/diversos/consumo-de-energia-no-pais-deve-crescer-81-na-proxima-semana-projeta-ons/",
+    "hora": "2026-12-24T13:22:31Z"
+   }
+  ]
  }
 ]
