@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/artanddesign/2026/dec/21/museum-realises-pre-raphaelite-copy-is-an-original-rossetti-masterpiece": false,
-"https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation": true,
-"https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash": false,
 "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables": true,
 "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss": true,
 "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss": true,
@@ -800,6 +797,9 @@
 "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia": true,
 "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss": true,
 "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance": true,
-"https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals": false
+"https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals": false,
+"https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns": true,
+"https://www.npr.org/2026/12/24/nx-s1-6089962/ukraine-marks-christmas-with-temporary-ceasefire-with-russia": true,
+"https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war": false
 }
 }

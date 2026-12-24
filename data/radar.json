@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T09:43:37Z",
+ "updated": "2026-12-24T09:58:17Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T09:43:37Z",
+   "at": "2026-12-24T09:58:17Z",
    "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T09:43:37Z",
+   "at": "2026-12-24T09:58:17Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T09:43:37Z",
-   "seconds": 2.9
+   "at": "2026-12-24T09:58:17Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T09:43:37Z",
+   "at": "2026-12-24T09:58:17Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T09:43:37Z",
-   "seconds": 1.6
+   "at": "2026-12-24T09:58:17Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -120,12 +120,6 @@
  ],
  "agro": [
   {
-   "title": "Calor deve levar máximas a 35°C em sete municípios do Paraná no sábado (26)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pr/calor-deve-levar-maximas-a-35c-em-sete-municipios-do-parana-no-sabado-26/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T09:38:45Z"
-  },
-  {
    "title": "Mapa registra primeiro bioherbicida do Brasil",
    "url": "https://www.canalrural.com.br/agricultura/mapa-registra-primeiro-bioherbicida-do-brasil/",
    "source": "Canal Rural",
@@ -174,6 +168,12 @@
    "time": "2026-12-23T21:37:54Z"
   },
   {
+   "title": "Calor deve levar máximas de até 39°C a 19 municípios de Minas Gerais",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/calor-deve-levar-maximas-de-ate-39c-a-19-municipios-de-minas-gerais/",
+   "source": "Canal Rural",
+   "time": "2026-12-23T21:36:30Z"
+  },
+  {
    "title": "As armas do setor de aves e suínos contra o protecionismo para seguir crescendo em 2027",
    "url": "https://agfeed.com.br/economia/as-armas-do-setor-de-aves-e-suinos-contra-o-protecionismo-para-seguir-crescendo-em-2027",
    "source": "AgFeed",
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+   "source": "NPR",
+   "time": "2026-12-24T09:46:32Z"
+  },
+  {
+   "title": "Ukraine marks Christmas with temporary ceasefire with Russia",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6089962/ukraine-marks-christmas-with-temporary-ceasefire-with-russia",
+   "source": "NPR",
+   "time": "2026-12-24T09:46:07Z"
+  },
+  {
    "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
    "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
    "source": "France 24",
@@ -248,7 +260,7 @@
    "time": "2026-12-24T08:44:03Z"
   },
   {
-   "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+   "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
    "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-24T08:25:13Z"
@@ -276,18 +288,6 @@
    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
    "source": "NPR",
    "time": "2026-12-24T06:33:05Z"
-  },
-  {
-   "title": "Almost four out of 10 pints are short measures",
-   "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T06:25:07Z"
-  },
-  {
-   "title": "Record numbers juggling two jobs, university says",
-   "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T06:22:37Z"
   }
  ],
  "brasil_no_mundo": [
