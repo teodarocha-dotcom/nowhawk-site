@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T20:40:26Z",
+ "updated": "2026-12-24T20:55:22Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T20:40:26Z",
-   "seconds": 4.1
+   "at": "2026-12-24T20:55:22Z",
+   "seconds": 3.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T20:40:26Z",
-   "seconds": 1.8
+   "at": "2026-12-24T20:55:22Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T20:40:26Z",
-   "seconds": 3.1
+   "at": "2026-12-24T20:55:22Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T20:40:26Z",
+   "at": "2026-12-24T20:55:22Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T20:40:26Z",
-   "seconds": 2.0
+   "at": "2026-12-24T20:55:22Z",
+   "seconds": 6.4
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,20 @@
   }
  },
  "brasil": [
+  {
+   "title": "PGR pede que Fachin reassuma relatoria do caso Master",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
+   "source": "Agência Brasil",
+   "time": "2026-12-24T20:50:00Z",
+   "tag": "Justiça"
+  },
+  {
+   "title": "Calendário do Bolsa Família será mais concentrado em 2027; veja datas",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/calendario-do-bolsa-familia-sera-mais-concentrado-em-2027-veja-datas",
+   "source": "Agência Brasil",
+   "time": "2026-12-24T20:38:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
@@ -102,20 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-24T00:38:00Z",
    "tag": "Política"
-  },
-  {
-   "title": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
-   "source": "Agência Brasil",
-   "time": "2026-12-24T00:09:00Z",
-   "tag": "Política"
-  },
-  {
-   "title": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T23:26:00Z",
-   "tag": "Justiça"
   }
  ],
  "agro": [

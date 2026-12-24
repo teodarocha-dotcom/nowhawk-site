@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal": false,
-"https://www.theguardian.com/uk-news/2026/dec/21/joanne-young-court-rape-husband-impact-statement": false,
-"https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement": true,
 "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html": false,
 "https://www.theguardian.com/uk-news/2026/dec/21/asylum-seeker-no-choice-inaccessible-home-office-accommodation": false,
 "https://www.dw.com/en/uk-man-receiving-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf": false,
@@ -800,6 +797,9 @@
 "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris": true,
 "https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast": false,
 "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida": false,
-"https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss": true,
+"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master": true,
+"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/calendario-do-bolsa-familia-sera-mais-concentrado-em-2027-veja-datas": true,
+"https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london": false
 }
 }
