@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss": true,
-"https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies": false,
 "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss": true,
 "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions": true,
 "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss": true,
@@ -800,6 +798,8 @@
 "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html": true,
 "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire": true,
 "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us": false,
-"https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss": true
+"https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss": true,
+"https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss": true,
+"https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss": true
 }
 }
