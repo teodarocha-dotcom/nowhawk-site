@@ -441,6 +441,16 @@ def opening_strays(answer, items):
     return out
 
 
+EN_WORDS = {'the', 'of', 'and', 'as', 'will', 'with', 'for', 'says', 'after', 'over', 'from', 'to', 'in', 'on', 'through', 'amid', 'is', 'are'}
+PT_WORDS = {'o', 'os', 'um', 'uma', 'de', 'do', 'da', 'dos', 'das', 'em', 'no', 'na', 'nos', 'nas', 'para', 'por', 'com', 'que', 'e', 'ao', 'até', 'após'}
+
+
+def untranslated(title):
+    """True when a headline was left in English: English function words and no Portuguese ones."""
+    words = {w.lower() for w in re.findall(r'[A-Za-zÀ-ÿ]+', title or '')}
+    return len(words & EN_WORDS) >= 2 and not words & PT_WORDS
+
+
 def check(answer, items):
     by = {it['id']: it for it in items}
     problems = []
@@ -459,6 +469,8 @@ def check(answer, items):
             problems.append(f'"por que importa" de {s.get("id")} passou de 25 palavras')
         if not (s.get('titulo') or '').strip():
             problems.append(f'título vazio em {s.get("id")}')
+        elif untranslated(s['titulo']):
+            problems.append(f'o título de {s.get("id")} ficou em inglês: traduza para o português do Brasil')
     ab = answer.get('abertura') or ''
     if not ab.strip() or len(ab.split()) > 40:
         problems.append('a abertura deve ter uma frase de até 30 palavras')
