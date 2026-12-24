@@ -698,5 +698,55 @@
     "hora": "2026-12-24T15:52:14Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-24T23:43:27Z",
+  "abertura": "Salário mínimo de 2027 é fixado em decreto, EUA e China estendem a trégua comercial e Washington restringe o acesso chinês a chips de IA.",
+  "abertura_en": "The 2027 minimum wage is set by decree, the US and China extend their trade truce, and Washington moves to restrict Chinese access to AI chips.",
+  "abertura_es": "El salario mínimo de 2027 se fija por decreto, EE. UU. y China extienden su tregua comercial y Washington restringe el acceso chino a chips de IA.",
+  "itens": [
+   {
+    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+    "titulo_en": "Decree setting minimum wage at R$ 1,743 is published",
+    "titulo_es": "Se publica el decreto que fija el salario mínimo en R$ 1.743",
+    "por_que": "O novo piso entra nos custos de folha das empresas e atinge salários, benefícios e contratos ligados ao mínimo.",
+    "por_que_en": "The new floor feeds into payroll costs and affects wages, benefits and contracts tied to the minimum wage.",
+    "por_que_es": "El nuevo piso entra en los costos de nómina y afecta salarios, beneficios y contratos vinculados al mínimo.",
+    "acompanhar": "Quando o valor passa a valer e como afeta pisos e reajustes.",
+    "acompanhar_en": "When the amount takes effect and how it affects wage floors and adjustments.",
+    "acompanhar_es": "Cuándo entra en vigor el valor y cómo afecta pisos y reajustes.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+    "hora": "2026-12-24T15:06:00Z"
+   },
+   {
+    "titulo": "EUA e China concordam em estender a trégua comercial por seis meses",
+    "titulo_en": "US and China agree to extend trade truce by six months",
+    "titulo_es": "EE. UU. y China acuerdan extender la tregua comercial por seis meses",
+    "por_que": "A trégua entre as duas maiores economias reduz a incerteza sobre tarifas, comércio global e preços de exportações brasileiras.",
+    "por_que_en": "The truce between the two largest economies reduces uncertainty over tariffs, global trade and Brazilian export prices.",
+    "por_que_es": "La tregua entre las dos mayores economías reduce la incertidumbre sobre aranceles, comercio global y precios de exportaciones brasileñas.",
+    "acompanhar": "Os termos da extensão e o efeito sobre a demanda chinesa por produtos brasileiros.",
+    "acompanhar_en": "The terms of the extension and the effect on Chinese demand for Brazilian products.",
+    "acompanhar_es": "Los términos de la extensión y el efecto sobre la demanda china de productos brasileños.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-24T14:25:11Z"
+   },
+   {
+    "titulo": "Trump diz que vai aprovar restrição ao acesso da China a chips avançados de IA",
+    "titulo_en": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+    "titulo_es": "Trump dice que aprobará restricciones al acceso de China a chips avanzados de IA",
+    "por_que": "Controles sobre chips de IA podem alterar o comércio de tecnologia e a oferta de equipamentos para empresas que os importam.",
+    "por_que_en": "Controls on AI chips can change technology trade and the supply of equipment for companies that import it.",
+    "por_que_es": "Los controles sobre chips de IA pueden alterar el comercio de tecnología y la oferta de equipos para empresas que los importan.",
+    "acompanhar": "O texto final da medida e possíveis respostas da China.",
+    "acompanhar_en": "The final text of the measure and possible responses from China.",
+    "acompanhar_es": "El texto final de la medida y posibles respuestas de China.",
+    "fonte": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+    "hora": "2026-12-24T21:41:34Z"
+   }
+  ]
  }
 ]
