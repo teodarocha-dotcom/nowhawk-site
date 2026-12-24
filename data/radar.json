@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T01:16:58Z",
+ "updated": "2026-12-24T01:31:42Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T01:16:58Z",
-   "seconds": 3.1
+   "at": "2026-12-24T01:31:42Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T01:16:58Z",
-   "seconds": 0.8
+   "at": "2026-12-24T01:31:42Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T01:16:58Z",
-   "seconds": 3.5
+   "at": "2026-12-24T01:31:42Z",
+   "seconds": 4.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T01:16:58Z",
+   "at": "2026-12-24T01:31:42Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T01:16:58Z",
-   "seconds": 1.3
+   "at": "2026-12-24T01:31:42Z",
+   "seconds": 3.0
   },
   "expectativas": {
    "ok": true,
@@ -218,10 +218,28 @@
  ],
  "mundo": [
   {
+   "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
+   "source": "The New York Times",
+   "time": "2026-12-24T01:19:47Z"
+  },
+  {
+   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+   "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T01:12:41Z"
+  },
+  {
    "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
    "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
    "source": "The New York Times",
    "time": "2026-12-24T01:09:32Z"
+  },
+  {
+   "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
+   "source": "The Guardian",
+   "time": "2026-12-24T01:07:00Z"
   },
   {
    "title": "US and China extend trade truce by six months, freezing tariffs until July",
@@ -254,12 +272,6 @@
    "time": "2026-12-24T00:01:20Z"
   },
   {
-   "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T00:00:00Z"
-  },
-  {
    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -276,18 +288,6 @@
    "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-23T23:04:00Z"
-  },
-  {
-   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-   "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-23T23:00:48Z"
-  },
-  {
-   "title": "US and China agree to extend trade truce for another six months",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-   "source": "The Guardian",
-   "time": "2026-12-23T22:48:12Z"
   }
  ],
  "brasil_no_mundo": [
