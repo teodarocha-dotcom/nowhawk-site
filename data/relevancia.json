@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.npr.org/2026/12/21/nx-s1-6082605/palestinians-hope-israels-new-prime-minister-will-bring-a-change-after-years-of-war": true,
 "https://www.npr.org/2026/12/21/nx-s1-6063361/for-iranians-winter-solstice-symbolizes-triumph-of-light-over-darkness-amid-war": false,
 "https://www.npr.org/2026/12/21/nx-s1-6085166/at-least-50-killed-in-coal-mine-explosion-in-eastern-india": true,
 "https://www.npr.org/2026/12/21/nx-s1-6086798/netanyahu-accused-of-fueling-protests-against-israels-new-government": true,
@@ -800,6 +799,7 @@
 "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss": true,
 "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest": false,
 "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss": true,
-"https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf": true
+"https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf": true,
+"https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan": true
 }
 }

@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T11:06:33Z",
+ "updated": "2026-12-24T11:21:39Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T11:06:33Z",
-   "seconds": 1.8
+   "at": "2026-12-24T11:21:39Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T11:06:33Z",
-   "seconds": 0.4
+   "at": "2026-12-24T11:21:39Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T11:06:33Z",
-   "seconds": 2.9
+   "at": "2026-12-24T11:21:39Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T11:06:33Z",
+   "at": "2026-12-24T11:21:39Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T11:06:33Z",
-   "seconds": 12.1
+   "at": "2026-12-24T11:21:39Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,7 +218,13 @@
  ],
  "mundo": [
   {
-   "title": "Ukraine and European allies call for 48-hour truce to be extended",
+   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+   "source": "NPR",
+   "time": "2026-12-24T11:13:06Z"
+  },
+  {
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-24T10:53:36Z"
@@ -282,12 +288,6 @@
    "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
    "source": "NPR",
    "time": "2026-12-24T10:00:00Z"
-  },
-  {
-   "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
-   "url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-24T09:50:00Z"
   }
  ],
  "brasil_no_mundo": [
