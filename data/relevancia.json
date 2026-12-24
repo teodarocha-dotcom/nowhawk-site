@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss": false,
-"https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss": false,
-"https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss": true,
 "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss": true,
 "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss": false,
 "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss": true,
@@ -800,6 +797,9 @@
 "https://www.bbc.co.uk/news/articles/c6y9949lz2w7o?at_medium=RSS&at_campaign=rss": false,
 "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss": true,
 "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb": true,
-"https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss": true
+"https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss": true,
+"https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss": false,
+"https://www.bbc.co.uk/news/articles/c65yywykjyplo?at_medium=RSS&at_campaign=rss": false,
+"https://www.bbc.co.uk/news/articles/cmn002nqve5po?at_medium=RSS&at_campaign=rss": false
 }
 }
