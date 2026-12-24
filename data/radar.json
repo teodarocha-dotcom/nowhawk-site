@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T05:15:43Z",
+ "updated": "2026-12-24T05:30:25Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T05:15:43Z",
-   "seconds": 2.2
+   "at": "2026-12-24T05:30:25Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T05:15:43Z",
-   "seconds": 0.3
+   "at": "2026-12-24T05:30:25Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T05:15:43Z",
-   "seconds": 0.9
+   "at": "2026-12-24T05:30:25Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T05:15:43Z",
+   "at": "2026-12-24T05:30:25Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T05:15:43Z",
-   "seconds": 1.3
+   "at": "2026-12-24T05:30:25Z",
+   "seconds": 1.1
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+   "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T05:21:14Z"
+  },
+  {
+   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+   "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+   "source": "The Guardian",
+   "time": "2026-12-24T05:02:56Z"
+  },
+  {
    "title": "US and China agree to extend trade truce by six months",
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -266,12 +278,6 @@
    "time": "2026-12-24T03:31:05Z"
   },
   {
-   "title": "Can West Africa stay economically united after the Sahel split?",
-   "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T02:33:44Z"
-  },
-  {
    "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
    "source": "The New York Times",
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
    "source": "The New York Times",
    "time": "2026-12-24T01:19:48Z"
-  },
-  {
-   "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-   "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-   "source": "The New York Times",
-   "time": "2026-12-24T01:09:32Z"
   }
  ],
  "brasil_no_mundo": [
