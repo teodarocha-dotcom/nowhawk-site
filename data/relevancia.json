@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss": false,
 "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move": true,
 "https://www.dw.com/en/eu-investigators-visit-serbia-after-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf": true,
 "https://www.theguardian.com/uk-news/2026/dec/21/joanne-young-court-hearing-drugged-raped-by-husband-philip-young": false,
@@ -800,6 +799,7 @@
 "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf": true,
 "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist": false,
 "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss": true,
-"https://www.france24.com/en/live-news/20261224-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump": true
+"https://www.france24.com/en/live-news/20261224-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump": true,
+"https://www.france24.com/en/technology/20261224-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump": false
 }
 }
