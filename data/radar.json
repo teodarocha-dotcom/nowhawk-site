@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T06:14:55Z",
+ "updated": "2026-12-24T06:29:59Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T06:14:55Z",
-   "seconds": 2.4
+   "at": "2026-12-24T06:29:59Z",
+   "seconds": 1.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T06:14:55Z",
-   "seconds": 0.8
+   "at": "2026-12-24T06:29:59Z",
+   "seconds": 1.2
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T06:14:55Z",
-   "seconds": 3.7
+   "at": "2026-12-24T06:29:59Z",
+   "seconds": 2.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T06:14:55Z",
+   "at": "2026-12-24T06:29:59Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T06:14:55Z",
-   "seconds": 2.6
+   "at": "2026-12-24T06:29:59Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "Almost four out of 10 pints are short measures",
+   "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T06:25:07Z"
+  },
+  {
+   "title": "Record numbers juggling two jobs, university says",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-24T06:22:37Z"
+  },
+  {
+   "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+   "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+   "source": "The Guardian",
+   "time": "2026-12-24T06:00:54Z"
+  },
+  {
    "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
    "source": "Al Jazeera",
@@ -248,12 +266,6 @@
    "time": "2026-12-24T05:02:56Z"
   },
   {
-   "title": "US and China agree to extend trade truce by six months",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T04:50:47Z"
-  },
-  {
    "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
    "source": "Al Jazeera",
@@ -264,18 +276,6 @@
    "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
    "source": "France 24",
    "time": "2026-12-24T04:19:44Z"
-  },
-  {
-   "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
-   "source": "The Guardian",
-   "time": "2026-12-24T04:10:09Z"
-  },
-  {
-   "title": "Peru landslide death toll jumps as rescue efforts continue",
-   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T03:38:18Z"
   },
   {
    "title": "US, China extend trade truce by six months amid AI chip tensions",
