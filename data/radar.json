@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T19:55:50Z",
+ "updated": "2026-12-24T20:10:30Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T19:55:50Z",
-   "seconds": 2.2
+   "at": "2026-12-24T20:10:30Z",
+   "seconds": 4.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T19:55:50Z",
-   "seconds": 1.2
+   "at": "2026-12-24T20:10:30Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T19:55:50Z",
-   "seconds": 3.5
+   "at": "2026-12-24T20:10:30Z",
+   "seconds": 1.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T19:55:50Z",
+   "at": "2026-12-24T20:10:30Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T19:55:50Z",
-   "seconds": 1.6
+   "at": "2026-12-24T20:10:30Z",
+   "seconds": 24.3
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Santarém volta a registrar muita fumaça e baixa qualidade do ar",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
+   "source": "Agência Brasil",
+   "time": "2026-12-24T20:00:00Z",
+   "tag": "Meio Ambiente"
+  },
   {
    "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
@@ -109,27 +116,20 @@
    "source": "Agência Brasil",
    "time": "2026-12-23T23:13:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Wellington Dias deixará ministério para ser líder do governo no Senado",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
-   "source": "Agência Brasil",
-   "time": "2026-12-23T22:44:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
+  {
+   "title": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
+   "url": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-4/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T20:09:07Z"
+  },
   {
    "title": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
    "url": "https://www.canalrural.com.br/politica/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-3/",
    "source": "Canal Rural",
    "time": "2026-12-24T19:37:48Z"
-  },
-  {
-   "title": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
-   "url": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-3/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T19:37:26Z"
   },
   {
    "title": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
@@ -142,12 +142,6 @@
    "url": "https://www.canalrural.com.br/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/",
    "source": "Canal Rural",
    "time": "2026-12-24T17:01:00Z"
-  },
-  {
-   "title": "USDA eleva projeção da safra de milho do Brasil para 146 milhões de toneladas em 2026/27",
-   "url": "https://www.canalrural.com.br/agricultura/usda-eleva-projecao-da-safra-de-milho-do-brasil-para-146-milhoes-de-toneladas-em-2026-27/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T15:52:14Z"
   },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
@@ -281,13 +275,6 @@
   }
  ],
  "indicadores": {
-  "selic": {
-   "label": "Selic meta",
-   "value": 13.75,
-   "unit": "% a.a.",
-   "date": "24/12/2026",
-   "source": "Banco Central do Brasil"
-  },
   "dolar": {
    "label": "Dólar comercial",
    "value": 5.6779,
@@ -302,6 +289,13 @@
    "unit": "%",
    "date": "01/11/2026",
    "source": "IBGE"
+  },
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "24/12/2026",
+   "source": "Banco Central do Brasil"
   }
  },
  "expectativas": {
