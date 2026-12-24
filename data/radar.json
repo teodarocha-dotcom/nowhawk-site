@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T17:55:28Z",
+ "updated": "2026-12-24T18:10:02Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-24T17:55:28Z",
-   "seconds": 3.1
+   "at": "2026-12-24T18:10:02Z",
+   "seconds": 2.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-24T17:55:28Z",
-   "seconds": 0.7
+   "at": "2026-12-24T18:10:02Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-24T17:55:28Z",
-   "seconds": 2.2
+   "at": "2026-12-24T18:10:02Z",
+   "seconds": 5.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-24T17:55:28Z",
+   "at": "2026-12-24T18:10:02Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-24T17:55:28Z",
-   "seconds": 1.4
+   "at": "2026-12-24T18:10:02Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -34,8 +34,8 @@
  },
  "brasil": [
   {
-   "title": "Maioria dos idosos e gestantes não está com vacina contra covid em dia",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/maioria-dos-idosos-e-gestantes-nao-esta-com-vacina-contra-covid-em-dia",
+   "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
    "source": "Agência Brasil",
    "time": "2026-12-24T17:51:00Z",
    "tag": "Saúde"
@@ -120,10 +120,16 @@
  ],
  "agro": [
   {
-   "title": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
-   "url": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura/",
+   "title": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
+   "url": "https://www.canalrural.com.br/diversos/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua/",
    "source": "Canal Rural",
-   "time": "2026-12-24T17:27:32Z"
+   "time": "2026-12-24T17:58:22Z"
+  },
+  {
+   "title": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
+   "url": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura-2/",
+   "source": "Canal Rural",
+   "time": "2026-12-24T17:43:25Z"
   },
   {
    "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/agricultura/plantio-de-milho-na-argentina-atinge-752-da-area-prevista/",
    "source": "Canal Rural",
    "time": "2026-12-24T13:58:18Z"
-  },
-  {
-   "title": "Consumo de energia no país deve crescer 8,1% na próxima semana, projeta ONS",
-   "url": "https://www.canalrural.com.br/economia/consumo-de-energia-no-pais-deve-crescer-81-na-proxima-semana-projeta-ons-2/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T13:38:17Z"
   },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+   "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+   "source": "The New York Times",
+   "time": "2026-12-24T18:00:53Z"
+  },
+  {
    "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
    "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
    "source": "The New York Times",
    "time": "2026-12-24T17:44:40Z"
+  },
+  {
+   "title": "Yemen’s children take on the burden of feeding families as war rages",
+   "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T17:38:04Z"
   },
   {
    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
@@ -260,12 +272,6 @@
    "time": "2026-12-24T16:05:00Z"
   },
   {
-   "title": "Two Indian crew missing after tankers struck off Oman coast",
-   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T16:04:11Z"
-  },
-  {
    "title": "Council seeks to reassure people over bank details request",
    "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-24T15:06:00Z"
-  },
-  {
-   "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-   "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-   "source": "The New York Times",
-   "time": "2026-12-24T14:43:45Z"
   }
  ],
  "brasil_no_mundo": [

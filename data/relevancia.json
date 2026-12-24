@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks": false,
-"https://www.dw.com/en/germany-handball-silver-pride-and-structural-problems/a-80270441?maca=en-rss-en-all-1573-rdf": false,
-"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros": true,
 "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war": true,
 "https://www.dw.com/en/why-deadly-mining-accidents-persist-across-asia/a-80270270?maca=en-rss-en-all-1573-rdf": true,
 "https://www.theguardian.com/us-news/2026/dec/21/georgia-murder-suspect-found": false,
@@ -800,6 +797,9 @@
 "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/maioria-dos-idosos-e-gestantes-nao-esta-com-vacina-contra-covid-em-dia": true,
 "https://news.un.org/feed/view/en/story/2026/12/1169073": true,
 "https://news.un.org/feed/view/en/story/2026/12/1169063": false,
-"https://news.un.org/feed/view/en/story/2026/12/1169071": true
+"https://news.un.org/feed/view/en/story/2026/12/1169071": true,
+"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada": true,
+"https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html": true,
+"https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss": true
 }
 }
