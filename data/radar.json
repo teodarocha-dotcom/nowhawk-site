@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T13:16:18Z",
+ "updated": "2026-12-25T13:30:54Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T13:16:18Z",
-   "seconds": 1.5
+   "at": "2026-12-25T13:30:54Z",
+   "seconds": 3.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T13:16:18Z",
-   "seconds": 0.3
+   "at": "2026-12-25T13:30:54Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T13:16:18Z",
-   "seconds": 2.1
+   "at": "2026-12-25T13:30:54Z",
+   "seconds": 5.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T13:16:18Z",
+   "at": "2026-12-25T13:30:54Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T13:16:18Z",
-   "seconds": 1.3
+   "at": "2026-12-25T13:30:54Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+   "source": "Agência Brasil",
+   "time": "2026-12-25T13:19:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
@@ -108,13 +115,6 @@
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
    "source": "Agência Brasil",
    "time": "2026-12-24T15:06:00Z",
-   "tag": "Economia"
-  },
-  {
-   "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
-   "source": "Agência Brasil",
-   "time": "2026-12-24T00:56:00Z",
    "tag": "Economia"
   }
  ],
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Russia says ceasefire holding as both sides report thousands of violations",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T13:23:27Z"
+  },
+  {
+   "title": "Iran: Victims without justice one year after protests",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-25T13:20:00Z"
+  },
+  {
    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -230,7 +242,7 @@
    "time": "2026-12-25T12:21:37Z"
   },
   {
-   "title": "Epstein scandal to continue in 2027 with Democrats on attack and Republicans rejecting Trump, experts say",
+   "title": "Epstein scandal to continue in 2027 as Trump veto fuels outrage",
    "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
    "source": "The Guardian",
    "time": "2026-12-25T12:00:54Z"
@@ -276,18 +288,6 @@
    "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
    "source": "France 24",
    "time": "2026-12-25T10:38:01Z"
-  },
-  {
-   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T10:04:12Z"
-  },
-  {
-   "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
-   "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-25T10:03:00Z"
   }
  ],
  "brasil_no_mundo": [
