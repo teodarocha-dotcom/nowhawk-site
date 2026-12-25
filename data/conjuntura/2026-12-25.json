@@ -698,5 +698,55 @@
     "hora": "2026-12-25T15:01:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-25T22:57:25Z",
+  "abertura": "Dia de Natal com avanço de regras para o MEI e para o BRB, tensão entre EUA e China sobre chips e risco de nova guerra com o Irã.",
+  "abertura_en": "Christmas Day brings new rules for micro-entrepreneurs (MEI) and the BRB bank, US-China tension over chips, and the risk of renewed war with Iran.",
+  "abertura_es": "El día de Navidad trae novedades para los microemprendedores (MEI) y el banco BRB, tensión entre EE. UU. y China por los chips y riesgo de nueva guerra con Irán.",
+  "itens": [
+   {
+    "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+    "titulo_en": "MEI debt forgiveness: understand which debts will be wiped out in 2027",
+    "titulo_es": "Perdón de deudas del MEI: entienda qué débitos serán cancelados en 2027",
+    "por_que": "Microempreendedores com débitos podem ter dívidas zeradas em 2027. Isso muda o fluxo de caixa dessas empresas e de quem negocia com elas.",
+    "por_que_en": "Micro-entrepreneurs with debts may have them wiped out in 2027. This changes cash flow for these firms and for those who do business with them.",
+    "por_que_es": "Los microemprendedores con deudas pueden verlas canceladas en 2027. Eso cambia el flujo de caja de esas empresas y de quienes negocian con ellas.",
+    "acompanhar": "Quais débitos entram na regra e quais exigências o MEI terá de cumprir.",
+    "acompanhar_en": "Which debts fall under the rule and what requirements the MEI must meet.",
+    "acompanhar_es": "Qué débitos entran en la regla y qué requisitos deberá cumplir el MEI.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+    "hora": "2026-12-25T20:05:00Z"
+   },
+   {
+    "titulo": "China alerta para caos econômico global por causa de lei dos EUA sobre chips",
+    "titulo_en": "China warns of global economic chaos over US chip law",
+    "titulo_es": "China advierte de caos económico global por ley de EE. UU. sobre chips",
+    "por_que": "Uma disputa sobre exportação de chips pode afetar cadeias de suprimento e o preço de eletrônicos e equipamentos importados pelas empresas brasileiras.",
+    "por_que_en": "A dispute over chip exports could affect supply chains and the price of electronics and equipment imported by Brazilian companies.",
+    "por_que_es": "Una disputa sobre la exportación de chips puede afectar las cadenas de suministro y el precio de electrónicos y equipos importados por empresas brasileñas.",
+    "acompanhar": "Se o presidente dos EUA sancionar a lei e como a China reage.",
+    "acompanhar_en": "Whether the US president signs the law and how China responds.",
+    "acompanhar_es": "Si el presidente de EE. UU. promulga la ley y cómo reacciona China.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-25T14:01:20Z"
+   },
+   {
+    "titulo": "Com novas ameaças de Trump ao Irã, quais as perspectivas da guerra em 2027?",
+    "titulo_en": "As Trump again threatens Iran, what are the war's prospects in 2027?",
+    "titulo_es": "Con nuevas amenazas de Trump a Irán, ¿cuáles son las perspectivas de la guerra en 2027?",
+    "por_que": "Uma guerra que pode ser retomada com Irã e EUA pressiona petróleo, frete e câmbio, com reflexo em custos de empresas brasileiras.",
+    "por_que_en": "A war that may resume between Iran and the US puts pressure on oil, freight and exchange rates, affecting costs for Brazilian companies.",
+    "por_que_es": "Una guerra que puede reanudarse entre Irán y EE. UU. presiona el petróleo, el flete y el tipo de cambio, con efecto en los costos de empresas brasileñas.",
+    "acompanhar": "Novas ameaças, o bloqueio naval dos EUA e o preço do petróleo.",
+    "acompanhar_en": "New threats, the US naval blockade and the oil price.",
+    "acompanhar_es": "Nuevas amenazas, el bloqueo naval de EE. UU. y el precio del petróleo.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+    "hora": "2026-12-25T20:12:52Z"
+   }
+  ]
  }
 ]
