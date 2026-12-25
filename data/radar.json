@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T03:24:51Z",
+ "updated": "2026-12-25T03:39:32Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T03:24:51Z",
-   "seconds": 1.9
+   "at": "2026-12-25T03:39:32Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T03:24:51Z",
-   "seconds": 0.1
+   "at": "2026-12-25T03:39:32Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T03:24:51Z",
-   "seconds": 1.1
+   "at": "2026-12-25T03:39:32Z",
+   "seconds": 3.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T03:24:51Z",
+   "at": "2026-12-25T03:39:32Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T03:24:51Z",
-   "seconds": 1.4
+   "at": "2026-12-25T03:39:32Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+   "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T03:07:41Z"
+  },
+  {
    "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
    "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
    "source": "The Guardian",
@@ -254,12 +260,6 @@
    "time": "2026-12-25T00:33:24Z"
   },
   {
-   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T00:21:25Z"
-  },
-  {
    "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
    "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
    "source": "The New York Times",
@@ -284,10 +284,10 @@
    "time": "2026-12-24T21:31:00Z"
   },
   {
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T20:56:02Z"
+   "title": "Trump says weighing whether Cuba military action necessary",
+   "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+   "source": "France 24",
+   "time": "2026-12-24T21:29:40Z"
   }
  ],
  "brasil_no_mundo": [
