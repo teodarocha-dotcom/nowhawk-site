@@ -1,10 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut": true,
-"https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss": false,
-"https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf": true,
-"https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors": false,
 "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss": true,
 "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf": true,
 "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron": true,
@@ -800,6 +796,10 @@
 "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais": true,
 "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf": true,
 "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss": false,
-"https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss": true,
+"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas": false,
+"https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf": false,
+"https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf": true,
+"https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target": true
 }
 }

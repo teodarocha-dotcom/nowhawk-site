@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T18:19:03Z",
+ "updated": "2026-12-25T18:33:59Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T18:19:03Z",
-   "seconds": 3.0
+   "at": "2026-12-25T18:33:59Z",
+   "seconds": 3.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T18:19:03Z",
-   "seconds": 0.6
+   "at": "2026-12-25T18:33:59Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T18:19:03Z",
-   "seconds": 3.9
+   "at": "2026-12-25T18:33:59Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T18:19:03Z",
+   "at": "2026-12-25T18:33:59Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T18:19:03Z",
-   "seconds": 13.2
+   "at": "2026-12-25T18:33:59Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Café brasileiro terá de superar desafios tributários, trabalhistas e logísticos em 2027",
+   "url": "https://www.canalrural.com.br/agricultura/cafe/cafe-brasileiro-tera-de-superar-desafios-tributarios-trabalhistas-e-logisticos-em-2027/",
+   "source": "Canal Rural",
+   "time": "2026-12-25T18:03:00Z"
+  },
+  {
    "title": "O mundo é vítima da mediocridade de seus líderes",
    "url": "https://www.canalrural.com.br/opiniao-noticias/o-mundo-e-vitima-da-mediocridade-de-seus-lideres/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/curiosidades/arvore-de-natal-natural-quanto-tempo-leva-para-crescer/",
    "source": "Canal Rural",
    "time": "2026-12-25T13:02:00Z"
-  },
-  {
-   "title": "Onda de calor deve manter máximas de até 40°C em Mato Grosso do Sul",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/onda-de-calor-deve-manter-maximas-de-ate-40c-em-mato-grosso-do-sul/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T12:55:53Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+   "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-25T18:28:00Z"
+  },
+  {
+   "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+   "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+   "source": "The Guardian",
+   "time": "2026-12-25T18:06:22Z"
+  },
+  {
    "title": "Air attack kills two at Yemen fuel port",
    "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
    "source": "Al Jazeera",
@@ -248,12 +260,6 @@
    "time": "2026-12-25T16:09:27Z"
   },
   {
-   "title": "Steinmeier: German democracy 'stronger than some believe'",
-   "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-25T15:42:00Z"
-  },
-  {
    "title": "Finland says it likely shot down an armed Russian cruise missile",
    "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
    "source": "Al Jazeera",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
    "source": "The Guardian",
    "time": "2026-12-25T14:00:54Z"
-  },
-  {
-   "title": "Ndjili River overflows banks, causing landslides",
-   "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
-   "source": "France 24",
-   "time": "2026-12-25T13:54:41Z"
   }
  ],
  "brasil_no_mundo": [
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6492,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6779,
+   "prev": 5.6568,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
