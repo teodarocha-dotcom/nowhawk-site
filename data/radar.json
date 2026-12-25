@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T15:30:10Z",
+ "updated": "2026-12-25T15:45:02Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T15:30:10Z",
-   "seconds": 3.2
+   "at": "2026-12-25T15:45:02Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T15:30:10Z",
-   "seconds": 0.5
+   "at": "2026-12-25T15:45:02Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T15:30:10Z",
-   "seconds": 4.4
+   "at": "2026-12-25T15:45:02Z",
+   "seconds": 4.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T15:30:10Z",
+   "at": "2026-12-25T15:45:02Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T15:30:10Z",
-   "seconds": 1.9
+   "at": "2026-12-25T15:45:02Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -230,6 +230,12 @@
    "time": "2026-12-25T15:02:20Z"
   },
   {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-25T14:55:53Z"
+  },
+  {
    "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
    "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
    "source": "France 24",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-25T13:03:48Z"
-  },
-  {
-   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-   "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-   "source": "NPR",
-   "time": "2026-12-25T12:21:37Z"
   }
  ],
  "brasil_no_mundo": [
