@@ -798,5 +798,55 @@
     "hora": "2026-12-25T00:00:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-25T01:42:57Z",
+  "abertura": "Salário mínimo fixado em decreto, tensão em Ormuz e trégua comercial entre EUA e China marcam o momento para empresas no Brasil.",
+  "abertura_en": "A decree setting the minimum wage, tension in Hormuz and a US-China trade truce mark the moment for companies in Brazil.",
+  "abertura_es": "Un decreto que fija el salario mínimo, la tensión en Ormuz y la tregua comercial entre EE. UU. y China marcan el momento para las empresas en Brasil.",
+  "itens": [
+   {
+    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+    "titulo_en": "Decree setting the minimum wage at R$ 1,743 is published",
+    "titulo_es": "Se publica el decreto que fija el salario mínimo en R$ 1.743",
+    "por_que": "O novo piso altera a folha de pagamento e custos de contratos ligados ao salário mínimo, com efeito direto no caixa de empresas.",
+    "por_que_en": "The new floor changes payroll and the cost of contracts tied to the minimum wage, directly affecting company cash flow.",
+    "por_que_es": "El nuevo piso modifica la nómina y el costo de contratos ligados al salario mínimo, con efecto directo en la caja de las empresas.",
+    "acompanhar": "Quando o novo valor passa a valer e quais contratos e benefícios dependem dele.",
+    "acompanhar_en": "When the new value takes effect and which contracts and benefits depend on it.",
+    "acompanhar_es": "Cuándo entra en vigor el nuevo valor y qué contratos y beneficios dependen de él.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+    "hora": "2026-12-24T15:06:00Z"
+   },
+   {
+    "titulo": "EUA e China concordam em prorrogar trégua comercial por seis meses",
+    "titulo_en": "US and China agree to extend trade truce by six months",
+    "titulo_es": "EE. UU. y China acuerdan extender la tregua comercial por seis meses",
+    "por_que": "EUA e China são grandes parceiros comerciais do Brasil. Mais previsibilidade nas tarifas entre eles reduz incertezas para exportadores e importadores.",
+    "por_que_en": "The US and China are major trading partners of Brazil. More predictable tariffs between them reduce uncertainty for exporters and importers.",
+    "por_que_es": "EE. UU. y China son grandes socios comerciales de Brasil. Mayor previsibilidad arancelaria entre ellos reduce la incertidumbre para exportadores e importadores.",
+    "acompanhar": "Os termos da prorrogação e o efeito sobre preços e demanda de commodities.",
+    "acompanhar_en": "The terms of the extension and the effect on commodity prices and demand.",
+    "acompanhar_es": "Los términos de la prórroga y el efecto sobre precios y demanda de commodities.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-24T14:25:11Z"
+   },
+   {
+    "titulo": "Guerra com o Irã: EUA dizem que Irã 'mente' sobre petroleiros atingidos por minas em Ormuz",
+    "titulo_en": "Iran war: US says Iran 'lying' about tankers hitting mines in Hormuz",
+    "titulo_es": "Guerra con Irán: EE. UU. dice que Irán 'miente' sobre petroleros que chocaron con minas en Ormuz",
+    "por_que": "Ormuz é rota central do petróleo. Incidentes com navios podem pressionar combustíveis, fretes e seguros, afetando custos de transporte e produção no Brasil.",
+    "por_que_en": "Hormuz is a central oil route. Ship incidents can pressure fuel, freight and insurance, affecting transport and production costs in Brazil.",
+    "por_que_es": "Ormuz es una ruta central del petróleo. Los incidentes con barcos pueden presionar combustibles, fletes y seguros, afectando costos de transporte y producción en Brasil.",
+    "acompanhar": "Novos ataques a navios, preço do petróleo e custo do frete marítimo.",
+    "acompanhar_en": "New attacks on ships, oil prices and the cost of sea freight.",
+    "acompanhar_es": "Nuevos ataques a barcos, precio del petróleo y costo del flete marítimo.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+    "hora": "2026-12-25T00:00:00Z"
+   }
+  ]
  }
 ]
