@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T17:05:08Z",
+ "updated": "2026-12-25T17:20:04Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T17:05:08Z",
-   "seconds": 3.2
+   "at": "2026-12-25T17:20:04Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T17:05:08Z",
-   "seconds": 0.9
+   "at": "2026-12-25T17:20:04Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T17:05:08Z",
-   "seconds": 3.1
+   "at": "2026-12-25T17:20:04Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T17:05:08Z",
+   "at": "2026-12-25T17:20:04Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T17:05:08Z",
-   "seconds": 12.8
+   "at": "2026-12-25T17:20:04Z",
+   "seconds": 2.4
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Ex-PM Hasina plans to enter Bangladesh",
+   "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+   "source": "France 24",
+   "time": "2026-12-25T16:42:59Z"
+  },
+  {
    "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
    "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
    "source": "The New York Times",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-25T13:45:00Z"
-  },
-  {
-   "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-   "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-25T13:34:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6492,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6779,
+   "prev": 5.6568,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
