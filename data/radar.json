@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T17:20:04Z",
+ "updated": "2026-12-25T17:34:45Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T17:20:04Z",
-   "seconds": 2.2
+   "at": "2026-12-25T17:34:45Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T17:20:04Z",
-   "seconds": 0.5
+   "at": "2026-12-25T17:34:45Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T17:20:04Z",
-   "seconds": 2.6
+   "at": "2026-12-25T17:34:45Z",
+   "seconds": 3.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T17:20:04Z",
+   "at": "2026-12-25T17:34:45Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T17:20:04Z",
-   "seconds": 2.4
+   "at": "2026-12-25T17:34:45Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Soja no Norte do Paraná tem bom desenvolvimento, apesar do excesso de chuva",
+   "url": "https://www.canalrural.com.br/parana-3/soja-no-norte-do-parana-tem-bom-desenvolvimento-apesar-do-excesso-de-chuva/",
+   "source": "Canal Rural",
+   "time": "2026-12-25T16:58:20Z"
+  },
+  {
    "title": "El Niño: meteorologista prevê calor de 42 °C e excesso de chuva no Brasil em 2027",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/el-nino-meteorologista-preve-calor-de-42-c-e-excesso-de-chuva-no-brasil-em-2027/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/agricultura/agronegocio/ajuste-fiscal-pode-encarecer-credito-do-agro-e-reduzir-financiamento-alerta-especialista/",
    "source": "Canal Rural",
    "time": "2026-12-25T12:03:00Z"
-  },
-  {
-   "title": "Previsão do tempo: Natal terá temporais e calor de quase 40°C; saiba onde",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/previsao-do-tempo-natal-tera-temporais-e-calor-de-quase-40c-saiba-onde/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T11:30:37Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
