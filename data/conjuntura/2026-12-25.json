@@ -448,5 +448,55 @@
     "hora": "2026-12-25T13:37:41Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-25T18:04:49Z",
+  "abertura": "Tensão entre EUA e China sobre chips, alerta de crédito mais caro no campo e crise do BRB no Distrito Federal marcam o dia.",
+  "abertura_en": "US-China tension over chips, a warning of costlier farm credit and the BRB crisis in the Federal District mark the day.",
+  "abertura_es": "La tensión entre EE. UU. y China por los chips, la alerta de crédito agrícola más caro y la crisis del BRB en el Distrito Federal marcan el día.",
+  "itens": [
+   {
+    "titulo": "China alerta para caos econômico global por lei dos EUA sobre chips",
+    "titulo_en": "China warns of global economic chaos over US chip law",
+    "titulo_es": "China advierte de caos económico global por ley de EE. UU. sobre chips",
+    "por_que": "Restrições a chips avançados podem mexer em cadeias de suprimento de eletrônicos e tecnologia, afetando custos e prazos de empresas que importam esses itens.",
+    "por_que_en": "Curbs on advanced chips may disrupt supply chains for electronics and technology, affecting costs and lead times for companies that import these items.",
+    "por_que_es": "Las restricciones a chips avanzados pueden alterar las cadenas de suministro de electrónicos y tecnología, afectando costos y plazos de empresas que importan estos productos.",
+    "acompanhar": "Assinatura da lei por Trump e possível resposta chinesa.",
+    "acompanhar_en": "Trump's signing of the law and a possible Chinese response.",
+    "acompanhar_es": "La firma de la ley por Trump y una posible respuesta china.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-25T14:01:20Z"
+   },
+   {
+    "titulo": "Ajuste fiscal pode encarecer crédito do agro e reduzir financiamento, alerta especialista",
+    "titulo_en": "Fiscal adjustment may make agribusiness credit costlier and cut financing, expert warns",
+    "titulo_es": "Ajuste fiscal puede encarecer el crédito del agro y reducir el financiamiento, alerta especialista",
+    "por_que": "Crédito mais caro e menor oferta de financiamento pesam sobre o custeio e os investimentos de produtores e empresas ligadas ao campo.",
+    "por_que_en": "Costlier credit and less financing weigh on operating costs and investment for producers and agribusiness-linked companies.",
+    "por_que_es": "Crédito más caro y menor oferta de financiamiento pesan sobre el costeo y las inversiones de productores y empresas ligadas al campo.",
+    "acompanhar": "Detalhes do ajuste fiscal e condições do crédito rural.",
+    "acompanhar_en": "Details of the fiscal adjustment and rural credit conditions.",
+    "acompanhar_es": "Detalles del ajuste fiscal y condiciones del crédito rural.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/agricultura/agronegocio/ajuste-fiscal-pode-encarecer-credito-do-agro-e-reduzir-financiamento-alerta-especialista/",
+    "hora": "2026-12-25T12:03:00Z"
+   },
+   {
+    "titulo": "GDF cria estatal para administrar reestruturação do BRB",
+    "titulo_en": "Federal District government creates state company to manage BRB restructuring",
+    "titulo_es": "Gobierno del Distrito Federal crea empresa estatal para administrar la reestructuración del BRB",
+    "por_que": "A reestruturação de um banco público interessa a clientes, fornecedores e parceiros do BRB, que dependem de seus serviços e de sua estabilidade.",
+    "por_que_en": "The restructuring of a public bank concerns BRB's clients, suppliers and partners, who rely on its services and stability.",
+    "por_que_es": "La reestructuración de un banco público interesa a clientes, proveedores y socios del BRB, que dependen de sus servicios y su estabilidad.",
+    "acompanhar": "Regras da estatal e efeitos sobre contratos e serviços do banco.",
+    "acompanhar_en": "The state company's rules and effects on the bank's contracts and services.",
+    "acompanhar_es": "Las reglas de la estatal y los efectos sobre contratos y servicios del banco.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+    "hora": "2026-12-25T15:01:00Z"
+   }
+  ]
  }
 ]
