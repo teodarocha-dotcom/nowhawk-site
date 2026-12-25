@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf": true,
-"https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss": false,
 "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss": true,
 "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns": true,
 "https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight": false,
@@ -800,6 +798,8 @@
 "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf": false,
 "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting": false,
 "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss": false,
-"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc": false
+"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc": false,
+"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027": true,
+"https://www.dw.com/en/sudan-s-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf": true
 }
 }

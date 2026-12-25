@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T20:02:25Z",
+ "updated": "2026-12-25T20:17:12Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T20:02:25Z",
-   "seconds": 2.3
+   "at": "2026-12-25T20:17:12Z",
+   "seconds": 2.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T20:02:25Z",
-   "seconds": 0.6
+   "at": "2026-12-25T20:17:12Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T20:02:25Z",
-   "seconds": 2.6
+   "at": "2026-12-25T20:17:12Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T20:02:25Z",
+   "at": "2026-12-25T20:17:12Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T20:02:25Z",
-   "seconds": 2.4
+   "at": "2026-12-25T20:17:12Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+   "source": "Agência Brasil",
+   "time": "2026-12-25T20:05:00Z",
+   "tag": "Economia"
+  },
   {
    "title": "Síndrome Respiratória Aguda Grave mantém aumento no país",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
@@ -108,13 +115,6 @@
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
    "source": "Agência Brasil",
    "time": "2026-12-24T18:32:00Z",
-   "tag": "Saúde"
-  },
-  {
-   "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
-   "source": "Agência Brasil",
-   "time": "2026-12-24T17:51:00Z",
    "tag": "Saúde"
   }
  ],
@@ -248,8 +248,8 @@
    "time": "2026-12-25T17:51:58Z"
   },
   {
-   "title": "Sudan army says it repelled alleged RSF attacks from Ethiopia",
-   "url": "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf",
+   "title": "Sudan's rival armies clash near Ethiopian border, both claim victory",
+   "url": "https://www.dw.com/en/sudan-s-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-25T17:49:00Z"
   },
