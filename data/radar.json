@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T12:02:23Z",
+ "updated": "2026-12-25T12:16:34Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T12:02:23Z",
-   "seconds": 1.9
+   "at": "2026-12-25T12:16:34Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T12:02:23Z",
-   "seconds": 0.3
+   "at": "2026-12-25T12:16:34Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T12:02:23Z",
-   "seconds": 3.6
+   "at": "2026-12-25T12:16:34Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T12:02:23Z",
+   "at": "2026-12-25T12:16:34Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T12:02:23Z",
-   "seconds": 1.4
+   "at": "2026-12-25T12:16:34Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-25T12:09:52Z"
+  },
+  {
+   "title": "Epstein scandal to continue in 2027 with Democrats on attack and Republicans rejecting Trump, experts say",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+   "source": "The Guardian",
+   "time": "2026-12-25T12:00:54Z"
+  },
+  {
+   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "source": "The Guardian",
+   "time": "2026-12-25T11:58:39Z"
+  },
+  {
    "title": "Kyiv, Moscow trade blame over ceasefire violations",
    "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
    "source": "France 24",
@@ -270,24 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
    "source": "The New York Times",
    "time": "2026-12-25T10:01:22Z"
-  },
-  {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-25T09:57:25Z"
-  },
-  {
-   "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
-   "source": "NPR",
-   "time": "2026-12-25T09:47:23Z"
-  },
-  {
-   "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
-   "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
-   "source": "France 24",
-   "time": "2026-12-25T09:42:12Z"
   }
  ],
  "brasil_no_mundo": [
