@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/business/2026/dec/22/children-access-gambling-christmas-video-games-rainbet": true,
 "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss": true,
 "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss": true,
 "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss": true,
@@ -800,6 +799,7 @@
 "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss": true,
 "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters": true,
 "https://news.un.org/feed/view/en/story/2026/12/1169074": false,
-"https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf": false
+"https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf": false,
+"https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains": false
 }
 }

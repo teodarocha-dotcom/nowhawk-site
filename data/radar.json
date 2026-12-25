@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T21:01:13Z",
+ "updated": "2026-12-25T21:16:02Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T21:01:13Z",
-   "seconds": 1.9
+   "at": "2026-12-25T21:16:02Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T21:01:13Z",
-   "seconds": 0.7
+   "at": "2026-12-25T21:16:02Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T21:01:13Z",
-   "seconds": 2.5
+   "at": "2026-12-25T21:16:02Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T21:01:13Z",
-   "seconds": 1.5
+   "at": "2026-12-25T21:16:02Z",
+   "seconds": 0.7
   },
   "expectativas": {
    "ok": true,
@@ -260,10 +260,22 @@
    "time": "2026-12-25T17:47:16Z"
   },
   {
+   "title": "Ex-PM Hasina plans to enter Bangladesh",
+   "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+   "source": "France 24",
+   "time": "2026-12-25T16:42:59Z"
+  },
+  {
    "title": "Why are tensions high between the US and Cuba right now?",
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-25T14:55:53Z"
+  },
+  {
+   "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+   "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+   "source": "France 24",
+   "time": "2026-12-25T14:42:36Z"
   },
   {
    "title": "China warns of global economic chaos over US chip law",
@@ -276,18 +288,6 @@
    "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
    "source": "The Guardian",
    "time": "2026-12-25T14:00:54Z"
-  },
-  {
-   "title": "Finland downed suspected Russian cruise missile, Stubb says",
-   "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-25T13:45:00Z"
-  },
-  {
-   "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-   "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-25T13:34:00Z"
   }
  ],
  "brasil_no_mundo": [
