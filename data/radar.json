@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T20:17:12Z",
+ "updated": "2026-12-25T20:31:50Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T20:17:12Z",
-   "seconds": 2.4
+   "at": "2026-12-25T20:31:50Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T20:17:12Z",
-   "seconds": 0.4
+   "at": "2026-12-25T20:31:50Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T20:17:12Z",
-   "seconds": 2.1
+   "at": "2026-12-25T20:31:50Z",
+   "seconds": 1.8
   },
   "brasil_no_mundo": {
-   "ok": true,
+   "ok": false,
    "at": "2026-12-25T20:17:12Z",
-   "seconds": 0.0
+   "error": "empty result"
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T20:17:12Z",
-   "seconds": 1.2
+   "at": "2026-12-25T20:31:50Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Festas impulsionam mercado de flores; produção exige até três anos",
+   "url": "https://www.canalrural.com.br/agricultura/natal-e-ano-novo-impulsionam-mercado-de-flores-producao-exige-ate-tres-anos/",
+   "source": "Canal Rural",
+   "time": "2026-12-25T20:01:00Z"
+  },
+  {
    "title": "Chuvas deixam 63 municípios de Mato Grosso do Sul com inundações",
    "url": "https://www.canalrural.com.br/diversos/chuvas-deixam-63-municipios-de-mato-grosso-do-sul-com-inundacoes/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/agricultura/soja/mt-fecha-2026-com-recordes-na-producao-de-soja-e-salto-na-demanda-da-industria-de-biodiesel/",
    "source": "Canal Rural",
    "time": "2026-12-25T14:01:00Z"
-  },
-  {
-   "title": "Milho tem semana mista: cai em Chicago e avança na B3",
-   "url": "https://www.canalrural.com.br/agricultura/milho/milho-tem-semana-mista-cai-em-chicago-e-avanca-na-b3/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T13:43:21Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T20:12:52Z"
+  },
+  {
+   "title": "New York governor extends moratorium on datacenters until end of 2027",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+   "source": "The Guardian",
+   "time": "2026-12-25T20:12:36Z"
+  },
+  {
    "title": "Falling birth rates: Russia's controversial anti-abortion drive",
    "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -240,12 +252,6 @@
    "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
    "source": "The Guardian",
    "time": "2026-12-25T18:06:22Z"
-  },
-  {
-   "title": "Air attack kills two at Yemen fuel port",
-   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T17:51:58Z"
   },
   {
    "title": "Sudan's rival armies clash near Ethiopian border, both claim victory",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-25T14:01:20Z"
-  },
-  {
-   "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-   "source": "The Guardian",
-   "time": "2026-12-25T14:00:54Z"
   }
  ],
  "brasil_no_mundo": [
