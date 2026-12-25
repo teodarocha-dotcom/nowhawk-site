@@ -398,5 +398,55 @@
     "hora": "2026-12-25T15:01:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-25T17:06:05Z",
+  "abertura": "Tensão comercial entre EUA e China sobre chips, ajuste fiscal no crédito rural e o risco de calor extremo marcam o dia para empresas no Brasil.",
+  "abertura_en": "Trade tension between the US and China over chips, fiscal adjustment affecting farm credit and extreme heat risks mark the day for companies in Brazil.",
+  "abertura_es": "La tensión comercial entre EE. UU. y China por los chips, el ajuste fiscal sobre el crédito agrícola y el riesgo de calor extremo marcan el día para las empresas en Brasil.",
+  "itens": [
+   {
+    "titulo": "China alerta para caos econômico global por lei dos EUA sobre chips",
+    "titulo_en": "China warns of global economic chaos over US chip law",
+    "titulo_es": "China advierte de caos económico global por ley de EE. UU. sobre chips",
+    "por_que": "Uma disputa sobre chips pode afetar cadeias de suprimento globais. Empresas brasileiras que importam eletrônicos ou tecnologia podem sentir os efeitos em preços e prazos.",
+    "por_que_en": "A chip dispute can disrupt global supply chains. Brazilian companies that import electronics or technology may feel the effects on prices and delivery times.",
+    "por_que_es": "Una disputa por chips puede afectar las cadenas de suministro globales. Las empresas brasileñas que importan electrónicos o tecnología pueden sentir efectos en precios y plazos.",
+    "acompanhar": "A assinatura da lei por Trump e a resposta chinesa.",
+    "acompanhar_en": "Trump's signing of the law and China's response.",
+    "acompanhar_es": "La firma de la ley por Trump y la respuesta de China.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-25T14:01:20Z"
+   },
+   {
+    "titulo": "Ajuste fiscal pode encarecer crédito do agro e reduzir financiamento, alerta especialista",
+    "titulo_en": "Fiscal adjustment may raise farm credit costs and reduce financing, expert warns",
+    "titulo_es": "Ajuste fiscal puede encarecer el crédito agrícola y reducir el financiamiento, alerta experto",
+    "por_que": "Crédito mais caro e escasso eleva o custo de produzir no campo e pode reduzir investimentos de empresas ligadas ao agronegócio.",
+    "por_que_en": "Costlier, scarcer credit raises production costs in farming and may reduce investment by agribusiness-linked companies.",
+    "por_que_es": "Un crédito más caro y escaso eleva el costo de producir en el campo y puede reducir inversiones de empresas ligadas al agronegocio.",
+    "acompanhar": "Definição das medidas fiscais e das condições do crédito rural.",
+    "acompanhar_en": "Definition of fiscal measures and rural credit conditions.",
+    "acompanhar_es": "Definición de las medidas fiscales y de las condiciones del crédito rural.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/agricultura/agronegocio/ajuste-fiscal-pode-encarecer-credito-do-agro-e-reduzir-financiamento-alerta-especialista/",
+    "hora": "2026-12-25T12:03:00Z"
+   },
+   {
+    "titulo": "Soja cai em Chicago e em Paranaguá na semana do Natal",
+    "titulo_en": "Soybeans fall in Chicago and Paranaguá in Christmas week",
+    "titulo_es": "La soja cae en Chicago y en Paranaguá en la semana de Navidad",
+    "por_que": "A queda nos preços da soja reduz a receita de produtores e de empresas que dependem das exportações do grão.",
+    "por_que_en": "Lower soybean prices reduce revenue for producers and companies that depend on grain exports.",
+    "por_que_es": "La caída de los precios de la soja reduce los ingresos de productores y de empresas que dependen de las exportaciones del grano.",
+    "acompanhar": "Os preços na reabertura dos mercados após o feriado.",
+    "acompanhar_en": "Prices when markets reopen after the holiday.",
+    "acompanhar_es": "Los precios en la reapertura de los mercados tras el feriado.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/agricultura/soja/soja-cai-em-chicago-e-em-paranagua-na-semana-do-natal/",
+    "hora": "2026-12-25T13:37:41Z"
+   }
+  ]
  }
 ]
