@@ -1,12 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/south-africa-border-plans-take-shape": true,
-"https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief": true,
-"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste": true,
-"https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot": true,
-"https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": true,
-"https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf": true,
 "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool": false,
 "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon": true,
 "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation": true,
@@ -800,6 +794,12 @@
 "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence": true,
 "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba": true,
 "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss": false,
-"https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily": true
+"https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily": true,
+"https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss": true,
+"https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf": true,
+"https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html": true,
+"https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html": false,
+"https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html": false,
+"https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss": true
 }
 }
