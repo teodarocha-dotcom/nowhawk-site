@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T10:33:56Z",
+ "updated": "2026-12-25T10:48:36Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T10:33:56Z",
-   "seconds": 1.4
+   "at": "2026-12-25T10:48:36Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T10:33:56Z",
+   "at": "2026-12-25T10:48:36Z",
    "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T10:33:56Z",
-   "seconds": 1.1
+   "at": "2026-12-25T10:48:36Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T10:33:56Z",
+   "at": "2026-12-25T10:48:36Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T10:33:56Z",
-   "seconds": 1.7
+   "at": "2026-12-25T10:48:36Z",
+   "seconds": 0.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+   "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+   "source": "France 24",
+   "time": "2026-12-25T10:38:01Z"
+  },
+  {
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T10:04:12Z"
+  },
+  {
    "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
    "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -248,7 +260,7 @@
    "time": "2026-12-25T09:47:23Z"
   },
   {
-   "title": "Ousted PM Sheikh Hasina plans to return to Bangladesh by Saturday despite death sentence",
+   "title": "Five questions on ousted PM Sheikh Hasina's planned return to Bangladesh",
    "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
    "source": "France 24",
    "time": "2026-12-25T09:42:12Z"
@@ -264,18 +276,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-25T08:54:51Z"
-  },
-  {
-   "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
-   "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
-   "source": "France 24",
-   "time": "2026-12-25T08:22:34Z"
-  },
-  {
-   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-   "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T08:15:01Z"
   },
   {
    "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",

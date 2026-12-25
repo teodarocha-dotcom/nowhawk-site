@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool": false,
-"https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon": true,
 "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation": true,
 "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips": true,
 "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss": true,
@@ -800,6 +798,8 @@
 "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html": true,
 "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html": false,
 "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html": false,
-"https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss": true,
+"https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa": true,
+"https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu": false
 }
 }
