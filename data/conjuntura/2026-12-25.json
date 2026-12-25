@@ -198,5 +198,55 @@
     "hora": "2026-12-25T10:03:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-25T13:02:13Z",
+  "abertura": "Entre as manchetes do dia, três pesam para empresas no Brasil: restrição americana a chips da China, tensão dos EUA com Cuba e o debate sobre o crédito do agro.",
+  "abertura_en": "Among today's headlines, three matter for companies in Brazil: US curbs on chips for China, US tension with Cuba, and the debate over agribusiness credit.",
+  "abertura_es": "Entre los titulares del día, tres importan para las empresas en Brasil: restricciones de EE. UU. a chips para China, tensión de EE. UU. con Cuba y el debate sobre el crédito del agro.",
+  "itens": [
+   {
+    "titulo": "Trump diz que vai sancionar lei que limita o acesso da China a chips avançados dos EUA",
+    "titulo_en": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+    "titulo_es": "Trump dice que firmará una ley que limita el acceso de China a chips avanzados de EE. UU.",
+    "por_que": "Regras de exportação de chips afetam o comércio entre as duas maiores economias e podem mexer em preços e prazos de eletrônicos e equipamentos importados.",
+    "por_que_en": "Chip export rules affect trade between the two largest economies and may change prices and lead times for imported electronics and equipment.",
+    "por_que_es": "Las reglas de exportación de chips afectan el comercio entre las dos mayores economías y pueden cambiar precios y plazos de electrónicos y equipos importados.",
+    "acompanhar": "A reação da China e o texto final das restrições.",
+    "acompanhar_en": "China's response and the final text of the restrictions.",
+    "acompanhar_es": "La reacción de China y el texto final de las restricciones.",
+    "fonte": "NPR",
+    "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "hora": "2026-12-25T10:56:42Z"
+   },
+   {
+    "titulo": "Trump se recusa a descartar ação militar contra Cuba",
+    "titulo_en": "Trump refuses to rule out military action against Cuba",
+    "titulo_es": "Trump se niega a descartar una acción militar contra Cuba",
+    "por_que": "Tensão na América Latina e no Caribe pode afetar o ambiente de negócios na região e aumentar a cautela nos mercados.",
+    "por_que_en": "Tension in Latin America and the Caribbean may affect the regional business climate and increase market caution.",
+    "por_que_es": "La tensión en América Latina y el Caribe puede afectar el clima de negocios en la región y aumentar la cautela en los mercados.",
+    "acompanhar": "Novas declarações dos EUA e reações de China e países vizinhos.",
+    "acompanhar_en": "New US statements and reactions from China and neighboring countries.",
+    "acompanhar_es": "Nuevas declaraciones de EE. UU. y reacciones de China y países vecinos.",
+    "fonte": "France 24",
+    "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+    "hora": "2026-12-25T09:37:54Z"
+   },
+   {
+    "titulo": "Ajuste fiscal pode encarecer crédito do agro e reduzir financiamento, alerta especialista",
+    "titulo_en": "Fiscal adjustment may raise agribusiness credit costs and reduce financing, expert warns",
+    "titulo_es": "Ajuste fiscal puede encarecer el crédito del agro y reducir el financiamiento, alerta especialista",
+    "por_que": "Crédito mais caro ou menor no agro pode pesar no custeio e nos investimentos de produtores e de empresas ligadas ao setor.",
+    "por_que_en": "Costlier or scarcer agribusiness credit may weigh on operating costs and investment for producers and related companies.",
+    "por_que_es": "Un crédito más caro o escaso en el agro puede pesar sobre los costos y las inversiones de productores y empresas del sector.",
+    "acompanhar": "Regras do crédito rural e as condições de financiamento ao produtor.",
+    "acompanhar_en": "Rural credit rules and financing conditions for producers.",
+    "acompanhar_es": "Las reglas del crédito rural y las condiciones de financiamiento al productor.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/agricultura/agronegocio/ajuste-fiscal-pode-encarecer-credito-do-agro-e-reduzir-financiamento-alerta-especialista/",
+    "hora": "2026-12-25T12:03:00Z"
+   }
+  ]
  }
 ]
