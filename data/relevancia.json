@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds": false,
-"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras": true,
 "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco": true,
 "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html": true,
 "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss": true,
@@ -800,6 +798,8 @@
 "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html": false,
 "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood": false,
 "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai": true,
-"https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress": false
+"https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress": false,
+"https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss": false,
+"https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss": true
 }
 }
