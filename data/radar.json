@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T00:43:06Z",
+ "updated": "2026-12-25T00:58:36Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T00:43:06Z",
-   "seconds": 3.1
+   "at": "2026-12-25T00:58:36Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T00:43:06Z",
-   "seconds": 0.8
+   "at": "2026-12-25T00:58:36Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T00:43:06Z",
-   "seconds": 4.1
+   "at": "2026-12-25T00:58:36Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T00:43:06Z",
+   "at": "2026-12-25T00:58:36Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T00:43:06Z",
-   "seconds": 1.6
+   "at": "2026-12-25T00:58:36Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -224,6 +224,12 @@
    "time": "2026-12-25T00:33:24Z"
   },
   {
+   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T00:21:25Z"
+  },
+  {
    "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
    "source": "Al Jazeera",
@@ -258,12 +264,6 @@
    "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
    "source": "The New York Times",
    "time": "2026-12-24T22:27:55Z"
-  },
-  {
-   "title": "What’s behind the $1 trillion US holiday shopping spree?",
-   "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T22:08:21Z"
   },
   {
    "title": "Storms spark US holiday travel chaos",
