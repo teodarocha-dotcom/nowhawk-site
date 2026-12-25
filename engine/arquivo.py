@@ -28,11 +28,11 @@ DIAS_EN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', '
 TXT = {
     'pt': {
         'lang': 'pt-BR', 'locale': 'pt_BR', 'og': 'og-pt-3.png', 'base': 'conjuntura/', 'home': '/', 'buy': 'Receber grátis',
-        'hub_title': 'Resumo da conjuntura: o que importa agora no Brasil | NowHawk',
+        'hub_title': 'Resumo de notícias do dia: economia e negócios no Brasil | NowHawk',
         'hub_h1': 'Resumo da conjuntura.',
         'hub_lead': 'Os três fatos das últimas horas que mais importam para quem dirige empresas no Brasil, cada um com o motivo, '
                     'o que acompanhar e a fonte. Escrito a cada hora, das 6h às 22h (Brasília), pela IA do NowHawk.',
-        'hub_desc': 'A cada hora, os três fatos do Brasil e do mundo que mais importam para as empresas, com o motivo, '
+        'hub_desc': 'O resumo da conjuntura, a cada hora: os três fatos do Brasil e do mundo que mais importam para as empresas, com o motivo, '
                     'o que acompanhar e a fonte de cada um. Resumos de todos os dias.',
         'latest': 'O resumo mais recente', 'past': 'Dias anteriores', 'crumb': 'Resumo da conjuntura',
         'day_title': 'Resumo da conjuntura, {d} | NowHawk',
@@ -53,12 +53,12 @@ TXT = {
     },
     'en': {
         'lang': 'en', 'locale': 'en_US', 'og': 'og-en-3.png', 'base': 'en/big-picture/', 'home': '/en/', 'buy': 'Get it free',
-        'hub_title': "Brazil's big picture, hour by hour | NowHawk",
+        'hub_title': "Brazil business news in English, hour by hour | NowHawk",
         'hub_h1': "Brazil's big picture.",
         'hub_lead': 'The three developments of the last hours that matter most to people who run businesses in Brazil, each with '
                     'why it matters, what to watch and its source. Written every hour from 06:00 to 22:00 (Brasília time) by '
                     "NowHawk's AI.",
-        'hub_desc': 'Every hour, the three developments in Brazil and the world that matter most to business, with why each '
+        'hub_desc': "Brazil's big picture in English: every hour, the three developments that matter most to business, with why each "
                     'matters, what to watch and its source. Every day kept.',
         'latest': 'The latest summary', 'past': 'Earlier days', 'crumb': 'Big picture',
         'day_title': "Brazil's big picture, {d} | NowHawk",
@@ -81,7 +81,8 @@ TXT = {
 
 FOOT_EN = ('<footer class="foot"><div class="w">' + ENDERECO_RODAPE.replace('Endereço comercial', 'Business address').replace('CEP&nbsp;01452-001', '01452-001, Brazil') + '<span>© 2026 NowHawk. All rights reserved.</span>'
            '<nav aria-label="Footer"><a href="/en/">Home</a><a href="/en/#radar">Live radar</a><a href="/en/big-picture/">Big picture</a>'
-           '<a href="/exemplo/">Sample brief</a><a href="/setores/">Sectors</a><a href="/indicadores/">Indicators</a><a href="/copom/">Copom</a>'
+           '<a href="/exemplo/">Sample brief</a><a href="/setores/">Sectors</a><a href="/en/brazil-interest-rate/">Interest rate</a><a href="/en/brazil-inflation-rate/">Inflation</a>'
+           '<a href="/en/brazil-economic-forecast/">Forecast</a><a href="/en/brazil-economic-calendar/">Calendar</a>'
            '<a href="/en/#start">Pricing</a><a href="/termos/">Terms</a><a href="/privacidade/">Privacy</a><a href="/">Português</a><a href="https://www.youtube.com/@nowhawk" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/company/nowhawk/" rel="me noopener">LinkedIn</a><a href="https://www.instagram.com/nowhawkintelligence/" rel="me noopener">Instagram</a></nav>'
            '<span class="cr">Site by NeuroplianceLAB</span></div></footer>')
 

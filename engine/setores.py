@@ -283,7 +283,7 @@ def picker(current=None, anchor=''):
 def build_sector(slug, rec, out_dir, icon_tag, mark, past=''):
     name = brief.SECTOR[slug][1]
     url = f'{SITE}setores/{slug}/'
-    title = f'Notícias {de(slug)} que importam, antes das 7h | NowHawk'
+    title = f'Notícias {de(slug)} por e-mail, antes das 7h | NowHawk'
     desc = (f'O Morning Brief de {name}: todo dia útil, antes das 7h, os 3 sinais do Brasil e do mundo que mais mexem com '
             f'{ALVO[slug]}, com o motivo e a fonte de cada um. Grátis. Veja um exemplo real.')
     faq = [

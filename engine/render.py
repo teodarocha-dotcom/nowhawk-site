@@ -252,6 +252,13 @@ try:  # release pages (Boletim Focus, IPCA, Copom, agenda) and the free box for 
         f.write(divulgacoes.llms_extra(datetime.now(BRT).date(), data))
 except Exception as e:  # pragma: no cover
     print('divulgacoes: ' + str(e)[:300], file=sys.stderr)
+try:  # Brazil's key numbers in English, paired with the Portuguese pages
+    import ingles  # noqa: E402
+    en_rows, en_fresh = ingles.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read(), data)
+    arq_rows += en_rows
+    fresh += en_fresh
+except Exception as e:  # pragma: no cover
+    print('ingles: ' + str(e)[:300], file=sys.stderr)
 try:  # articles published first on nowhawk.com (approved texts), linked to their LinkedIn and YouTube versions
     import artigos  # noqa: E402
     at_rows, at_fresh = artigos.build_all(OUT, open(os.path.join(OUT, 'index.html'), encoding='utf-8').read())
