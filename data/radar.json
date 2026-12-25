@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T09:21:29Z",
+ "updated": "2026-12-25T09:34:52Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T09:21:29Z",
-   "seconds": 1.6
+   "at": "2026-12-25T09:34:52Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T09:21:29Z",
-   "seconds": 0.7
+   "at": "2026-12-25T09:34:52Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T09:21:29Z",
-   "seconds": 4.5
+   "at": "2026-12-25T09:34:52Z",
+   "seconds": 2.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T09:21:29Z",
+   "at": "2026-12-25T09:34:52Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T09:21:29Z",
-   "seconds": 2.7
+   "at": "2026-12-25T09:34:52Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -224,6 +224,12 @@
    "time": "2026-12-25T09:02:53Z"
   },
   {
+   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T08:54:51Z"
+  },
+  {
    "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
    "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
    "source": "France 24",
@@ -252,12 +258,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-25T07:47:58Z"
-  },
-  {
-   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T07:26:31Z"
   },
   {
    "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
