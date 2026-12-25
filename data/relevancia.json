@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss": true,
 "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss": true,
 "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html": true,
 "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss": true,
@@ -800,6 +799,7 @@
 "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe": false,
 "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil": true,
 "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides": true,
-"https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": false
+"https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": false,
+"https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace": true
 }
 }
