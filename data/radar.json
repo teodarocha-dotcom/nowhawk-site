@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T05:53:38Z",
+ "updated": "2026-12-25T06:08:31Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T05:53:38Z",
-   "seconds": 1.4
+   "at": "2026-12-25T06:08:31Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T05:53:38Z",
-   "seconds": 0.6
+   "at": "2026-12-25T06:08:31Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T05:53:38Z",
-   "seconds": 2.6
+   "at": "2026-12-25T06:08:31Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T05:53:38Z",
+   "at": "2026-12-25T06:08:31Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T05:53:38Z",
-   "seconds": 1.4
+   "at": "2026-12-25T06:08:31Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+   "source": "The Guardian",
+   "time": "2026-12-25T06:00:44Z"
+  },
+  {
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-25T05:56:40Z"
+  },
+  {
    "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
    "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
    "source": "Al Jazeera",
@@ -260,12 +272,6 @@
    "time": "2026-12-25T04:16:29Z"
   },
   {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-25T03:16:22Z"
-  },
-  {
    "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
    "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
    "source": "The Guardian",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-25T00:37:00Z"
-  },
-  {
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "source": "The Guardian",
-   "time": "2026-12-25T00:33:24Z"
   }
  ],
  "brasil_no_mundo": [
