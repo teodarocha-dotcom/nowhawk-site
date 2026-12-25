@@ -248,5 +248,55 @@
     "hora": "2026-12-25T12:03:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-25T14:01:20Z",
+  "abertura": "Mercados de grãos oscilam, o crédito rural pode ficar mais caro com o ajuste fiscal, e os EUA endurecem o acesso da China a chips avançados.",
+  "abertura_en": "Grain markets are mixed, rural credit may get costlier with fiscal adjustment, and the US is tightening China's access to advanced chips.",
+  "abertura_es": "Los mercados de granos fluctúan, el crédito rural podría encarecerse con el ajuste fiscal y EE. UU. restringe el acceso de China a chips avanzados.",
+  "itens": [
+   {
+    "titulo": "Trump diz que vai sancionar lei que limita o acesso da China a chips avançados dos EUA",
+    "titulo_en": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "titulo_es": "Trump dice que firmará una ley que limita el acceso de China a chips avanzados de EE. UU.",
+    "por_que": "Novas restrições à exportação de chips podem afetar o comércio de tecnologia e as relações entre EUA e China, com reflexo em cadeias de suprimento e custos de empresas no Brasil.",
+    "por_que_en": "New chip export limits may affect technology trade and US-China relations, with possible effects on supply chains and costs for companies in Brazil.",
+    "por_que_es": "Nuevas restricciones a la exportación de chips pueden afectar el comercio de tecnología y las relaciones EE. UU.-China, con posibles efectos en cadenas de suministro y costos de empresas en Brasil.",
+    "acompanhar": "O texto final da lei e a resposta de Pequim.",
+    "acompanhar_en": "The final text of the law and Beijing's response.",
+    "acompanhar_es": "El texto final de la ley y la respuesta de Pekín.",
+    "fonte": "NPR",
+    "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "hora": "2026-12-25T10:56:42Z"
+   },
+   {
+    "titulo": "Ajuste fiscal pode encarecer crédito do agro e reduzir financiamento, alerta especialista",
+    "titulo_en": "Fiscal adjustment may make agribusiness credit costlier and reduce financing, expert warns",
+    "titulo_es": "Ajuste fiscal podría encarecer el crédito del agro y reducir el financiamiento, advierte especialista",
+    "por_que": "Crédito mais caro ou escasso pesa no custeio e nos investimentos de produtores e de empresas ligadas ao agronegócio.",
+    "por_que_en": "Costlier or scarcer credit weighs on operating costs and investment for producers and agribusiness-linked companies.",
+    "por_que_es": "Un crédito más caro o escaso pesa sobre el costeo y las inversiones de productores y empresas ligadas al agronegocio.",
+    "acompanhar": "Regras do crédito rural e as condições de financiamento da próxima safra.",
+    "acompanhar_en": "Rural credit rules and financing conditions for the next crop.",
+    "acompanhar_es": "Las reglas del crédito rural y las condiciones de financiamiento de la próxima cosecha.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/agricultura/agronegocio/ajuste-fiscal-pode-encarecer-credito-do-agro-e-reduzir-financiamento-alerta-especialista/",
+    "hora": "2026-12-25T12:03:00Z"
+   },
+   {
+    "titulo": "Soja cai em Chicago e em Paranaguá na semana do Natal",
+    "titulo_en": "Soybeans fall in Chicago and Paranaguá in Christmas week",
+    "titulo_es": "La soja cae en Chicago y en Paranaguá en la semana de Navidad",
+    "por_que": "Preço menor da soja reduz a receita de produtores e de empresas que dependem do mercado de grãos e da exportação.",
+    "por_que_en": "Lower soybean prices cut revenue for producers and companies that depend on the grain market and exports.",
+    "por_que_es": "Un precio menor de la soja reduce los ingresos de productores y de empresas que dependen del mercado de granos y la exportación.",
+    "acompanhar": "Cotações em Chicago e em Paranaguá na retomada dos negócios, após o feriado.",
+    "acompanhar_en": "Prices in Chicago and Paranaguá when trading resumes after the holiday.",
+    "acompanhar_es": "Las cotizaciones en Chicago y Paranaguá al reanudarse los negocios tras el feriado.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/agricultura/soja/soja-cai-em-chicago-e-em-paranagua-na-semana-do-natal/",
+    "hora": "2026-12-25T13:37:41Z"
+   }
+  ]
  }
 ]
