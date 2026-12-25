@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T10:19:20Z",
+ "updated": "2026-12-25T10:33:56Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T10:19:20Z",
-   "seconds": 1.3
+   "at": "2026-12-25T10:33:56Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T10:19:20Z",
+   "at": "2026-12-25T10:33:56Z",
    "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T10:19:20Z",
-   "seconds": 4.0
+   "at": "2026-12-25T10:33:56Z",
+   "seconds": 1.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T10:19:20Z",
+   "at": "2026-12-25T10:33:56Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T10:19:20Z",
-   "seconds": 1.2
+   "at": "2026-12-25T10:33:56Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -218,12 +218,6 @@
  ],
  "mundo": [
   {
-   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T10:04:12Z"
-  },
-  {
    "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
    "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -276,6 +270,12 @@
    "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
    "source": "France 24",
    "time": "2026-12-25T08:22:34Z"
+  },
+  {
+   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+   "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T08:15:01Z"
   },
   {
    "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
