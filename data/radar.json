@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T22:27:13Z",
+ "updated": "2026-12-25T22:42:03Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T22:27:13Z",
-   "seconds": 2.0
+   "at": "2026-12-25T22:42:03Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T22:27:13Z",
-   "seconds": 0.9
+   "at": "2026-12-25T22:42:03Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T22:27:13Z",
-   "seconds": 2.9
+   "at": "2026-12-25T22:42:03Z",
+   "seconds": 3.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T22:27:13Z",
-   "seconds": 5.8
+   "at": "2026-12-25T22:42:03Z",
+   "seconds": 12.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+   "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+   "source": "The New York Times",
+   "time": "2026-12-25T22:30:54Z"
+  },
+  {
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T22:13:39Z"
+  },
+  {
    "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
    "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
    "source": "France 24",
@@ -254,12 +266,6 @@
    "time": "2026-12-25T18:23:08Z"
   },
   {
-   "title": "How is Iran exporting oil despite the US naval blockade?",
-   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T18:18:20Z"
-  },
-  {
    "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
    "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
    "source": "The Guardian",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-25T14:55:53Z"
-  },
-  {
-   "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-   "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-   "source": "France 24",
-   "time": "2026-12-25T14:42:36Z"
   }
  ],
  "brasil_no_mundo": [
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6779,
-   "prev": 5.6568,
+   "label": "Dólar",
+   "value": 5.6492,
+   "prev": null,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
