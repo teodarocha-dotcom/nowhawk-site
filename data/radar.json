@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T07:52:33Z",
+ "updated": "2026-12-25T08:07:09Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T07:52:33Z",
-   "seconds": 1.3
+   "at": "2026-12-25T08:07:09Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T07:52:33Z",
-   "seconds": 0.3
+   "at": "2026-12-25T08:07:09Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T07:52:33Z",
-   "seconds": 2.6
+   "at": "2026-12-25T08:07:09Z",
+   "seconds": 4.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T07:52:33Z",
+   "at": "2026-12-25T08:07:09Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T07:52:33Z",
-   "seconds": 1.5
+   "at": "2026-12-25T08:07:09Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,30 @@
  ],
  "mundo": [
   {
+   "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+   "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+   "source": "The Guardian",
+   "time": "2026-12-25T08:00:47Z"
+  },
+  {
+   "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+   "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+   "source": "The Guardian",
+   "time": "2026-12-25T08:00:47Z"
+  },
+  {
+   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+   "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T07:47:58Z"
+  },
+  {
+   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T07:26:31Z"
+  },
+  {
    "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
    "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
    "source": "The New York Times",
@@ -228,12 +252,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-25T06:47:54Z"
-  },
-  {
-   "title": "Iraq’s prime minister says army to be deployed across country",
-   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T06:40:04Z"
   },
   {
    "title": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
@@ -254,12 +272,6 @@
    "time": "2026-12-25T05:56:40Z"
   },
   {
-   "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T05:28:55Z"
-  },
-  {
    "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
    "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
    "source": "The New York Times",
@@ -272,22 +284,10 @@
    "time": "2026-12-25T05:01:20Z"
   },
   {
-   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-   "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-   "source": "The Guardian",
-   "time": "2026-12-25T05:00:45Z"
-  },
-  {
    "title": "Trump doesn't rule out US military action against Cuba",
    "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-25T04:29:00Z"
-  },
-  {
-   "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-   "source": "The Guardian",
-   "time": "2026-12-25T02:59:32Z"
   }
  ],
  "brasil_no_mundo": [
