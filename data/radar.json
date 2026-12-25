@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T04:24:03Z",
+ "updated": "2026-12-25T04:38:50Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T04:24:03Z",
-   "seconds": 1.6
+   "at": "2026-12-25T04:38:50Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T04:24:03Z",
-   "seconds": 0.4
+   "at": "2026-12-25T04:38:50Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T04:24:03Z",
-   "seconds": 3.1
+   "at": "2026-12-25T04:38:50Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T04:24:03Z",
+   "at": "2026-12-25T04:38:50Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T04:24:03Z",
-   "seconds": 1.1
+   "at": "2026-12-25T04:38:50Z",
+   "seconds": 12.1
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Trump doesn't rule out US military action against Cuba",
+   "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-25T04:29:00Z"
+  },
+  {
+   "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T04:16:29Z"
+  },
+  {
    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -248,12 +260,6 @@
    "time": "2026-12-25T01:21:15Z"
   },
   {
-   "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-   "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T01:15:21Z"
-  },
-  {
    "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
    "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
    "source": "The Guardian",
    "time": "2026-12-24T22:56:45Z"
-  },
-  {
-   "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-   "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-   "source": "The New York Times",
-   "time": "2026-12-24T22:27:55Z"
   }
  ],
  "brasil_no_mundo": [
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6779,
-   "prev": 5.6568,
+   "label": "Dólar",
+   "value": 5.6492,
+   "prev": null,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
