@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T15:00:30Z",
+ "updated": "2026-12-25T15:15:29Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T15:00:30Z",
-   "seconds": 2.2
+   "at": "2026-12-25T15:15:29Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T15:00:30Z",
-   "seconds": 0.4
+   "at": "2026-12-25T15:15:29Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T15:00:30Z",
-   "seconds": 5.7
+   "at": "2026-12-25T15:15:29Z",
+   "seconds": 1.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T15:00:30Z",
+   "at": "2026-12-25T15:15:29Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T15:00:30Z",
-   "seconds": 1.4
+   "at": "2026-12-25T15:15:29Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "GDF cria estatal para administrar reestruturação do BRB",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+   "source": "Agência Brasil",
+   "time": "2026-12-25T15:01:00Z",
+   "tag": "Política"
+  },
   {
    "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-24T15:39:00Z",
    "tag": "Meio Ambiente"
-  },
-  {
-   "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-   "source": "Agência Brasil",
-   "time": "2026-12-24T15:06:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
@@ -272,12 +272,6 @@
    "time": "2026-12-25T13:03:48Z"
   },
   {
-   "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
-   "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-   "source": "The Guardian",
-   "time": "2026-12-25T13:00:53Z"
-  },
-  {
    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
    "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
    "source": "NPR",
@@ -288,6 +282,12 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
    "source": "The Guardian",
    "time": "2026-12-25T12:00:54Z"
+  },
+  {
+   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "source": "The Guardian",
+   "time": "2026-12-25T11:58:39Z"
   }
  ],
  "brasil_no_mundo": [
