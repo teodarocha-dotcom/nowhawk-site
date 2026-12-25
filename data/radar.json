@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T00:27:38Z",
+ "updated": "2026-12-25T00:43:06Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T00:27:38Z",
-   "seconds": 3.8
+   "at": "2026-12-25T00:43:06Z",
+   "seconds": 3.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T00:27:38Z",
+   "at": "2026-12-25T00:43:06Z",
    "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T00:27:38Z",
-   "seconds": 4.0
+   "at": "2026-12-25T00:43:06Z",
+   "seconds": 4.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T00:27:38Z",
+   "at": "2026-12-25T00:43:06Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T00:27:38Z",
-   "seconds": 1.7
+   "at": "2026-12-25T00:43:06Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+   "source": "Agência Brasil",
+   "time": "2026-12-25T00:25:00Z",
+   "tag": "Política"
+  },
   {
    "title": "PGR pede que Fachin reassuma relatoria do caso Master",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-24T00:56:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
-   "source": "Agência Brasil",
-   "time": "2026-12-24T00:38:00Z",
-   "tag": "Política"
   }
  ],
  "agro": [
@@ -212,6 +212,24 @@
  ],
  "mundo": [
   {
+   "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+   "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-25T00:37:00Z"
+  },
+  {
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "source": "The Guardian",
+   "time": "2026-12-25T00:33:24Z"
+  },
+  {
+   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T00:00:00Z"
+  },
+  {
    "title": "In call with Macron, Iranian president rejects cyberattack accusations",
    "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
    "source": "Al Jazeera",
@@ -248,12 +266,6 @@
    "time": "2026-12-24T22:08:21Z"
   },
   {
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "source": "The Guardian",
-   "time": "2026-12-24T21:41:34Z"
-  },
-  {
    "title": "Storms spark US holiday travel chaos",
    "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -270,18 +282,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-24T20:56:02Z"
-  },
-  {
-   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T20:24:59Z"
-  },
-  {
-   "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-   "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-   "source": "France 24",
-   "time": "2026-12-24T19:54:09Z"
   }
  ],
  "brasil_no_mundo": [
