@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T22:56:53Z",
+ "updated": "2026-12-25T23:11:35Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T22:56:53Z",
-   "seconds": 1.9
+   "at": "2026-12-25T23:11:35Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T22:56:53Z",
-   "seconds": 0.8
+   "at": "2026-12-25T23:11:35Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T22:56:53Z",
-   "seconds": 2.7
+   "at": "2026-12-25T23:11:35Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T22:56:53Z",
-   "seconds": 1.2
+   "at": "2026-12-25T23:11:35Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "source": "The Guardian",
+   "time": "2026-12-25T22:54:57Z"
+  },
+  {
    "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
    "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
    "source": "The New York Times",
@@ -264,12 +270,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-25T18:23:08Z"
-  },
-  {
-   "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-   "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
-   "source": "The Guardian",
-   "time": "2026-12-25T18:06:22Z"
   },
   {
    "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
