@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T16:14:24Z",
+ "updated": "2026-12-25T16:29:04Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T16:14:24Z",
-   "seconds": 2.2
+   "at": "2026-12-25T16:29:04Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T16:14:24Z",
-   "seconds": 0.9
+   "at": "2026-12-25T16:29:04Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T16:14:24Z",
-   "seconds": 3.3
+   "at": "2026-12-25T16:29:04Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T16:14:24Z",
+   "at": "2026-12-25T16:29:04Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T16:14:24Z",
-   "seconds": 2.2
+   "at": "2026-12-25T16:29:04Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "El Niño: meteorologista prevê calor de 42 °C e excesso de chuva no Brasil em 2027",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/el-nino-meteorologista-preve-calor-de-42-c-e-excesso-de-chuva-no-brasil-em-2027/",
+   "source": "Canal Rural",
+   "time": "2026-12-25T16:02:00Z"
+  },
+  {
    "title": "MT fecha 2026 com recordes na produção de soja e salto na demanda da indústria de biodiesel",
    "url": "https://www.canalrural.com.br/agricultura/soja/mt-fecha-2026-com-recordes-na-producao-de-soja-e-salto-na-demanda-da-industria-de-biodiesel/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/previsao-do-tempo-natal-tera-temporais-e-calor-de-quase-40c-saiba-onde/",
    "source": "Canal Rural",
    "time": "2026-12-25T11:30:37Z"
-  },
-  {
-   "title": "Bahia deve ter máximas de até 40 °C entre domingo (27) e terça-feira (29)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-40-c-entre-domingo-27-e-terca-feira-29/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T09:56:51Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
@@ -217,6 +217,18 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "source": "The New York Times",
+   "time": "2026-12-25T16:17:26Z"
+  },
+  {
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T16:09:27Z"
+  },
   {
    "title": "Steinmeier: German democracy 'stronger than some believe'",
    "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
@@ -276,18 +288,6 @@
    "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-25T13:34:00Z"
-  },
-  {
-   "title": "Russia says ceasefire holding as both sides report thousands of violations",
-   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T13:23:27Z"
-  },
-  {
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-25T13:03:48Z"
   }
  ],
  "brasil_no_mundo": [
