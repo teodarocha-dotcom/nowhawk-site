@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T09:50:01Z",
+ "updated": "2026-12-25T10:04:41Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T09:50:01Z",
-   "seconds": 1.7
+   "at": "2026-12-25T10:04:41Z",
+   "seconds": 1.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T09:50:01Z",
-   "seconds": 0.9
+   "at": "2026-12-25T10:04:41Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T09:50:01Z",
-   "seconds": 3.3
+   "at": "2026-12-25T10:04:41Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T09:50:01Z",
+   "at": "2026-12-25T10:04:41Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T09:50:01Z",
-   "seconds": 1.2
+   "at": "2026-12-25T10:04:41Z",
+   "seconds": 1.3
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-25T09:57:25Z"
+  },
+  {
+   "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+   "source": "NPR",
+   "time": "2026-12-25T09:47:23Z"
+  },
+  {
    "title": "Ousted PM Sheikh Hasina plans to return to Bangladesh by Saturday despite death sentence",
    "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
    "source": "France 24",
@@ -228,12 +240,6 @@
    "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
    "source": "France 24",
    "time": "2026-12-25T09:37:54Z"
-  },
-  {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-25T09:02:53Z"
   },
   {
    "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
@@ -282,12 +288,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
    "source": "The Guardian",
    "time": "2026-12-25T06:00:44Z"
-  },
-  {
-   "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-   "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-   "source": "The New York Times",
-   "time": "2026-12-25T05:01:28Z"
   }
  ],
  "brasil_no_mundo": [
