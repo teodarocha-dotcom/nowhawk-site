@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-25T03:54:33Z",
+ "updated": "2026-12-25T04:09:15Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T03:54:33Z",
-   "seconds": 2.6
+   "at": "2026-12-25T04:09:15Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T03:54:33Z",
-   "seconds": 0.8
+   "at": "2026-12-25T04:09:15Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T03:54:33Z",
-   "seconds": 4.7
+   "at": "2026-12-25T04:09:15Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T03:54:33Z",
+   "at": "2026-12-25T04:09:15Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T03:54:33Z",
+   "at": "2026-12-25T04:09:15Z",
    "seconds": 2.1
   },
   "expectativas": {
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-25T03:16:22Z"
+  },
+  {
    "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
    "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
    "source": "Al Jazeera",
@@ -236,7 +242,7 @@
    "time": "2026-12-25T02:30:16Z"
   },
   {
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-25T01:21:15Z"
@@ -260,6 +266,12 @@
    "time": "2026-12-25T00:33:24Z"
   },
   {
+   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-25T00:22:28Z"
+  },
+  {
    "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
    "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
    "source": "The New York Times",
@@ -276,18 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
    "source": "The New York Times",
    "time": "2026-12-24T22:27:55Z"
-  },
-  {
-   "title": "Storms spark US holiday travel chaos",
-   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-24T21:31:00Z"
-  },
-  {
-   "title": "Trump says weighing whether Cuba military action necessary",
-   "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-   "source": "France 24",
-   "time": "2026-12-24T21:29:40Z"
   }
  ],
  "brasil_no_mundo": [
