@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T18:04:06Z",
+ "updated": "2026-12-25T18:19:03Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T18:04:06Z",
-   "seconds": 3.9
+   "at": "2026-12-25T18:19:03Z",
+   "seconds": 3.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T18:04:06Z",
-   "seconds": 1.0
+   "at": "2026-12-25T18:19:03Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T18:04:06Z",
-   "seconds": 2.0
+   "at": "2026-12-25T18:19:03Z",
+   "seconds": 3.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T18:04:06Z",
+   "at": "2026-12-25T18:19:03Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T18:04:06Z",
-   "seconds": 14.2
+   "at": "2026-12-25T18:19:03Z",
+   "seconds": 13.2
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Air attack kills two at Yemen fuel port",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T17:51:58Z"
+  },
+  {
    "title": "Sudan army says it repelled alleged RSF attacks from Ethiopia",
    "url": "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -252,12 +258,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-25T15:10:00Z"
-  },
-  {
-   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T15:02:20Z"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6779,
-   "prev": 5.6568,
+   "label": "Dólar",
+   "value": 5.6492,
+   "prev": null,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
