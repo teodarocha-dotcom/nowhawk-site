@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T01:27:47Z",
+ "updated": "2026-12-25T01:42:22Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T01:27:47Z",
-   "seconds": 1.5
+   "at": "2026-12-25T01:42:22Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T01:27:47Z",
-   "seconds": 0.9
+   "at": "2026-12-25T01:42:22Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T01:27:47Z",
+   "at": "2026-12-25T01:42:22Z",
    "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T01:27:47Z",
+   "at": "2026-12-25T01:42:22Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T01:27:47Z",
-   "seconds": 1.5
+   "at": "2026-12-25T01:42:22Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -224,6 +224,12 @@
    "time": "2026-12-25T01:21:15Z"
   },
   {
+   "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+   "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T01:15:21Z"
+  },
+  {
    "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
    "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -246,12 +252,6 @@
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-25T00:00:00Z"
-  },
-  {
-   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-   "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T23:37:00Z"
   },
   {
    "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
