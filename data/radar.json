@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-25T15:15:29Z",
+ "updated": "2026-12-25T15:30:10Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T15:15:29Z",
-   "seconds": 2.8
+   "at": "2026-12-25T15:30:10Z",
+   "seconds": 3.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T15:15:29Z",
-   "seconds": 0.6
+   "at": "2026-12-25T15:30:10Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T15:15:29Z",
-   "seconds": 1.7
+   "at": "2026-12-25T15:30:10Z",
+   "seconds": 4.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T15:15:29Z",
+   "at": "2026-12-25T15:30:10Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T15:15:29Z",
+   "at": "2026-12-25T15:30:10Z",
    "seconds": 1.9
   },
   "expectativas": {
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+   "source": "Agência Brasil",
+   "time": "2026-12-25T15:18:00Z",
+   "tag": "Saúde"
+  },
   {
    "title": "GDF cria estatal para administrar reestruturação do BRB",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
@@ -109,13 +116,6 @@
    "source": "Agência Brasil",
    "time": "2026-12-24T17:28:00Z",
    "tag": "Economia"
-  },
-  {
-   "title": "Defeso do caranguejo-uçá já está em vigor em dez estados",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0",
-   "source": "Agência Brasil",
-   "time": "2026-12-24T15:39:00Z",
-   "tag": "Meio Ambiente"
   }
  ],
  "agro": [
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T15:10:00Z"
+  },
+  {
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T15:02:20Z"
+  },
+  {
    "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
    "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
    "source": "France 24",
@@ -276,18 +288,6 @@
    "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
    "source": "NPR",
    "time": "2026-12-25T12:21:37Z"
-  },
-  {
-   "title": "Epstein scandal to continue in 2027 with Democrats on attack and Republicans rejecting Trump, experts say",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
-   "source": "The Guardian",
-   "time": "2026-12-25T12:00:54Z"
-  },
-  {
-   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "source": "The Guardian",
-   "time": "2026-12-25T11:58:39Z"
   }
  ],
  "brasil_no_mundo": [
