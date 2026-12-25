@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-25T18:33:59Z",
+ "updated": "2026-12-25T18:48:43Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T18:33:59Z",
-   "seconds": 3.4
+   "at": "2026-12-25T18:48:43Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T18:33:59Z",
-   "seconds": 1.0
+   "at": "2026-12-25T18:48:43Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T18:33:59Z",
-   "seconds": 2.6
+   "at": "2026-12-25T18:48:43Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T18:33:59Z",
+   "at": "2026-12-25T18:48:43Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T18:33:59Z",
+   "at": "2026-12-25T18:48:43Z",
    "seconds": 1.3
   },
   "expectativas": {
@@ -224,6 +224,18 @@
    "time": "2026-12-25T18:28:00Z"
   },
   {
+   "title": "Al Jazeera ‘condemns’ Pakistan decision to close its Islamabad bureau",
+   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T18:23:08Z"
+  },
+  {
+   "title": "How is Iran exporting oil despite the US naval blockade?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T18:18:20Z"
+  },
+  {
    "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
    "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
    "source": "The Guardian",
@@ -252,18 +264,6 @@
    "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
    "source": "France 24",
    "time": "2026-12-25T16:42:59Z"
-  },
-  {
-   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T16:09:27Z"
-  },
-  {
-   "title": "Finland says it likely shot down an armed Russian cruise missile",
-   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T15:10:00Z"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
