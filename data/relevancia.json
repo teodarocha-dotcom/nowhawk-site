@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss": true,
 "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf": true,
 "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html": true,
 "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb": false,
@@ -800,6 +799,7 @@
 "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni": true,
 "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye": true,
 "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss": true,
-"https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss": true,
+"https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss": false
 }
 }
