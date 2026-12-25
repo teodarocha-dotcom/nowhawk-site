@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-25T04:53:42Z",
+ "updated": "2026-12-25T05:08:28Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T04:53:42Z",
+   "at": "2026-12-25T05:08:28Z",
    "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T04:53:42Z",
-   "seconds": 0.9
+   "at": "2026-12-25T05:08:28Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T04:53:42Z",
-   "seconds": 4.0
+   "at": "2026-12-25T05:08:28Z",
+   "seconds": 4.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T04:53:42Z",
+   "at": "2026-12-25T05:08:28Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T04:53:42Z",
-   "seconds": 1.9
+   "at": "2026-12-25T05:08:28Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-25T01:57:08Z",
-   "seconds": 1.7
+   "at": "2026-12-25T05:08:28Z",
+   "seconds": 1.1
   }
  },
  "brasil": [
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+   "source": "The New York Times",
+   "time": "2026-12-25T05:01:28Z"
+  },
+  {
+   "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+   "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+   "source": "The New York Times",
+   "time": "2026-12-25T05:01:20Z"
+  },
+  {
+   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+   "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+   "source": "The Guardian",
+   "time": "2026-12-25T05:00:45Z"
+  },
+  {
    "title": "Trump doesn't rule out US military action against Cuba",
    "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -270,24 +288,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
    "source": "The Guardian",
    "time": "2026-12-25T00:33:24Z"
-  },
-  {
-   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-25T00:22:28Z"
-  },
-  {
-   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-   "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-   "source": "The New York Times",
-   "time": "2026-12-24T23:06:11Z"
-  },
-  {
-   "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-   "source": "The Guardian",
-   "time": "2026-12-24T22:56:45Z"
   }
  ],
  "brasil_no_mundo": [

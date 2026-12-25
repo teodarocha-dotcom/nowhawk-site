@@ -1,15 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages": false,
-"https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge": true,
-"https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss": false,
-"https://www.france24.com/en/beyond-jane-austen-rediscovering-the-forgotten-women-writers-of-the-19th-century": false,
-"https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca": false,
-"https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans": true,
-"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres": true,
-"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia": true,
-"https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss": true,
 "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds": false,
 "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras": true,
 "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco": true,
@@ -800,6 +791,15 @@
 "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss": true,
 "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss": true,
 "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf": true,
-"https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss": true,
+"https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html": false,
+"https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html": true,
+"https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html": false,
+"https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html": true,
+"https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html": false,
+"https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html": false,
+"https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood": false,
+"https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai": true,
+"https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress": false
 }
 }
