@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T14:15:44Z",
+ "updated": "2026-12-25T14:30:23Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T14:15:44Z",
-   "seconds": 1.8
+   "at": "2026-12-25T14:30:23Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T14:15:44Z",
-   "seconds": 0.7
+   "at": "2026-12-25T14:30:23Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T14:15:44Z",
-   "seconds": 2.9
+   "at": "2026-12-25T14:30:23Z",
+   "seconds": 3.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T14:15:44Z",
+   "at": "2026-12-25T14:30:23Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T14:15:44Z",
-   "seconds": 1.9
+   "at": "2026-12-25T14:30:23Z",
+   "seconds": 31.7
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "MT fecha 2026 com recordes na produção de soja e salto na demanda da indústria de biodiesel",
+   "url": "https://www.canalrural.com.br/agricultura/soja/mt-fecha-2026-com-recordes-na-producao-de-soja-e-salto-na-demanda-da-industria-de-biodiesel/",
+   "source": "Canal Rural",
+   "time": "2026-12-25T14:01:00Z"
+  },
+  {
    "title": "Milho tem semana mista: cai em Chicago e avança na B3",
    "url": "https://www.canalrural.com.br/agricultura/milho/milho-tem-semana-mista-cai-em-chicago-e-avanca-na-b3/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-40-c-entre-domingo-27-e-terca-feira-29/",
    "source": "Canal Rural",
    "time": "2026-12-25T09:56:51Z"
-  },
-  {
-   "title": "Onda de calor deve levar máximas a 38 °C em Rondônia",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ro/onda-de-calor-deve-levar-maximas-a-38-c-em-rondonia/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T09:54:55Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
