@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao": true,
-"https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf": true,
-"https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns": false,
 "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss": false,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss": true,
 "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss": true,
@@ -800,6 +797,9 @@
 "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss": false,
 "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans": true,
 "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations": true,
-"https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message": true
+"https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message": true,
+"https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss": false,
+"https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-warning-of-ai-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf": false,
+"https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness": false
 }
 }
