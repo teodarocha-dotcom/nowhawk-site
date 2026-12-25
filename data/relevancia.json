@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss": true,
-"https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html": true,
 "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss": true,
 "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html": true,
 "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics": true,
@@ -800,6 +798,8 @@
 "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil": true,
 "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides": true,
 "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": false,
-"https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace": true
+"https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace": true,
+"https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss": false,
+"https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027": true
 }
 }
