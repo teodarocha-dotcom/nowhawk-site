@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T11:03:25Z",
+ "updated": "2026-12-25T11:18:21Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T11:03:25Z",
-   "seconds": 1.8
+   "at": "2026-12-25T11:18:21Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T11:03:25Z",
+   "at": "2026-12-25T11:18:21Z",
    "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T11:03:25Z",
-   "seconds": 2.4
+   "at": "2026-12-25T11:18:21Z",
+   "seconds": 7.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T11:03:25Z",
+   "at": "2026-12-25T11:18:21Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T11:03:25Z",
-   "seconds": 12.8
+   "at": "2026-12-25T11:18:21Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "source": "NPR",
+   "time": "2026-12-25T10:56:42Z"
+  },
+  {
    "title": "Georgia's surrogacy industry is booming, but at what cost?",
    "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-25T10:51:00Z"
+  },
+  {
+   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T10:48:41Z"
   },
   {
    "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
@@ -254,7 +266,7 @@
    "time": "2026-12-25T09:57:25Z"
   },
   {
-   "title": "Israeli army probe finds it killed its own soldier in Gaza",
+   "title": "Israel finds its military most likely killed captive soldier in Gaza",
    "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-25T09:54:06Z"
@@ -276,18 +288,6 @@
    "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
    "source": "France 24",
    "time": "2026-12-25T09:37:54Z"
-  },
-  {
-   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T08:54:51Z"
-  },
-  {
-   "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-   "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-   "source": "The Guardian",
-   "time": "2026-12-25T08:00:47Z"
   }
  ],
  "brasil_no_mundo": [
