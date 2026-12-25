@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-25T01:13:11Z",
+ "updated": "2026-12-25T01:27:47Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T01:13:11Z",
-   "seconds": 1.4
+   "at": "2026-12-25T01:27:47Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T01:13:11Z",
-   "seconds": 0.6
+   "at": "2026-12-25T01:27:47Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T01:13:11Z",
-   "seconds": 3.6
+   "at": "2026-12-25T01:27:47Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T01:13:11Z",
+   "at": "2026-12-25T01:27:47Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T01:13:11Z",
+   "at": "2026-12-25T01:27:47Z",
    "seconds": 1.5
   },
   "expectativas": {
@@ -120,6 +120,18 @@
  ],
  "agro": [
   {
+   "title": "Calor deve levar máximas a 35 °C em duas cidades de SC na quinta-feira (31)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/calor-deve-levar-maximas-a-35-c-em-duas-cidades-de-sc-na-quinta-feira-31-2/",
+   "source": "Canal Rural",
+   "time": "2026-12-25T01:05:58Z"
+  },
+  {
+   "title": "Onda de calor deve levar máximas a 36°C em dois municípios de Roraima",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/rr/onda-de-calor-deve-levar-maximas-a-36c-em-dois-municipios-de-roraima/",
+   "source": "Canal Rural",
+   "time": "2026-12-25T00:49:29Z"
+  },
+  {
    "title": "Você viu? Nova banana resiste a doenças e tem cachos acima de 30 quilos",
    "url": "https://www.canalrural.com.br/agricultura/voce-viu-nova-banana-resiste-a-doencas-e-tem-cachos-acima-de-30-quilos/",
    "source": "Canal Rural",
@@ -160,12 +172,6 @@
    "url": "https://agfeed.com.br/negocios/rrp-bioenergia-do-grupo-piccini-recebe-autorizacao-da-anp-para-dobrar-producao-de-etanol",
    "source": "AgFeed",
    "time": "2026-12-24T20:06:57Z"
-  },
-  {
-   "title": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
-   "url": "https://www.canalrural.com.br/politica/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-3/",
-   "source": "Canal Rural",
-   "time": "2026-12-24T19:37:48Z"
   },
   {
    "title": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
@@ -212,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-25T01:21:15Z"
+  },
+  {
    "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
    "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -240,12 +252,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-24T23:37:00Z"
-  },
-  {
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-24T23:14:29Z"
   },
   {
    "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
