@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T08:51:52Z",
+ "updated": "2026-12-25T09:06:30Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T08:51:52Z",
-   "seconds": 1.2
+   "at": "2026-12-25T09:06:30Z",
+   "seconds": 2.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T08:51:52Z",
-   "seconds": 0.3
+   "at": "2026-12-25T09:06:30Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T08:51:52Z",
-   "seconds": 4.7
+   "at": "2026-12-25T09:06:30Z",
+   "seconds": 3.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T08:51:52Z",
+   "at": "2026-12-25T09:06:30Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T08:51:52Z",
-   "seconds": 0.9
+   "at": "2026-12-25T09:06:30Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-25T09:02:53Z"
+  },
+  {
    "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
    "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
    "source": "France 24",
@@ -270,12 +276,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
    "source": "The Guardian",
    "time": "2026-12-25T06:00:44Z"
-  },
-  {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-25T05:56:40Z"
   },
   {
    "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
