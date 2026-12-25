@@ -148,5 +148,55 @@
     "hora": "2026-12-25T09:37:54Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-25T12:02:57Z",
+  "abertura": "Fim da escala 6x1 e das bets é celebrado por Lula, os EUA avançam em restrições de chips à China e a trégua na Ucrânia segue com violações.",
+  "abertura_en": "Lula celebrates the end of the 6x1 work schedule and of bets, the US moves to restrict chips to China, and the Ukraine truce holds despite violations.",
+  "abertura_es": "Lula celebra el fin de la jornada 6x1 y de las apuestas, EE. UU. avanza en restringir chips a China y la tregua en Ucrania sigue pese a violaciones.",
+  "itens": [
+   {
+    "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+    "titulo_en": "In a speech, Lula celebrates the end of the 6x1 schedule and of bets",
+    "titulo_es": "En un pronunciamiento, Lula celebra el fin de la escala 6x1 y de las bets",
+    "por_que": "Mudança na jornada de trabalho e no setor de apostas pode alterar custos de pessoal, escalas e a operação de empresas ligadas às bets.",
+    "por_que_en": "Changes to work schedules and the betting sector may affect staffing costs, shifts and operations of companies tied to betting.",
+    "por_que_es": "Cambios en la jornada laboral y en el sector de apuestas pueden afectar costos de personal, turnos y la operación de empresas ligadas a las bets.",
+    "acompanhar": "Os detalhes das regras, os prazos de vigência e a regulamentação.",
+    "acompanhar_en": "The details of the rules, effective dates and regulation.",
+    "acompanhar_es": "Los detalles de las reglas, los plazos de vigencia y la reglamentación.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+    "hora": "2026-12-25T00:25:00Z"
+   },
+   {
+    "titulo": "Trump diz que vai sancionar lei que limita acesso da China a chips avançados dos EUA",
+    "titulo_en": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "titulo_es": "Trump dice que firmará una ley que limita el acceso de China a chips avanzados de EE. UU.",
+    "por_que": "Restrições a chips avançados podem afetar o comércio de tecnologia entre EUA e China e as cadeias de suprimento de empresas no Brasil.",
+    "por_que_en": "Curbs on advanced chips may affect US-China tech trade and the supply chains of companies in Brazil.",
+    "por_que_es": "Las restricciones a chips avanzados pueden afectar el comercio tecnológico entre EE. UU. y China y las cadenas de suministro de empresas en Brasil.",
+    "acompanhar": "A resposta da China e o alcance das regras sobre exportação.",
+    "acompanhar_en": "China's response and the scope of the export rules.",
+    "acompanhar_es": "La respuesta de China y el alcance de las reglas de exportación.",
+    "fonte": "NPR",
+    "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "hora": "2026-12-25T10:56:42Z"
+   },
+   {
+    "titulo": "Ucrânia: cessar-fogo de Natal se mantém em boa parte, apesar de violações menores",
+    "titulo_en": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+    "titulo_es": "Ucrania: el alto el fuego de Navidad se mantiene en gran parte, pese a violaciones menores",
+    "por_que": "A guerra afeta preços de energia, grãos e fertilizantes. Uma trégua estável pode reduzir a incerteza nesses mercados.",
+    "por_que_en": "The war affects energy, grain and fertilizer prices. A stable truce could reduce uncertainty in those markets.",
+    "por_que_es": "La guerra afecta los precios de energía, granos y fertilizantes. Una tregua estable podría reducir la incertidumbre en esos mercados.",
+    "acompanhar": "Se a trégua será prorrogada, como pedem Zelensky e líderes europeus.",
+    "acompanhar_en": "Whether the truce is extended, as Zelenskyy and European leaders request.",
+    "acompanhar_es": "Si la tregua se prorroga, como piden Zelenski y líderes europeos.",
+    "fonte": "DW",
+    "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "hora": "2026-12-25T10:03:00Z"
+   }
+  ]
  }
 ]
