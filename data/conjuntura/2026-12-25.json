@@ -648,5 +648,55 @@
     "hora": "2026-12-25T19:05:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-25T21:58:47Z",
+  "abertura": "Perdão de dívidas do MEI, reestruturação do BRB e tensão entre China e EUA sobre chips marcam o dia para quem dirige empresas no Brasil.",
+  "abertura_en": "Debt forgiveness for MEI micro-entrepreneurs, the BRB restructuring and US-China tension over chips mark the day for business leaders in Brazil.",
+  "abertura_es": "El perdón de deudas del MEI, la reestructuración del BRB y la tensión entre China y EE. UU. por los chips marcan el día para quienes dirigen empresas en Brasil.",
+  "itens": [
+   {
+    "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+    "titulo_en": "MEI debt forgiveness: understand which debts will be wiped out in 2027",
+    "titulo_es": "Perdón de deudas del MEI: entienda qué deudas serán anuladas en 2027",
+    "por_que": "Microempreendedores individuais podem ter débitos zerados em 2027. Isso afeta o caixa dessas empresas e quem vende ou presta serviço a elas.",
+    "por_que_en": "Individual micro-entrepreneurs may have debts wiped out in 2027. This affects their cash flow and that of suppliers and clients who deal with them.",
+    "por_que_es": "Los microemprendedores individuales podrían tener deudas anuladas en 2027. Esto afecta su flujo de caja y el de proveedores y clientes que trabajan con ellos.",
+    "acompanhar": "Quais débitos entram na regra e quais prazos valem para o MEI.",
+    "acompanhar_en": "Which debts fall under the rule and which deadlines apply to MEIs.",
+    "acompanhar_es": "Qué deudas entran en la regla y qué plazos rigen para el MEI.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+    "hora": "2026-12-25T20:05:00Z"
+   },
+   {
+    "titulo": "China alerta para caos econômico global por lei dos EUA sobre chips",
+    "titulo_en": "China warns of global economic chaos over US chip law",
+    "titulo_es": "China advierte de caos económico global por ley de EE. UU. sobre chips",
+    "por_que": "Restrições a chips avançados podem atingir cadeias de suprimento globais. Empresas brasileiras que importam eletrônicos ou tecnologia podem sentir em prazos e custos.",
+    "por_que_en": "Curbs on advanced chips could hit global supply chains. Brazilian companies that import electronics or technology may feel it in lead times and costs.",
+    "por_que_es": "Las restricciones a chips avanzados pueden afectar las cadenas de suministro globales. Empresas brasileñas que importan electrónicos o tecnología podrían notarlo en plazos y costos.",
+    "acompanhar": "Se Trump sancionará a lei e como a China responderá.",
+    "acompanhar_en": "Whether Trump signs the law and how China responds.",
+    "acompanhar_es": "Si Trump promulgará la ley y cómo responderá China.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-25T14:01:20Z"
+   },
+   {
+    "titulo": "GDF cria estatal para administrar reestruturação do BRB",
+    "titulo_en": "Federal District government creates state company to manage BRB restructuring",
+    "titulo_es": "Gobierno del Distrito Federal crea empresa estatal para administrar la reestructuración del BRB",
+    "por_que": "A reestruturação do banco público envolve clientes, fornecedores e empresas que operam com o BRB no Distrito Federal.",
+    "por_que_en": "The restructuring of the public bank involves clients, suppliers and companies that do business with BRB in the Federal District.",
+    "por_que_es": "La reestructuración del banco público involucra a clientes, proveedores y empresas que operan con el BRB en el Distrito Federal.",
+    "acompanhar": "Regras da nova estatal e efeitos sobre crédito e contratos com o BRB.",
+    "acompanhar_en": "Rules for the new state company and effects on credit and BRB contracts.",
+    "acompanhar_es": "Reglas de la nueva empresa estatal y efectos sobre crédito y contratos con el BRB.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+    "hora": "2026-12-25T15:01:00Z"
+   }
+  ]
  }
 ]
