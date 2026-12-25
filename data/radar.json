@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T14:00:48Z",
+ "updated": "2026-12-25T14:15:44Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T14:00:48Z",
-   "seconds": 2.1
+   "at": "2026-12-25T14:15:44Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T14:00:48Z",
-   "seconds": 0.8
+   "at": "2026-12-25T14:15:44Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T14:00:48Z",
-   "seconds": 5.2
+   "at": "2026-12-25T14:15:44Z",
+   "seconds": 2.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T14:00:48Z",
+   "at": "2026-12-25T14:15:44Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T14:00:48Z",
-   "seconds": 0.9
+   "at": "2026-12-25T14:15:44Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-25T14:01:20Z"
+  },
+  {
+   "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+   "source": "The Guardian",
+   "time": "2026-12-25T14:00:54Z"
+  },
+  {
+   "title": "Ndjili River overflows banks, causing landslides",
+   "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
+   "source": "France 24",
+   "time": "2026-12-25T13:54:41Z"
+  },
+  {
    "title": "Finland downed suspected Russian cruise missile, Stubb says",
    "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -270,24 +288,6 @@
    "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
    "source": "France 24",
    "time": "2026-12-25T11:33:43Z"
-  },
-  {
-   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T11:17:31Z"
-  },
-  {
-   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-   "source": "NPR",
-   "time": "2026-12-25T10:56:42Z"
-  },
-  {
-   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-   "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T10:48:41Z"
   }
  ],
  "brasil_no_mundo": [
