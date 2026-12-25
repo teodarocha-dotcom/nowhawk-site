@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss": false,
 "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers": true,
 "https://www.theguardian.com/environment/2026/dec/22/natural-england-abolished-200-nature-reserves": true,
 "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row": false,
@@ -800,6 +799,7 @@
 "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss": false,
 "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs": false,
 "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message": false,
-"https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh": true
+"https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh": true,
+"https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html": false
 }
 }
