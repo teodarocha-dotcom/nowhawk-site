@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T17:49:25Z",
+ "updated": "2026-12-25T18:04:06Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T17:49:25Z",
-   "seconds": 1.8
+   "at": "2026-12-25T18:04:06Z",
+   "seconds": 3.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T17:49:25Z",
-   "seconds": 0.9
+   "at": "2026-12-25T18:04:06Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T17:49:25Z",
-   "seconds": 3.5
+   "at": "2026-12-25T18:04:06Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T17:49:25Z",
+   "at": "2026-12-25T18:04:06Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T17:49:25Z",
-   "seconds": 2.0
+   "at": "2026-12-25T18:04:06Z",
+   "seconds": 14.2
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Síndrome Respiratória Aguda Grave mantém aumento no país",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+   "source": "Agência Brasil",
+   "time": "2026-12-25T17:44:00Z",
+   "tag": "Saúde"
+  },
   {
    "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
@@ -109,16 +116,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-24T17:51:00Z",
    "tag": "Saúde"
-  },
-  {
-   "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
-   "source": "Agência Brasil",
-   "time": "2026-12-24T17:28:00Z",
-   "tag": "Economia"
   }
  ],
  "agro": [
+  {
+   "title": "O mundo é vítima da mediocridade de seus líderes",
+   "url": "https://www.canalrural.com.br/opiniao-noticias/o-mundo-e-vitima-da-mediocridade-de-seus-lideres/",
+   "source": "Canal Rural",
+   "time": "2026-12-25T17:49:58Z"
+  },
   {
    "title": "Soja no Norte do Paraná tem bom desenvolvimento, apesar do excesso de chuva",
    "url": "https://www.canalrural.com.br/parana-3/soja-no-norte-do-parana-tem-bom-desenvolvimento-apesar-do-excesso-de-chuva/",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/onda-de-calor-deve-manter-maximas-de-ate-40c-em-mato-grosso-do-sul/",
    "source": "Canal Rural",
    "time": "2026-12-25T12:55:53Z"
-  },
-  {
-   "title": "Ajuste fiscal pode encarecer crédito do agro e reduzir financiamento, alerta especialista",
-   "url": "https://www.canalrural.com.br/agricultura/agronegocio/ajuste-fiscal-pode-encarecer-credito-do-agro-e-reduzir-financiamento-alerta-especialista/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T12:03:00Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
@@ -218,16 +218,22 @@
  ],
  "mundo": [
   {
-   "title": "Ex-PM Hasina plans to enter Bangladesh",
-   "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-   "source": "France 24",
-   "time": "2026-12-25T16:42:59Z"
+   "title": "Sudan army says it repelled alleged RSF attacks from Ethiopia",
+   "url": "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-25T17:49:00Z"
   },
   {
    "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
    "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
    "source": "The New York Times",
-   "time": "2026-12-25T16:17:26Z"
+   "time": "2026-12-25T17:47:16Z"
+  },
+  {
+   "title": "Ex-PM Hasina plans to enter Bangladesh",
+   "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+   "source": "France 24",
+   "time": "2026-12-25T16:42:59Z"
   },
   {
    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
@@ -282,12 +288,6 @@
    "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
    "source": "France 24",
    "time": "2026-12-25T13:54:41Z"
-  },
-  {
-   "title": "Finland downed suspected Russian cruise missile, Stubb says",
-   "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-25T13:45:00Z"
   }
  ],
  "brasil_no_mundo": [
