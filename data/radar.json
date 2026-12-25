@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T12:17:14Z",
+ "updated": "2026-12-25T12:32:04Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T12:17:14Z",
-   "seconds": 1.4
+   "at": "2026-12-25T12:32:04Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T12:17:14Z",
-   "seconds": 0.3
+   "at": "2026-12-25T12:32:04Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T12:17:14Z",
-   "seconds": 1.2
+   "at": "2026-12-25T12:32:04Z",
+   "seconds": 6.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T12:17:14Z",
+   "at": "2026-12-25T12:32:04Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T12:17:14Z",
-   "seconds": 1.3
+   "at": "2026-12-25T12:32:04Z",
+   "seconds": 1.2
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+   "source": "NPR",
+   "time": "2026-12-25T12:21:37Z"
+  },
+  {
    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-25T10:03:00Z"
-  },
-  {
-   "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-   "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-   "source": "The New York Times",
-   "time": "2026-12-25T10:01:22Z"
   }
  ],
  "brasil_no_mundo": [

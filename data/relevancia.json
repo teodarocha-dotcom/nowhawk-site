@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty": true,
 "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao": true,
 "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf": true,
 "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns": false,
@@ -800,6 +799,7 @@
 "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss": true,
 "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss": false,
 "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans": true,
-"https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations": true
+"https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations": true,
+"https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message": true
 }
 }
