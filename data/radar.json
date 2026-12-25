@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T10:48:36Z",
+ "updated": "2026-12-25T11:03:25Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T10:48:36Z",
-   "seconds": 1.7
+   "at": "2026-12-25T11:03:25Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T10:48:36Z",
-   "seconds": 0.3
+   "at": "2026-12-25T11:03:25Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T10:48:36Z",
-   "seconds": 2.3
+   "at": "2026-12-25T11:03:25Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T10:48:36Z",
+   "at": "2026-12-25T11:03:25Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T10:48:36Z",
-   "seconds": 0.9
+   "at": "2026-12-25T11:03:25Z",
+   "seconds": 12.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Georgia's surrogacy industry is booming, but at what cost?",
+   "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-25T10:51:00Z"
+  },
+  {
    "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
    "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
    "source": "France 24",
@@ -260,7 +266,7 @@
    "time": "2026-12-25T09:47:23Z"
   },
   {
-   "title": "Five questions on ousted PM Sheikh Hasina's planned return to Bangladesh",
+   "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
    "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
    "source": "France 24",
    "time": "2026-12-25T09:42:12Z"
@@ -280,12 +286,6 @@
   {
    "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
    "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-   "source": "The Guardian",
-   "time": "2026-12-25T08:00:47Z"
-  },
-  {
-   "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-   "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
    "source": "The Guardian",
    "time": "2026-12-25T08:00:47Z"
   }
