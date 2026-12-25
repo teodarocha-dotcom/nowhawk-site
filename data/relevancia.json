@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss": false,
-"https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting": false,
-"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado": false,
 "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss": true,
 "https://www.france24.com/en/south-africa-border-plans-take-shape": true,
 "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief": true,
@@ -800,6 +797,9 @@
 "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action": true,
 "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss": true,
 "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer": false,
-"https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss": true,
+"https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence": true,
+"https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba": true,
+"https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss": false
 }
 }

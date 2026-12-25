@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-25T09:34:52Z",
+ "updated": "2026-12-25T09:50:01Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T09:34:52Z",
-   "seconds": 1.5
+   "at": "2026-12-25T09:50:01Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T09:34:52Z",
-   "seconds": 0.3
+   "at": "2026-12-25T09:50:01Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T09:34:52Z",
-   "seconds": 2.8
+   "at": "2026-12-25T09:50:01Z",
+   "seconds": 3.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-25T09:34:52Z",
+   "at": "2026-12-25T09:50:01Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T09:34:52Z",
+   "at": "2026-12-25T09:50:01Z",
    "seconds": 1.2
   },
   "expectativas": {
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Ousted PM Sheikh Hasina plans to return to Bangladesh by Saturday despite death sentence",
+   "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+   "source": "France 24",
+   "time": "2026-12-25T09:42:12Z"
+  },
+  {
+   "title": "Trump refuses to rule out military action against Cuba",
+   "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+   "source": "France 24",
+   "time": "2026-12-25T09:37:54Z"
+  },
+  {
    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -266,12 +278,6 @@
    "time": "2026-12-25T06:48:42Z"
   },
   {
-   "title": "Ukraine war live: four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
-   "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-   "source": "France 24",
-   "time": "2026-12-25T06:18:22Z"
-  },
-  {
    "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
    "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
    "source": "The Guardian",
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
    "source": "The New York Times",
    "time": "2026-12-25T05:01:28Z"
-  },
-  {
-   "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
-   "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-   "source": "The New York Times",
-   "time": "2026-12-25T05:01:20Z"
   }
  ],
  "brasil_no_mundo": [
