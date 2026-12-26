@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges": true,
 "https://www.france24.com/en/increasing-data-breaches-in-france": true,
 "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb": false,
 "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners": true,
@@ -800,6 +799,7 @@
 "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss": true,
 "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds": true,
 "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions": true,
-"https://www.france24.com/en/us-warship-spotted-off-cuban-coast": true
+"https://www.france24.com/en/us-warship-spotted-off-cuban-coast": true,
+"https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers": false
 }
 }

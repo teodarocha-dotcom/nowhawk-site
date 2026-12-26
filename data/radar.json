@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T11:25:51Z",
+ "updated": "2026-12-26T11:40:41Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T11:25:51Z",
-   "seconds": 1.5
+   "at": "2026-12-26T11:40:41Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T11:25:51Z",
-   "seconds": 14.3
+   "at": "2026-12-26T11:40:41Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T11:25:51Z",
-   "seconds": 2.5
+   "at": "2026-12-26T11:40:41Z",
+   "seconds": 2.6
   },
   "brasil_no_mundo": {
-   "ok": false,
-   "at": "2026-12-25T20:17:12Z",
-   "error": "empty result"
+   "ok": true,
+   "at": "2026-12-26T11:40:41Z",
+   "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T11:25:51Z",
-   "seconds": 1.4
+   "at": "2026-12-26T11:40:41Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -212,6 +212,18 @@
  ],
  "mundo": [
   {
+   "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T11:36:11Z"
+  },
+  {
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "source": "The Guardian",
+   "time": "2026-12-26T11:31:04Z"
+  },
+  {
    "title": "Water infrastructure upgrade delays holding up 67,000 new homes in England, survey finds",
    "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
    "source": "The Guardian",
@@ -226,12 +238,6 @@
   {
    "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
    "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-   "source": "The Guardian",
-   "time": "2026-12-26T11:00:21Z"
-  },
-  {
-   "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-   "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
    "source": "The Guardian",
    "time": "2026-12-26T11:00:21Z"
   },
@@ -276,20 +282,20 @@
    "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
    "source": "France 24",
    "time": "2026-12-26T10:12:49Z"
-  },
-  {
-   "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T10:01:56Z"
   }
  ],
  "brasil_no_mundo": [
   {
-   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+   "title": "At least 14 die in retirement home fire in Brazil",
+   "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+   "source": "The Guardian",
+   "time": "2026-12-26T05:27:33Z"
+  },
+  {
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
-   "time": "2026-12-23T00:36:26Z"
+   "time": "2026-12-26T05:23:39Z"
   }
  ],
  "indicadores": {
