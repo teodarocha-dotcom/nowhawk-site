@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss": true,
-"https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea": false,
 "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate": true,
 "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste": false,
 "https://www.dw.com/en/syrian-mother-daughter-stuck-at-munich-airport-amid-asylum-dispute/a-80279246?maca=en-rss-en-all-1573-rdf": false,
@@ -800,6 +798,8 @@
 "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle": false,
 "https://www.france24.com/en/russia-restarts-strikes-across-ukraine": true,
 "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf": true,
-"https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity": true
+"https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity": true,
+"https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf": true,
+"https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss": false
 }
 }

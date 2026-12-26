@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T15:35:27Z",
+ "updated": "2026-12-26T15:50:01Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T15:35:27Z",
-   "seconds": 1.6
+   "at": "2026-12-26T15:50:01Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T15:35:27Z",
-   "seconds": 0.3
+   "at": "2026-12-26T15:50:01Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T15:35:27Z",
-   "seconds": 1.9
+   "at": "2026-12-26T15:50:01Z",
+   "seconds": 6.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T15:35:27Z",
+   "at": "2026-12-26T15:50:01Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T15:35:27Z",
-   "seconds": 1.8
+   "at": "2026-12-26T15:50:01Z",
+   "seconds": 5.0
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,24 @@
  ],
  "mundo": [
   {
+   "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
+   "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-26T15:45:00Z"
+  },
+  {
+   "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T15:37:45Z"
+  },
+  {
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T15:36:06Z"
+  },
+  {
    "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
    "source": "The New York Times",
@@ -236,13 +254,7 @@
    "time": "2026-12-26T15:15:50Z"
   },
   {
-   "title": "Iran-US conflict: Will tensions escalate again in 2027?",
-   "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-26T15:06:00Z"
-  },
-  {
-   "title": "Mahmood’s immigration overhaul will leave UK ‘out of step’ with Europe, warns David Miliband’s charity",
+   "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
    "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
    "source": "The Guardian",
    "time": "2026-12-26T15:00:25Z"
@@ -252,12 +264,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
    "source": "The Guardian",
    "time": "2026-12-26T14:39:23Z"
-  },
-  {
-   "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-   "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T14:20:05Z"
   },
   {
    "title": "Russia restarts strikes across Ukraine",
@@ -282,12 +288,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-26T13:45:48Z"
-  },
-  {
-   "title": "What to Know About the Anti-Government Protests in Israel",
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T13:32:54Z"
   }
  ],
  "brasil_no_mundo": [
