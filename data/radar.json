@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T18:19:02Z",
+ "updated": "2026-12-26T18:33:40Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T18:19:02Z",
-   "seconds": 1.8
+   "at": "2026-12-26T18:33:40Z",
+   "seconds": 4.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T18:19:02Z",
-   "seconds": 0.3
+   "at": "2026-12-26T18:33:40Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T18:19:02Z",
-   "seconds": 2.5
+   "at": "2026-12-26T18:33:40Z",
+   "seconds": 3.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T18:19:02Z",
+   "at": "2026-12-26T18:33:40Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T18:19:02Z",
-   "seconds": 1.4
+   "at": "2026-12-26T18:33:40Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -33,6 +33,13 @@
   }
  },
  "brasil": [
+  {
+   "title": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+   "source": "Agência Brasil",
+   "time": "2026-12-26T18:24:00Z",
+   "tag": "Justiça"
+  },
   {
    "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
@@ -109,16 +116,15 @@
    "source": "Agência Brasil",
    "time": "2026-12-24T20:00:00Z",
    "tag": "Meio Ambiente"
-  },
-  {
-   "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
-   "source": "Agência Brasil",
-   "time": "2026-12-24T19:16:00Z",
-   "tag": "Meio Ambiente"
   }
  ],
  "agro": [
+  {
+   "title": "Embrapa usa resíduos de dendê para acelerar a produção de etanol",
+   "url": "https://www.canalrural.com.br/diversos/embrapa-usa-residuos-de-dende-para-acelerar-a-producao-de-etanol/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T18:02:00Z"
+  },
   {
    "title": "Alckmin defende fortalecimento do Mercosul e rejeita fim do bloco",
    "url": "https://www.canalrural.com.br/politica/alckmin-defende-fortalecimento-do-mercosul-e-rejeita-fim-do-bloco-2/",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/opiniao-noticias/filipinas-podem-prorrogar-por-mais-30-dias-a-restricao-a-carne-suina-brasileira/",
    "source": "Canal Rural",
    "time": "2026-12-26T13:04:42Z"
-  },
-  {
-   "title": "Indústria de biocombustíveis absorveu boa parte do milho de MT em 2026",
-   "url": "https://www.canalrural.com.br/agricultura/milho/industria-de-biocombustiveis-absorveu-boa-parte-do-milho-do-mt-em-2026/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T12:03:00Z"
   },
   {
    "title": "O terroir, os vinhos e a alma mineira de Welles Pascoal",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-26T18:27:47Z"
+  },
   {
    "title": "Boxing Day sales footfall down 11% year on year",
    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
@@ -270,12 +276,6 @@
    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
    "source": "The New York Times",
    "time": "2026-12-26T16:53:01Z"
-  },
-  {
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-26T16:48:08Z"
   },
   {
    "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
