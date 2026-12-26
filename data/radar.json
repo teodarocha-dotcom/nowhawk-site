@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T13:23:50Z",
+ "updated": "2026-12-26T13:38:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T13:23:50Z",
-   "seconds": 1.4
+   "at": "2026-12-26T13:38:38Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T13:23:50Z",
-   "seconds": 0.3
+   "at": "2026-12-26T13:38:38Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T13:23:50Z",
-   "seconds": 2.5
+   "at": "2026-12-26T13:38:38Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T13:23:50Z",
+   "at": "2026-12-26T13:38:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T13:23:50Z",
-   "seconds": 1.0
+   "at": "2026-12-26T13:38:38Z",
+   "seconds": 10.2
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Filipinas podem prorrogar por mais 30 dias a restrição à carne suína brasileira",
+   "url": "https://www.canalrural.com.br/opiniao-noticias/filipinas-podem-prorrogar-por-mais-30-dias-a-restricao-a-carne-suina-brasileira/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T13:04:42Z"
+  },
+  {
    "title": "Indústria de biocombustíveis absorveu boa parte do milho de MT em 2026",
    "url": "https://www.canalrural.com.br/agricultura/milho/industria-de-biocombustiveis-absorveu-boa-parte-do-milho-do-mt-em-2026/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-26T10:16:11Z"
   },
   {
-   "title": "Onda de calor deve levar máximas a até 39 °C em seis municípios do Piauí",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/onda-de-calor-deve-levar-maximas-a-ate-39-c-em-seis-municipios-do-piaui/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T10:15:23Z"
-  },
-  {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
    "url": "https://agfeed.com.br/negocios/rrp-bioenergia-do-grupo-piccini-recebe-autorizacao-da-anp-para-dobrar-producao-de-etanol",
    "source": "AgFeed",
@@ -217,6 +217,12 @@
   }
  ],
  "mundo": [
+  {
+   "title": "What to Know About the Anti-Government Protests in Israel",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T13:32:54Z"
+  },
   {
    "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
    "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
@@ -282,15 +288,15 @@
    "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-26T10:58:00Z"
-  },
-  {
-   "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-   "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T10:54:18Z"
   }
  ],
  "brasil_no_mundo": [
+  {
+   "title": "Fire at retirement home in Brazil leaves several dead",
+   "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-26T08:00:00Z"
+  },
   {
    "title": "At least 14 people killed in retirement home fire in southern Brazil",
    "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
