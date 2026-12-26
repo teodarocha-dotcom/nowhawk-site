@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T09:57:21Z",
+ "updated": "2026-12-26T10:12:01Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T09:57:21Z",
-   "seconds": 2.3
+   "at": "2026-12-26T10:12:01Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T09:57:21Z",
-   "seconds": 0.9
+   "at": "2026-12-26T10:12:01Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T09:57:21Z",
-   "seconds": 5.4
+   "at": "2026-12-26T10:12:01Z",
+   "seconds": 4.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T09:57:21Z",
-   "seconds": 2.0
+   "at": "2026-12-26T10:12:01Z",
+   "seconds": 2.2
   },
   "expectativas": {
    "ok": true,
@@ -218,7 +218,31 @@
  ],
  "mundo": [
   {
-   "title": "‘Declaration of war’: What’s happening along the Sudan-Ethiopia border?",
+   "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T10:01:56Z"
+  },
+  {
+   "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+   "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T10:01:33Z"
+  },
+  {
+   "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T10:00:29Z"
+  },
+  {
+   "title": "China hopes boosting childcare will address looming demographic crisis",
+   "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+   "source": "The Guardian",
+   "time": "2026-12-26T10:00:18Z"
+  },
+  {
+   "title": "What’s happening along the Sudan-Ethiopia border?",
    "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-26T09:48:32Z"
@@ -264,30 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-26T09:08:28Z"
-  },
-  {
-   "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-   "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-   "source": "The Guardian",
-   "time": "2026-12-26T09:00:17Z"
-  },
-  {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-26T08:34:20Z"
-  },
-  {
-   "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
-   "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
-   "source": "The Guardian",
-   "time": "2026-12-26T08:16:12Z"
-  },
-  {
-   "title": "Western public opinion towards AI defined by distrust, survey finds",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-   "source": "The Guardian",
-   "time": "2026-12-26T08:08:11Z"
   }
  ],
  "brasil_no_mundo": [

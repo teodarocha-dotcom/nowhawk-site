@@ -1,12 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado": false,
-"https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons": true,
-"https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes": true,
-"https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss": false,
-"https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss": true,
-"https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss": true,
 "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss": true,
 "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html": false,
 "https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation": false,
@@ -800,6 +794,12 @@
 "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf": true,
 "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73": false,
 "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday": true,
-"https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss": true,
+"https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html": true,
+"https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html": true,
+"https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html": true,
+"https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands": false,
+"https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline": true,
+"https://www.dw.com/en/india-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf": false
 }
 }
