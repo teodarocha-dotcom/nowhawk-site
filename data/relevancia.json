@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq": true,
 "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss": true,
 "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss": true,
 "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding": false,
@@ -800,6 +799,7 @@
 "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards": false,
 "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump": false,
 "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas": false,
-"https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile": true
+"https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile": true,
+"https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss": true
 }
 }
