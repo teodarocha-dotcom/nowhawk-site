@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda": true,
 "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html": false,
 "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html": false,
 "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html": true,
@@ -800,6 +799,7 @@
 "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss": false,
 "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss": true,
 "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss": false,
-"https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss": false
+"https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss": false,
+"https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends": true
 }
 }
