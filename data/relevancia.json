@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital": true,
 "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release": false,
 "https://www.theguardian.com/politics/2026/dec/22/greens-community-diners-cost-of-living-loneliness": true,
 "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship": false,
@@ -800,6 +799,7 @@
 "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia": false,
 "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy": true,
 "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage": true,
-"https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends": true
+"https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends": true,
+"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss": true
 }
 }
