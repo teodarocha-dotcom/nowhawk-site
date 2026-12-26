@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T05:19:12Z",
+ "updated": "2026-12-26T05:34:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T05:19:12Z",
-   "seconds": 1.6
+   "at": "2026-12-26T05:34:08Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T05:19:12Z",
-   "seconds": 0.4
+   "at": "2026-12-26T05:34:08Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T05:19:12Z",
-   "seconds": 5.8
+   "at": "2026-12-26T05:34:08Z",
+   "seconds": 4.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T05:19:12Z",
-   "seconds": 12.5
+   "at": "2026-12-26T05:34:08Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "source": "The Guardian",
+   "time": "2026-12-26T05:10:34Z"
+  },
+  {
    "title": "Labour MPs fear ministers running out of time to ban trail hunting",
    "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
    "source": "The Guardian",
@@ -252,12 +258,6 @@
    "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
    "source": "The Guardian",
    "time": "2026-12-26T02:14:08Z"
-  },
-  {
-   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-   "source": "The Guardian",
-   "time": "2026-12-25T22:54:57Z"
   },
   {
    "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6492,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6779,
+   "prev": 5.6568,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",

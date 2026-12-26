@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida": true,
 "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast": false,
 "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss": false,
 "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon": true,
@@ -800,6 +799,7 @@
 "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html": false,
 "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf": false,
 "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting": true,
-"https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss": true
+"https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss": true,
+"https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia": true
 }
 }
