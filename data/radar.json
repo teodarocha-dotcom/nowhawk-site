@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T09:42:28Z",
+ "updated": "2026-12-26T09:57:21Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T09:42:28Z",
-   "seconds": 1.6
+   "at": "2026-12-26T09:57:21Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T09:42:28Z",
+   "at": "2026-12-26T09:57:21Z",
    "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T09:42:28Z",
-   "seconds": 2.9
+   "at": "2026-12-26T09:57:21Z",
+   "seconds": 5.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T09:42:28Z",
-   "seconds": 1.8
+   "at": "2026-12-26T09:57:21Z",
+   "seconds": 2.0
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,30 @@
  ],
  "mundo": [
   {
+   "title": "‘Declaration of war’: What’s happening along the Sudan-Ethiopia border?",
+   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T09:48:32Z"
+  },
+  {
+   "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+   "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-26T09:45:00Z"
+  },
+  {
+   "title": "Ex PM Hasina to return to Bangladesh on Monday",
+   "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+   "source": "France 24",
+   "time": "2026-12-26T09:36:30Z"
+  },
+  {
+   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T09:35:41Z"
+  },
+  {
    "title": "Vucic's SNS boycotting presidential vote",
    "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
    "source": "France 24",
@@ -254,12 +278,6 @@
    "time": "2026-12-26T08:34:20Z"
   },
   {
-   "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-   "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-   "source": "France 24",
-   "time": "2026-12-26T08:25:23Z"
-  },
-  {
    "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
    "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
    "source": "The Guardian",
@@ -270,24 +288,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
    "source": "The Guardian",
    "time": "2026-12-26T08:08:11Z"
-  },
-  {
-   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T07:55:15Z"
-  },
-  {
-   "title": "Iran: Victims without justice one year after protests",
-   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-26T07:40:00Z"
-  },
-  {
-   "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-   "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-26T07:40:00Z"
   }
  ],
  "brasil_no_mundo": [
