@@ -198,5 +198,55 @@
     "hora": "2026-12-26T11:11:43Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-26T13:09:42Z",
+  "abertura": "A guerra na Ucrânia volta a escalar, cresce a tensão entre EUA e Cuba e o calor intenso atinge várias regiões produtoras do Brasil.",
+  "abertura_en": "The war in Ukraine is escalating again, tension between the US and Cuba is growing, and intense heat is hitting several producing regions of Brazil.",
+  "abertura_es": "La guerra en Ucrania vuelve a escalar, crece la tensión entre EE. UU. y Cuba y el calor intenso afecta a varias regiones productoras de Brasil.",
+  "itens": [
+   {
+    "titulo": "Rússia ataca Kiev após o fim do cessar-fogo de Natal",
+    "titulo_en": "Russia hammers Kyiv after Christmas cease-fire ends",
+    "titulo_es": "Rusia ataca Kiev tras el fin del alto el fuego de Navidad",
+    "por_que": "A retomada dos ataques reduz a chance de acordo rápido e mantém a incerteza sobre energia, alimentos e fretes, que afetam custos de empresas no Brasil.",
+    "por_que_en": "Renewed strikes lower the odds of a quick deal and keep energy, food and freight uncertain, which affects costs for companies in Brazil.",
+    "por_que_es": "La reanudación de los ataques reduce la posibilidad de un acuerdo rápido y mantiene la incertidumbre en energía, alimentos y fletes, que afectan los costos de empresas en Brasil.",
+    "acompanhar": "Novos ataques, reação do mercado de energia e sinais de negociação entre os dois lados.",
+    "acompanhar_en": "New attacks, the energy market's reaction and signs of negotiation between the two sides.",
+    "acompanhar_es": "Nuevos ataques, la reacción del mercado de energía y señales de negociación entre ambas partes.",
+    "fonte": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "hora": "2026-12-26T11:36:11Z"
+   },
+   {
+    "titulo": "Navio de guerra dos EUA é visto na costa de Cuba em meio a tensões crescentes",
+    "titulo_en": "US warship spotted off the coast of Cuba amid mounting tensions",
+    "titulo_es": "Buque de guerra de EE. UU. es visto frente a la costa de Cuba en medio de tensiones",
+    "por_que": "Um conflito no Caribe pode afetar o comércio regional, o transporte marítimo e o humor dos mercados, com reflexo indireto sobre empresas com negócios na região.",
+    "por_que_en": "A conflict in the Caribbean could affect regional trade, shipping and market sentiment, with indirect effects on companies doing business in the region.",
+    "por_que_es": "Un conflicto en el Caribe podría afectar el comercio regional, el transporte marítimo y el ánimo de los mercados, con efectos indirectos en empresas con negocios en la región.",
+    "acompanhar": "Novas declarações de Washington e qualquer medida concreta contra Cuba.",
+    "acompanhar_en": "New statements from Washington and any concrete measure against Cuba.",
+    "acompanhar_es": "Nuevas declaraciones de Washington y cualquier medida concreta contra Cuba.",
+    "fonte": "France 24",
+    "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+    "hora": "2026-12-26T11:11:43Z"
+   },
+   {
+    "titulo": "Calor de até 39 °C deve atingir 17 municípios de Goiás",
+    "titulo_en": "Heat of up to 39 °C expected in 17 municipalities in Goiás",
+    "titulo_es": "Calor de hasta 39 °C debe afectar a 17 municipios de Goiás",
+    "por_que": "Calor forte atinge também MS, Piauí, Rondônia e Bahia. Pode pesar sobre lavouras, logística e consumo de energia em regiões produtoras.",
+    "por_que_en": "Strong heat also hits MS, Piauí, Rondônia and Bahia. It may weigh on crops, logistics and energy use in producing regions.",
+    "por_que_es": "El calor fuerte también afecta a MS, Piauí, Rondônia y Bahía. Puede pesar sobre cultivos, logística y consumo de energía en regiones productoras.",
+    "acompanhar": "Alertas meteorológicos e eventuais perdas em lavouras nos próximos dias.",
+    "acompanhar_en": "Weather alerts and any crop losses over the coming days.",
+    "acompanhar_es": "Alertas meteorológicas y posibles pérdidas en cultivos en los próximos días.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/previsao-do-tempo/go/calor-de-ate-39-c-deve-atingir-17-municipios-de-goias/",
+    "hora": "2026-12-26T10:18:58Z"
+   }
+  ]
  }
 ]
