@@ -1,10 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf": true,
-"https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss": true,
-"https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html": true,
-"https://www.theguardian.com/uk-news/2026/dec/22/sadiq-khan-takes-powers-to-overrule-councils-that-block-live-music-venues": true,
 "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital": true,
 "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release": false,
 "https://www.theguardian.com/politics/2026/dec/22/greens-community-diners-cost-of-living-loneliness": true,
@@ -800,6 +796,10 @@
 "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss": true,
 "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943": false,
 "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss": true,
-"https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list": false
+"https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list": false,
+"https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia": false,
+"https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy": true,
+"https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage": true,
+"https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends": true
 }
 }
