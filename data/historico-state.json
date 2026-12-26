@@ -1,23 +1,25 @@
 {
  "focus": {
-  "ok": true,
-  "at": "2026-12-26T17:04:21Z"
+  "ok": false,
+  "at": "2026-12-26T17:04:21Z",
+  "error": "Expecting value: line 1 column 1 (char 0)"
  },
  "ipca": {
   "ok": true,
-  "at": "2026-12-26T17:04:21Z"
+  "at": "2026-12-26T18:04:22Z"
  },
  "selic": {
-  "ok": true,
-  "at": "2026-12-26T17:04:21Z"
+  "ok": false,
+  "at": "2026-12-26T17:04:21Z",
+  "error": "Expecting value: line 1 column 1 (char 0)"
  },
  "agenda": {
   "ok": true,
-  "at": "2026-12-26T17:04:21Z"
+  "at": "2026-12-26T18:04:22Z"
  },
- "at": "2026-12-26T17:04:21Z",
+ "at": "2026-12-26T18:04:22Z",
  "agenda-ano": {
   "ok": true,
-  "at": "2026-12-26T17:04:21Z"
+  "at": "2026-12-26T18:04:22Z"
  }
 }
