@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T02:36:34Z",
+ "updated": "2026-12-26T02:51:16Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T02:36:34Z",
-   "seconds": 2.1
+   "at": "2026-12-26T02:51:16Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T02:36:34Z",
-   "seconds": 0.5
+   "at": "2026-12-26T02:51:16Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T02:36:34Z",
-   "seconds": 5.0
+   "at": "2026-12-26T02:51:16Z",
+   "seconds": 2.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T02:36:34Z",
-   "seconds": 2.0
+   "at": "2026-12-26T02:51:16Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "US warship spotted off Cuban coast as fears of strike grow",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T02:38:16Z"
+  },
+  {
    "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
    "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
    "source": "The Guardian",
@@ -246,12 +252,6 @@
    "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
    "source": "The New York Times",
    "time": "2026-12-25T22:30:54Z"
-  },
-  {
-   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T22:13:39Z"
   },
   {
    "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
