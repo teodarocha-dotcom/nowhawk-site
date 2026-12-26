@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T11:11:07Z",
+ "updated": "2026-12-26T11:25:51Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T11:11:07Z",
-   "seconds": 2.0
+   "at": "2026-12-26T11:25:51Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T11:11:07Z",
-   "seconds": 0.9
+   "at": "2026-12-26T11:25:51Z",
+   "seconds": 14.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T11:11:07Z",
-   "seconds": 2.3
+   "at": "2026-12-26T11:25:51Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T11:11:07Z",
-   "seconds": 1.8
+   "at": "2026-12-26T11:25:51Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -120,16 +120,16 @@
  ],
  "agro": [
   {
+   "title": "Máximas de até 36 °C devem persistir por três dias em Rondônia",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ro/maximas-de-ate-36-c-devem-persistir-por-tres-dias-em-rondonia-4/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T11:06:39Z"
+  },
+  {
    "title": "O terroir, os vinhos e a alma mineira de Welles Pascoal",
    "url": "https://agfeed.com.br/negocios/o-terroir-os-vinhos-e-a-alma-mineira-de-welles-pascoal",
    "source": "AgFeed",
    "time": "2026-12-26T11:01:42Z"
-  },
-  {
-   "title": "Máximas de até 36 °C devem persistir por três dias em Rondônia",
-   "url": "https://www.canalrural.com.br/diversos/maximas-de-ate-36-c-devem-persistir-por-tres-dias-em-rondonia-3/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T10:50:58Z"
   },
   {
    "title": "Calor deve levar máximas a 36 °C em duas cidades do Tocantins",
@@ -166,12 +166,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/onda-de-calor-deve-levar-maximas-a-ate-39-c-em-seis-municipios-do-piaui/",
    "source": "Canal Rural",
    "time": "2026-12-26T10:15:23Z"
-  },
-  {
-   "title": "Previsão de onda de calor deve levar máximas a 32°C em cidades de Santa Catarina",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/previsao-de-onda-de-calor-deve-levar-maximas-a-32c-em-cidades-de-santa-catarina/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T10:13:29Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
@@ -218,6 +212,18 @@
  ],
  "mundo": [
   {
+   "title": "Water infrastructure upgrade delays holding up 67,000 new homes in England, survey finds",
+   "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+   "source": "The Guardian",
+   "time": "2026-12-26T11:15:38Z"
+  },
+  {
+   "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+   "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+   "source": "France 24",
+   "time": "2026-12-26T11:11:43Z"
+  },
+  {
    "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
    "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
    "source": "The Guardian",
@@ -240,6 +246,12 @@
    "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
    "source": "The New York Times",
    "time": "2026-12-26T10:54:18Z"
+  },
+  {
+   "title": "US warship spotted off Cuban coast",
+   "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+   "source": "France 24",
+   "time": "2026-12-26T10:48:12Z"
   },
   {
    "title": "Congo: Ebola outbreak death toll tops 7,000",
@@ -270,24 +282,6 @@
    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
    "source": "The New York Times",
    "time": "2026-12-26T10:01:56Z"
-  },
-  {
-   "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-   "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T10:01:33Z"
-  },
-  {
-   "title": "China hopes boosting childcare will address looming demographic crisis",
-   "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-   "source": "The Guardian",
-   "time": "2026-12-26T10:00:18Z"
-  },
-  {
-   "title": "What’s happening along the Sudan-Ethiopia border?",
-   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T09:48:32Z"
   }
  ],
  "brasil_no_mundo": [

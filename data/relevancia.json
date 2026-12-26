@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim": false,
-"https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks": true,
-"https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss": true,
 "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges": true,
 "https://www.france24.com/en/increasing-data-breaches-in-france": true,
 "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb": false,
@@ -800,6 +797,9 @@
 "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis": true,
 "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html": false,
 "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf": true,
-"https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss": true
+"https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss": true,
+"https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds": true,
+"https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions": true,
+"https://www.france24.com/en/us-warship-spotted-off-cuban-coast": true
 }
 }
