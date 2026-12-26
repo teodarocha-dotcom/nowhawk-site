@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T05:04:26Z",
+ "updated": "2026-12-26T05:19:12Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T05:04:26Z",
-   "seconds": 2.1
+   "at": "2026-12-26T05:19:12Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T05:04:26Z",
-   "seconds": 0.3
+   "at": "2026-12-26T05:19:12Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T05:04:26Z",
-   "seconds": 6.2
+   "at": "2026-12-26T05:19:12Z",
+   "seconds": 5.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T05:04:26Z",
-   "seconds": 1.4
+   "at": "2026-12-26T05:19:12Z",
+   "seconds": 12.5
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+   "source": "The Guardian",
+   "time": "2026-12-26T05:00:13Z"
+  },
+  {
+   "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+   "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T04:53:51Z"
+  },
+  {
    "title": "MahamaCares: After US aid cuts, Ghana looks within",
    "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
    "source": "Al Jazeera",
@@ -242,12 +254,6 @@
    "time": "2026-12-26T02:14:08Z"
   },
   {
-   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T01:27:27Z"
-  },
-  {
    "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
    "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
    "source": "The Guardian",
@@ -264,12 +270,6 @@
    "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
    "source": "France 24",
    "time": "2026-12-25T22:07:57Z"
-  },
-  {
-   "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "source": "The Guardian",
-   "time": "2026-12-25T21:54:32Z"
   },
   {
    "title": "Falling birth rates: Russia's controversial anti-abortion drive",
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6779,
-   "prev": 5.6568,
+   "label": "Dólar",
+   "value": 5.6492,
+   "prev": null,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
