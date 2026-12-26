@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-26T19:03:11Z",
+ "updated": "2026-12-26T19:12:15Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T19:03:11Z",
-   "seconds": 3.1
+   "at": "2026-12-26T19:12:15Z",
+   "seconds": 1.9
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T19:03:11Z",
-   "seconds": 0.9
+   "at": "2026-12-26T19:12:15Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T19:03:11Z",
-   "seconds": 6.0
+   "at": "2026-12-26T19:12:15Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T19:03:11Z",
+   "at": "2026-12-26T19:12:15Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T19:03:11Z",
-   "seconds": 2.1
+   "at": "2026-12-26T19:12:15Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-26T16:04:43Z",
-   "seconds": 2.0
+   "at": "2026-12-26T19:12:15Z",
+   "seconds": 1.4
   }
  },
  "brasil": [
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Viu esta? Fibras da pitanga têm efeito sobre células de câncer em laboratório",
+   "url": "https://www.canalrural.com.br/agricultura/viu-esta-fibras-da-pitanga-tem-efeito-sobre-celulas-de-cancer-em-laboratorio/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T18:53:31Z"
+  },
+  {
    "title": "Embrapa usa resíduos de dendê para acelerar a produção de etanol",
    "url": "https://www.canalrural.com.br/diversos/embrapa-usa-residuos-de-dende-para-acelerar-a-producao-de-etanol/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/temporais-e-calor-intenso-marcam-o-ultimo-domingo-do-ano/",
    "source": "Canal Rural",
    "time": "2026-12-26T13:33:41Z"
-  },
-  {
-   "title": "Filipinas podem prorrogar por mais 30 dias a restrição à carne suína brasileira",
-   "url": "https://www.canalrural.com.br/opiniao-noticias/filipinas-podem-prorrogar-por-mais-30-dias-a-restricao-a-carne-suina-brasileira/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T13:04:42Z"
   },
   {
    "title": "O terroir, os vinhos e a alma mineira de Welles Pascoal",
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-26T19:03:59Z"
+  },
+  {
    "title": "Mada Masr case puts press freedom on trial in Egypt",
    "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -242,6 +248,12 @@
    "time": "2026-12-26T18:50:34Z"
   },
   {
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T18:44:12Z"
+  },
+  {
    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -260,12 +272,6 @@
    "time": "2026-12-26T17:54:47Z"
   },
   {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-26T17:10:46Z"
-  },
-  {
    "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
    "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -282,12 +288,6 @@
    "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
    "source": "France 24",
    "time": "2026-12-26T16:58:49Z"
-  },
-  {
-   "title": "Boko Haram attacks kill 56 in Chad",
-   "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
-   "source": "France 24",
-   "time": "2026-12-26T16:56:53Z"
   }
  ],
  "brasil_no_mundo": [
