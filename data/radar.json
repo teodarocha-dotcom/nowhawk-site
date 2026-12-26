@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T03:51:17Z",
+ "updated": "2026-12-26T04:05:51Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T03:51:17Z",
-   "seconds": 2.0
+   "at": "2026-12-26T04:05:51Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T03:51:17Z",
+   "at": "2026-12-26T04:05:51Z",
    "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T03:51:17Z",
-   "seconds": 2.2
+   "at": "2026-12-26T04:05:51Z",
+   "seconds": 2.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,7 +23,7 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T03:51:17Z",
+   "at": "2026-12-26T04:05:51Z",
    "seconds": 1.4
   },
   "expectativas": {
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "MahamaCares: After US aid cuts, Ghana looks within",
+   "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T03:54:11Z"
+  },
+  {
    "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
    "source": "The New York Times",
@@ -240,12 +246,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-26T01:27:27Z"
-  },
-  {
-   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T00:00:00Z"
   },
   {
    "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
