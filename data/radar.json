@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T01:24:18Z",
+ "updated": "2026-12-26T01:39:04Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T01:24:18Z",
-   "seconds": 2.3
+   "at": "2026-12-26T01:39:04Z",
+   "seconds": 1.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T01:24:18Z",
-   "seconds": 0.4
+   "at": "2026-12-26T01:39:04Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T01:24:18Z",
-   "seconds": 1.7
+   "at": "2026-12-26T01:39:04Z",
+   "seconds": 2.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,7 +23,7 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T01:24:18Z",
+   "at": "2026-12-26T01:39:04Z",
    "seconds": 1.7
   },
   "expectativas": {
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T01:27:27Z"
+  },
+  {
    "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
    "source": "Al Jazeera",
@@ -252,12 +258,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
    "source": "The Guardian",
    "time": "2026-12-25T21:54:32Z"
-  },
-  {
-   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-25T20:12:52Z"
   },
   {
    "title": "New York governor extends moratorium on datacenters until end of 2027",
