@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T07:58:53Z",
+ "updated": "2026-12-26T08:13:47Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T07:58:53Z",
+   "at": "2026-12-26T08:13:47Z",
    "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T07:58:53Z",
-   "seconds": 1.1
+   "at": "2026-12-26T08:13:47Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T07:58:53Z",
-   "seconds": 2.9
+   "at": "2026-12-26T08:13:47Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T07:58:53Z",
-   "seconds": 2.8
+   "at": "2026-12-26T08:13:47Z",
+   "seconds": 13.2
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "‘This is going to take longer than Christmas’: Tracking the impact of Burnham’s rough-sleeper programme",
+   "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+   "source": "The Guardian",
+   "time": "2026-12-26T08:00:18Z"
+  },
+  {
+   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T07:55:15Z"
+  },
+  {
    "title": "Iran: Victims without justice one year after protests",
    "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -266,22 +278,10 @@
    "time": "2026-12-26T07:00:14Z"
   },
   {
-   "title": "War and inflation define uncertain future prospects for Iranians",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T06:26:45Z"
-  },
-  {
    "title": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
    "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
    "source": "France 24",
    "time": "2026-12-26T06:05:34Z"
-  },
-  {
-   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
-   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-   "source": "The Guardian",
-   "time": "2026-12-26T05:10:34Z"
   },
   {
    "title": "Japan's defence minister admits communication failures in soldier's death",
