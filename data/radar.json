@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-26T15:50:01Z",
+ "updated": "2026-12-26T16:04:43Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T15:50:01Z",
-   "seconds": 2.3
+   "at": "2026-12-26T16:04:43Z",
+   "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T15:50:01Z",
-   "seconds": 0.8
+   "at": "2026-12-26T16:04:43Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T15:50:01Z",
-   "seconds": 6.5
+   "at": "2026-12-26T16:04:43Z",
+   "seconds": 4.1
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T15:50:01Z",
+   "at": "2026-12-26T16:04:43Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T15:50:01Z",
-   "seconds": 5.0
+   "at": "2026-12-26T16:04:43Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-26T12:54:02Z",
-   "seconds": 2.1
+   "at": "2026-12-26T16:04:43Z",
+   "seconds": 2.0
   }
  },
  "brasil": [
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+   "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T15:50:13Z"
+  },
+  {
    "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
    "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -234,12 +240,6 @@
    "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
    "source": "The New York Times",
    "time": "2026-12-26T15:36:06Z"
-  },
-  {
-   "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T15:33:20Z"
   },
   {
    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
