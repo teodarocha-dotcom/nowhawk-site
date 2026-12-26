@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation": false,
-"https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts": true,
 "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss": true,
 "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss": true,
 "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss": false,
@@ -800,6 +798,8 @@
 "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline": true,
 "https://www.dw.com/en/india-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf": false,
 "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows": true,
-"https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html": true
+"https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html": true,
+"https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record": false,
+"https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027": true
 }
 }
