@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T01:09:41Z",
+ "updated": "2026-12-26T01:24:18Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T01:09:41Z",
-   "seconds": 1.4
+   "at": "2026-12-26T01:24:18Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T01:09:41Z",
+   "at": "2026-12-26T01:24:18Z",
    "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T01:09:41Z",
-   "seconds": 2.9
+   "at": "2026-12-26T01:24:18Z",
+   "seconds": 1.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T01:09:41Z",
-   "seconds": 1.9
+   "at": "2026-12-26T01:24:18Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,42 @@
  ],
  "agro": [
   {
+   "title": "Bahia deve ter máximas de até 38°C em seis municípios até terça-feira (29)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-38c-em-seis-municipios-ate-terca-feira-29/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T01:10:48Z"
+  },
+  {
+   "title": "Onda de calor deve levar máximas a 39°C em 18 municípios de Minas Gerais",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/onda-de-calor-deve-levar-maximas-a-39c-em-18-municipios-de-minas-gerais/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T01:08:59Z"
+  },
+  {
+   "title": "Mato Grosso do Sul deve ter máximas de até 40°C entre quinta-feira (31) e sexta-feira (1)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/mato-grosso-do-sul-deve-ter-maximas-de-ate-40c-entre-quinta-feira-31-e-sexta-feira-1/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T01:08:09Z"
+  },
+  {
+   "title": "Mato Grosso deve ter máximas de até 38 °C até quinta-feira (31)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/mato-grosso-deve-ter-maximas-de-ate-38-c-ate-quinta-feira-31/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T01:07:19Z"
+  },
+  {
+   "title": "Rondônia deve ter máximas de até 38°C por três dias seguidos",
+   "url": "https://www.canalrural.com.br/diversos/rondonia-deve-ter-maximas-de-ate-38c-por-tres-dias-seguidos/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T01:05:14Z"
+  },
+  {
+   "title": "Onda de calor deve levar máximas a 41 °C em São Paulo",
+   "url": "https://www.canalrural.com.br/diversos/onda-de-calor-deve-levar-maximas-a-41-c-em-sao-paulo/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T01:04:06Z"
+  },
+  {
    "title": "Piauí deve registrar máximas de 39°C no domingo (27)",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/piaui-deve-registrar-maximas-de-39c-no-domingo-27/",
    "source": "Canal Rural",
@@ -130,42 +166,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/sp/onda-de-calor-deve-levar-maximas-de-ate-39-c-a-14-municipios-de-sao-paulo/",
    "source": "Canal Rural",
    "time": "2026-12-25T22:01:32Z"
-  },
-  {
-   "title": "Até que idade um touro é produtivo? Especialista responde",
-   "url": "https://www.canalrural.com.br/pecuaria/ate-que-idade-um-touro-e-produtivo-especialista-responde/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T22:01:00Z"
-  },
-  {
-   "title": "Festas impulsionam mercado de flores; produção exige até três anos",
-   "url": "https://www.canalrural.com.br/agricultura/natal-e-ano-novo-impulsionam-mercado-de-flores-producao-exige-ate-tres-anos/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T20:01:00Z"
-  },
-  {
-   "title": "Chuvas deixam 63 municípios de Mato Grosso do Sul com inundações",
-   "url": "https://www.canalrural.com.br/diversos/chuvas-deixam-63-municipios-de-mato-grosso-do-sul-com-inundacoes/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T19:12:46Z"
-  },
-  {
-   "title": "Boi gordo pode começar 2027 com 16% da cota de carne à China comprometida",
-   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-pode-comecar-2027-com-16-da-cota-de-carne-a-china-comprometida/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T19:05:00Z"
-  },
-  {
-   "title": "Café brasileiro terá de superar desafios tributários, trabalhistas e logísticos em 2027",
-   "url": "https://www.canalrural.com.br/agricultura/cafe/cafe-brasileiro-tera-de-superar-desafios-tributarios-trabalhistas-e-logisticos-em-2027/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T18:03:00Z"
-  },
-  {
-   "title": "O mundo é vítima da mediocridade de seus líderes",
-   "url": "https://www.canalrural.com.br/opiniao-noticias/o-mundo-e-vitima-da-mediocridade-de-seus-lideres/",
-   "source": "Canal Rural",
-   "time": "2026-12-25T17:49:58Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
