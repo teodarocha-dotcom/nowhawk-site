@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T11:40:41Z",
+ "updated": "2026-12-26T11:55:19Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T11:40:41Z",
-   "seconds": 2.1
+   "at": "2026-12-26T11:55:19Z",
+   "seconds": 1.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T11:40:41Z",
+   "at": "2026-12-26T11:55:19Z",
    "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T11:40:41Z",
-   "seconds": 2.6
+   "at": "2026-12-26T11:55:19Z",
+   "seconds": 2.3
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T11:40:41Z",
+   "at": "2026-12-26T11:55:19Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T11:40:41Z",
-   "seconds": 2.2
+   "at": "2026-12-26T11:55:19Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
@@ -212,22 +212,34 @@
  ],
  "mundo": [
   {
+   "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T11:49:48Z"
+  },
+  {
+   "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+   "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+   "source": "The Guardian",
+   "time": "2026-12-26T11:41:53Z"
+  },
+  {
    "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
    "source": "The New York Times",
    "time": "2026-12-26T11:36:11Z"
   },
   {
+   "title": "Ebola death toll surpasses 7,000 in DR Congo",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T11:35:49Z"
+  },
+  {
    "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
    "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
    "source": "The Guardian",
    "time": "2026-12-26T11:31:04Z"
-  },
-  {
-   "title": "Water infrastructure upgrade delays holding up 67,000 new homes in England, survey finds",
-   "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-   "source": "The Guardian",
-   "time": "2026-12-26T11:15:38Z"
   },
   {
    "title": "US warship spotted off the coast of Cuba amid mounting tensions",
@@ -260,8 +272,8 @@
    "time": "2026-12-26T10:48:12Z"
   },
   {
-   "title": "Congo: Ebola outbreak death toll tops 7,000",
-   "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+   "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+   "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-26T10:48:00Z"
   },
@@ -270,18 +282,6 @@
    "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-26T10:31:39Z"
-  },
-  {
-   "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T10:25:09Z"
-  },
-  {
-   "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-   "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-   "source": "France 24",
-   "time": "2026-12-26T10:12:49Z"
   }
  ],
  "brasil_no_mundo": [
