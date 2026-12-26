@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T01:39:04Z",
+ "updated": "2026-12-26T01:52:00Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T01:39:04Z",
-   "seconds": 1.5
+   "at": "2026-12-26T01:52:00Z",
+   "seconds": 2.3
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T01:39:04Z",
-   "seconds": 0.3
+   "at": "2026-12-26T01:52:00Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T01:39:04Z",
-   "seconds": 2.0
+   "at": "2026-12-26T01:52:00Z",
+   "seconds": 4.3
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T01:39:04Z",
-   "seconds": 1.7
+   "at": "2026-12-26T01:52:00Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Rondônia deve ter máximas de até 38°C por três dias seguidos",
+   "url": "https://www.canalrural.com.br/diversos/rondonia-deve-ter-maximas-de-ate-38c-por-tres-dias-seguidos-2/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T01:27:20Z"
+  },
+  {
    "title": "Bahia deve ter máximas de até 38°C em seis municípios até terça-feira (29)",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-38c-em-seis-municipios-ate-terca-feira-29/",
    "source": "Canal Rural",
@@ -142,12 +148,6 @@
    "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/mato-grosso-deve-ter-maximas-de-ate-38-c-ate-quinta-feira-31/",
    "source": "Canal Rural",
    "time": "2026-12-26T01:07:19Z"
-  },
-  {
-   "title": "Rondônia deve ter máximas de até 38°C por três dias seguidos",
-   "url": "https://www.canalrural.com.br/diversos/rondonia-deve-ter-maximas-de-ate-38c-por-tres-dias-seguidos/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T01:05:14Z"
   },
   {
    "title": "Onda de calor deve levar máximas a 41 °C em São Paulo",
