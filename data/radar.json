@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T23:56:00Z",
+ "updated": "2026-12-26T00:10:37Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-25T23:56:00Z",
-   "seconds": 1.5
+   "at": "2026-12-26T00:10:37Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-25T23:56:00Z",
-   "seconds": 1.1
+   "at": "2026-12-26T00:10:37Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-25T23:56:00Z",
-   "seconds": 1.7
+   "at": "2026-12-26T00:10:37Z",
+   "seconds": 2.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,13 +23,13 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-25T23:56:00Z",
-   "seconds": 1.4
+   "at": "2026-12-26T00:10:37Z",
+   "seconds": 2.7
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-25T21:01:13Z",
-   "seconds": 1.9
+   "at": "2026-12-26T00:10:37Z",
+   "seconds": 2.5
   }
  },
  "brasil": [
@@ -303,7 +303,7 @@
    "label": "Selic meta",
    "value": 13.75,
    "unit": "% a.a.",
-   "date": "25/12/2026",
+   "date": "26/12/2026",
    "source": "Banco Central do Brasil"
   },
   "dolar": {
