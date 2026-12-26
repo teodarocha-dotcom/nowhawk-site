@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/politics/2026/dec/22/greens-community-diners-cost-of-living-loneliness": true,
-"https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship": false,
 "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira": true,
 "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan": true,
 "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf": true,
@@ -800,6 +798,8 @@
 "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage": true,
 "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends": true,
 "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss": true,
-"https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss": false
+"https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss": false,
+"https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy": false,
+"https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf": true
 }
 }
