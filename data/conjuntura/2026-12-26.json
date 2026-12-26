@@ -498,5 +498,55 @@
     "hora": "2026-12-26T13:04:42Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-26T19:03:55Z",
+  "abertura": "Pressão política e jurídica no Brasil, tensão comercial sobre a carne suína e conflitos externos, com risco para o Oriente Médio, o Caribe e a Ucrânia.",
+  "abertura_en": "Political and legal pressure in Brazil, trade tension over pork, and external conflicts putting the Middle East, the Caribbean and Ukraine at risk.",
+  "abertura_es": "Presión política y jurídica en Brasil, tensión comercial por la carne de cerdo y conflictos externos que ponen en riesgo a Medio Oriente, el Caribe y Ucrania.",
+  "itens": [
+   {
+    "titulo": "Filipinas podem prorrogar por mais 30 dias a restrição à carne suína brasileira",
+    "titulo_en": "Philippines may extend restriction on Brazilian pork by another 30 days",
+    "titulo_es": "Filipinas podría prorrogar por 30 días más la restricción a la carne de cerdo brasileña",
+    "por_que": "Uma prorrogação mantém fechado por mais tempo um mercado de exportação da carne suína brasileira, com efeito sobre frigoríficos e produtores.",
+    "por_que_en": "An extension keeps an export market for Brazilian pork closed for longer, affecting meatpackers and producers.",
+    "por_que_es": "Una prórroga mantiene cerrado por más tiempo un mercado de exportación de carne de cerdo brasileña, con efecto en frigoríficos y productores.",
+    "acompanhar": "Se as Filipinas confirmam a prorrogação e quais condições fixam para reabrir o mercado.",
+    "acompanhar_en": "Whether the Philippines confirms the extension and what conditions it sets to reopen the market.",
+    "acompanhar_es": "Si Filipinas confirma la prórroga y qué condiciones fija para reabrir el mercado.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/opiniao-noticias/filipinas-podem-prorrogar-por-mais-30-dias-a-restricao-a-carne-suina-brasileira/",
+    "hora": "2026-12-26T13:04:42Z"
+   },
+   {
+    "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+    "titulo_en": "Master case: Fachin gives Mendonça 5 days to respond to the Attorney General's Office",
+    "titulo_es": "Caso Master: Fachin da 5 días a Mendonça para responder a la PGR",
+    "por_que": "O caso Master segue no Supremo e o prazo mantém o processo em andamento, o que importa para quem acompanha o risco no sistema financeiro.",
+    "por_que_en": "The Master case remains before the Supreme Court and the deadline keeps the process moving, which matters for those tracking financial-system risk.",
+    "por_que_es": "El caso Master sigue en el Supremo y el plazo mantiene el proceso en marcha, lo que importa a quienes siguen el riesgo del sistema financiero.",
+    "acompanhar": "A resposta de Mendonça à PGR dentro dos cinco dias e a decisão seguinte.",
+    "acompanhar_en": "Mendonça's response to the Attorney General's Office within five days and the next decision.",
+    "acompanhar_es": "La respuesta de Mendonça a la PGR dentro de los cinco días y la decisión siguiente.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+    "hora": "2026-12-26T18:24:00Z"
+   },
+   {
+    "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+    "titulo_en": "Lula announces Kassab at Cities ministry and Fátima Bezerra at Women ministry",
+    "titulo_es": "Lula anuncia a Kassab en Ciudades y a Fátima Bezerra en Mujeres",
+    "por_que": "A escolha do ministro de Cidades pode influenciar políticas de habitação e obras urbanas, áreas ligadas à construção e a contratos públicos.",
+    "por_que_en": "The choice of Cities minister can shape housing and urban works policy, areas tied to construction and public contracts.",
+    "por_que_es": "La elección del ministro de Ciudades puede influir en políticas de vivienda y obras urbanas, áreas ligadas a la construcción y a contratos públicos.",
+    "acompanhar": "Primeiras decisões de Kassab sobre programas de habitação e obras.",
+    "acompanhar_en": "Kassab's first decisions on housing programs and works.",
+    "acompanhar_es": "Las primeras decisiones de Kassab sobre programas de vivienda y obras.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+    "hora": "2026-12-26T17:51:00Z"
+   }
+  ]
  }
 ]
