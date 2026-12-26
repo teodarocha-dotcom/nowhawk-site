@@ -1,9 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss": true,
-"https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss": true,
-"https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss": false,
 "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas": true,
 "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls": true,
 "https://www.france24.com/en/us-pacific-northwest-hit-by-snowstorm": false,
@@ -800,6 +797,9 @@
 "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows": true,
 "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html": true,
 "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record": false,
-"https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027": true
+"https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027": true,
+"https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf": true,
+"https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-rdf": false,
+"https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss": true
 }
 }

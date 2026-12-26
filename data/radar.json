@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T10:41:34Z",
+ "updated": "2026-12-26T10:56:27Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T10:41:34Z",
-   "seconds": 1.9
+   "at": "2026-12-26T10:56:27Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T10:41:34Z",
-   "seconds": 0.2
+   "at": "2026-12-26T10:56:27Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T10:41:34Z",
-   "seconds": 1.8
+   "at": "2026-12-26T10:56:27Z",
+   "seconds": 4.6
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T10:41:34Z",
-   "seconds": 1.9
+   "at": "2026-12-26T10:56:27Z",
+   "seconds": 1.6
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,24 @@
  ],
  "agro": [
   {
+   "title": "Máximas de até 36 °C devem persistir por três dias em Rondônia",
+   "url": "https://www.canalrural.com.br/diversos/maximas-de-ate-36-c-devem-persistir-por-tres-dias-em-rondonia-3/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T10:50:58Z"
+  },
+  {
+   "title": "Calor deve levar máximas a 36 °C em duas cidades do Tocantins",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/to/calor-deve-levar-maximas-a-36-c-em-duas-cidades-do-tocantins-2/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T10:34:51Z"
+  },
+  {
+   "title": "Temperatura mínima deve cair até 9°C em três cidades do RS na sexta-feira (1)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/temperatura-minima-deve-cair-ate-9c-em-tres-cidades-do-rs-na-sexta-feira-1-2/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T10:34:29Z"
+  },
+  {
    "title": "Calor de até 39 °C deve atingir 17 municípios de Goiás",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/go/calor-de-ate-39-c-deve-atingir-17-municipios-de-goias/",
    "source": "Canal Rural",
@@ -144,28 +162,10 @@
    "time": "2026-12-26T10:15:23Z"
   },
   {
-   "title": "Máximas de até 36 °C devem persistir por três dias em Rondônia",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ro/maximas-de-ate-36-c-devem-persistir-por-tres-dias-em-rondonia/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T10:14:36Z"
-  },
-  {
    "title": "Previsão de onda de calor deve levar máximas a 32°C em cidades de Santa Catarina",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/previsao-de-onda-de-calor-deve-levar-maximas-a-32c-em-cidades-de-santa-catarina/",
    "source": "Canal Rural",
    "time": "2026-12-26T10:13:29Z"
-  },
-  {
-   "title": "Calor deve levar máximas a 36 °C em duas cidades do Tocantins",
-   "url": "https://www.canalrural.com.br/diversos/calor-deve-levar-maximas-a-36-c-em-duas-cidades-do-tocantins/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T10:12:07Z"
-  },
-  {
-   "title": "Temperatura mínima deve cair até 9°C em três cidades do RS na sexta-feira (1)",
-   "url": "https://www.canalrural.com.br/diversos/temperatura-minima-deve-cair-ate-9c-em-tres-cidades-do-rs-na-sexta-feira-1/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T10:11:20Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
@@ -218,16 +218,28 @@
  ],
  "mundo": [
   {
+   "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T10:54:18Z"
+  },
+  {
+   "title": "Congo: Ebola outbreak death toll tops 7,000",
+   "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-26T10:48:00Z"
+  },
+  {
+   "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T10:25:09Z"
+  },
+  {
    "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
    "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
    "source": "France 24",
    "time": "2026-12-26T10:12:49Z"
-  },
-  {
-   "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-   "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T10:08:14Z"
   },
   {
    "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
@@ -276,18 +288,6 @@
    "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
    "source": "France 24",
    "time": "2026-12-26T09:34:27Z"
-  },
-  {
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-   "source": "NPR",
-   "time": "2026-12-26T09:09:57Z"
-  },
-  {
-   "title": "Chad says 56 soldiers killed in Boko Haram attack",
-   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T09:08:28Z"
   }
  ],
  "brasil_no_mundo": [
