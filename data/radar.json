@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T18:48:23Z",
+ "updated": "2026-12-26T19:03:11Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T18:48:23Z",
-   "seconds": 3.5
+   "at": "2026-12-26T19:03:11Z",
+   "seconds": 3.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T18:48:23Z",
-   "seconds": 1.2
+   "at": "2026-12-26T19:03:11Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T18:48:23Z",
-   "seconds": 3.3
+   "at": "2026-12-26T19:03:11Z",
+   "seconds": 6.0
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T18:48:23Z",
+   "at": "2026-12-26T19:03:11Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T18:48:23Z",
-   "seconds": 2.4
+   "at": "2026-12-26T19:03:11Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,30 @@
  ],
  "mundo": [
   {
+   "title": "Mada Masr case puts press freedom on trial in Egypt",
+   "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-26T18:59:00Z"
+  },
+  {
+   "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T18:51:35Z"
+  },
+  {
+   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T18:51:15Z"
+  },
+  {
+   "title": "Rubio, the Top Diplomat, Embraces Imperial Power Over Talk",
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T18:50:34Z"
+  },
+  {
    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -234,12 +258,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-26T17:54:47Z"
-  },
-  {
-   "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-   "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T17:51:00Z"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -270,24 +288,6 @@
    "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
    "source": "France 24",
    "time": "2026-12-26T16:56:53Z"
-  },
-  {
-   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T16:53:01Z"
-  },
-  {
-   "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-   "source": "The Guardian",
-   "time": "2026-12-26T16:44:55Z"
-  },
-  {
-   "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T16:39:26Z"
   }
  ],
  "brasil_no_mundo": [
