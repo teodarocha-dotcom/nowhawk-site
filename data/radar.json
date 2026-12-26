@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T14:51:17Z",
+ "updated": "2026-12-26T15:06:08Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T14:51:17Z",
-   "seconds": 2.4
+   "at": "2026-12-26T15:06:08Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T14:51:17Z",
-   "seconds": 0.5
+   "at": "2026-12-26T15:06:08Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T14:51:17Z",
-   "seconds": 2.2
+   "at": "2026-12-26T15:06:08Z",
+   "seconds": 5.2
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T14:51:17Z",
+   "at": "2026-12-26T15:06:08Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T14:51:17Z",
-   "seconds": 1.8
+   "at": "2026-12-26T15:06:08Z",
+   "seconds": 0.8
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "El Niño intenso deve marcar início de 2027 com calor acima de 40°C",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/el-nino-intenso-deve-marcar-inicio-de-2027-com-calor-acima-de-40c/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T14:34:47Z"
+  },
+  {
    "title": "Ferramenta gratuita da Embrapa ajuda citricultores a combater o greening",
    "url": "https://www.canalrural.com.br/agricultura/ferramenta-gratuita-da-embrapa-ajuda-citricultores-a-combater-o-greening/",
    "source": "Canal Rural",
@@ -168,12 +174,6 @@
    "time": "2026-12-26T10:34:51Z"
   },
   {
-   "title": "Temperatura mínima deve cair até 9°C em três cidades do RS na sexta-feira (1)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/rs/temperatura-minima-deve-cair-ate-9c-em-tres-cidades-do-rs-na-sexta-feira-1-2/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T10:34:29Z"
-  },
-  {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
    "url": "https://agfeed.com.br/negocios/rrp-bioenergia-do-grupo-piccini-recebe-autorizacao-da-anp-para-dobrar-producao-de-etanol",
    "source": "AgFeed",
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "source": "The Guardian",
+   "time": "2026-12-26T14:39:23Z"
+  },
+  {
    "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
    "source": "The New York Times",
    "time": "2026-12-26T14:20:04Z"
+  },
+  {
+   "title": "Russia restarts strikes across Ukraine",
+   "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+   "source": "France 24",
+   "time": "2026-12-26T14:18:37Z"
   },
   {
    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -276,18 +288,6 @@
    "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
    "source": "France 24",
    "time": "2026-12-26T12:55:31Z"
-  },
-  {
-   "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T12:38:46Z"
-  },
-  {
-   "title": "As the US threatens Cuba, what are the possible scenarios?",
-   "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T12:17:42Z"
   }
  ],
  "brasil_no_mundo": [
