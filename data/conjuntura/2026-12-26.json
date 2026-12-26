@@ -248,5 +248,55 @@
     "hora": "2026-12-26T10:18:58Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-26T14:08:57Z",
+  "abertura": "A guerra na Ucrânia volta a escalar, as tensões entre EUA e Cuba sobem e o setor agro acompanha restrições externas e o calor intenso.",
+  "abertura_en": "The war in Ukraine is escalating again, US-Cuba tensions are rising, and agribusiness is watching foreign restrictions and intense heat.",
+  "abertura_es": "La guerra en Ucrania vuelve a escalar, suben las tensiones entre EE. UU. y Cuba, y el agro sigue las restricciones externas y el calor intenso.",
+  "itens": [
+   {
+    "titulo": "Filipinas podem prorrogar por mais 30 dias a restrição à carne suína brasileira",
+    "titulo_en": "Philippines may extend restriction on Brazilian pork for another 30 days",
+    "titulo_es": "Filipinas podría prorrogar por 30 días más la restricción a la carne de cerdo brasileña",
+    "por_que": "Nova prorrogação mantém travadas as vendas de carne suína do Brasil ao mercado filipino, o que afeta exportadores e a cadeia de produção.",
+    "por_que_en": "Another extension keeps Brazilian pork sales to the Philippine market blocked, affecting exporters and the production chain.",
+    "por_que_es": "Una nueva prórroga mantiene bloqueadas las ventas de carne de cerdo de Brasil al mercado filipino, lo que afecta a exportadores y a la cadena productiva.",
+    "acompanhar": "A decisão final das Filipinas sobre o prazo da restrição.",
+    "acompanhar_en": "The Philippines' final decision on the length of the restriction.",
+    "acompanhar_es": "La decisión final de Filipinas sobre el plazo de la restricción.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/opiniao-noticias/filipinas-podem-prorrogar-por-mais-30-dias-a-restricao-a-carne-suina-brasileira/",
+    "hora": "2026-12-26T13:04:42Z"
+   },
+   {
+    "titulo": "Rússia bombardeia Kiev após o fim do cessar-fogo de Natal",
+    "titulo_en": "Russia hammers Kyiv after Christmas cease-fire ends",
+    "titulo_es": "Rusia bombardea Kiev tras el fin del alto el fuego de Navidad",
+    "por_que": "A retomada dos ataques afasta uma trégua na guerra e mantém incerteza sobre preços de energia, grãos e fertilizantes, que pesam nos custos das empresas.",
+    "por_que_en": "Resumed attacks lower the chance of a truce and keep energy, grain and fertilizer prices uncertain, weighing on company costs.",
+    "por_que_es": "La reanudación de los ataques aleja una tregua y mantiene la incertidumbre sobre los precios de energía, granos y fertilizantes, que pesan en los costos de las empresas.",
+    "acompanhar": "Novos ataques e reação dos preços de energia e grãos.",
+    "acompanhar_en": "New attacks and the reaction of energy and grain prices.",
+    "acompanhar_es": "Nuevos ataques y la reacción de los precios de energía y granos.",
+    "fonte": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "hora": "2026-12-26T13:11:01Z"
+   },
+   {
+    "titulo": "Com ameaças dos EUA a Cuba, quais são os cenários possíveis?",
+    "titulo_en": "As the US threatens Cuba, what are the possible scenarios?",
+    "titulo_es": "Con las amenazas de EE. UU. a Cuba, ¿cuáles son los escenarios posibles?",
+    "por_que": "Uma escalada no Caribe pode afetar o humor dos mercados e o comércio na região, com reflexo em câmbio e negócios de quem opera com a América Latina.",
+    "por_que_en": "An escalation in the Caribbean could affect market sentiment and regional trade, with effects on the exchange rate and on firms operating in Latin America.",
+    "por_que_es": "Una escalada en el Caribe podría afectar el ánimo de los mercados y el comercio regional, con efectos en el tipo de cambio y en las empresas que operan en América Latina.",
+    "acompanhar": "Movimentos da Marinha dos EUA perto de Cuba e novas declarações de Trump.",
+    "acompanhar_en": "US Navy movements near Cuba and new statements from Trump.",
+    "acompanhar_es": "Movimientos de la Armada de EE. UU. cerca de Cuba y nuevas declaraciones de Trump.",
+    "fonte": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+    "hora": "2026-12-26T12:17:42Z"
+   }
+  ]
  }
 ]
