@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T08:13:47Z",
+ "updated": "2026-12-26T08:28:44Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T08:13:47Z",
+   "at": "2026-12-26T08:28:44Z",
    "seconds": 2.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T08:13:47Z",
-   "seconds": 0.7
+   "at": "2026-12-26T08:28:44Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T08:13:47Z",
-   "seconds": 3.7
+   "at": "2026-12-26T08:28:44Z",
+   "seconds": 3.2
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T08:13:47Z",
-   "seconds": 13.2
+   "at": "2026-12-26T08:28:44Z",
+   "seconds": 5.3
   },
   "expectativas": {
    "ok": true,
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
-   "title": "‘This is going to take longer than Christmas’: Tracking the impact of Burnham’s rough-sleeper programme",
+   "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+   "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+   "source": "France 24",
+   "time": "2026-12-26T08:25:23Z"
+  },
+  {
+   "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
    "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
    "source": "The Guardian",
-   "time": "2026-12-26T08:00:18Z"
+   "time": "2026-12-26T08:16:12Z"
+  },
+  {
+   "title": "Western public opinion towards AI defined by distrust, survey finds",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "source": "The Guardian",
+   "time": "2026-12-26T08:08:11Z"
   },
   {
    "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
@@ -272,22 +284,10 @@
    "time": "2026-12-26T07:00:34Z"
   },
   {
-   "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
-   "url": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
-   "source": "The Guardian",
-   "time": "2026-12-26T07:00:14Z"
-  },
-  {
-   "title": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+   "title": "Ukraine war live: Russian missiles strike Kyiv as Christmas truce ends",
    "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
    "source": "France 24",
    "time": "2026-12-26T06:05:34Z"
-  },
-  {
-   "title": "Japan's defence minister admits communication failures in soldier's death",
-   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-26T05:10:00Z"
   }
  ],
  "brasil_no_mundo": [
