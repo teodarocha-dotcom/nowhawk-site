@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T06:18:06Z",
+ "updated": "2026-12-26T06:32:48Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T06:18:06Z",
-   "seconds": 1.5
+   "at": "2026-12-26T06:32:48Z",
+   "seconds": 2.4
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T06:18:06Z",
-   "seconds": 0.4
+   "at": "2026-12-26T06:32:48Z",
+   "seconds": 1.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T06:18:06Z",
-   "seconds": 2.3
+   "at": "2026-12-26T06:32:48Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,13 +23,13 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T06:18:06Z",
-   "seconds": 1.1
+   "at": "2026-12-26T06:32:48Z",
+   "seconds": 1.9
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-26T03:20:59Z",
-   "seconds": 1.6
+   "at": "2026-12-26T06:32:48Z",
+   "seconds": 2.1
   }
  },
  "brasil": [
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+   "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T06:09:11Z"
+  },
+  {
    "title": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
    "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
    "source": "France 24",
@@ -258,12 +264,6 @@
    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
    "source": "The New York Times",
    "time": "2026-12-26T02:52:16Z"
-  },
-  {
-   "title": "US warship spotted off Cuban coast as fears of strike grow",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T02:38:16Z"
   },
   {
    "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
