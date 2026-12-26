@@ -298,5 +298,55 @@
     "hora": "2026-12-26T12:17:42Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-26T15:06:45Z",
+  "abertura": "A guerra na Ucrânia volta a escalar, tensões entre EUA e Cuba sobem, e o Brasil lida com restrição à carne suína e calor intenso no campo.",
+  "abertura_en": "The war in Ukraine is escalating again, US-Cuba tensions are rising, and Brazil faces a pork restriction and intense heat in the countryside.",
+  "abertura_es": "La guerra en Ucrania vuelve a escalar, suben las tensiones entre EE. UU. y Cuba, y Brasil enfrenta una restricción a la carne porcina y calor intenso en el campo.",
+  "itens": [
+   {
+    "titulo": "Filipinas podem prorrogar por mais 30 dias a restrição à carne suína brasileira",
+    "titulo_en": "Philippines may extend restriction on Brazilian pork for another 30 days",
+    "titulo_es": "Filipinas podría prorrogar por 30 días más la restricción a la carne porcina brasileña",
+    "por_que": "Uma prorrogação mantém fechado um mercado de exportação e afeta frigoríficos e produtores de suínos que vendem ao país.",
+    "por_que_en": "An extension keeps an export market closed and affects meatpackers and hog producers who sell to the country.",
+    "por_que_es": "Una prórroga mantiene cerrado un mercado de exportación y afecta a frigoríficos y productores de cerdos que venden al país.",
+    "acompanhar": "A decisão formal das Filipinas e a reação do governo brasileiro.",
+    "acompanhar_en": "The Philippines' formal decision and the Brazilian government's response.",
+    "acompanhar_es": "La decisión formal de Filipinas y la reacción del gobierno brasileño.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/opiniao-noticias/filipinas-podem-prorrogar-por-mais-30-dias-a-restricao-a-carne-suina-brasileira/",
+    "hora": "2026-12-26T13:04:42Z"
+   },
+   {
+    "titulo": "Rússia bombardeia Kyiv após o fim da trégua de Natal",
+    "titulo_en": "Russia hammers Kyiv after Christmas ceasefire ends",
+    "titulo_es": "Rusia bombardea Kyiv tras el fin de la tregua de Navidad",
+    "por_que": "A retomada dos ataques reduz a chance de acordo e mantém incerteza sobre energia, grãos e fertilizantes, que pesam nos custos de empresas brasileiras.",
+    "por_que_en": "Renewed attacks lower the chance of a deal and keep uncertainty over energy, grain and fertilizer, which weigh on Brazilian companies' costs.",
+    "por_que_es": "La reanudación de los ataques reduce la posibilidad de un acuerdo y mantiene la incertidumbre sobre energía, granos y fertilizantes, que pesan en los costos de las empresas brasileñas.",
+    "acompanhar": "Novos ataques e preços de petróleo, gás e fertilizantes nos próximos dias.",
+    "acompanhar_en": "New attacks and prices of oil, gas and fertilizer in the coming days.",
+    "acompanhar_es": "Nuevos ataques y precios del petróleo, gas y fertilizantes en los próximos días.",
+    "fonte": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "hora": "2026-12-26T13:11:02Z"
+   },
+   {
+    "titulo": "Arnaldo Jardim defende seguro rural obrigatório para acesso ao Plano Safra",
+    "titulo_en": "Arnaldo Jardim defends mandatory crop insurance for access to Plano Safra",
+    "titulo_es": "Arnaldo Jardim defiende seguro rural obligatorio para acceder al Plano Safra",
+    "por_que": "Se a ideia avançar, produtores precisariam contratar seguro para obter crédito rural, o que mudaria custos e o acesso ao financiamento.",
+    "por_que_en": "If the idea advances, producers would need insurance to obtain rural credit, changing costs and access to financing.",
+    "por_que_es": "Si la idea avanza, los productores tendrían que contratar seguro para obtener crédito rural, lo que cambiaría costos y acceso al financiamiento.",
+    "acompanhar": "Se a proposta vira projeto e como o governo reage.",
+    "acompanhar_en": "Whether the proposal becomes a bill and how the government reacts.",
+    "acompanhar_es": "Si la propuesta se convierte en proyecto y cómo reacciona el gobierno.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/agricultura/arnaldo-jardim-defende-seguro-rural-obrigatorio-para-acesso-ao-plano-safra/",
+    "hora": "2026-12-26T13:52:31Z"
+   }
+  ]
  }
 ]
