@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T17:04:11Z",
+ "updated": "2026-12-26T17:19:04Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T17:04:11Z",
-   "seconds": 2.8
+   "at": "2026-12-26T17:19:04Z",
+   "seconds": 2.1
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T17:04:11Z",
-   "seconds": 1.4
+   "at": "2026-12-26T17:19:04Z",
+   "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T17:04:11Z",
-   "seconds": 3.5
+   "at": "2026-12-26T17:19:04Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T17:04:11Z",
+   "at": "2026-12-26T17:19:04Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T17:04:11Z",
-   "seconds": 2.5
+   "at": "2026-12-26T17:19:04Z",
+   "seconds": 4.0
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-26T17:10:46Z"
+  },
+  {
    "title": "Serbia to hold presidential election",
    "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
    "source": "France 24",
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
    "source": "The New York Times",
    "time": "2026-12-26T15:50:13Z"
-  },
-  {
-   "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
-   "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-26T15:45:00Z"
   }
  ],
  "brasil_no_mundo": [
