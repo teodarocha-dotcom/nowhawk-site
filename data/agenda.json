@@ -1,17 +1,8 @@
 {
  "fonte": "IBGE, calendário de divulgações",
- "de": "2026-12-11",
- "ate": "2027-01-15",
+ "de": "2026-12-12",
+ "ate": "2027-01-16",
  "ibge": [
-  {
-   "data": "2026-12-11",
-   "hora": "",
-   "nome": "IPCA, a inflação oficial",
-   "produto": "Índice Nacional de Preços ao Consumidor Amplo",
-   "ref": "",
-   "fonte": "IBGE",
-   "url": ""
-  },
   {
    "data": "2026-12-23",
    "hora": "",
