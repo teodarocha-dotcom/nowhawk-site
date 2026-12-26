@@ -1,7 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss": true,
 "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq": true,
 "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss": true,
 "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss": true,
@@ -800,6 +799,7 @@
 "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu": false,
 "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards": false,
 "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump": false,
-"https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas": false
+"https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas": false,
+"https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile": true
 }
 }

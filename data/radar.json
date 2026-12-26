@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T12:09:56Z",
+ "updated": "2026-12-26T12:24:39Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T12:09:56Z",
-   "seconds": 1.6
+   "at": "2026-12-26T12:24:39Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T12:09:56Z",
-   "seconds": 0.3
+   "at": "2026-12-26T12:24:39Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T12:09:56Z",
-   "seconds": 2.5
+   "at": "2026-12-26T12:24:39Z",
+   "seconds": 3.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T12:09:56Z",
+   "at": "2026-12-26T12:24:39Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T12:09:56Z",
-   "seconds": 1.4
+   "at": "2026-12-26T12:24:39Z",
+   "seconds": 1.0
   },
   "expectativas": {
    "ok": true,
@@ -119,6 +119,12 @@
   }
  ],
  "agro": [
+  {
+   "title": "Indústria de biocombustíveis absorveu boa parte do milho de MT em 2026",
+   "url": "https://www.canalrural.com.br/agricultura/milho/industria-de-biocombustiveis-absorveu-boa-parte-do-milho-do-mt-em-2026/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T12:03:00Z"
+  },
   {
    "title": "Máximas de até 36 °C devem persistir por três dias em Rondônia",
    "url": "https://www.canalrural.com.br/previsao-do-tempo/ro/maximas-de-ate-36-c-devem-persistir-por-tres-dias-em-rondonia-4/",
@@ -290,12 +296,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
    "source": "The Guardian",
    "time": "2026-12-26T05:27:33Z"
-  },
-  {
-   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-26T05:23:39Z"
   }
  ],
  "indicadores": {
