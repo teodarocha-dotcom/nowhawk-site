@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T10:12:01Z",
+ "updated": "2026-12-26T10:26:52Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T10:12:01Z",
-   "seconds": 1.4
+   "at": "2026-12-26T10:26:52Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T10:12:01Z",
+   "at": "2026-12-26T10:26:52Z",
    "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T10:12:01Z",
-   "seconds": 4.0
+   "at": "2026-12-26T10:26:52Z",
+   "seconds": 2.1
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T10:12:01Z",
-   "seconds": 2.2
+   "at": "2026-12-26T10:26:52Z",
+   "seconds": 1.5
   },
   "expectativas": {
    "ok": true,
@@ -120,52 +120,52 @@
  ],
  "agro": [
   {
-   "title": "Rondônia deve ter máximas de até 38°C por três dias seguidos",
-   "url": "https://www.canalrural.com.br/diversos/rondonia-deve-ter-maximas-de-ate-38c-por-tres-dias-seguidos-2/",
+   "title": "Calor de até 39 °C deve atingir 17 municípios de Goiás",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/go/calor-de-ate-39-c-deve-atingir-17-municipios-de-goias/",
    "source": "Canal Rural",
-   "time": "2026-12-26T01:27:20Z"
+   "time": "2026-12-26T10:18:58Z"
   },
   {
-   "title": "Bahia deve ter máximas de até 38°C em seis municípios até terça-feira (29)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-38c-em-seis-municipios-ate-terca-feira-29/",
+   "title": "Calor deve levar máximas a 39 °C em cinco cidades de MS até quinta-feira (31)",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/calor-deve-levar-maximas-a-39-c-em-cinco-cidades-de-ms-ate-quinta-feira-31/",
    "source": "Canal Rural",
-   "time": "2026-12-26T01:10:48Z"
+   "time": "2026-12-26T10:17:13Z"
   },
   {
-   "title": "Onda de calor deve levar máximas a 39°C em 18 municípios de Minas Gerais",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/mg/onda-de-calor-deve-levar-maximas-a-39c-em-18-municipios-de-minas-gerais/",
+   "title": "Onda de calor deve levar máximas de 35°C a cidades do Pará",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pa/onda-de-calor-deve-levar-maximas-de-35c-a-cidades-do-para/",
    "source": "Canal Rural",
-   "time": "2026-12-26T01:08:59Z"
+   "time": "2026-12-26T10:16:11Z"
   },
   {
-   "title": "Mato Grosso do Sul deve ter máximas de até 40°C entre quinta-feira (31) e sexta-feira (1)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ms/mato-grosso-do-sul-deve-ter-maximas-de-ate-40c-entre-quinta-feira-31-e-sexta-feira-1/",
+   "title": "Onda de calor deve levar máximas a até 39 °C em seis municípios do Piauí",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/onda-de-calor-deve-levar-maximas-a-ate-39-c-em-seis-municipios-do-piaui/",
    "source": "Canal Rural",
-   "time": "2026-12-26T01:08:09Z"
+   "time": "2026-12-26T10:15:23Z"
   },
   {
-   "title": "Mato Grosso deve ter máximas de até 38 °C até quinta-feira (31)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/mato-grosso-deve-ter-maximas-de-ate-38-c-ate-quinta-feira-31/",
+   "title": "Máximas de até 36 °C devem persistir por três dias em Rondônia",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/ro/maximas-de-ate-36-c-devem-persistir-por-tres-dias-em-rondonia/",
    "source": "Canal Rural",
-   "time": "2026-12-26T01:07:19Z"
+   "time": "2026-12-26T10:14:36Z"
   },
   {
-   "title": "Onda de calor deve levar máximas a 41 °C em São Paulo",
-   "url": "https://www.canalrural.com.br/diversos/onda-de-calor-deve-levar-maximas-a-41-c-em-sao-paulo/",
+   "title": "Previsão de onda de calor deve levar máximas a 32°C em cidades de Santa Catarina",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/previsao-de-onda-de-calor-deve-levar-maximas-a-32c-em-cidades-de-santa-catarina/",
    "source": "Canal Rural",
-   "time": "2026-12-26T01:04:06Z"
+   "time": "2026-12-26T10:13:29Z"
   },
   {
-   "title": "Piauí deve registrar máximas de 39°C no domingo (27)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/piaui-deve-registrar-maximas-de-39c-no-domingo-27/",
+   "title": "Calor deve levar máximas a 36 °C em duas cidades do Tocantins",
+   "url": "https://www.canalrural.com.br/diversos/calor-deve-levar-maximas-a-36-c-em-duas-cidades-do-tocantins/",
    "source": "Canal Rural",
-   "time": "2026-12-25T22:02:24Z"
+   "time": "2026-12-26T10:12:07Z"
   },
   {
-   "title": "Onda de calor deve levar máximas de até 39 °C a 14 municípios de São Paulo",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/sp/onda-de-calor-deve-levar-maximas-de-ate-39-c-a-14-municipios-de-sao-paulo/",
+   "title": "Temperatura mínima deve cair até 9°C em três cidades do RS na sexta-feira (1)",
+   "url": "https://www.canalrural.com.br/diversos/temperatura-minima-deve-cair-ate-9c-em-tres-cidades-do-rs-na-sexta-feira-1/",
    "source": "Canal Rural",
-   "time": "2026-12-25T22:01:32Z"
+   "time": "2026-12-26T10:11:20Z"
   },
   {
    "title": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+   "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+   "source": "France 24",
+   "time": "2026-12-26T10:12:49Z"
+  },
+  {
+   "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T10:08:14Z"
+  },
+  {
    "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
    "source": "The New York Times",
@@ -228,12 +240,6 @@
    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
    "source": "The New York Times",
    "time": "2026-12-26T10:01:33Z"
-  },
-  {
-   "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T10:00:29Z"
   },
   {
    "title": "China hopes boosting childcare will address looming demographic crisis",
@@ -270,12 +276,6 @@
    "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
    "source": "France 24",
    "time": "2026-12-26T09:34:27Z"
-  },
-  {
-   "title": "Suspected Russian plane near Porvoo",
-   "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
-   "source": "France 24",
-   "time": "2026-12-26T09:31:29Z"
   },
   {
    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
