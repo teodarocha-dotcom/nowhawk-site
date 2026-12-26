@@ -798,5 +798,55 @@
     "hora": "2026-12-25T22:54:57Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-26T00:55:40Z",
+  "abertura": "Entre as notícias de hoje: regras para o MEI em 2027, risco de cota de carne à China e tensão global com chips e guerra no Irã.",
+  "abertura_en": "Among today's news: MEI rules for 2027, risk to the beef quota to China, and global tension over chips and the war in Iran.",
+  "abertura_es": "Entre las noticias de hoy: reglas para el MEI en 2027, riesgo para la cuota de carne a China y tensión global por chips y la guerra en Irán.",
+  "itens": [
+   {
+    "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+    "titulo_en": "MEI debt forgiveness: understand which debts will be wiped out in 2027",
+    "titulo_es": "Perdón de deudas del MEI: entienda qué débitos serán cancelados en 2027",
+    "por_que": "Microempreendedores individuais com débitos podem ter dívidas zeradas em 2027. Isso afeta o caixa e a regularização de pequenos negócios e de quem os contrata.",
+    "por_que_en": "Individual microentrepreneurs with debts may have them wiped out in 2027. This affects cash flow and the regularization of small businesses and their clients.",
+    "por_que_es": "Los microemprendedores individuales con deudas podrían verlas canceladas en 2027. Esto afecta el flujo de caja y la regularización de pequeños negocios y sus clientes.",
+    "acompanhar": "Quais débitos entram na regra e como será a operação para o MEI.",
+    "acompanhar_en": "Which debts fall under the rule and how it will work for the MEI.",
+    "acompanhar_es": "Qué débitos entran en la regla y cómo funcionará para el MEI.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+    "hora": "2026-12-25T20:05:00Z"
+   },
+   {
+    "titulo": "Boi gordo pode começar 2027 com 16% da cota de carne à China comprometida",
+    "titulo_en": "Fattened cattle may start 2027 with 16% of the China beef quota already used",
+    "titulo_es": "El ganado gordo puede comenzar 2027 con 16% de la cuota de carne a China comprometida",
+    "por_que": "A cota limita as vendas de carne bovina à China. Frigoríficos e pecuaristas podem ter menos espaço para exportar ao longo do ano.",
+    "por_que_en": "The quota limits beef sales to China. Meatpackers and cattle ranchers may have less room to export through the year.",
+    "por_que_es": "La cuota limita las ventas de carne vacuna a China. Frigoríficos y ganaderos podrían tener menos espacio para exportar durante el año.",
+    "acompanhar": "O ritmo dos embarques no início de 2027 e o preço do boi.",
+    "acompanhar_en": "The pace of shipments in early 2027 and cattle prices.",
+    "acompanhar_es": "El ritmo de los embarques a inicios de 2027 y el precio del ganado.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-pode-comecar-2027-com-16-da-cota-de-carne-a-china-comprometida/",
+    "hora": "2026-12-25T19:05:00Z"
+   },
+   {
+    "titulo": "China alerta para caos econômico global por lei dos EUA sobre chips",
+    "titulo_en": "China warns of global economic chaos over US chip law",
+    "titulo_es": "China advierte de caos económico global por ley de EE.UU. sobre chips",
+    "por_que": "Uma lei americana sobre chips pode afetar cadeias de suprimento globais. Empresas brasileiras que importam eletrônicos ou componentes podem sentir em prazos e custos.",
+    "por_que_en": "A US chip law could affect global supply chains. Brazilian companies importing electronics or components may feel it in lead times and costs.",
+    "por_que_es": "Una ley estadounidense sobre chips podría afectar las cadenas de suministro globales. Empresas brasileñas que importan electrónicos o componentes podrían notarlo en plazos y costos.",
+    "acompanhar": "Se o projeto for sancionado nos EUA e como a China responderá.",
+    "acompanhar_en": "Whether the bill is signed in the US and how China responds.",
+    "acompanhar_es": "Si el proyecto es promulgado en EE.UU. y cómo responderá China.",
+    "fonte": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "hora": "2026-12-25T14:01:20Z"
+   }
+  ]
  }
 ]
