@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T20:11:50Z",
+ "updated": "2026-12-26T20:26:47Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T20:11:50Z",
-   "seconds": 2.3
+   "at": "2026-12-26T20:26:47Z",
+   "seconds": 3.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T20:11:50Z",
-   "seconds": 0.4
+   "at": "2026-12-26T20:26:47Z",
+   "seconds": 1.0
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T20:11:50Z",
-   "seconds": 1.9
+   "at": "2026-12-26T20:26:47Z",
+   "seconds": 1.7
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T20:11:50Z",
+   "at": "2026-12-26T20:26:47Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T20:11:50Z",
-   "seconds": 2.8
+   "at": "2026-12-26T20:26:47Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -120,6 +120,12 @@
  ],
  "agro": [
   {
+   "title": "Amcham propõe medidas para destravar investimentos e reduzir tarifas em 2027",
+   "url": "https://www.canalrural.com.br/economia/amcham-propoe-medidas-para-destravar-investimentos-e-reduzir-tarifas-em-2027/",
+   "source": "Canal Rural",
+   "time": "2026-12-26T20:01:00Z"
+  },
+  {
    "title": "Lula anuncia mais 2 ministros e faz menção que pode indicar Domingos Neto na Agricultura",
    "url": "https://www.canalrural.com.br/diversos/lula-anuncia-mais-2-ministros-e-faz-mencao-que-pode-indicar-domingos-neto-na-agricultura/",
    "source": "Canal Rural",
@@ -160,12 +166,6 @@
    "url": "https://www.canalrural.com.br/agricultura/ferramenta-gratuita-da-embrapa-ajuda-citricultores-a-combater-o-greening/",
    "source": "Canal Rural",
    "time": "2026-12-26T14:01:00Z"
-  },
-  {
-   "title": "Arnaldo Jardim defende seguro rural obrigatório para acesso ao Plano Safra",
-   "url": "https://www.canalrural.com.br/agricultura/arnaldo-jardim-defende-seguro-rural-obrigatorio-para-acesso-ao-plano-safra/",
-   "source": "Canal Rural",
-   "time": "2026-12-26T13:52:31Z"
   },
   {
    "title": "O terroir, os vinhos e a alma mineira de Welles Pascoal",
@@ -218,16 +218,16 @@
  ],
  "mundo": [
   {
+   "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T20:18:06Z"
+  },
+  {
    "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
    "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-26T19:31:34Z"
-  },
-  {
-   "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T19:19:27Z"
   },
   {
    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
