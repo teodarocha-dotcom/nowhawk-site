@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T20:26:47Z",
+ "updated": "2026-12-26T20:41:29Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T20:26:47Z",
-   "seconds": 3.8
+   "at": "2026-12-26T20:41:29Z",
+   "seconds": 2.5
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T20:26:47Z",
-   "seconds": 1.0
+   "at": "2026-12-26T20:41:29Z",
+   "seconds": 0.5
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T20:26:47Z",
-   "seconds": 1.7
+   "at": "2026-12-26T20:41:29Z",
+   "seconds": 2.8
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T20:26:47Z",
+   "at": "2026-12-26T20:41:29Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T20:26:47Z",
-   "seconds": 1.8
+   "at": "2026-12-26T20:41:29Z",
+   "seconds": 3.0
   },
   "expectativas": {
    "ok": true,
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
+   "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T20:26:42Z"
+  },
+  {
    "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
    "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
    "source": "The New York Times",
    "time": "2026-12-26T20:18:06Z"
+  },
+  {
+   "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+   "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+   "source": "France 24",
+   "time": "2026-12-26T19:35:39Z"
   },
   {
    "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
@@ -240,12 +252,6 @@
    "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-26T18:59:00Z"
-  },
-  {
-   "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T18:51:35Z"
   },
   {
    "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
@@ -282,15 +288,15 @@
    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-26T17:54:47Z"
-  },
-  {
-   "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-   "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-26T17:10:00Z"
   }
  ],
  "brasil_no_mundo": [
+  {
+   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-26T12:10:29Z"
+  },
   {
    "title": "Fire at retirement home in Brazil leaves several dead",
    "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",

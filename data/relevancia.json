@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church": true,
-"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--Mpox-em-2026-brasil-reforca-vacinacao": true,
 "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html": false,
 "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss": true,
 "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government": true,
@@ -800,6 +798,8 @@
 "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss": true,
 "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss": true,
 "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence": true,
-"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc": false
+"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc": false,
+"https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf": false,
+"https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests": true
 }
 }
