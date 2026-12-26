@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T19:12:15Z",
+ "updated": "2026-12-26T19:27:15Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T19:12:15Z",
-   "seconds": 1.9
+   "at": "2026-12-26T19:27:15Z",
+   "seconds": 2.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T19:12:15Z",
-   "seconds": 0.6
+   "at": "2026-12-26T19:27:15Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T19:12:15Z",
-   "seconds": 2.4
+   "at": "2026-12-26T19:27:15Z",
+   "seconds": 0.9
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T19:12:15Z",
+   "at": "2026-12-26T19:27:15Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T19:12:15Z",
-   "seconds": 1.5
+   "at": "2026-12-26T19:27:15Z",
+   "seconds": 1.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T19:19:27Z"
+  },
+  {
    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -240,12 +246,6 @@
    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
    "source": "The New York Times",
    "time": "2026-12-26T18:51:15Z"
-  },
-  {
-   "title": "Rubio, the Top Diplomat, Embraces Imperial Power Over Talk",
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T18:50:34Z"
   },
   {
    "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
