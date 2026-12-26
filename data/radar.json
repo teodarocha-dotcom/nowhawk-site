@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T08:58:18Z",
+ "updated": "2026-12-26T09:12:55Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T08:58:18Z",
-   "seconds": 1.7
+   "at": "2026-12-26T09:12:55Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T08:58:18Z",
+   "at": "2026-12-26T09:12:55Z",
    "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T08:58:18Z",
-   "seconds": 2.4
+   "at": "2026-12-26T09:12:55Z",
+   "seconds": 3.8
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T08:58:18Z",
-   "seconds": 1.7
+   "at": "2026-12-26T09:12:55Z",
+   "seconds": 1.4
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+   "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+   "source": "The Guardian",
+   "time": "2026-12-26T09:00:17Z"
+  },
+  {
    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -258,12 +264,6 @@
    "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-26T07:40:00Z"
-  },
-  {
-   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-   "source": "The Guardian",
-   "time": "2026-12-26T07:15:27Z"
   },
   {
    "title": "Boko Haram attack kills more than 50 Chadian soldiers",
