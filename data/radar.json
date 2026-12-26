@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T07:17:02Z",
+ "updated": "2026-12-26T07:31:49Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T07:17:02Z",
-   "seconds": 3.0
+   "at": "2026-12-26T07:31:49Z",
+   "seconds": 1.6
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T07:17:02Z",
-   "seconds": 0.8
+   "at": "2026-12-26T07:31:49Z",
+   "seconds": 0.7
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T07:17:02Z",
-   "seconds": 4.4
+   "at": "2026-12-26T07:31:49Z",
+   "seconds": 3.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T07:17:02Z",
-   "seconds": 1.7
+   "at": "2026-12-26T07:31:49Z",
+   "seconds": 12.3
   },
   "expectativas": {
    "ok": true,
@@ -218,10 +218,22 @@
  ],
  "mundo": [
   {
-   "title": "Sheikh Hasina postpones plan to return to Bangladesh",
-   "url": "https://www.dw.com/en/sheikh-hasina-postpones-plan-to-return-to-bangladesh/a-80297105?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-26T07:09:00Z"
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "source": "The Guardian",
+   "time": "2026-12-26T07:15:27Z"
+  },
+  {
+   "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+   "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+   "source": "France 24",
+   "time": "2026-12-26T07:15:13Z"
+  },
+  {
+   "title": "What the Middle East needs in 2027",
+   "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T07:06:49Z"
   },
   {
    "title": "Al Jazeera network banned from operating in Pakistan",
@@ -248,12 +260,6 @@
    "time": "2026-12-26T06:26:45Z"
   },
   {
-   "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-   "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T06:09:11Z"
-  },
-  {
    "title": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
    "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
    "source": "France 24",
@@ -270,12 +276,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-26T05:10:00Z"
-  },
-  {
-   "title": "Labour MPs fear ministers running out of time to ban trail hunting",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
-   "source": "The Guardian",
-   "time": "2026-12-26T05:00:13Z"
   },
   {
    "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6779,
-   "prev": 5.6568,
+   "label": "Dólar",
+   "value": 5.6492,
+   "prev": null,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
