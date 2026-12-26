@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-26T12:39:22Z",
+ "updated": "2026-12-26T12:54:02Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T12:39:22Z",
-   "seconds": 2.0
+   "at": "2026-12-26T12:54:02Z",
+   "seconds": 4.2
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T12:39:22Z",
-   "seconds": 0.7
+   "at": "2026-12-26T12:54:02Z",
+   "seconds": 0.9
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T12:39:22Z",
-   "seconds": 2.6
+   "at": "2026-12-26T12:54:02Z",
+   "seconds": 3.7
   },
   "brasil_no_mundo": {
-   "ok": true,
+   "ok": false,
    "at": "2026-12-26T12:39:22Z",
-   "seconds": 0.0
+   "error": "empty result"
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T12:39:22Z",
-   "seconds": 0.9
+   "at": "2026-12-26T12:54:02Z",
+   "seconds": 2.5
   },
   "expectativas": {
    "ok": true,
-   "at": "2026-12-26T09:42:28Z",
-   "seconds": 2.2
+   "at": "2026-12-26T12:54:02Z",
+   "seconds": 2.1
   }
  },
  "brasil": [
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T12:38:46Z"
+  },
+  {
    "title": "As the US threatens Cuba, what are the possible scenarios?",
    "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
    "source": "Al Jazeera",
@@ -254,12 +260,6 @@
    "time": "2026-12-26T11:31:04Z"
   },
   {
-   "title": "US warship spotted off the coast of Cuba amid mounting tensions",
-   "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
-   "source": "France 24",
-   "time": "2026-12-26T11:11:43Z"
-  },
-  {
    "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
    "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
    "source": "The Guardian",
@@ -278,16 +278,16 @@
    "time": "2026-12-26T10:54:18Z"
   },
   {
-   "title": "US warship spotted off Cuban coast",
-   "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
-   "source": "France 24",
-   "time": "2026-12-26T10:48:12Z"
-  },
-  {
    "title": "DR Congo: Ebola outbreak death toll tops 7,000",
    "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-26T10:48:00Z"
+  },
+  {
+   "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+   "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-26T09:45:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -299,13 +299,20 @@
   }
  ],
  "indicadores": {
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "26/12/2026",
+   "source": "Banco Central do Brasil"
+  },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6492,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6779,
+   "prev": 5.6568,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
@@ -313,13 +320,6 @@
    "unit": "%",
    "date": "01/11/2026",
    "source": "IBGE"
-  },
-  "selic": {
-   "label": "Selic meta",
-   "value": 13.75,
-   "unit": "% a.a.",
-   "date": "26/12/2026",
-   "source": "Banco Central do Brasil"
   }
  },
  "expectativas": {
