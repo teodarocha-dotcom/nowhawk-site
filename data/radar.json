@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T08:28:44Z",
+ "updated": "2026-12-26T08:43:24Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T08:28:44Z",
-   "seconds": 2.2
+   "at": "2026-12-26T08:43:24Z",
+   "seconds": 2.0
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T08:28:44Z",
-   "seconds": 0.9
+   "at": "2026-12-26T08:43:24Z",
+   "seconds": 0.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T08:28:44Z",
-   "seconds": 3.2
+   "at": "2026-12-26T08:43:24Z",
+   "seconds": 8.4
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T08:28:44Z",
-   "seconds": 5.3
+   "at": "2026-12-26T08:43:24Z",
+   "seconds": 12.8
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-26T08:34:20Z"
+  },
+  {
    "title": "El Nino-linked landslides kill at least 17 in Ecuador",
    "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
    "source": "France 24",
@@ -282,12 +288,6 @@
    "url": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-26T07:00:34Z"
-  },
-  {
-   "title": "Ukraine war live: Russian missiles strike Kyiv as Christmas truce ends",
-   "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-   "source": "France 24",
-   "time": "2026-12-26T06:05:34Z"
   }
  ],
  "brasil_no_mundo": [
@@ -307,12 +307,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar comercial",
-   "value": 5.6779,
-   "prev": 5.6568,
+   "label": "Dólar",
+   "value": 5.6492,
+   "prev": null,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central do Brasil"
+   "source": "Banco Central Europeu, via Frankfurter"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
