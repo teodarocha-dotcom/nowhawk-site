@@ -398,5 +398,55 @@
     "hora": "2026-12-26T12:17:42Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-26T17:04:55Z",
+  "abertura": "Mercosul volta ao debate, o Brasil segue com restrição da carne suína nas Filipinas e o clima extremo e tensões no Oriente Médio e na Ucrânia pesam no cenário.",
+  "abertura_en": "Mercosur is back in debate, Brazilian pork still faces restrictions in the Philippines, and extreme weather plus tensions in the Middle East and Ukraine weigh on the outlook.",
+  "abertura_es": "El Mercosur vuelve al debate, la carne de cerdo brasileña sigue con restricción en Filipinas y el clima extremo y las tensiones en Medio Oriente y Ucrania pesan en el panorama.",
+  "itens": [
+   {
+    "titulo": "Filipinas podem prorrogar por mais 30 dias a restrição à carne suína brasileira",
+    "titulo_en": "Philippines may extend restriction on Brazilian pork for another 30 days",
+    "titulo_es": "Filipinas podría prorrogar por 30 días más la restricción a la carne de cerdo brasileña",
+    "por_que": "Uma prorrogação mantém fechado por mais tempo um mercado de exportação para frigoríficos e produtores de suínos do Brasil.",
+    "por_que_en": "An extension keeps an export market closed longer for Brazilian pork processors and producers.",
+    "por_que_es": "Una prórroga mantiene cerrado por más tiempo un mercado de exportación para frigoríficos y productores de cerdo de Brasil.",
+    "acompanhar": "Se o governo filipino confirma a prorrogação e qual prazo final fixa.",
+    "acompanhar_en": "Whether the Philippine government confirms the extension and what end date it sets.",
+    "acompanhar_es": "Si el gobierno filipino confirma la prórroga y qué plazo final fija.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/opiniao-noticias/filipinas-podem-prorrogar-por-mais-30-dias-a-restricao-a-carne-suina-brasileira/",
+    "hora": "2026-12-26T13:04:42Z"
+   },
+   {
+    "titulo": "Alckmin defende fortalecimento do Mercosul e rejeita fim do bloco",
+    "titulo_en": "Alckmin defends strengthening Mercosur and rejects ending the bloc",
+    "titulo_es": "Alckmin defiende fortalecer el Mercosur y rechaza el fin del bloque",
+    "por_que": "O bloco define regras de comércio com vizinhos e parceiros. A posição do governo indica a linha para acordos e tarifas.",
+    "por_que_en": "The bloc sets trade rules with neighbors and partners. The government's stance signals its line on agreements and tariffs.",
+    "por_que_es": "El bloque define reglas de comercio con vecinos y socios. La posición del gobierno indica su línea en acuerdos y aranceles.",
+    "acompanhar": "Propostas concretas de mudança nas regras e tarifas do Mercosul.",
+    "acompanhar_en": "Concrete proposals to change Mercosur rules and tariffs.",
+    "acompanhar_es": "Propuestas concretas de cambio en las reglas y aranceles del Mercosur.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/politica/alckmin-defende-fortalecimento-do-mercosul-e-rejeita-fim-do-bloco-2/",
+    "hora": "2026-12-26T16:38:19Z"
+   },
+   {
+    "titulo": "Milícia aliada do Irã manda moradores perto da embaixada dos EUA no Iraque evacuarem",
+    "titulo_en": "Iran-allied militia warns residents near U.S. Embassy in Iraq to evacuate",
+    "titulo_es": "Milicia aliada de Irán advierte a residentes cerca de la embajada de EE. UU. en Irak que evacúen",
+    "por_que": "A escalada no Oriente Médio pode mexer com petróleo, frete e câmbio, que afetam custos e planos de empresas no Brasil.",
+    "por_que_en": "Escalation in the Middle East can move oil, freight and exchange rates, affecting costs and plans of companies in Brazil.",
+    "por_que_es": "La escalada en Medio Oriente puede mover petróleo, fletes y tipo de cambio, que afectan costos y planes de empresas en Brasil.",
+    "acompanhar": "Resposta do governo iraquiano e reação do preço do petróleo.",
+    "acompanhar_en": "The Iraqi government's response and the oil price reaction.",
+    "acompanhar_es": "La respuesta del gobierno iraquí y la reacción del precio del petróleo.",
+    "fonte": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+    "hora": "2026-12-26T16:53:01Z"
+   }
+  ]
  }
 ]
