@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T16:04:43Z",
+ "updated": "2026-12-26T16:19:38Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T16:04:43Z",
-   "seconds": 2.2
+   "at": "2026-12-26T16:19:38Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T16:04:43Z",
-   "seconds": 0.5
+   "at": "2026-12-26T16:19:38Z",
+   "seconds": 0.6
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T16:04:43Z",
-   "seconds": 4.1
+   "at": "2026-12-26T16:19:38Z",
+   "seconds": 2.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T16:04:43Z",
+   "at": "2026-12-26T16:19:38Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T16:04:43Z",
-   "seconds": 1.8
+   "at": "2026-12-26T16:19:38Z",
+   "seconds": 2.1
   },
   "expectativas": {
    "ok": true,
@@ -218,6 +218,12 @@
  ],
  "mundo": [
   {
+   "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+   "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-26T16:03:00Z"
+  },
+  {
    "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
    "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
    "source": "The New York Times",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-26T13:47:00Z"
-  },
-  {
-   "title": "Boxing Day sales off to steady start, early data suggests",
-   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-26T13:45:48Z"
   }
  ],
  "brasil_no_mundo": [
