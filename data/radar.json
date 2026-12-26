@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T17:19:04Z",
+ "updated": "2026-12-26T17:33:56Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T17:19:04Z",
-   "seconds": 2.1
+   "at": "2026-12-26T17:33:56Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T17:19:04Z",
+   "at": "2026-12-26T17:33:56Z",
    "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T17:19:04Z",
-   "seconds": 2.5
+   "at": "2026-12-26T17:33:56Z",
+   "seconds": 1.4
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T17:19:04Z",
+   "at": "2026-12-26T17:33:56Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T17:19:04Z",
-   "seconds": 4.0
+   "at": "2026-12-26T17:33:56Z",
+   "seconds": 0.5
   },
   "expectativas": {
    "ok": true,
@@ -224,6 +224,12 @@
    "time": "2026-12-26T17:10:46Z"
   },
   {
+   "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+   "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "time": "2026-12-26T17:10:00Z"
+  },
+  {
    "title": "Serbia to hold presidential election",
    "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
    "source": "France 24",
@@ -282,12 +288,6 @@
    "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-26T16:03:00Z"
-  },
-  {
-   "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
-   "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T15:50:13Z"
   }
  ],
  "brasil_no_mundo": [

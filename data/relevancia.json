@@ -1,8 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike": true,
-"https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine": true,
 "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island": true,
 "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress": false,
 "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf": true,
@@ -800,6 +798,8 @@
 "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting": true,
 "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss": true,
 "https://news.un.org/feed/view/en/story/2026/12/1169068": false,
-"https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news": false
+"https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news": false,
+"https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf": false,
+"https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf": true
 }
 }
