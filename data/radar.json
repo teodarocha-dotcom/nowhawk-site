@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T16:49:09Z",
+ "updated": "2026-12-26T17:04:11Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T16:49:09Z",
-   "seconds": 2.7
+   "at": "2026-12-26T17:04:11Z",
+   "seconds": 2.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T16:49:09Z",
-   "seconds": 0.5
+   "at": "2026-12-26T17:04:11Z",
+   "seconds": 1.4
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T16:49:09Z",
-   "seconds": 4.6
+   "at": "2026-12-26T17:04:11Z",
+   "seconds": 3.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T16:49:09Z",
+   "at": "2026-12-26T17:04:11Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T16:49:09Z",
-   "seconds": 12.5
+   "at": "2026-12-26T17:04:11Z",
+   "seconds": 2.5
   },
   "expectativas": {
    "ok": true,
@@ -121,9 +121,9 @@
  "agro": [
   {
    "title": "Alckmin defende fortalecimento do Mercosul e rejeita fim do bloco",
-   "url": "https://www.canalrural.com.br/diversos/alckmin-defende-fortalecimento-do-mercosul-e-rejeita-fim-do-bloco/",
+   "url": "https://www.canalrural.com.br/politica/alckmin-defende-fortalecimento-do-mercosul-e-rejeita-fim-do-bloco-2/",
    "source": "Canal Rural",
-   "time": "2026-12-26T16:22:43Z"
+   "time": "2026-12-26T16:38:19Z"
   },
   {
    "title": "Você viu? Bezerros natimortos seguem como desafio nas fazendas de cria; veja o que o pecuarista precisa saber",
@@ -218,10 +218,52 @@
  ],
  "mundo": [
   {
+   "title": "Serbia to hold presidential election",
+   "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+   "source": "France 24",
+   "time": "2026-12-26T17:00:48Z"
+  },
+  {
+   "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+   "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+   "source": "France 24",
+   "time": "2026-12-26T16:58:49Z"
+  },
+  {
+   "title": "Boko Haram attacks kill 56 in Chad",
+   "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+   "source": "France 24",
+   "time": "2026-12-26T16:56:53Z"
+  },
+  {
+   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+   "source": "The New York Times",
+   "time": "2026-12-26T16:53:01Z"
+  },
+  {
+   "title": "Boxing Day sales off to steady start, early data suggests",
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-26T16:51:44Z"
+  },
+  {
    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "time": "2026-12-26T16:48:08Z"
+  },
+  {
+   "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+   "source": "The Guardian",
+   "time": "2026-12-26T16:44:55Z"
+  },
+  {
+   "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T16:39:26Z"
   },
   {
    "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
@@ -246,48 +288,6 @@
    "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-26T15:45:00Z"
-  },
-  {
-   "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T15:37:45Z"
-  },
-  {
-   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-   "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-   "source": "The New York Times",
-   "time": "2026-12-26T15:36:06Z"
-  },
-  {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-26T15:19:58Z"
-  },
-  {
-   "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-   "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-   "source": "The Guardian",
-   "time": "2026-12-26T15:15:50Z"
-  },
-  {
-   "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
-   "source": "The Guardian",
-   "time": "2026-12-26T15:00:25Z"
-  },
-  {
-   "title": "Russia restarts strikes across Ukraine",
-   "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-   "source": "France 24",
-   "time": "2026-12-26T14:18:37Z"
-  },
-  {
-   "title": "North Korea's Kim opens ski resort in tourism drive",
-   "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "time": "2026-12-26T13:47:00Z"
   }
  ],
  "brasil_no_mundo": [
@@ -296,12 +296,6 @@
    "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "time": "2026-12-26T08:00:00Z"
-  },
-  {
-   "title": "At least 14 people killed in retirement home fire in southern Brazil",
-   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T07:30:35Z"
   },
   {
    "title": "At least 14 die in retirement home fire in Brazil",
@@ -319,12 +313,12 @@
    "source": "Banco Central do Brasil"
   },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6492,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6779,
+   "prev": 5.6568,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",

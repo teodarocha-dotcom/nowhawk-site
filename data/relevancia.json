@@ -1,13 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands": true,
-"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso": true,
-"https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale": true,
-"https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss": false,
-"https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss": true,
-"https://news.un.org/feed/view/en/story/2026/12/1169046": true,
-"https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss": false,
 "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html": true,
 "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike": true,
 "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine": true,
@@ -800,6 +793,13 @@
 "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss": false,
 "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf": true,
 "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-rdf": false,
-"https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz": true
+"https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz": true,
+"https://www.france24.com/en/serbia-to-hold-presidential-election": true,
+"https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends": true,
+"https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad": true,
+"https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html": true,
+"https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting": true,
+"https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss": true,
+"https://news.un.org/feed/view/en/story/2026/12/1169068": false
 }
 }
