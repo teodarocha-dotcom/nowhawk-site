@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T05:34:08Z",
+ "updated": "2026-12-26T05:48:49Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T05:34:08Z",
-   "seconds": 1.9
+   "at": "2026-12-26T05:48:49Z",
+   "seconds": 1.7
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T05:34:08Z",
-   "seconds": 0.9
+   "at": "2026-12-26T05:48:49Z",
+   "seconds": 0.8
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T05:34:08Z",
-   "seconds": 4.8
+   "at": "2026-12-26T05:48:49Z",
+   "seconds": 6.0
   },
   "brasil_no_mundo": {
    "ok": false,
@@ -23,8 +23,8 @@
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T05:34:08Z",
-   "seconds": 1.8
+   "at": "2026-12-26T05:48:49Z",
+   "seconds": 1.7
   },
   "expectativas": {
    "ok": true,
@@ -224,6 +224,12 @@
    "time": "2026-12-26T05:10:34Z"
   },
   {
+   "title": "Japan's defence minister admits communication failures in soldier's death",
+   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-26T05:10:00Z"
+  },
+  {
    "title": "Labour MPs fear ministers running out of time to ban trail hunting",
    "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
    "source": "The Guardian",
@@ -282,12 +288,6 @@
    "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
    "source": "The New York Times",
    "time": "2026-12-25T17:47:16Z"
-  },
-  {
-   "title": "Ex-PM Hasina plans to enter Bangladesh",
-   "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-   "source": "France 24",
-   "time": "2026-12-25T16:42:59Z"
   }
  ],
  "brasil_no_mundo": [
