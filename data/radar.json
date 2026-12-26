@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-26T18:04:17Z",
+ "updated": "2026-12-26T18:19:02Z",
  "status": {
   "brasil": {
    "ok": true,
-   "at": "2026-12-26T18:04:17Z",
-   "seconds": 2.1
+   "at": "2026-12-26T18:19:02Z",
+   "seconds": 1.8
   },
   "agro": {
    "ok": true,
-   "at": "2026-12-26T18:04:17Z",
+   "at": "2026-12-26T18:19:02Z",
    "seconds": 0.3
   },
   "mundo": {
    "ok": true,
-   "at": "2026-12-26T18:04:17Z",
-   "seconds": 0.5
+   "at": "2026-12-26T18:19:02Z",
+   "seconds": 2.5
   },
   "brasil_no_mundo": {
    "ok": true,
-   "at": "2026-12-26T18:04:17Z",
+   "at": "2026-12-26T18:19:02Z",
    "seconds": 0.0
   },
   "indicadores": {
    "ok": true,
-   "at": "2026-12-26T18:04:17Z",
+   "at": "2026-12-26T18:19:02Z",
    "seconds": 1.4
   },
   "expectativas": {
@@ -218,6 +218,18 @@
  ],
  "mundo": [
   {
+   "title": "Boxing Day sales footfall down 11% year on year",
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "time": "2026-12-26T18:08:04Z"
+  },
+  {
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T17:54:47Z"
+  },
+  {
    "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
    "source": "The New York Times",
@@ -260,12 +272,6 @@
    "time": "2026-12-26T16:53:01Z"
   },
   {
-   "title": "Boxing Day sales off to steady start, early data suggests",
-   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "time": "2026-12-26T16:51:44Z"
-  },
-  {
    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -282,12 +288,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "2026-12-26T16:39:26Z"
-  },
-  {
-   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-   "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-   "source": "The Guardian",
-   "time": "2026-12-26T16:23:08Z"
   }
  ],
  "brasil_no_mundo": [
@@ -305,13 +305,20 @@
   }
  ],
  "indicadores": {
+  "selic": {
+   "label": "Selic meta",
+   "value": 13.75,
+   "unit": "% a.a.",
+   "date": "26/12/2026",
+   "source": "Banco Central do Brasil"
+  },
   "dolar": {
-   "label": "Dólar",
-   "value": 5.6492,
-   "prev": null,
+   "label": "Dólar comercial",
+   "value": 5.6779,
+   "prev": 5.6568,
    "unit": "R$",
    "date": "24/12/2026",
-   "source": "Banco Central Europeu, via Frankfurter"
+   "source": "Banco Central do Brasil"
   },
   "ipca12": {
    "label": "IPCA em 12 meses",
@@ -319,13 +326,6 @@
    "unit": "%",
    "date": "01/11/2026",
    "source": "IBGE"
-  },
-  "selic": {
-   "label": "Selic meta",
-   "value": 13.75,
-   "unit": "% a.a.",
-   "date": "26/12/2026",
-   "source": "Banco Central do Brasil"
   }
  },
  "expectativas": {
