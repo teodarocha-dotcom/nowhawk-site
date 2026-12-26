@@ -548,5 +548,55 @@
     "hora": "2026-12-26T17:51:00Z"
    }
   ]
+ },
+ {
+  "updated": "2026-12-26T20:12:27Z",
+  "abertura": "Brasil define novos ministros e o STF avança no caso Master, enquanto a guerra na Ucrânia volta a esquentar e crescem as tensões entre EUA e Cuba.",
+  "abertura_en": "Brazil names new ministers and the Supreme Court moves on the Master case, while the war in Ukraine flares again and US-Cuba tensions rise.",
+  "abertura_es": "Brasil define nuevos ministros y el Supremo avanza en el caso Master, mientras la guerra en Ucrania se reactiva y crecen las tensiones entre EE. UU. y Cuba.",
+  "itens": [
+   {
+    "titulo": "Lula anuncia mais 2 ministros e faz menção que pode indicar Domingos Neto na Agricultura",
+    "titulo_en": "Lula announces 2 more ministers and hints he may name Domingos Neto to Agriculture",
+    "titulo_es": "Lula anuncia 2 ministros más y sugiere que podría nombrar a Domingos Neto en Agricultura",
+    "por_que": "A composição do ministério define quem conduz políticas e regras que afetam empresas, em especial no agronegócio, e indica o rumo do governo.",
+    "por_que_en": "The cabinet lineup defines who runs policies and rules affecting businesses, especially in agribusiness, and signals the government's direction.",
+    "por_que_es": "La composición del gabinete define quién conduce políticas y reglas que afectan a las empresas, en especial al agronegocio, y marca el rumbo del gobierno.",
+    "acompanhar": "Confirmação do ministro da Agricultura e as primeiras diretrizes das novas pastas.",
+    "acompanhar_en": "Confirmation of the Agriculture minister and the first guidelines from the new ministries.",
+    "acompanhar_es": "Confirmación del ministro de Agricultura y las primeras directrices de las nuevas carteras.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/diversos/lula-anuncia-mais-2-ministros-e-faz-mencao-que-pode-indicar-domingos-neto-na-agricultura/",
+    "hora": "2026-12-26T19:29:20Z"
+   },
+   {
+    "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+    "titulo_en": "Master case: Fachin gives Mendonça 5 days to respond to the Attorney General's Office",
+    "titulo_es": "Caso Master: Fachin da 5 días a Mendonça para responder a la PGR",
+    "por_que": "O caso Master envolve o sistema financeiro. Uma decisão do Supremo pode influenciar a confiança de bancos e empresas que dependem de crédito.",
+    "por_que_en": "The Master case involves the financial system. A Supreme Court decision may affect the confidence of banks and companies that depend on credit.",
+    "por_que_es": "El caso Master involucra al sistema financiero. Una decisión del Supremo puede influir en la confianza de bancos y empresas que dependen del crédito.",
+    "acompanhar": "A resposta de Mendonça no prazo de cinco dias e a decisão seguinte do STF.",
+    "acompanhar_en": "Mendonça's response within five days and the Supreme Court's next decision.",
+    "acompanhar_es": "La respuesta de Mendonça en cinco días y la siguiente decisión del Supremo.",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+    "hora": "2026-12-26T18:24:00Z"
+   },
+   {
+    "titulo": "Filipinas podem prorrogar por mais 30 dias a restrição à carne suína brasileira",
+    "titulo_en": "Philippines may extend restriction on Brazilian pork for another 30 days",
+    "titulo_es": "Filipinas podrían prorrogar por 30 días más la restricción a la carne de cerdo brasileña",
+    "por_que": "Uma prorrogação mantém fechado um mercado de exportação para frigoríficos e produtores brasileiros de suínos, com efeito sobre receitas e embarques.",
+    "por_que_en": "An extension keeps an export market closed to Brazilian pork packers and producers, affecting revenue and shipments.",
+    "por_que_es": "Una prórroga mantiene cerrado un mercado de exportación para frigoríficos y productores brasileños de cerdo, con efecto en ingresos y embarques.",
+    "acompanhar": "A decisão oficial das Filipinas e a resposta do governo brasileiro.",
+    "acompanhar_en": "The Philippines' official decision and the Brazilian government's response.",
+    "acompanhar_es": "La decisión oficial de Filipinas y la respuesta del gobierno brasileño.",
+    "fonte": "Canal Rural",
+    "url": "https://www.canalrural.com.br/opiniao-noticias/filipinas-podem-prorrogar-por-mais-30-dias-a-restricao-a-carne-suina-brasileira/",
+    "hora": "2026-12-26T13:04:42Z"
+   }
+  ]
  }
 ]
