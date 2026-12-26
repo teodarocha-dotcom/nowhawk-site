@@ -1,11 +1,6 @@
 {
 "versao": 2,
 "veredictos": {
-"https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html": true,
-"https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html": true,
-"https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html": true,
-"https://www.dw.com/en/magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf": false,
-"https://www.dw.com/en/many-times-many-ways-how-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf": false,
 "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss": true,
 "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/hemorio-convoca-voluntarios-para-reforcar-estoques-de-sangue-no-verao": true,
 "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao": true,
@@ -800,6 +795,11 @@
 "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss": false,
 "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends": true,
 "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss": true,
-"https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss": true
+"https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss": true,
+"https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss": false,
+"https://www.dw.com/en/sheikh-hasina-postpones-plan-to-return-to-bangladesh/a-80297105?maca=en-rss-en-all-1573-rdf": true,
+"https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss": true,
+"https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss": true,
+"https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed": true
 }
 }
